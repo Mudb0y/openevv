@@ -33,6 +33,12 @@
 #if defined(EVV_ROM_JAJP)
 extern EvvRom *jp_rom_new(const char *dir);
 #endif
+#if defined(EVV_ROM_KOKR)
+extern EvvRom *ko_rom_new(const char *dir);
+#endif
+#if defined(EVV_ROM_ZHCN)
+extern EvvRom *zh_rom_new(const char *dir);
+#endif
 
 static EvvRomMaker linked(int32_t family, int32_t dialect)
 {
@@ -40,6 +46,16 @@ static EvvRomMaker linked(int32_t family, int32_t dialect)
     /* Japanese is family 8, dialect 0. */
     if (family == 8 && dialect == 0)
         return jp_rom_new;
+#endif
+#if defined(EVV_ROM_KOKR)
+    /* Korean is family 10, dialect 0. */
+    if (family == 10 && dialect == 0)
+        return ko_rom_new;
+#endif
+#if defined(EVV_ROM_ZHCN)
+    /* Mandarin is family 6, dialect 0. */
+    if (family == 6 && dialect == 0)
+        return zh_rom_new;
 #endif
     (void)family;
     (void)dialect;

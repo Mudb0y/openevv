@@ -188,8 +188,10 @@ def lift(image):
 
     # Check the list reproduces every offset, so that nothing about the
     # layout is being taken on trust.
-    size = {"W": 8, "L": 8, "S": 4, "F": 8}
-    align = {"W": 4, "L": 4, "S": 2, "C": 2, "F": 4}
+    # A double is 6.1's real one, lifted from a Windows .syn: a word's cell
+    # with eight bytes of value, so twelve, four-aligned, the value at +4.
+    size = {"W": 8, "L": 8, "S": 4, "F": 8, "D": 12}
+    align = {"W": 4, "L": 4, "S": 2, "C": 2, "F": 4, "D": 4}
     at = DG_BASE
     for a, kind, extra in cells:
         # A compound of the seventh kind holds four-byte items and is laid on
@@ -226,7 +228,8 @@ def emit(cells, end, out, lang):
     # renamed every symbol when the output went anywhere but lang/<tag>. That
     # is the same trap tools/rules/emit.py was fixed for.
     names = {"W": "DG_WORD", "L": "DG_LONG", "S": "DG_SHORT",
-             "C": "DG_COMPOUND", "F": "DG_FIXED"}
+             "C": "DG_COMPOUND", "F": "DG_FIXED",
+             "D": "DG_DOUBLE"}
     kinds = [names[k] for _, k, _ in cells]
     comps = [x for _, k, x in cells if k == "C"]
 
@@ -284,7 +287,8 @@ def emit(cells, end, out, lang):
 
 # A fixed one is what ETI's 6.1 holds as a double, kept in ten-thousandths;
 # only a language lifted from 6.1 declares any.
-TEXT_KIND = {"W": "word", "L": "long", "S": "short", "F": "fixed"}
+TEXT_KIND = {"W": "word", "L": "long", "S": "short", "F": "fixed",
+             "D": "double"}
 BACK_KIND = dict((v, k) for k, v in TEXT_KIND.items())
 
 HEAD = """# The machine's global variables, as %(tag)s declares them.
@@ -378,8 +382,10 @@ def read_text(path, want_names=False):
         else:
             raise SystemExit("%s: no kind called %r" % (where, w[0]))
 
-    size = {"W": 8, "L": 8, "S": 4, "F": 8}
-    align = {"W": 4, "L": 4, "S": 2, "C": 2, "F": 4}
+    # A double is 6.1's real one, lifted from a Windows .syn: a word's cell
+    # with eight bytes of value, so twelve, four-aligned, the value at +4.
+    size = {"W": 8, "L": 8, "S": 4, "F": 8, "D": 12}
+    align = {"W": 4, "L": 4, "S": 2, "C": 2, "F": 4, "D": 4}
     cells = []
     at = DG_BASE
     for kind, extra in kinds:
@@ -398,8 +404,8 @@ def read_text(path, want_names=False):
     # which keep it where one keeps its value. A rule names the value, so
     # that is what a name answers.
     seen = {}
-    width = {"W": 4, "L": 4, "S": 2, "C": 4, "F": 4}
-    value_at = {"W": 4, "L": 4, "S": 2, "C": 0, "F": 4}
+    width = {"W": 4, "L": 4, "S": 2, "C": 4, "F": 4, "D": 8}
+    value_at = {"W": 4, "L": 4, "S": 2, "C": 0, "F": 4, "D": 4}
     where_of = {}
     for a, kind, _extra in cells:
         n = seen.get(kind, 0)

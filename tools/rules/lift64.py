@@ -737,6 +737,10 @@ class Rule:
             return ("stackarg", off)
         if v[0] == "laddr":
             return ("local", v[1] + off)
+        if v[0] == "vhome":
+            # A register whose local holds a cell's address standing for the
+            # address of that cell's value.
+            return ("through", ("home", base), off + 8)
         if v[0] == "gaddr":
             return ("glob", v[1] + off)
         if v[0] == "got":
@@ -1431,6 +1435,18 @@ class Rule:
         the value eight bytes in, where ours keeps it four in."""
         accesses, kinds = self.frame_accesses()
         self.cells = {off for off, _w, lea in accesses if lea}
+        # The address of a cell's value, eight into a cell whose address is
+        # taken as well, and never read or written there directly, is that
+        # value's address rather than a cell of its own: Korean's
+        # is_kor_copular points a register at one of two pointers' values
+        # and copies the one it chose into a third.
+        direct = {off for off, _w, lea in accesses if not lea}
+        # Decided upward, so that a value's address dropped is not then taken
+        # for the cell the next eight bytes are the value of.
+        for off in sorted(self.cells):
+            if off - 8 in self.cells and off not in direct and \
+                    off - 4 not in self.cells:
+                self.cells.discard(off)
         self.scalars = {}
         # A location naming a statement type and no field holds a whole
         # record of that type, and 6.1 keeps the record sixteen bytes into
@@ -1534,7 +1550,8 @@ class Rule:
             if v[1] in self.frame_locals:
                 raise Hole("the machine's own frame handed on")
             if v[1] not in self.cells and v[1] not in self.scalars:
-                raise Hole("the address of a local nothing declares")
+                raise Hole("the address of a local nothing declares: %d"
+                           % v[1])
             return ["addr", self.local_name(v[1])]
         if k == "gaddr":
             return ["addr", self.var_for(v[1])]
@@ -1729,6 +1746,19 @@ class Rule:
         # The state is never kept: rbx holds it throughout, and a register
         # the compiler also uses for something else is only handed it for a
         # call.
+        if r in self.homes and v[0] == "laddr" and not framed and \
+                v[1] - 8 in self.cells and v[1] not in self.cells and \
+                v[1] not in self.scalars:
+            # The address of a cell's value. A local holds a cell's address
+            # and no other, so it is given the cell's, and the register is
+            # read eight further on through it. What it holds is said by its
+            # own kind, which two ways in agree on wherever both handed it a
+            # value's address, and which anything but a read through it
+            # takes for a hole.
+            self.say(st, lines, "set", "h_" + r, "to", "addr",
+                     self.local_name(v[1] - 8))
+            st["regs"][r] = ("vhome", r)
+            return
         if r in self.homes and not framed and \
                 v[0] not in ("got", "canary", "frame", "code", "sp", "state"):
             if v[0] == "imm" and r not in XMM and self.is_double(v[1]):

@@ -12,6 +12,17 @@ Nothing here knows what a rule means, which language it belongs to, or where
 it came from.
 """
 
+import importlib.util as _ilu
+import os as _os
+
+# The x87 operations, which the emitter and the decompiler number from the
+# same list.
+_spec = _ilu.spec_from_file_location(
+    "evvtool_rules_fpu",
+    _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "fpu.py"))
+fpu = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(fpu)
+
 
 # ---- registers ----------------------------------------------------------
 #
@@ -196,6 +207,16 @@ def put_op(op, out, name_of):
         out.append(str(op[1]))
     elif k == "setcc":
         out.extend((str(op[1]), put_reg(op[2])))
+    elif k == "fpu":
+        # fpu <sub> [<operand> | <bits> | <st index>]
+        out.append(op[1])
+        cls = fpu.CLASS[op[1]]
+        if cls == "k":
+            out.append("0x%016x" % op[2][1])
+        elif cls == "s":
+            out.append(str(op[2][1]))
+        elif cls != "n":
+            put_operand(op[2], out)
     else:
         raise ValueError("operation %r has no written form" % (k,))
 
@@ -304,6 +325,18 @@ def get_op(w):
         return ("widen", w.pop(0))
     if k == "setcc":
         return ("setcc", w.pop(0), get_reg(w.pop(0)))
+    if k == "fpu":
+        sub = w.pop(0)
+        if sub not in fpu.CLASS:
+            raise ValueError("no x87 operation called %r" % (sub,))
+        cls = fpu.CLASS[sub]
+        if cls == "k":
+            return ("fpu", sub, ("dbl", int(w.pop(0), 16)))
+        if cls == "s":
+            return ("fpu", sub, ("imm", int(w.pop(0))))
+        if cls == "n":
+            return ("fpu", sub, None)
+        return ("fpu", sub, get_operand(w))
     raise ValueError("no operation called %r" % (k,))
 
 

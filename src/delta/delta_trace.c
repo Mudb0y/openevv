@@ -109,12 +109,23 @@ int8_t getbksl(delta_state *d, int32_t f)
     return (int8_t)v;
 }
 
+/* The buffers a token is read into are forty bytes, and the original
+   fills them without looking. A token runs to a space, the end of the line
+   or its closing mark, so text that opens a mark and never closes it -- a
+   Mandarin `|' with a sentence after it -- runs on past the end of the
+   buffer and over the stack. Past TOKEN_ROOM characters the rest of the
+   token is still read off the stream, but each one takes the place of the
+   last kept rather than going after it, so that the character a token ends
+   on is the one answered as before. */
+#define TOKEN_ROOM 38
+
 /* One run of characters off the stream, with no notion of quoting or of a
    statement type: spaces before it are skipped, a space after it ends it,
    and so does the end of the line. Answers the character it stopped on, or
    nought when there is nothing left. */
 static int8_t getnum(delta_state *d, int32_t f, char *buf)
 {
+    char *const base = buf;
     int started = 0;
 
     for (;;) {
@@ -134,7 +145,10 @@ static int8_t getnum(delta_state *d, int32_t f, char *buf)
             *buf = 0;
             return (int8_t)c;
         }
-        *buf++ = (char)c;
+        if (buf - base < TOKEN_ROOM)
+            *buf++ = (char)c;
+        else
+            buf[-1] = (char)c;
         started = 1;
     }
 }
@@ -152,6 +166,7 @@ static int8_t getnum(delta_state *d, int32_t f, char *buf)
    character written so that the answer can be read back out of it. */
 static int8_t read_token(delta_state *d, uint8_t st, int32_t f, char *buf)
 {
+    char *const base = buf;
     const delta_stmt *e = &vstmtbl[st];
     int16_t kind = STMTYP((int8_t)st);
     int whole = (e->whole_token == 1);
@@ -214,7 +229,10 @@ static int8_t read_token(delta_state *d, uint8_t st, int32_t f, char *buf)
             return (int8_t)ch;
         }
 
-        *buf++ = (char)ch;
+        if (buf - base < TOKEN_ROOM)
+            *buf++ = (char)ch;
+        else
+            buf[-1] = (char)ch;
         if (numeric || !whole) {
             started = 1;
             continue;

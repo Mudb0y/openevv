@@ -24,6 +24,11 @@
 
 #include <eci.h>
 
+#ifdef _WIN32
+#include <fcntl.h>
+#include <io.h>
+#endif
+
 /* What the engine is still holding. An instance is made and deleted for every
    word here, so anything an instance keeps shows up as a group whose count
    climbs line after line -- which is how the task handle that was never given
@@ -59,6 +64,11 @@ int main(int argc, char **argv)
         fprintf(stderr, "usage: phonemes <cases.txt>\n");
         return 2;
     }
+#ifdef _WIN32
+    /* A Windows build would end each line with a carriage return, and
+       test/words.sh holds the answers against baselines written without. */
+    _setmode(_fileno(stdout), _O_BINARY);
+#endif
     f = fopen(argv[1], "rb");
     if (f == 0) {
         fprintf(stderr, "phonemes: cannot read %s\n", argv[1]);

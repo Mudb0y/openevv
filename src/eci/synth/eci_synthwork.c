@@ -21,6 +21,7 @@
 #include "klatt_rates.h"
 #include "klatt_wide.h"
 #include "delta.h"
+#include "delta_lang.h"
 
 #define APP_INDEX_LOST     0x06
 #define APP_SPEAKING_DONE  0x07
@@ -164,6 +165,7 @@ extern THIS int32_t rz_processRemaining(void *r, char **out)
     MANGLED("?processRemaining@RomanizerManager@@QAEHPAPAD@Z");
 extern THIS void rz_romClearErrors(void *r)
     MANGLED("?romClearErrors@RomanizerManager@@QAEXXZ");
+extern int rz_isActive(void *r);
 
 extern int setNativeSampleRate(delta_state *d, int32_t hz);
 extern int setWidebandSynthesis(delta_state *d, int32_t on);
@@ -763,6 +765,22 @@ THIS void stw_processRemaining(SynthThread *t)
         stb_postRomanizerError(t, 0);
     else if (n == 0)
         left = 0;
+
+    /* What a romanizer of a language lifted from 6.1 is still holding goes
+       to the engine as sentences, and the engine is then told there is no
+       more with nothing: that is what 6.1's interface does. Handed over as
+       the remainder instead, a romanized stretch that ends in no mark is
+       not closed, and the commands said after it run on into its last
+       word; Mandarin's rules then lose everything after a pause before
+       an annotation such as `gA_<<^heng2. */
+    if (left && *left && rz_isActive(ST_ROMAN(t))) {
+        const delta_language *l = delta_lang_by_id((int32_t)ST_ENGINE_ID(t));
+
+        if (l && l->settings_on_change) {
+            stw_addTextToEngine(t, left, (int32_t)strlen(left));
+            left = 0;
+        }
+    }
 
     if (left) {
         stw_roundBrackets(t, left, (int32_t)strlen(left));

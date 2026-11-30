@@ -25,6 +25,7 @@
 #include <stdint.h>
 #include "evv_abi.h"
 #include "evv_arena.h"
+#include "delta_lang.h"
 
 
 typedef struct { int32_t packed; char text[12]; char pad_10[4]; }
@@ -106,6 +107,22 @@ static int32_t currentLanguage(TextFilter *f)
 
     es_getParam(f->state, 0, 2, &lang);
     return lang;
+}
+
+/* Whether the language in force was lifted from 6.1, whose interface leaves
+   a voice, volume, speed, pitch or fluctuation annotation where the caller
+   wrote it and hands the sentence round it to the engine whole. IBM's cuts
+   the sentence there, ends what came before as a sentence of its own, and
+   sends the setting again ahead of the rest, so the words before it are
+   phrased and pitched as though the sentence ended with them. Measured
+   against 6.1's eci.dll with Korean: `vb, `vf, `vs, `vv and `v<n> all go
+   through inline, in one piece with the words round them. */
+static int keepsVoiceInline(TextFilter *f)
+{
+    const delta_language *l =
+        delta_lang_by_id(currentLanguage(f) & ~0xff00);
+
+    return l && l->settings_on_change;
 }
 
 /* ---- reading one annotation ------------------------------------------ */
@@ -427,6 +444,23 @@ static THIS int32_t tf_processText(TextFilter *f, char *text, uint32_t len,
             int32_t set = 0;
 
             tf_annotations(f, p, &skip, &kind, &value, &extra);
+            switch (kind) {
+            case ANN_VOICE:
+            case ANN_VOLUME:
+            case ANN_SPEED:
+            case ANN_PITCH:
+            case ANN_FLUCT:
+            case ANN_SPEED_S:
+            case ANN_PITCH_S:
+            case ANN_FLUCT_S:
+                if (!keepsVoiceInline(f))
+                    break;
+                set = 1;
+                kind = ANN_NONE;
+                break;
+            default:
+                break;
+            }
             switch (kind) {
             case ANN_MODE:
             case ANN_LANGUAGE:

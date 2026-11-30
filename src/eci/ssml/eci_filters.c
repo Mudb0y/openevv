@@ -61,9 +61,12 @@ extern THIS int   fm_isActive(void *m, int32_t lang, uint32_t id);
 extern THIS int   fm_isAutoload(void *m, int32_t lang, uint32_t id);
 extern THIS int   fm_isUsable(void *m, const char *name, int32_t lang,
                               uint32_t id);
-extern THIS int   rm_MBCSToUnicode(void *m, uint32_t lang, const char *in,
+/* The romanizer manager's own, in src/eci/lang/eci_romanizer.c. The empty
+   manager's rm_ pair in src/eci/synth/eci_managers.c answered nought with
+   nothing converted, so text handed over as UTF-16 reached no romanizer. */
+extern THIS int   rz_MBCSToUnicode(void *m, uint32_t lang, const char *in,
                                    uint16_t **out);
-extern THIS int   rm_UnicodeToMBCS(void *m, uint32_t lang, const uint16_t *in,
+extern THIS int   rz_UnicodeToMBCS(void *m, uint32_t lang, const uint16_t *in,
                                    char **out, int32_t n);
 
 extern void *cpp_new(uint32_t n) MANGLED("??2@YAPAXI@Z");
@@ -145,7 +148,7 @@ int32_t UnicodeConverter(void *p, const uint16_t *in, char **out,
 
     lang = OI_LANG(inst);
     if (wide_language(lang))
-        rc = rm_UnicodeToMBCS(OI_ROMMGR(inst), (uint32_t)lang, in, out, n);
+        rc = rz_UnicodeToMBCS(OI_ROMMGR(inst), (uint32_t)lang, in, out, n);
     else
         *out = (char *)in;
 
@@ -164,7 +167,7 @@ int32_t MBCSConverter(void *p, const char *in, uint16_t **out)
     int32_t rc = 0;
 
     if (wide_language(lang))
-        rc = rm_MBCSToUnicode(OI_ROMMGR(inst), (uint32_t)lang, in, out);
+        rc = rz_MBCSToUnicode(OI_ROMMGR(inst), (uint32_t)lang, in, out);
     else
         *out = (uint16_t *)in;
 

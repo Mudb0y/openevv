@@ -35,13 +35,13 @@ enum { CMP_TESTL, CMP_TESTW, CMP_TESTB, CMP_CMPL, CMP_CMPW, CMP_CMPB };
 enum {
     A_ADDL, A_ADDW, A_SUBL, A_SUBW, A_ANDL, A_ANDW, A_ORL, A_ORW,
     A_INCL, A_INCW, A_DECL, A_DECW, A_SHLL, A_SHLW, A_SARL, A_SARW,
-    A_NEGL, A_NEGW, A_SBBL, A_IMULL, A_IMULW
+    A_NEGL, A_NEGW, A_SBBL, A_IMULL, A_IMULW, A_ANDB
 };
 
 /* How wide each of those works, since the names do not run in pairs all
    the way. */
 static const unsigned char alu_width[] = {
-    4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 4, 2
+    4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 4, 2, 1
 };
 
 static inline uint32_t mask_to(uint32_t v, int w)
@@ -118,7 +118,7 @@ static inline int32_t delta_rule_alu(delta_flags *f, int kind,
     switch (kind) {
     case A_ADDL: case A_ADDW: r = flags_add(f, a, b, w, 0); break;
     case A_SUBL: case A_SUBW: r = flags_sub(f, a, b, w, 0); break;
-    case A_ANDL: case A_ANDW: r = mask_to(a & b, w);
+    case A_ANDL: case A_ANDW: case A_ANDB: r = mask_to(a & b, w);
         flags_logic(f, r, w); break;
     case A_ORL:  case A_ORW:  r = mask_to(a | b, w);
         flags_logic(f, r, w); break;

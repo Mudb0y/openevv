@@ -29,7 +29,9 @@ import sys
 # find it. The one thing this line has to know is that the directory above a
 # tool's group is tools itself.
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from evv import ROOT
+from evv import ROOT, sibling
+
+fpu = sibling("rules/fpu")
 # Which language's transcription to read. English lives in src because it is
 # the one the engine is built from; the rest are lifted alongside it, and
 # pointing the tools at one of those is how the machine model gets held
@@ -45,7 +47,7 @@ CONSTS_C = os.path.join(LANG_DIR, 'delta_consts_%s.c' % LANG_TAG)
 OPS = ['call', 'jump', 'branch', 'cmp', 'alu2', 'alu1', 'load',
        'store', 'switch', 'map', 'return', 'scale', 'addk', 'mul',
        'div', 'widen', 'setcc', 'push', 'setarg', 'popn', 'popreg',
-       'ftol', 'muldiv']
+       'ftol', 'muldiv', 'fpu']
 
 KINDS = ['none', 'imm', 'sym', 'slot', 'slotaddr', 'state', 'statefld',
          'reg', 'ind']
@@ -56,7 +58,7 @@ CMPK = ['testl', 'testw', 'testb', 'cmpl', 'cmpw', 'cmpb']
 
 ALUK = ['addl', 'addw', 'subl', 'subw', 'andl', 'andw', 'orl', 'orw',
         'incl', 'incw', 'decl', 'decw', 'shll', 'shlw', 'sarl', 'sarw',
-        'negl', 'negw', 'sbbl', 'imull', 'imulw']
+        'negl', 'negw', 'sbbl', 'imull', 'imulw', 'andb']
 
 MOVK = ['movl', 'movw', 'movb', 'movswl', 'movzwl', 'movsbl', 'movzbl']
 
@@ -260,6 +262,20 @@ class Code:
             _b, _bv, q3 = one(q2)
             _c, _cv, q4 = one(q3)
             return ('muldiv', self.code[q]), (), ops, [], q4 + 1
+        if op == 'fpu':
+            # One x87 instruction: its code, then a place, a constant's two
+            # halves, or a stack register, as the code's class says.
+            sub = fpu.NAME[self.code[q]]
+            cls = fpu.CLASS[sub]
+            if cls == 'k':
+                return (('fpu', sub), (self.u16(q + 1), self.u16(q + 3)),
+                        ops, [], q + 5)
+            if cls == 's':
+                return ('fpu', sub), (self.code[q + 1],), ops, [], q + 2
+            if cls == 'n':
+                return ('fpu', sub), (), ops, [], q + 1
+            a, _av, q2 = one(q + 1)
+            return ('fpu', sub, a), (), ops, [], q2
 
         if op in ('popn', 'popreg'):
             return (op,), (self.code[q],), ops, [], q + 1

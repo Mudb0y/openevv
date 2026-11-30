@@ -24,6 +24,9 @@
    written as C works them with the interpreter's own code, or a comparison
    after an operation would part company with it over what it says. */
 #include "delta_flags.h"
+/* And the x87 a rule lifted from 6.1 computes its doubles on, for the same
+   reason: the interpreter's own operations, so the two cannot differ. */
+#include "delta_fpu.h"
 
 /* One rule written as C, and the table of them. The interpreter looks there
    once it has said what it is about to run, so a rule can be swapped between
@@ -122,11 +125,16 @@ enum {
     DELTA_ALU_sbbl = 18,
     DELTA_ALU_imull = 19,
     DELTA_ALU_imulw = 20,
+    DELTA_ALU_andb = 21,
 };
 
 #define IF(cond)      delta_condition(&fl, DELTA_IF_##cond)
 #define CMP(k, a, b)  delta_rule_cmp(&fl, DELTA_CMP_##k, (a), (b))
 #define ALU(k, a, b)  delta_rule_alu(&fl, DELTA_ALU_##k, (a), (b))
+/* One x87 instruction, on the rule's own `fpu': its code, the place it
+   works on, its constant, its stack register, and where toint answers. */
+#define FPUOP(code, at, k, i, eax) \
+    delta_fpu_op(&fpu, &fl, (code), (at), (k), (i), arg, argn, (eax))
 
 /* Where a rule keeps its own working memory, and where the machine keeps
    what every rule shares. A rule names a place in either by the offset the
