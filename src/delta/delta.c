@@ -10,6 +10,63 @@
 #include "evv_arena.h"
 #include "eci_eloqc.h"
 
+/* The double kind (DK_DOUBLE), which only 6.1's languages have. A double is
+   kept by its bytes, since nothing promises it is aligned, and worked the way
+   6.1's runtime works it: on the x87 in long double, and turned into an
+   integer by __ftol2, truncated towards nought, the low half kept. */
+#define DBL_UNDEF_BITS 0x0010000000000000ull
+
+/* A numeric stack slot: the value from +0, eight bytes so that a double
+   fits, and its kind after it. 4.3's slot was eight bytes with the kind at
+   +4; nothing but vnspush and vnspop ever reads one. */
+#define NAME_SLOT 16
+#define NAME_KIND 8
+
+static double dbl_get(const void *p)
+{
+    double x;
+
+    memcpy(&x, p, sizeof x);
+    return x;
+}
+
+static void dbl_put(void *p, long double x)
+{
+    double y = (double)x;
+
+    memcpy(p, &y, sizeof y);
+}
+
+static int dbl_undef(const void *p)
+{
+    uint64_t b;
+
+    memcpy(&b, p, sizeof b);
+    return b == DBL_UNDEF_BITS;
+}
+
+static void dbl_put_undef(void *p)
+{
+    uint64_t b = DBL_UNDEF_BITS;
+
+    memcpy(p, &b, sizeof b);
+}
+
+static int32_t dbl_ftol(long double x)
+{
+    return (int32_t)(int64_t)x;
+}
+
+double delta_loc_dbl(const void *loc)
+{
+    return dbl_get((const char *)loc + 4);
+}
+
+int32_t delta_loc_ftol(const void *loc)
+{
+    return dbl_ftol(dbl_get((const char *)loc + 4));
+}
+
 #define AT(field, offset) \
     typedef char field##_at_##offset[offsetof(delta_state, field) == offset ? 1 : -1]
 #define AT_VARS(field, offset) \
@@ -749,6 +806,23 @@ void vcompare(delta_state *d, const delta_operand *a, const delta_operand *b)
         else if (b->kind == DK_LONG)
             set3(d, *(int32_t *)a->ptr, delta_int_fixed(*(int32_t *)b->ptr));
         break;
+    /* 6.1's, through the x87: against a double or a long, nothing else.
+       Unordered is less than a double and equal to a long, which is what
+       its two tests of the status word make of it. */
+    case DK_DOUBLE: {
+        long double x = dbl_get(a->ptr);
+
+        if (b->kind == DK_DOUBLE) {
+            long double y = dbl_get(b->ptr);
+
+            set3(d, !(x >= y) ? -1 : x == y ? 0 : 1, 0);
+        } else if (b->kind == DK_LONG) {
+            long double y = *(int32_t *)b->ptr;
+
+            set3(d, y > x ? -1 : (y == x || x != x) ? 0 : 1, 0);
+        }
+        break;
+    }
 
     case DK_SYNC:
         /* A sync number has no ordering, only same or different. */
@@ -914,9 +988,9 @@ void vnspush(delta_state *d, const delta_operand *v)
     uint8_t *slot;
 
     s->names_depth = (int8_t)(s->names_depth + 1);
-    slot = EVV_AT(uint8_t *, s->names) + (int32_t)s->names_depth * 8;
+    slot = EVV_AT(uint8_t *, s->names) + (int32_t)s->names_depth * NAME_SLOT;
 
-    *(int16_t *)(slot + 4) = v->kind;
+    *(int16_t *)(slot + NAME_KIND) = v->kind;
 
     switch (v->kind) {
     case DK_UBYTE:
@@ -929,6 +1003,9 @@ void vnspush(delta_state *d, const delta_operand *v)
     case DK_SHORT:
     case DK_SHORT2:
         *(int16_t *)slot = *(int16_t *)v->ptr;
+        break;
+    case DK_DOUBLE:
+        memcpy(slot, v->ptr, 8);
         break;
     default:
         break;
@@ -953,6 +1030,24 @@ void vadd(delta_state *d, const delta_operand *a, const delta_operand *b)
         else if (b->kind == DK_SHORT2)
             *(int16_t *)a->ptr =
                 (int16_t)(*(int16_t *)a->ptr + *(int16_t *)b->ptr);
+    }
+
+    /* 6.1's doubles, summed on the x87 and truncated back into an integer. */
+    if (b->kind == DK_DOUBLE) {
+        if (a->kind == DK_LONG)
+            *(int32_t *)a->ptr = dbl_ftol((long double)*(int32_t *)a->ptr
+                                          + dbl_get(b->ptr));
+        else if (a->kind == DK_SHORT2)
+            *(int16_t *)a->ptr = (int16_t)dbl_ftol(
+                (long double)*(int16_t *)a->ptr + dbl_get(b->ptr));
+    }
+    if (a->kind == DK_DOUBLE) {
+        if (b->kind == DK_LONG)
+            dbl_put(a->ptr, (long double)*(int32_t *)b->ptr + dbl_get(a->ptr));
+        else if (b->kind == DK_SHORT2)
+            dbl_put(a->ptr, (long double)*(int16_t *)b->ptr + dbl_get(a->ptr));
+        else if (b->kind == DK_DOUBLE)
+            dbl_put(a->ptr, (long double)dbl_get(b->ptr) + dbl_get(a->ptr));
     }
 }
 
@@ -1950,9 +2045,9 @@ void throwDeltaErrorNow(delta_state *d)
 void vnspop(delta_state *d, delta_operand *out)
 {
     delta_stack *s = EVV_AT(delta_stack *, d->stack);
-    uint8_t *slot = EVV_AT(uint8_t *, s->names) + (int32_t)s->names_depth * 8;
+    uint8_t *slot = EVV_AT(uint8_t *, s->names) + (int32_t)s->names_depth * NAME_SLOT;
 
-    out->kind = *(int16_t *)(slot + 4);
+    out->kind = *(int16_t *)(slot + NAME_KIND);
     *((int8_t *)out + 6) = 0;
 
     switch (out->kind) {
@@ -1961,6 +2056,7 @@ void vnspop(delta_state *d, delta_operand *out)
     case DK_LONG:
     case DK_SHORT2:
     case DK_FIXED:
+    case DK_DOUBLE:
         out->ptr = slot;
         break;
     default:
@@ -1985,6 +2081,8 @@ void vpush_var(delta_state *d, const delta_operand *v)
         size = 4;
     else if (v->kind == DK_SHORT2)
         size = 2;
+    else if (v->kind == DK_DOUBLE)
+        size = 8;
     else if (v->kind <= DK_SHORT2)
         size = stmt_length(v->kind);
     else if (v->kind <= DK_SHORT)
@@ -2432,6 +2530,9 @@ void vassign(delta_state *d, const delta_operand *dst, const delta_operand *src)
                 *(const int32_t *)src->ptr == DELTA_FIXED_UNSET
                 ? (int32_t)0x80000001
                 : delta_fixed_int(*(const int32_t *)src->ptr);
+        else if (src->kind == DK_DOUBLE)
+            *(int32_t *)dst->ptr = dbl_undef(src->ptr) ? (int32_t)0x80000001u
+                                   : dbl_ftol(dbl_get(src->ptr));
         break;
     case DK_SHORT2:
         if (src->kind == DK_LONG || src->kind == DK_SHORT2)
@@ -2441,6 +2542,9 @@ void vassign(delta_state *d, const delta_operand *dst, const delta_operand *src)
                 *(const int32_t *)src->ptr == DELTA_FIXED_UNSET
                 ? (int16_t)0x8001
                 : (int16_t)delta_fixed_int(*(const int32_t *)src->ptr);
+        else if (src->kind == DK_DOUBLE)
+            *(int16_t *)dst->ptr = dbl_undef(src->ptr) ? (int16_t)0x8001
+                                   : (int16_t)dbl_ftol(dbl_get(src->ptr));
         break;
     /* Only a language lifted from 6.1 has these, and 6.1 carries an unset
        short or long across as an unset double. */
@@ -2456,6 +2560,27 @@ void vassign(delta_state *d, const delta_operand *dst, const delta_operand *src)
                 *(const int32_t *)src->ptr == (int32_t)0x80000001
                 ? DELTA_FIXED_UNSET
                 : delta_int_fixed(*(const int32_t *)src->ptr);
+        break;
+    case DK_DOUBLE:
+        /* 6.1's real double, in a language lifted from a Windows .syn: an
+           undefined integer becomes the undefined double. */
+        if (src->kind == DK_LONG) {
+            int32_t v = *(const int32_t *)src->ptr;
+
+            if (v == (int32_t)0x80000001u)
+                dbl_put_undef(dst->ptr);
+            else
+                dbl_put(dst->ptr, v);
+        } else if (src->kind == DK_SHORT2) {
+            int16_t v = *(const int16_t *)src->ptr;
+
+            if (v == (int16_t)0x8001)
+                dbl_put_undef(dst->ptr);
+            else
+                dbl_put(dst->ptr, v);
+        } else if (src->kind == DK_DOUBLE) {
+            memcpy(dst->ptr, src->ptr, 8);
+        }
         break;
     case DK_SYNC:
         memcpy(dst->ptr, src->ptr, 4);
@@ -2587,6 +2712,7 @@ void vinitloc_new(delta_state *d, delta_operand *out, const delta_loc *loc)
             out->ptr = (char *)loc + 2;
             break;
         case DK_SYNC:
+        case DK_DOUBLE:
             out->ptr = (char *)loc + 4;
             break;
         default:
@@ -2844,6 +2970,16 @@ int forall_cont_from(delta_state *d, int16_t tag, int16_t loop,
     return 2;
 }
 
+/* ETI-Eloquence 6.1's, which is the same body without the fourth argument
+   4.3 never read (fin.syn 100a24f0: d, tag, loop, then the two locations).
+   Handed 6.1's five arguments, the six-argument one took the source for the
+   destination and a stray stack word for the source. */
+int forall_cont_from61(delta_state *d, int16_t tag, int16_t loop,
+                       delta_loc *dst, const delta_loc *src)
+{
+    return forall_cont_from(d, tag, loop, 0, dst, src);
+}
+
 /* And the same body under a second name, which is what the original has:
    for_cont_from and forall_cont_from are the same bytes. */
 int for_cont_from(delta_state *d, int16_t tag, int16_t loop, int32_t unused,
@@ -2910,6 +3046,8 @@ int get_parm(delta_state *d, delta_loc *out, delta_loc *loc, int16_t kind)
             out->value = loc->field;
         } else if (loc->kind == DK_FIXED) {
             out->value = delta_fixed_int(loc->value);
+        } else if (loc->kind == DK_DOUBLE) {
+            out->value = dbl_ftol(dbl_get((char *)loc + 4));
         } else if (loc->kind >= 0) {
             vinitloc_new(d, &v, loc);
             out->value = *(const int16_t *)v.ptr;
@@ -2944,9 +3082,28 @@ int get_parm(delta_state *d, delta_loc *out, delta_loc *loc, int16_t kind)
             out->field = loc->field;
         } else if (loc->kind == DK_FIXED) {
             out->field = (int16_t)delta_fixed_int(loc->value);
+        } else if (loc->kind == DK_DOUBLE) {
+            out->field = (int16_t)dbl_ftol(dbl_get((char *)loc + 4));
         } else if (loc->kind >= 0) {
             vinitloc_new(d, &v, loc);
             out->field = *(const int16_t *)v.ptr;
+            reset_field(loc);
+        } else {
+            err = 1;
+        }
+        break;
+
+    /* 6.1's: widened through the x87, with no undefined value mapped. */
+    case DK_DOUBLE:
+        if (loc->kind == DK_LONG) {
+            dbl_put((char *)out + 4, loc->value);
+        } else if (loc->kind == DK_SHORT2) {
+            dbl_put((char *)out + 4, loc->field);
+        } else if (loc->kind == DK_DOUBLE) {
+            memcpy((char *)out + 4, (char *)loc + 4, 8);
+        } else if (loc->kind >= 0) {
+            vinitloc_new(d, &v, loc);
+            dbl_put((char *)out + 4, *(const int16_t *)v.ptr);
             reset_field(loc);
         } else {
             err = 1;
@@ -3856,6 +4013,22 @@ int setscan_l(delta_state *d, uint8_t f)     { return setscan(d, f, 0, 1); }
 int setscan_r(delta_state *d, uint8_t f)     { return setscan(d, f, 1, 1); }
 int setscan_nof_l(delta_state *d, uint8_t f) { return setscan(d, f, 0, 0); }
 int setscan_nof_r(delta_state *d, uint8_t f) { return setscan(d, f, 1, 0); }
+
+/* ETI-Eloquence 6.1 folded the load into the scan: its rules call one
+   function where 4.3's called a ZZ thunk that did both. Rules lifted from a
+   6.1 .syn keep that call, with its arguments, so it is given here as what
+   it is -- the two in a row. */
+int lpta_loadp__setscan_l(delta_state *d, const delta_token *p, uint8_t f)
+{
+    lpta_loadp(d, p);
+    return setscan(d, f, 0, 1);
+}
+
+int lpta_loadp__setscan_r(delta_state *d, const delta_token *p, uint8_t f)
+{
+    lpta_loadp(d, p);
+    return setscan(d, f, 1, 1);
+}
 
 /* Where a context starts. With no context wanted it is just the neighbour in
    the field; with one, either the cheap spine walk or the full lookup,
@@ -5300,6 +5473,129 @@ void insert_r(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
         forceErrorBacktrack(d);
 }
 
+/* 6.1's token string: one type byte, then the tokens in that type, each put
+   into the field's own kind through vassign. The types are 0xc7 a byte, 0xc8
+   a short, 0xc9 a long (four bytes, sign first), 0xca a short field (two,
+   sign first) and 0xcb a double, which is a length byte and that many bytes
+   of text, read as atof reads it. A string of the type byte alone deletes
+   what is between the pointers, as 4.3's empty string did. 4.3's entry
+   points each took one type and had no type byte; insert_l and insert_r in
+   6.1 take this. */
+static int ins_tokens_typed(delta_state *d, uint8_t f, const uint8_t *str,
+                            uint8_t n)
+{
+    static const int16_t TYPES[5] = {
+        DK_UBYTE, DK_SHORT, DK_LONG, DK_SHORT2, DK_DOUBLE
+    };
+    delta_operand a;
+    delta_operand b;
+    uint8_t ch = 0;
+    int32_t lng = 0;
+    int32_t shrt = 0;
+    uint64_t dbl = 0;
+    const uint8_t *end = str + n;
+    uint8_t t;
+
+    if (n == 1) {
+        vdel_2pt(d, f, d->lpta.node, d->rpta.node);
+        return 1;
+    }
+
+    a.kind = STMTYP((int8_t)f);
+    a.flag = vstmtbl[f].fields[0].flag;
+    switch (a.kind) {
+    case DK_UBYTE:  a.ptr = &ch; break;
+    case DK_LONG:   a.ptr = &lng; break;
+    case DK_SHORT2:
+    case DK_SHORT:  a.ptr = &shrt; break;
+    case DK_DOUBLE: a.ptr = &dbl; break;
+    default:        return 0;
+    }
+
+    t = (uint8_t)(*str++ - 0xc7);
+    if (t >= 5)
+        return 0;
+    b.kind = TYPES[t];
+    b.flag = a.flag;
+    switch (b.kind) {
+    case DK_UBYTE:  b.ptr = &ch; break;
+    case DK_LONG:   b.ptr = &lng; break;
+    case DK_DOUBLE: b.ptr = &dbl; break;
+    default:        b.ptr = &shrt; break;
+    }
+
+    while (str < end) {
+        switch (b.kind) {
+        case DK_UBYTE:
+            ch = *str++;
+            break;
+        case DK_LONG:
+            lng = (int32_t)(((uint32_t)(str[0] & 0x7f) << 24)
+                            | ((uint32_t)str[1] << 16)
+                            | ((uint32_t)str[2] << 8)
+                            | (uint32_t)str[3]);
+            if ((str[0] & 0x80) != 0)
+                lng = -lng;
+            str += 4;
+            break;
+        case DK_DOUBLE: {
+            /* atof on the text, which stops where a number stops; it is
+               read from a copy that ends where the string does. */
+            uint8_t len = *str++;
+            char text[256];
+            size_t m = (size_t)(end - str);
+
+            if (m > sizeof text - 1)
+                m = sizeof text - 1;
+            memcpy(text, str, m);
+            text[m] = 0;
+            dbl_put(&dbl, strtod(text, 0));
+            str += len;
+            break;
+        }
+        default:
+            shrt = ((str[0] & 0x7f) << 8) | str[1];
+            if ((str[0] & 0x80) != 0)
+                shrt = -shrt;
+            str += 2;
+            break;
+        }
+
+        if (a.kind != b.kind)
+            vassign(d, &a, &b);
+
+        if (!vins_tok(d, f, d->lpta.node, d->rpta.node, &a))
+            return 0;
+
+        if (str < end) {
+            d->lpta.node = EVV_REF(vins_sync(d, f,
+                *EVV_AT(int32_t *, (d->rpta.node + 0xc + f * 4)) & ~3,
+                d->rpta.node));
+            if (d->lpta.node == 0)
+                return 0;
+        }
+    }
+
+    return 1;
+}
+
+/* insert_l and insert_r as 6.1 has them: the same ranges, a typed string. */
+void insert_lt(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
+               uint8_t dup)
+{
+    if (!vrange_l(d, &d->rpta, &d->lpta, f, dup)
+        || !ins_tokens_typed(d, (uint8_t)f, str, n))
+        forceErrorBacktrack(d);
+}
+
+void insert_rt(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
+               uint8_t dup)
+{
+    if (!vrange_r(d, &d->lpta, &d->rpta, f, dup)
+        || !ins_tokens_typed(d, (uint8_t)f, str, n))
+        forceErrorBacktrack(d);
+}
+
 /* Open a range between two positions.
 
    With no mode the two are compared and, if they differ, each is settled and
@@ -5922,6 +6218,47 @@ void move_lng(delta_state *d, delta_loc *loc, int32_t value)
     reset_field(loc);
 }
 
+/* 6.1's: put a double, handed over as two words, the low one first, into a
+   location. An integer one takes it truncated, as __ftol2 does; a statement
+   field takes it through vassign. Unlike move_lng, a sync location is not a
+   place for it, and backtracks. */
+void move_dbl(delta_state *d, delta_loc *loc, uint32_t lo, uint32_t hi)
+{
+    uint64_t bits = (uint64_t)lo | ((uint64_t)hi << 32);
+    delta_operand a;
+    delta_operand b;
+
+    if (EVV_AT(delta_vars *, d->vars)->testing)
+        save_var(d, loc);
+
+    switch (loc->kind) {
+    case DK_LONG:
+        loc->value = dbl_ftol(dbl_get(&bits));
+        return;
+    case DK_SHORT2:
+        loc->field = (int16_t)dbl_ftol(dbl_get(&bits));
+        return;
+    case DK_DOUBLE:
+        memcpy((char *)loc + 4, &bits, 8);
+        return;
+    default:
+        break;
+    }
+
+    if (loc->kind < 0) {
+        forceErrorBacktrack(d);
+        return;
+    }
+
+    a.kind = DK_DOUBLE;
+    a.ptr = &bits;
+    a.flag = 0;
+
+    vinitloc_new(d, &b, loc);
+    vassign(d, &b, &a);
+    reset_field(loc);
+}
+
 void move_i(delta_state *d, delta_loc *loc, int16_t value)
 {
     delta_operand a;
@@ -6021,6 +6358,19 @@ void npush_lng(delta_state *d, int32_t v)
 
     op.ptr = &v;
     op.kind = DK_LONG;
+    op.flag = 0;
+    vnspush(d, &op);
+}
+
+/* 6.1's: push a double, which a rule hands over as two words, the low one
+   first. */
+void npush_dbl(delta_state *d, uint32_t lo, uint32_t hi)
+{
+    delta_operand op;
+    uint64_t bits = (uint64_t)lo | ((uint64_t)hi << 32);
+
+    op.ptr = &bits;
+    op.kind = DK_DOUBLE;
     op.flag = 0;
     vnspush(d, &op);
 }
@@ -6175,6 +6525,8 @@ void lpta_loadv(delta_state *d, uint8_t f, const delta_loc *loc)
         d->lpta.offset = loc->field;
     else if (loc->kind == DK_FIXED)
         d->lpta.offset = delta_fixed_int(loc->value);
+    else if (loc->kind == DK_DOUBLE)       /* 6.1's: through __ftol2 */
+        d->lpta.offset = dbl_ftol(dbl_get((const char *)loc + 4));
     else
         forceErrorBacktrack(d);
 }
@@ -6268,6 +6620,8 @@ void rpta_loadv(delta_state *d, uint8_t f, const delta_loc *loc)
         d->rpta.offset = loc->value;
     else if (loc->kind == DK_SHORT2)
         d->rpta.offset = loc->field;
+    else if (loc->kind == DK_DOUBLE)       /* 6.1's: through __ftol2 */
+        d->rpta.offset = dbl_ftol(dbl_get((const char *)loc + 4));
     else
         forceErrorBacktrack(d);
 }
@@ -6389,6 +6743,9 @@ int vnegative(delta_state *d, const delta_operand *v)
 
     if (v->kind == DK_SHORT2)
         return *(const int16_t *)v->ptr < 0;
+
+    if (v->kind == DK_DOUBLE)
+        return dbl_get(v->ptr) < 0.0;
 
     return 0;
 }
@@ -7070,6 +7427,8 @@ void getDeltaCcodeParm(const delta_loc *src, void *dst, int16_t want)
             *(int16_t *)dst = src->field;
         else if (want == DK_LONG)
             *(int32_t *)dst = src->field;
+        else if (want == DK_DOUBLE)
+            dbl_put(dst, (long double)src->field);
         return;
     }
 
@@ -7078,6 +7437,22 @@ void getDeltaCcodeParm(const delta_loc *src, void *dst, int16_t want)
             *(int16_t *)dst = (int16_t)src->value;
         else if (want == DK_LONG)
             *(int32_t *)dst = src->value;
+        else if (want == DK_DOUBLE)
+            dbl_put(dst, (long double)src->value);
+        return;
+    }
+
+    /* 6.1's double: truncated to either width, copied whole to a double
+       (fin.syn 100b17d0). */
+    if (src->kind == DK_DOUBLE) {
+        long double x = dbl_get((const char *)src + 4);
+
+        if (want == DK_SHORT2)
+            *(int16_t *)dst = (int16_t)dbl_ftol(x);
+        else if (want == DK_LONG)
+            *(int32_t *)dst = dbl_ftol(x);
+        else if (want == DK_DOUBLE)
+            memcpy(dst, (const char *)src + 4, 8);
     }
 }
 
@@ -7087,6 +7462,8 @@ void setDeltaCcodeReturnValue(const void *src, int16_t from, delta_loc *dst)
         /* Both widths give up the same sixteen bits here. */
         if (from == DK_SHORT2 || from == DK_LONG)
             dst->field = *(const int16_t *)src;
+        else if (from == DK_DOUBLE)
+            dst->field = (int16_t)dbl_ftol(dbl_get(src));
         return;
     }
 
@@ -7095,6 +7472,19 @@ void setDeltaCcodeReturnValue(const void *src, int16_t from, delta_loc *dst)
             dst->value = *(const int16_t *)src;
         else if (from == DK_LONG)
             dst->value = *(const int32_t *)src;
+        else if (from == DK_DOUBLE)
+            dst->value = dbl_ftol(dbl_get(src));
+        return;
+    }
+
+    /* Into 6.1's double (fin.syn 100b18b0). */
+    if (dst->kind == DK_DOUBLE) {
+        if (from == DK_SHORT2)
+            dbl_put((char *)dst + 4, (long double)*(const int16_t *)src);
+        else if (from == DK_LONG)
+            dbl_put((char *)dst + 4, (long double)*(const int32_t *)src);
+        else if (from == DK_DOUBLE)
+            memcpy((char *)dst + 4, src, 8);
     }
 }
 

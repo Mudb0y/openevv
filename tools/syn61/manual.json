@@ -1,0 +1,316 @@
+{
+ "_note": "6.1 runtime functions identified by reading their code against openevv's src/delta/delta.c. Finnish (fin.syn) addresses. These override voting.",
+ "100a0e20": {
+  "as": "starttest",
+  "how": "test_tag=arg; clearDeltaStackBack; bs_push kind 0 value tag; testing=1 -- openevv starttest exactly"
+ },
+ "100a1c30": {
+  "as": "startloop",
+  "how": "test_tag=arg; clearDeltaStackBack; testing=0, no push -- openevv startloop exactly",
+  "conflict": "resolved: starttest and startloop share their first 40-odd bytes, so the 40-byte signature merged them; whole-body signatures separate them and voting now agrees (startloop 116/116, starttest 7142/7600)"
+ },
+ "100a19d0": {
+  "as": "lpta_loadp+setscan_l",
+  "how": "lpta.flags=1, node=token value, offset=0; vtstsnc; fence_base+f; scan_ptr, scan_field, rev 0, held 1"
+ },
+ "100a1a70": {
+  "as": "lpta_loadp+setscan_r",
+  "how": "as 100a19d0 with rev 1, held 1"
+ },
+ "100a2e30": {
+  "as": "advance_tok",
+  "how": "return vscanadvOverToken(d, 1) ? 0 : 1"
+ },
+ "100a4160": {
+  "as": "vscanadvOverToken",
+  "how": "(state, usefence): scan_ptr/scan_field/rev/held walk"
+ },
+ "1009f9e0": {
+  "as": "vretproc",
+  "how": "pops a frame; restores fence chars/index/marks (0x75/0x7d/0x85), test_tag, testing, scan state; called 727 times against 710 rules"
+ },
+ "100a0a60": {
+  "as": "lpta_rpta_loadp",
+  "how": "both registers: flags 0x49/0x53 = 1, nodes 0x40/0x4a = token values, offsets 0x45/0x4f = 0"
+ },
+ "100a0a20": {
+  "as": "bspush_ca_boa",
+  "how": "bspush_boa(d); bspush_ca(d, tag)"
+ },
+ "100a0860": {
+  "as": "move_i",
+  "how": "if testing save_var; switch on loc kind; store sign-extended 16-bit value"
+ },
+ "100a0d80": {
+  "as": "insert_2pt_s",
+  "how": "vrange_2pt(d,&lpta,&rpta,f,mode) ? 1 : (ins_tokens_s(d,f,str,n,0), 0)"
+ },
+ "100a0a90": {
+  "as": "ins_tokens_s",
+  "how": "called by insert_2pt_s with (d,f,str,n,0)"
+ },
+ "100a8bd0": {
+  "as": "vrange_2pt",
+  "how": "(d,&lpta,&rpta,f,mode)"
+ },
+ "100a1280": {
+  "as": "test_ptr",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a1b10": {
+  "as": "setscan_nof_l",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a1ba0": {
+  "as": "setscan_nof_r",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a2af0": {
+  "as": "lpta_tstctxtl",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a2b50": {
+  "as": "lpta_tstctxtr",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a2bf0": {
+  "as": "lpta_tstmover",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a2f00": {
+  "as": "proj_def",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a3090": {
+  "as": "delete_1pt",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a38e0": {
+  "as": "setd_lookup",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk"
+ },
+ "100a3490": {
+  "as": "insert_lt",
+  "how": "code read 2026-11-27: does not load lpta; 6.1 rules do the lpta_loadp inline as stores to 0x49/0x40/0x45 before the call. Voting had fused it because 4.3 always reached it through a ZZlpta_loadp thunk. 2026-11-28: its tokens go through 100b1180, the typed string (see insert_rt), so it is openevv insert_lt, not 4.3 insert_l"
+ },
+ "100a0940": {
+  "as": "move_dbl",
+  "how": "code read 2026-11-28: 6.1 only. testing -> save_var; kind -3/-4 take __ftol2 of the double; -5 copies 8 bytes; >=0 through vinitloc_new/vassign with a DK_DOUBLE operand, then reset_field; -6 and other negatives backtrack. openevv src/delta/delta.c move_dbl"
+ },
+ "1009fff0": {
+  "as": "npush_dbl",
+  "how": "code read 2026-11-28: 6.1 only. operand {&x, kind -5, flag 0} to vnspush (100a6c40); openevv npush_dbl"
+ },
+ "1009ff90": {
+  "as": "npush_lng",
+  "how": "code read 2026-11-28: operand {&x, kind -3, flag 0} to vnspush, as openevv npush_lng"
+ },
+ "100a1520": {
+  "as": "print_lit",
+  "how": "code read 2026-11-28: vf_puts(d, lf, s, 1), as openevv"
+ },
+ "100a14d0": {
+  "as": "print_stream",
+  "how": "code read 2026-11-28: vprt_range(d,&lpta,&rpta) else backtrack; vprt_strm(d, lf, lpta.node, rpta.node, stream, field, sep), as openevv"
+ },
+ "100a34e0": {
+  "as": "insert_rt",
+  "how": "code read 2026-11-28: vrange_r(d,&lpta,&rpta,f,dup) then 100b1180 (6.1 typed token string: a type byte 0xc7..0xcb, then tokens; 0xcb a length byte and atof text) else backtrack. openevv insert_rt"
+ },
+ "100a0570": {
+  "as": "if_testneq_v_i",
+  "how": "code read 2026-11-28: npush_v, npush_i, two vnspop, vcompare(top, next), then sete on compared_equal; openevv compare_two convention (named if_testeq_v_i/if_testge_v_i are setne/cmpb $0xff sete)"
+ },
+ "100a0510": {
+  "as": "if_testlt_v_i",
+  "how": "code read 2026-11-28: npush_v, npush_i, two vnspop, vcompare(top, next), then cmpb $0xff; setne on compared_equal; openevv compare_two convention (named if_testeq_v_i/if_testge_v_i are setne/cmpb $0xff sete)"
+ },
+ "100a04b0": {
+  "as": "if_testgt_v_i",
+  "how": "code read 2026-11-28: npush_v, npush_i, two vnspop, vcompare(top, next), then cmpb $1; setne on compared_equal; openevv compare_two convention (named if_testeq_v_i/if_testge_v_i are setne/cmpb $0xff sete)"
+ },
+ "100a2c90": {
+  "as": "rpta_storep",
+  "how": "code read 2026-11-28: vsync_tv(d,&rpta) else backtrack; testing -> save_var; loc value = rpta.node, as openevv"
+ },
+ "100a2e50": {
+  "as": "addfence",
+  "how": "code read 2026-11-28: 100a3b00(d, lpta.node, idx) = node[fence_base+idx] |= 2, as openevv SETFENCE"
+ },
+ "100a2e70": {
+  "as": "remfence",
+  "how": "code read 2026-11-28: 100a3b20(d, lpta.node, idx) = node[fence_base+idx] &= ~2, as openevv UNSETFENCE"
+ },
+ "100a28c0": {
+  "as": "lpta_loadv",
+  "how": "code read 2026-11-28: lpta.field=f, flags=2, offset from a long, a short field, or a double through __ftol2, else backtrack; openevv lpta_loadv given the double branch"
+ },
+ "100a17e0": {
+  "as": "dur_ass",
+  "how": "code read 2026-11-28: vrange_2pt(d,&lpta,&rpta,f,mode) ? reset,1 : vassign a LONG from the field, vdur_ass(d,&lpta,&rpta,f,total), reset, as openevv"
+ },
+ "100a2a70": {
+  "as": "rpta_movel",
+  "how": "code read 2026-11-28: the rpta twin of 100a2a30 (lpta_movel): 100a89d0 sync else backtrack, node = 100a42c0(node, f)"
+ },
+ "100a2970": {
+  "as": "rpta_ctxtl",
+  "how": "code read 2026-11-28: 100a89a0 sync of rpta else backtrack; node has f -> done; else node = vgetsc(d,1,1,node,f), as openevv pta_ctxt(back=1)"
+ },
+ "100a1540": {
+  "as": "print_var",
+  "how": "code read 2026-11-28: 1009fbf0 (vprt_var)(d, lf, loc), then reset_field(loc), as openevv"
+ },
+ "100a27d0": {
+  "as": "while_iterate",
+  "how": "code read 2026-11-28: vars 0xfba (loop_tag) = arg2, 0xfbe (test_tag) = arg1 (the same as 6.1 for_adv), clearDeltaStackBack inline, stack 0x8f = 0. Its result is ignored by every caller"
+ },
+ "100a1410": {
+  "as": "read_tvar",
+  "how": "code read 2026-11-28: vinitloc_new(loc=arg2); r = 100a56e0 (vrd_tvar)(d, f=arg1, &op); reset_field; r ? 1 : 0, as openevv"
+ },
+ "100a2080": {
+  "as": "forall_adv_over_r",
+  "how": "code read 2026-11-28: for_loop_preamble (1009f340), scan_rev=1, vscanadvUptoToken, scan_here check, vscanadv(d,1,0), clearDeltaStackBack, testing=1, d+0x3c=bound, tok=scan_ptr, 2, as openevv"
+ },
+ "100a1f20": {
+  "as": "forall_adv_upto_r",
+  "how": "code read 2026-11-28: as forall_adv_over_r with a second vscanadvUptoToken and scan_here check after vscanadv, as openevv; reread 2026-11-28: UptoToken, scan_here, vscanadv(d,1,0), UptoToken, scan_here, scan_rev = 1"
+ },
+ "100a2f80": {
+  "as": "proj_r",
+  "how": "code read 2026-11-28: vsync_tv(d,&lpta) && 100a9960 (vproj_r)(d, rpta.node, lpta.node, f), else backtrack, as openevv"
+ },
+ "100a2fc0": {
+  "as": "initdelta",
+  "how": "code read 2026-11-28: n==0: vinit_stm (100a3d30) for every statement (state 0x89 = nstmts); n==nstmts: freeDeltaHeapTo + deltaReinit(d,1); else vinit_stm per listed byte, backtrack on failure; then vscaninit (100a7180), as openevv"
+ },
+ "100a2e90": {
+  "as": "proj_def_mult",
+  "how": "code read 2026-11-28: (d, n, str, tok): for i<n: lpta_loadpn(tok); vsync_tv(lpta) && vdef_proj (100a9ec0)(d, lpta.node, str[i]) else backtrack, as openevv"
+ },
+ "1009dd40": {
+  "as": "callUserDictLookup",
+  "how": "code read 2026-11-28: (d, volume loc, l tok, r tok): dict set at 0x64+0x35, volume = short at +2; hash 0x105 present; sync_in_stm (100a7880) both; extract_string (100a78a0) into last 0x119 room 0x50; hash lookup (100aeaf0, ELF hash); del_two_point (100a7960); owner-moved 0x1b5 = 1; insert_string (100a7980) at r. 0 found, 1 not, as openevv ud_lookupAndTranslate"
+ },
+ "1009de30": {
+  "as": "callInsertLastDictString",
+  "how": "code read 2026-11-28: last[0] (0x119) nonzero; del_two_point; 0x1b5 = 1; insert_string(last) at r; as openevv ud_lookupUndo"
+ },
+ "1009d870": {
+  "as": "addStreamArrayPtValD",
+  "how": "code read 2026-11-28: (d, stream loc, value loc, time loc): time is a DOUBLE (fldl +2, ftol2), else as openevv addStreamArrayPtValC / sa_appendValue (stream list 0x64+0x21, 24-byte entries, written at +0x10, escape 0xffff). 6.1-only: implement in openevv"
+ },
+ "1009d910": {
+  "as": "addStreamArraySsValD",
+  "how": "code read 2026-11-28: (d, stream, value, t1, t2), both times DOUBLE via ftol2, two appends, else as addStreamArraySsValC. 6.1-only"
+ },
+ "100a1e30": {
+  "as": "forall_adv_r",
+  "how": "code read 2026-11-28: preamble (1009f340), scan_rev 0xfcb = 1, vscanadv(d,1,0) (100a3dc0), clearDeltaStackBack, testing, d+0x3c = bound, tok = scan_ptr, 2; no UptoToken; as openevv"
+ },
+ "100a1cc0": {
+  "as": "forall_adv_upto_l",
+  "how": "code read 2026-11-28: scan_rev = 0, UptoToken, scan_back check (+0xc + field*4), vscanadv, UptoToken, scan_back check; as openevv forall_adv_leftwards(twice=1)"
+ },
+ "100a3970": {
+  "as": "modulo",
+  "how": "code read 2026-11-28: getDeltaCcodeParm (100b17d0) a and b as LONG (-3), a % b, setDeltaCcodeReturnValue (100b18b0) LONG into out, 0; as openevv"
+ },
+ "1009a3f0": {
+  "as": "registerPhoneme",
+  "how": "code read 2026-11-28: 'Phoneme%d' and fifteen %d into the registry; reached only from reg (rule_10003c12 <- register_ital_phones twin, 33 calls as Italian's 34). openevv stubs it (eci_register.c)"
+ },
+ "1009ab20": {
+  "as": "registerVoice",
+  "how": "code read 2026-11-28: 'Voice%d', eight %d; reg only"
+ },
+ "1009ae50": {
+  "as": "registerSAPIVoice",
+  "how": "code read 2026-11-28: SpeechWorks registry key; reg only"
+ },
+ "1009a650": {
+  "as": "registerLanguage",
+  "how": "code read 2026-11-28: registry Version/Path/VoiceReferences/Test Phrase; reg only"
+ },
+ "100991b0": {
+  "as": "initializeIO",
+  "how": "code read 2026-11-28: logical files cmdout/pgmout/wordsin/prmout, \"Eloquence output\", debug env; init_platform twin rule_100036bc"
+ },
+ "1009cf10": {
+  "as": "turnLazyWriteOn",
+  "how": "code read 2026-11-28: device (0x64+0x10)+0x2b = 1, 0"
+ },
+ "10099090": {
+  "as": "setNonSequential",
+  "how": "code read 2026-11-28: clears nsq marks (vars 0x1142) and the index (100a4eb0), count = short at token +2, each arg: kind -4 -> short at +2, else the kind; mark + setnonseqIndex (100a4e70); 0"
+ },
+ "100a1470": {
+  "as": "open_input",
+  "how": "code read 2026-11-28: (d, which): logicalFileName (100af7a0) then logicalFileOpen (100af7e0) mode 0, else backtrack"
+ },
+ "100a14a0": {
+  "as": "open_output",
+  "how": "code read 2026-11-28: as open_input with mode 1"
+ },
+ "10099470": {
+  "as": "closeIO",
+  "how": "code read 2026-11-28: frees the two buffers at 0x6c+0x7b/0x7f; close_platform twin rule_10003968"
+ },
+ "10099560": {
+  "as": "placePhoneme",
+  "how": "code read 2026-11-28: want-phonemes 0x6c+0; stream = kind; disptok (100a5f30) of tok+4; name <= 4 packed; proportion*length/1000 from shorts at token +2; insertPhoneme (1009d080); PhonemeIndex twin rule_10003a39"
+ },
+ "10099620": {
+  "as": "placePhonemeText",
+  "how": "code read 2026-11-28: calls placePhoneme, as openevv"
+ },
+ "1009b500": {
+  "as": "init_user_dicts",
+  "how": "code read 2026-11-28: sets the dict stream by name (1009dc90), volumes 0/1/2 into the three tokens; DeltaProc_start twin rule_1001ea4e"
+ },
+ "1009b250": {
+  "as": "initStreamArrays",
+  "how": "code read 2026-11-28: createStreamArrays (1009d6f0) + initStreamArray (1009d7d0) per name; DeltaProc_start"
+ },
+ "1009da40": {
+  "as": "resetStreamArrayC",
+  "how": "code read 2026-11-28: clears every stream of the list at 0x64+0x21 (count +0x25); DeltaProc_start, no_words_in_delta, init_delta twins"
+ },
+ "1009c880": {
+  "as": "callSynthesizeArrayD",
+  "how": "code read 2026-11-28: callSynthesizeArray with c2..c5 doubles (ftol2), c6..c8 fields, c9..c13 doubles, overrides double (kind -5) or field, frame of 62 floats with the defaults of openevv DEFAULT_FRAME (decoded pair by pair); synthesiser 1009c340 takes floats. openevv callSynthesizeArrayD rounds what 6.1 keeps fractional"
+ },
+ "10099500": {
+  "as": "synthesizingWord",
+  "how": "code read 2026-11-28: word callback 0x6c+5 (value as a short at token +2, data 0x6c+9), 0; text_index twin rule_1001f499"
+ },
+ "1009b580": {
+  "as": "pause",
+  "how": "code read 2026-11-28: an empty function, called twice from the apply_rules twin rule_1001efbb as 4.3 apply_rules calls pause twice"
+ },
+ "1009f3f0": {
+  "as": "vback",
+  "how": "code read 2026-11-28: error_thrown (vars 0xfa8) -> -1, else the unwind jump table over stack entry kinds 0..7, as openevv vback(d, depth). 6.1 rules check d+0x3c, pass the flag VALUE and clear the slot themselves, which openevv backtrack_function(d, int *slot) wraps; 498 calls"
+ },
+ "10099530": {
+  "as": "annoCallback",
+  "how": "code read 2026-11-28: callback 0x6c+0x1d with the shorts at +2 of the two tokens and data 0x6c+0x21, 0; 12 calls as Italian ut_anno makes 12"
+ },
+ "100a0dd0": {
+  "as": "insert_2pt_i",
+  "how": "code read 2026-11-28: vrange_2pt(lpta, rpta) -> 1, else 100a0c00 (ins_tokens_i) arg 0, 0; it shared insert_2pt_s's signature, which differs only in calling ins_tokens_s"
+ },
+ "100a0c00": {
+  "as": "ins_tokens_i",
+  "how": "code read 2026-11-28: n == 0 deletes (vdel_2pt); tokens are two bytes, sign first, vassign from SHORT2 into the field kind, vins_tok, lpta steps on; openevv ins_tokens_run(DK_SHORT2)"
+ },
+ "100a24f0": {
+  "as": "forall_cont_from61",
+  "how": "code read 2026-11-28: five arguments, d, tag (to vars 0xfbe), loop (0xfba), dst (save_var when testing, vinitloc), src (vinitloc), vassign; 4.3 has an unused fourth. 24 calls, all arity 5"
+ },
+ "100a2bb0": {
+  "as": "lpta_tstmovel",
+  "how": "code read 2026-11-28: 100a8a00 (vtsttmark_tv)(d, &lpta, 0) -> 1, else lpta.node = 100a42c0 (vmovel: the left link at node+0xc+f*4, past syncs)(node, f), 0; the templates said lpta_loadp on 4 votes of 5, and 6.1 rules call it with a field number (rule_10019abf passes 5). Found by aligning a gdb trace of 6.1 with ours"
+ }
+}

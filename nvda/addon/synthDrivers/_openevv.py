@@ -196,6 +196,8 @@ LOCALES = {
 	0x80000: "ja_JP",
 	0x90000: "fi_FI",
 	0x70000: "pt_BR",
+	0xa0000: "ko_KR",
+	0x60000: "zh_CN",
 	0x110000: "pl_PL",
 }
 
@@ -214,6 +216,8 @@ LANGUAGE_NAMES = {
 	0x80000: "Japanese",
 	0x90000: "Finnish",
 	0x70000: "Brazilian Portuguese",
+	0xa0000: "Korean",
+	0x60000: "Mandarin Chinese",
 	0x110000: "Polish",
 }
 
@@ -229,12 +233,14 @@ def nameOf(language):
 
 
 #: The code set each language's text goes in, which is not UTF-8. The engine
-#: reads bytes: IBM's eight Western languages take the Windows Western set and
-#: Japanese takes Shift-JIS, which its romanizer reads. Polish declares letters
-#: of its own, the one case in which the engine converts UTF-8 itself. Never
-#: the machine's own ANSI code page, which belongs to the person's Windows and
-#: not to the voice.
-CODE_SETS = {0x80000: "cp932", 0x110000: "utf-8"}
+#: reads bytes: IBM's eight Western languages take the Windows Western set,
+#: Japanese takes Shift-JIS, Korean EUC-KR and Mandarin GBK, which their
+#: romanizers read.
+#: Polish declares letters of its own, the one case in which the engine
+#: converts UTF-8 itself. Never the machine's own ANSI code page, which
+#: belongs to the person's Windows and not to the voice.
+CODE_SETS = {0x80000: "cp932", 0xa0000: "cp949", 0x60000: "gbk",
+	0x110000: "utf-8"}
 
 #: Characters that lay text out and say nothing.
 _LAYOUT = dict.fromkeys(map(ord, "\u00ad\u061c\u200e\u200f\u202a\u202b"
@@ -262,8 +268,8 @@ _INSTEAD.update({chr(n): chr(n - 0xfee0) for n in range(0xff01, 0xff5f)
 #: They are Windows' own short names for the languages, which is where IBM's
 #: drivers got enu, eng and deu, and so they are the names the community's
 #: files already carry. Polish, which IBM never shipped, takes Windows' plk on
-#: the same terms, and Finnish and Brazilian Portuguese, which came from ETI's
-#: 6.1, take fin and ptb.
+#: the same terms, and Finnish, Brazilian Portuguese, Korean and Mandarin,
+#: which came from ETI's 6.1, take its fin, ptb, kor and chs.
 DICTIONARY_CODES = {
 	0x10000: "enu",
 	0x10001: "eng",
@@ -276,6 +282,8 @@ DICTIONARY_CODES = {
 	0x80000: "jpn",
 	0x90000: "fin",
 	0x70000: "ptb",
+	0xa0000: "kor",
+	0x60000: "chs",
 	0x110000: "plk",
 }
 

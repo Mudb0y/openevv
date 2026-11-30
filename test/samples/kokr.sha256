@@ -1,0 +1,92 @@
+# What this engine says, case by case, for kokr.
+#
+# Every line was blessed by IBM's own binary when it was
+# first written: the whole differential suite was run
+# for this language immediately before, and every case
+# matched. A case a deliberate divergence has moved or
+# added since is this engine's answer and not IBM's;
+# docs/quirks.md names them. See docs/testing.md.
+#
+# The wide cases are the wideband voice, which IBM never
+# made: an ear blessed them, not an original.
+#
+# Written by test/matrix.sh record. One line a case:
+# the category, which case in it, the first sixteen hex of
+# the samples' hash, the same of the reported answers', and
+# the sentence.
+
+plain 1 b6f83eb8bc4bff24 94c53d68179934b7 ¾È³çÇÏ¼¼¿ä. ¿À´ÃÀº ³¯¾¾°¡ ¾ÆÁÖ ÁÁ³×¿ä.
+plain 2 1c5425d87d3c272e a8dbce4ee87ecd1a ±è ¹Ú»ç´Â 2026³â 11¿ù 29ÀÏ ¿ÀÈÄ 3½Ã 45ºĞ¿¡ 15,000¿øÀ» ³Â½À´Ï´Ù.
+plain 3 1cb1238ebdadf8ff 4db17f3c009811c3 ÁÖ¼Ò´Â www.example.co.kr/path?q=1 ÀÌ°í ÀüÈ­¹øÈ£´Â 02-123-4567ÀÔ´Ï´Ù.
+plain 4 59db4b20bd17847b 4b9e426b60efbd57 ½ÃÇè 1 2 3, ABC XYZ, ÓŞùÛÚÅÏĞ ±×¸®°í ¤¡¤¤¤§.
+plain 5 016ef5b96b2e3497 6446c8770507e4a5 ÇÑ ÁÙ¿¡ ÇÑ ¹®Àå. ±×¸®°í ¶Ç ÇÏ³ª; °Ô´Ù°¡ "µû¿ÈÇ¥ ¾ÈÀÇ ±Û"µµ ÀÖ´Ù.
+plain 6 bd2eb134f413de39 0eef6c6c1697881f ±×´Â "Á¤¸»¿ä?"¶ó°í ¹°¾ú°í, ³ª´Â ´ë´äÇÏÁö ¾Ê¾Ò´Ù!
+plain 7 35f40f3fdddca3bf d3b6d83b00cb0677 °ªÀÌ 3.14ÀÌ°í ¿Âµµ´Â -5µµ, ÇÒÀÎÀ²Àº 20%ÀÔ´Ï´Ù.
+utf8 1 6a923a981c4dd58e e5c0462b66686620 ì•ˆë…•í•˜ì„¸ìš”, ì–´ë–»ê²Œ ì§€ë‚´ì„¸ìš”?
+utf8 2 0787f147d9cff74c e7ce7f72a2269503 ëŒ€í•œë¯¼êµ­ì˜ ìˆ˜ë„ëŠ” ì„œìš¸ì…ë‹ˆë‹¤.
+utf8 3 4ab90e50427a4408 74f1ab0ba992a8ad ë‹­ì´ ìš¸ì—ˆë‹¤. í™ì„ ë°Ÿë‹¤. ê°’ì´ ë¹„ì‹¸ë‹¤.
+utf8 4 feb37b801dc57b3c cb355ba7aa2cad76 å­¸æ ¡ì—ì„œ å·¥å¤«í•©ë‹ˆë‹¤.
+utf8 5 4b8a6089d9bbe191 007377336aba413c â‘ â‘¡â‘¢ â€» â˜… ï¼¡ï¼¢ï¼£ã€€ï¼‘ï¼’ï¼“
+utf8 6 c69a8534f617f0ae 613698f4d11c3ca4 ê½ƒì, ë§›ìˆë‹¤, ì‹ ë¼, êµ­ë¬¼, ê°™ì´.
+utf8 7 f481d78ac30b78ba 6131c78b0bfe59ca ê°ì‚¬í•©ë‹ˆë‹¤. ì•ˆë…•íˆ ê°€ì„¸ìš”.
+anno 1 c5ae72745bc92c7f 082afbbcf81fd4b6 º¸Åë ¸» `vs50 ÀÌÁ¦ ÈÎ¾À ÃµÃµÈ÷ ¸»ÇÕ´Ï´Ù.
+anno 2 f8c367d95589cc8a b628a571e5d02a82 ¼Ò¸® Å©±â `vv30 Á¶¿ëÈ÷, ±×¸®°í `vv90 ´Ù½Ã Å©°Ô.
+anno 3 75a43cc783d97442 158980141eeef05c ³ôÀÌ `vb20 ³·°Ô ±×¸®°í `vb80 ³ô°Ô ÇÑ ¹®Àå¿¡¼­.
+anno 4 8be0514bada88400 fa58c00ab31c5209 ¸ñ¼Ò¸® `v2 µÑ, `v5 ´Ù¼¸, ±×¸®°í `v1 ´Ù½Ã ÇÏ³ª.
+anno 5 a2a5c8a2f17a35ae f93592acd111bfa1 ½° `0 Âª°Ô ±×¸®°í `4 ±æ°Ô ³¹¸» »çÀÌ¿¡.
+anno 6 ba61cea11c7bf97a 4fc9b4febb1479cb `ts1 1234 `ts0 1234 ¼ıÀÚ¸¦ ÀĞ½À´Ï´Ù.
+anno 7 0bbbc36d0a036927 e33bf9b280bc18c4 `vr10 °ÅÄ£ ¸ñ¼Ò¸® `vr0 ±×¸®°í ºÎµå·¯¿î ¸ñ¼Ò¸®.
+anno 8 94c07d788a1e6810 83128cf5ec52bd5c `vh80 ¸Ó¸® Å©±â `vh50 º¸Åë.
+anno 9 e3dba87d953ac8b2 3aae38ce9404cbd6 `vf90 ¾ï¾ç `vf0 ¾øÀÌ ¸»ÇÕ´Ï´Ù.
+anno 10 b5caf2bbbecef8ce 9269fb20ea0eddc8 `p1 ¹®Àå ÇÏ³ª `p2 ¹®Àå µÑ.
+anno3 1 09d91d21e58f5128 81359b9d3434cd96 º¸Åë ¸» `vs50 ÀÌÁ¦ ÈÎ¾À ÃµÃµÈ÷ ¸»ÇÕ´Ï´Ù.
+anno3 2 2f3a565e08994850 4de9384a9ca246cc ¼Ò¸® Å©±â `vv30 Á¶¿ëÈ÷, ±×¸®°í `vv90 ´Ù½Ã Å©°Ô.
+anno3 3 7ba5bf9cc1299ddb b4df95ce7fe01c77 ³ôÀÌ `vb20 ³·°Ô ±×¸®°í `vb80 ³ô°Ô ÇÑ ¹®Àå¿¡¼­.
+anno3 4 aed74f96d98d166c 1f733424ec562067 ¸ñ¼Ò¸® `v2 µÑ, `v5 ´Ù¼¸, ±×¸®°í `v1 ´Ù½Ã ÇÏ³ª.
+anno3 5 1c5342b44b82cc23 2bcce0e036c032f6 ½° `0 Âª°Ô ±×¸®°í `4 ±æ°Ô ³¹¸» »çÀÌ¿¡.
+anno3 6 b74f68b4028e6e39 0516539b27d33dc4 `ts1 1234 `ts0 1234 ¼ıÀÚ¸¦ ÀĞ½À´Ï´Ù.
+anno3 7 43915f15cc35cc26 cf2333437b4a203f `vr10 °ÅÄ£ ¸ñ¼Ò¸® `vr0 ±×¸®°í ºÎµå·¯¿î ¸ñ¼Ò¸®.
+anno3 8 1cebcaadea97de86 ffe531bc99c33e01 `vh80 ¸Ó¸® Å©±â `vh50 º¸Åë.
+anno3 9 d462ce369517bfb5 c3744ca3cae9f04f `vf90 ¾ï¾ç `vf0 ¾øÀÌ ¸»ÇÕ´Ï´Ù.
+anno3 10 61443823c1ea3af6 d4767000e1ae9232 `p1 ¹®Àå ÇÏ³ª `p2 ¹®Àå µÑ.
+realworld 1 902c251b6e0c1a85 9f7b29d770f659cb º¸Åë ¸» `vs50 ÀÌÁ¦ ÈÎ¾À ÃµÃµÈ÷ ¸»ÇÕ´Ï´Ù.
+realworld 2 f686865bf7c6c9f1 8e58dc4a320e3cc7 ¼Ò¸® Å©±â `vv30 Á¶¿ëÈ÷, ±×¸®°í `vv90 ´Ù½Ã Å©°Ô.
+realworld 3 8fc98569d3518a6c 775f2005b57136b9 ³ôÀÌ `vb20 ³·°Ô ±×¸®°í `vb80 ³ô°Ô ÇÑ ¹®Àå¿¡¼­.
+realworld 4 aed74f96d98d166c 4512d2e0000807c8 ¸ñ¼Ò¸® `v2 µÑ, `v5 ´Ù¼¸, ±×¸®°í `v1 ´Ù½Ã ÇÏ³ª.
+realworld 5 1c5342b44b82cc23 55a2a0d69a41ed60 ½° `0 Âª°Ô ±×¸®°í `4 ±æ°Ô ³¹¸» »çÀÌ¿¡.
+realworld 6 b74f68b4028e6e39 6804aa09a3f295d7 `ts1 1234 `ts0 1234 ¼ıÀÚ¸¦ ÀĞ½À´Ï´Ù.
+realworld 7 43915f15cc35cc26 0b65389319478190 `vr10 °ÅÄ£ ¸ñ¼Ò¸® `vr0 ±×¸®°í ºÎµå·¯¿î ¸ñ¼Ò¸®.
+realworld 8 1cebcaadea97de86 036c550f7da0814f `vh80 ¸Ó¸® Å©±â `vh50 º¸Åë.
+realworld 9 d462ce369517bfb5 1be1bb937687b44e `vf90 ¾ï¾ç `vf0 ¾øÀÌ ¸»ÇÕ´Ï´Ù.
+realworld 10 61443823c1ea3af6 d91d6c1490dfb27c `p1 ¹®Àå ÇÏ³ª `p2 ¹®Àå µÑ.
+dict 1 b6f83eb8bc4bff24 5626c0ee8bc25385 ¾È³çÇÏ¼¼¿ä. ¿À´ÃÀº ³¯¾¾°¡ ¾ÆÁÖ ÁÁ³×¿ä.
+dict 2 1c5425d87d3c272e 5eed94fb50c0be7e ±è ¹Ú»ç´Â 2026³â 11¿ù 29ÀÏ ¿ÀÈÄ 3½Ã 45ºĞ¿¡ 15,000¿øÀ» ³Â½À´Ï´Ù.
+dict 3 1cb1238ebdadf8ff f2bbb0a9ef7e0d0b ÁÖ¼Ò´Â www.example.co.kr/path?q=1 ÀÌ°í ÀüÈ­¹øÈ£´Â 02-123-4567ÀÔ´Ï´Ù.
+dict 4 59db4b20bd17847b 1313ba413e2c97aa ½ÃÇè 1 2 3, ABC XYZ, ÓŞùÛÚÅÏĞ ±×¸®°í ¤¡¤¤¤§.
+dict 5 016ef5b96b2e3497 08db2387198c0527 ÇÑ ÁÙ¿¡ ÇÑ ¹®Àå. ±×¸®°í ¶Ç ÇÏ³ª; °Ô´Ù°¡ "µû¿ÈÇ¥ ¾ÈÀÇ ±Û"µµ ÀÖ´Ù.
+dict 6 bd2eb134f413de39 ee5c3b75f3338180 ±×´Â "Á¤¸»¿ä?"¶ó°í ¹°¾ú°í, ³ª´Â ´ë´äÇÏÁö ¾Ê¾Ò´Ù!
+dict 7 35f40f3fdddca3bf 25764896a2485993 °ªÀÌ 3.14ÀÌ°í ¿Âµµ´Â -5µµ, ÇÒÀÎÀ²Àº 20%ÀÔ´Ï´Ù.
+second 1 1844203e49051744 49ba59f61f283d8d ¾È³çÇÏ¼¼¿ä. ¿À´ÃÀº ³¯¾¾°¡ ¾ÆÁÖ ÁÁ³×¿ä.
+second 2 b029369814ce1789 5f90079640837262 ±è ¹Ú»ç´Â 2026³â 11¿ù 29ÀÏ ¿ÀÈÄ 3½Ã 45ºĞ¿¡ 15,000¿øÀ» ³Â½À´Ï´Ù.
+second 3 ba639ebaffd04836 a7fcf2a35522bc63 ÁÖ¼Ò´Â www.example.co.kr/path?q=1 ÀÌ°í ÀüÈ­¹øÈ£´Â 02-123-4567ÀÔ´Ï´Ù.
+second 4 caddfa92df7edcaa 215fb479663a3d62 ½ÃÇè 1 2 3, ABC XYZ, ÓŞùÛÚÅÏĞ ±×¸®°í ¤¡¤¤¤§.
+second 5 d2308bf27363cbd7 4a56023edcc7df66 ÇÑ ÁÙ¿¡ ÇÑ ¹®Àå. ±×¸®°í ¶Ç ÇÏ³ª; °Ô´Ù°¡ "µû¿ÈÇ¥ ¾ÈÀÇ ±Û"µµ ÀÖ´Ù.
+second 6 d0b4c715f83cfaab adb930c9cfc41e49 ±×´Â "Á¤¸»¿ä?"¶ó°í ¹°¾ú°í, ³ª´Â ´ë´äÇÏÁö ¾Ê¾Ò´Ù!
+second 7 5d9494573fd6352e 18ba9dab1b714079 °ªÀÌ 3.14ÀÌ°í ¿Âµµ´Â -5µµ, ÇÒÀÎÀ²Àº 20%ÀÔ´Ï´Ù.
+ssml 1 9bd6cf4e6de3a966 c7de75685a280377 <speak version="1.0" xml:lang="ko-KR">ì•ˆë…•í•˜ì„¸ìš”.</speak>
+ssml 2 251bbf798420fd78 130b5889dea79e60 <speak version="1.0" xml:lang="ko-KR"><prosody rate="slow">ì´ì œ ì²œì²œíˆ.</prosody> ë‹¤ì‹œ ë³´í†µìœ¼ë¡œ.</speak>
+ssml 3 bd2dcf0853e6d2ea 62fb7e48b1f33096 <speak version="1.0" xml:lang="ko-KR"><prosody pitch="high" range="x-high" volume="loud">ë„¤ ê°€ì§€ë¥¼ í•œêº¼ë²ˆì—.</prosody></speak>
+ssml 4 ffd44c96404742a6 23d73ae021d0658f <speak version="1.0" xml:lang="ko-KR"><emphasis level="strong">ì´ê²ƒ</emphasis>, ì €ê²ƒ ë§ê³ .</speak>
+ssml 5 2807a50773f7afce a83a89646924f05e <speak version="1.0" xml:lang="ko-KR"><voice gender="female">ê·¸ë…€ê°€ ë§í–ˆë‹¤.</voice> ê·¸ëŸ°ë° ê·¸ëŠ” ì•„ë‹ˆë‹¤.</speak>
+ssml 6 3b41bd8aed557824 b4e288ce5437f010 <speak version="1.0" xml:lang="ko-KR">ì‰¼<break time="500ms"/>ë’¤ì— ê³„ì†.</speak>
+ssml 7 e553080b28cd6681 c10b8641590d8825 <speak version="1.0" xml:lang="ko-KR"><say-as interpret-as="letters">ABC</say-as> ê·¸ë¦¬ê³  123.</speak>
+ssml 8 801e806ee7b6e47b cafd0b162e1b2898 <speak version="1.0" xml:lang="ko-KR">&lt;ê´„í˜¸&gt; &amp; ê¸°í˜¸.</speak>
+ssml 9 c097fff635f98b8a 6b2e90dfdb5bbbad <speak version="1.0" xml:lang="ko-KR"><prosody rate="fast" pitch="low">ë¹ ë¥´ê³  ë‚®ê²Œ.</prosody></speak>
+ssml 10 bdbd503bc431f521 d3d598adf601df20 <speak version="1.0" xml:lang="ko-KR"><s>ì²« ë¬¸ì¥.</s><s>ë‘˜ì§¸ ë¬¸ì¥.</s></speak>
+wide 1 033625b398cbb968 bfabeed33ad81223 ¾È³çÇÏ¼¼¿ä. ¿À´ÃÀº ³¯¾¾°¡ ¾ÆÁÖ ÁÁ³×¿ä.
+wide 2 ab6a8cc701035b47 a99b55c6f08ec651 ±è ¹Ú»ç´Â 2026³â 11¿ù 29ÀÏ ¿ÀÈÄ 3½Ã 45ºĞ¿¡ 15,000¿øÀ» ³Â½À´Ï´Ù.
+wide 3 15fa497dd6984521 53962da56be169e8 ÁÖ¼Ò´Â www.example.co.kr/path?q=1 ÀÌ°í ÀüÈ­¹øÈ£´Â 02-123-4567ÀÔ´Ï´Ù.
+wide 4 f9a8a5e5fea18f5d 4e322c65516524c4 ½ÃÇè 1 2 3, ABC XYZ, ÓŞùÛÚÅÏĞ ±×¸®°í ¤¡¤¤¤§.
+wide 5 0ae5136714b61be6 578ec743b862e560 ÇÑ ÁÙ¿¡ ÇÑ ¹®Àå. ±×¸®°í ¶Ç ÇÏ³ª; °Ô´Ù°¡ "µû¿ÈÇ¥ ¾ÈÀÇ ±Û"µµ ÀÖ´Ù.
+wide 6 3a998a93b478da8f 1d098ee366c2772b ±×´Â "Á¤¸»¿ä?"¶ó°í ¹°¾ú°í, ³ª´Â ´ë´äÇÏÁö ¾Ê¾Ò´Ù!
+wide 7 d898c4721cba7446 8977daca40d7e265 °ªÀÌ 3.14ÀÌ°í ¿Âµµ´Â -5µµ, ÇÒÀÎÀ²Àº 20%ÀÔ´Ï´Ù.

@@ -662,6 +662,81 @@ int callSynthesizeArray(DeltaThis *d, Cell *rate, Cell *c2, Cell *c3,
     return ok;
 }
 
+/* 6.1's (fin.syn 1009c880). The same frame, the same defaults (checked pair
+   by pair against DEFAULT_FRAME) and the same list of overrides, but its
+   numbers are floating point: c2 to c5 are doubles truncated by __ftol2,
+   c9 to c13 are doubles, and an override may be a double (kind -5) or a
+   field. 6.1 hands the frame on as floats to a synthesiser that works in
+   floats; this one works in whole numbers, so what 6.1 keeps as a fraction
+   is rounded to the nearest here. That is the one place this differs from
+   6.1, and it goes when 6.1's own synthesiser is what runs. */
+static int32_t cell_num(const Cell *c)
+{
+    long double x;
+
+    if (*(const int16_t *)c != DK_DOUBLE)
+        return c->w;
+    x = delta_loc_dbl(c);
+    return (int32_t)(x < 0 ? x - 0.5L : x + 0.5L);
+}
+
+/* The volume. 6.1 hands its synthesiser the factor itself (Finnish's 2.02,
+   fin.syn 1009c880 passing the double on as a float), where this one takes
+   hundredths and multiplies by volume / 100 (klatt_state.c), as 4.3's rules
+   say 202. A volume that is not a double is 4.3's already. */
+static int32_t cell_volume(const Cell *c)
+{
+    long double x;
+
+    if (*(const int16_t *)c != DK_DOUBLE)
+        return c->w;
+    x = delta_loc_dbl(c) * 100;
+    return (int32_t)(x < 0 ? x - 0.5L : x + 0.5L);
+}
+
+int callSynthesizeArrayD(DeltaThis *d, Cell *rate, Cell *c2, Cell *c3,
+                         Cell *c4, Cell *c5, Cell *c6, Cell *c7, Cell *c8,
+                         Cell *c9, Cell *c10, Cell *c11, Cell *c12, Cell *c13,
+                         ...)
+{
+    int32_t frame[FRAME_WORDS];
+    va_list ap;
+    void *buf;
+    int32_t n;
+    int ok;
+    int i;
+
+    (void)rate;
+
+    buf = cpp_new(0x0d);
+    if (!buf)
+        return 1;
+
+    for (i = 0; i < FRAME_WORDS; i++)
+        frame[i] = DEFAULT_FRAME[i];
+
+    va_start(ap, c13);
+    n = EVV_AT(Cell *, va_arg(ap, int32_t))->w;
+    while (n != 0) {
+        n--;
+        if (n < 0) {
+            va_end(ap);
+            cpp_delete(buf);
+            return 1;
+        }
+        frame[n] = cell_num(EVV_AT(Cell *, va_arg(ap, int32_t)));
+        n = EVV_AT(Cell *, va_arg(ap, int32_t))->w;
+    }
+    va_end(ap);
+
+    ok = synthesize(d, buf, 1, 0, 0, delta_loc_ftol(c2), delta_loc_ftol(c3),
+                    delta_loc_ftol(c4), delta_loc_ftol(c5), c6->w, c7->w,
+                    c8->w, cell_num(c9), cell_num(c10), cell_num(c11),
+                    cell_num(c12), cell_volume(c13), frame) ? 0 : 1;
+    cpp_delete(buf);
+    return ok;
+}
+
 
 /* ---- choosing which stream feeds which parameter --------------------- */
 

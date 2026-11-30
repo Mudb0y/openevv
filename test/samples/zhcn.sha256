@@ -1,0 +1,92 @@
+# What this engine says, case by case, for zhcn.
+#
+# Every line was blessed by IBM's own binary when it was
+# first written: the whole differential suite was run
+# for this language immediately before, and every case
+# matched. A case a deliberate divergence has moved or
+# added since is this engine's answer and not IBM's;
+# docs/quirks.md names them. See docs/testing.md.
+#
+# The wide cases are the wideband voice, which IBM never
+# made: an ear blessed them, not an original.
+#
+# Written by test/matrix.sh record. One line a case:
+# the category, which case in it, the first sixteen hex of
+# the samples' hash, the same of the reported answers', and
+# the sentence.
+
+plain 1 d2a3c260fbb0079f ef477cfde7dd9c59 ÄãºÃ£¬±±¾©¡£½ñÌìÌìÆøºÜºÃ¡£
+plain 2 e1c63e33e1bacdb1 50299381e489482f ÍõÏÈÉúÔÚ2026Äê11ÔÂ30ÈÕÏÂÎç3µã45·Ö¸¶ÁË15,000Ôª¡£
+plain 3 b55b9724b2c660b3 76cf1cfaa38748b5 ÍøÖ·ÊÇwww.example.com.cn/path?q=1£¬µç»°ºÅÂëÊÇ010-12345678¡£
+plain 4 ab5caf7215d97f11 1caa3365ed8e3da1 ²âÊÔ 1 2 3£¬ABC XYZ£¬ÖĞ»ªÈËÃñ¹²ºÍ¹úºÍ¡¶ºìÂ¥ÃÎ¡·¡£
+plain 5 716a905256ba8bd5 d4b01546a4424f29 Ò»ĞĞÒ»¾ä¡£»¹ÓĞÒ»¾ä£»ÁíÍâ»¹ÓĞ¡°ÒıºÅÀïµÄ»°¡±¡£
+plain 6 d9b98805b07ebf1f 65cd97c0dc78b5a1 ËûÎÊ£º¡°ÕæµÄÂğ£¿¡±ÎÒÃ»ÓĞ»Ø´ğ£¡
+plain 7 52f813d878633b79 8bacb25eddf569d3 ¼Û¸ñÊÇ3.14Ôª£¬ÎÂ¶ÈÊÇ-5¶È£¬ÕÛ¿ÛÊÇ20%¡£
+utf8 1 115406b73c98da54 4687f1be6c6f9130 ä½ å¥½ï¼Œä½ æœ€è¿‘æ€ä¹ˆæ ·ï¼Ÿ
+utf8 2 032c00b64d4f3500 2e7a760649950b68 ä¸­å›½çš„é¦–éƒ½æ˜¯åŒ—äº¬ã€‚
+utf8 3 d4bf57e852795194 6618d6cc7d9ffb23 ä¸€ä¸ªäººï¼Œä¸€æœ¬ä¹¦ï¼Œä¸å¯¹ï¼Œä¸æ˜¯ã€‚
+utf8 4 25521aefa5306f65 8ccbdbc95328b02b å­¸æ ¡è£çš„è€å¸«èªªæ¼¢èªã€‚
+utf8 5 9f21bc51d55871f4 879d59be23af3fc7 â‘ â‘¡â‘¢ â€» â˜… ï¼¡ï¼¢ï¼£ã€€ï¼‘ï¼’ï¼“
+utf8 6 47a68523db4f100b 5f1392174096ee14 æˆ‘ä»¬ä¸€èµ·å»åƒé¥­å§ã€‚
+utf8 7 46661bde2fe3b6fb 2c849bada5bb620e è°¢è°¢ä½ ã€‚å†è§ã€‚
+anno 1 5bd71e4c18d0e3ac b8125d8a4736dd19 Æ½³£Ëµ»° `vs50 ÏÖÔÚËµµÃÂı¶àÁË¡£
+anno 2 0b28a387d1b13dde ecb75d64439d1330 ÉùÒô´óĞ¡ `vv30 Ğ¡Éù£¬È»ºó `vv90 ÔÙ´óÉù¡£
+anno 3 7a634b747fd4b531 8409d859aac688d1 Òô¸ß `vb20 µÍÒ»µã£¬È»ºó `vb80 ÔÚÒ»¾ä»°Àï¸ßÒ»µã¡£
+anno 4 fbf0fcc7b452d8b6 c138502aaaa38092 ÉùÒô `v2 ¶ş£¬`v5 Îå£¬È»ºó `v1 ÓÖÊÇÒ»¡£
+anno 5 631c84f81ed45096 6e4d92156eb9a17d Í£¶Ù `0 ¶ÌÒ»µã£¬È»ºó `4 ÔÚ´ÊÖ®¼ä³¤Ò»µã¡£
+anno 6 4ca27b2f8ec4674f 6aef5c50800511f8 `ts1 1234 `ts0 1234 ¶ÁÊı×Ö¡£
+anno 7 fcaed6f69d61f386 02421b4a357d3191 `vr10 ´Ö²ÚµÄÉùÒô `vr0 È»ºóÊÇÈáºÍµÄÉùÒô¡£
+anno 8 ac383118cf62832d 6773eb408c7d51c1 `vh80 Í·µÄ´óĞ¡ `vh50 ÆÕÍ¨¡£
+anno 9 5a7afa4f12453645 8c626712ac1840b6 `vf90 Óïµ÷ `vf0 Ã»ÓĞÓïµ÷µØËµ»°¡£
+anno 10 6d26fdab0bcf369b 5e2b0ff4fd6bc2b9 `p1 µÚÒ»¾ä `p2 µÚ¶ş¾ä¡£
+anno3 1 ec71047a5b3b4aeb 6c503c023f9902bf Æ½³£Ëµ»° `vs50 ÏÖÔÚËµµÃÂı¶àÁË¡£
+anno3 2 4743853920d7f8c9 d5a324404262a0b3 ÉùÒô´óĞ¡ `vv30 Ğ¡Éù£¬È»ºó `vv90 ÔÙ´óÉù¡£
+anno3 3 5c61e32ac022c225 96c5e284e714b020 Òô¸ß `vb20 µÍÒ»µã£¬È»ºó `vb80 ÔÚÒ»¾ä»°Àï¸ßÒ»µã¡£
+anno3 4 541207947bc9ccab 298fbee4b558ba54 ÉùÒô `v2 ¶ş£¬`v5 Îå£¬È»ºó `v1 ÓÖÊÇÒ»¡£
+anno3 5 baf25729e40fcc43 ceec440bf6253d46 Í£¶Ù `0 ¶ÌÒ»µã£¬È»ºó `4 ÔÚ´ÊÖ®¼ä³¤Ò»µã¡£
+anno3 6 9bab364dc74ca39a 0ed90d9615dbd752 `ts1 1234 `ts0 1234 ¶ÁÊı×Ö¡£
+anno3 7 c09bb60298980447 f978b396ed2b7c0c `vr10 ´Ö²ÚµÄÉùÒô `vr0 È»ºóÊÇÈáºÍµÄÉùÒô¡£
+anno3 8 dc6f9e5a8dbc2905 322c913abeac79a2 `vh80 Í·µÄ´óĞ¡ `vh50 ÆÕÍ¨¡£
+anno3 9 001c02378a4c794c 15ae00b06e2a0d4e `vf90 Óïµ÷ `vf0 Ã»ÓĞÓïµ÷µØËµ»°¡£
+anno3 10 098a6861472e835a e2e80a4c43cb0621 `p1 µÚÒ»¾ä `p2 µÚ¶ş¾ä¡£
+realworld 1 9548209a85275805 e4f8c93d47a8c25d Æ½³£Ëµ»° `vs50 ÏÖÔÚËµµÃÂı¶àÁË¡£
+realworld 2 a91cba7a252fcf70 62ec329925691428 ÉùÒô´óĞ¡ `vv30 Ğ¡Éù£¬È»ºó `vv90 ÔÙ´óÉù¡£
+realworld 3 51a8469a40a33b6d d569ab35369ba898 Òô¸ß `vb20 µÍÒ»µã£¬È»ºó `vb80 ÔÚÒ»¾ä»°Àï¸ßÒ»µã¡£
+realworld 4 541207947bc9ccab fae1fdd594bac7d7 ÉùÒô `v2 ¶ş£¬`v5 Îå£¬È»ºó `v1 ÓÖÊÇÒ»¡£
+realworld 5 baf25729e40fcc43 4dbf28df35357877 Í£¶Ù `0 ¶ÌÒ»µã£¬È»ºó `4 ÔÚ´ÊÖ®¼ä³¤Ò»µã¡£
+realworld 6 9bab364dc74ca39a 541dfe32ff43c7cd `ts1 1234 `ts0 1234 ¶ÁÊı×Ö¡£
+realworld 7 c09bb60298980447 703037726edc85cb `vr10 ´Ö²ÚµÄÉùÒô `vr0 È»ºóÊÇÈáºÍµÄÉùÒô¡£
+realworld 8 dc6f9e5a8dbc2905 f035390793323586 `vh80 Í·µÄ´óĞ¡ `vh50 ÆÕÍ¨¡£
+realworld 9 001c02378a4c794c 83bac88c4564f874 `vf90 Óïµ÷ `vf0 Ã»ÓĞÓïµ÷µØËµ»°¡£
+realworld 10 098a6861472e835a 82e133a7e3e9429e `p1 µÚÒ»¾ä `p2 µÚ¶ş¾ä¡£
+dict 1 d2a3c260fbb0079f 8f8b10a998a477ef ÄãºÃ£¬±±¾©¡£½ñÌìÌìÆøºÜºÃ¡£
+dict 2 e1c63e33e1bacdb1 f37a420f16551fbc ÍõÏÈÉúÔÚ2026Äê11ÔÂ30ÈÕÏÂÎç3µã45·Ö¸¶ÁË15,000Ôª¡£
+dict 3 b55b9724b2c660b3 2234795d8b46c2a4 ÍøÖ·ÊÇwww.example.com.cn/path?q=1£¬µç»°ºÅÂëÊÇ010-12345678¡£
+dict 4 ab5caf7215d97f11 c23a49e02e474b8c ²âÊÔ 1 2 3£¬ABC XYZ£¬ÖĞ»ªÈËÃñ¹²ºÍ¹úºÍ¡¶ºìÂ¥ÃÎ¡·¡£
+dict 5 716a905256ba8bd5 89a9afe4c2d22635 Ò»ĞĞÒ»¾ä¡£»¹ÓĞÒ»¾ä£»ÁíÍâ»¹ÓĞ¡°ÒıºÅÀïµÄ»°¡±¡£
+dict 6 d9b98805b07ebf1f 141405aa300b19d7 ËûÎÊ£º¡°ÕæµÄÂğ£¿¡±ÎÒÃ»ÓĞ»Ø´ğ£¡
+dict 7 52f813d878633b79 2789e68ea3ef6fbc ¼Û¸ñÊÇ3.14Ôª£¬ÎÂ¶ÈÊÇ-5¶È£¬ÕÛ¿ÛÊÇ20%¡£
+second 1 a23f6a9917df8527 c81ba5e1288c916d ÄãºÃ£¬±±¾©¡£½ñÌìÌìÆøºÜºÃ¡£
+second 2 fbdaa1facc5dcf94 ab26f4086a9195f7 ÍõÏÈÉúÔÚ2026Äê11ÔÂ30ÈÕÏÂÎç3µã45·Ö¸¶ÁË15,000Ôª¡£
+second 3 10da365e96d7496d 4a6a0d250bd7ef02 ÍøÖ·ÊÇwww.example.com.cn/path?q=1£¬µç»°ºÅÂëÊÇ010-12345678¡£
+second 4 c350dcc39eec1e94 8a5a4128df5e8632 ²âÊÔ 1 2 3£¬ABC XYZ£¬ÖĞ»ªÈËÃñ¹²ºÍ¹úºÍ¡¶ºìÂ¥ÃÎ¡·¡£
+second 5 9887990ded8fbe9b eb6c2c9df7ea6bbd Ò»ĞĞÒ»¾ä¡£»¹ÓĞÒ»¾ä£»ÁíÍâ»¹ÓĞ¡°ÒıºÅÀïµÄ»°¡±¡£
+second 6 3a2083425fe9f958 b0e048f22223b566 ËûÎÊ£º¡°ÕæµÄÂğ£¿¡±ÎÒÃ»ÓĞ»Ø´ğ£¡
+second 7 d93cb1484deaa578 f955f0e976fd2930 ¼Û¸ñÊÇ3.14Ôª£¬ÎÂ¶ÈÊÇ-5¶È£¬ÕÛ¿ÛÊÇ20%¡£
+ssml 1 dcc70a67428b58d3 5b6fad8c27f8d75b <speak version="1.0" xml:lang="zh-CN"><speak version="1.0" xml:lang="zh-CN">ä½ å¥½ã€‚</speak>
+ssml 2 dc165e3e1d569656 0bbfcdf5f277a23a <speak version="1.0" xml:lang="zh-CN"><prosody rate="slow">ç°åœ¨æ…¢æ…¢åœ°ã€‚</prosody> åˆå›åˆ°å¹³å¸¸ã€‚</speak>
+ssml 3 1512fb3a91605bd3 b5611f8b79b8b048 <speak version="1.0" xml:lang="zh-CN"><prosody pitch="high" range="x-high" volume="loud">å››ä»¶äº‹ä¸€èµ·æ¥ã€‚</prosody></speak>
+ssml 4 7c14f7c29cfe8d27 0e3288caafc1b8e6 <speak version="1.0" xml:lang="zh-CN"><emphasis level="strong">è¿™ä¸ª</emphasis>ï¼Œä¸æ˜¯é‚£ä¸ªã€‚</speak>
+ssml 5 ae9e1155c22e5c89 7a83cff133bdc86a <speak version="1.0" xml:lang="zh-CN"><voice gender="female">å¥¹è¯´äº†ã€‚</voice> å¯æ˜¯ä»–æ²¡æœ‰ã€‚</speak>
+ssml 6 fc9563e5875778bb e561e47d82908399 <speak version="1.0" xml:lang="zh-CN">åœé¡¿<break time="500ms"/>ä»¥åç»§ç»­ã€‚</speak>
+ssml 7 0fbed0c845abc778 a3182222ea2fff8d <speak version="1.0" xml:lang="zh-CN"><say-as interpret-as="letters">ABC</say-as> å’Œ 123ã€‚</speak>
+ssml 8 8fda9c30a8178c2a 6abe13d123f0ccec <speak version="1.0" xml:lang="zh-CN">&lt;æ‹¬å·&gt; &amp; ç¬¦å·ã€‚</speak>
+ssml 9 144d2aea168ad2e8 d4319bb6f8123718 <speak version="1.0" xml:lang="zh-CN"><prosody rate="fast" pitch="low">åˆå¿«åˆä½ã€‚</prosody></speak>
+ssml 10 fe41d3cc531ad181 cb42968a32a36b40 <speak version="1.0" xml:lang="zh-CN"><s>ç¬¬ä¸€å¥ã€‚</s><s>ç¬¬äºŒå¥ã€‚</s></speak>
+wide 1 09649b2e87a235b9 aa004dff06ecc66b ÄãºÃ£¬±±¾©¡£½ñÌìÌìÆøºÜºÃ¡£
+wide 2 58795a50abc6d49a 6d2b2d15124e0eac ÍõÏÈÉúÔÚ2026Äê11ÔÂ30ÈÕÏÂÎç3µã45·Ö¸¶ÁË15,000Ôª¡£
+wide 3 f43b570a3925930b b4c79b436fbf3390 ÍøÖ·ÊÇwww.example.com.cn/path?q=1£¬µç»°ºÅÂëÊÇ010-12345678¡£
+wide 4 3b71be525ed0e0ac 735e2e7b581068c9 ²âÊÔ 1 2 3£¬ABC XYZ£¬ÖĞ»ªÈËÃñ¹²ºÍ¹úºÍ¡¶ºìÂ¥ÃÎ¡·¡£
+wide 5 18bc5f4b9f4f2654 c00b34b3c045babf Ò»ĞĞÒ»¾ä¡£»¹ÓĞÒ»¾ä£»ÁíÍâ»¹ÓĞ¡°ÒıºÅÀïµÄ»°¡±¡£
+wide 6 a96d6dabfd5edbc5 de5eef9241d5626a ËûÎÊ£º¡°ÕæµÄÂğ£¿¡±ÎÒÃ»ÓĞ»Ø´ğ£¡
+wide 7 def0234db2b93c3a 5a74948a1e0687d0 ¼Û¸ñÊÇ3.14Ôª£¬ÎÂ¶ÈÊÇ-5¶È£¬ÕÛ¿ÛÊÇ20%¡£

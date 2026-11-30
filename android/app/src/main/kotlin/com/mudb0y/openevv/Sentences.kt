@@ -23,6 +23,8 @@ object Sentences {
 		"fin" -> R.string.sample_text_fin
 		"por" -> R.string.sample_text_por
 		"jpn" -> R.string.sample_text_jpn
+		"kor" -> R.string.sample_text_kor
+		"cmn" -> R.string.sample_text_cmn
 		else -> R.string.sample_text
 	}
 
@@ -37,6 +39,8 @@ object Sentences {
 		"fin" -> R.string.preview_text_fin
 		"por" -> R.string.preview_text_por
 		"jpn" -> R.string.preview_text_jpn
+		"kor" -> R.string.preview_text_kor
+		"cmn" -> R.string.preview_text_cmn
 		else -> R.string.preview_text
 	}
 

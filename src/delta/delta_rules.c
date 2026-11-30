@@ -26,6 +26,7 @@
 
 #include "delta.h"
 #include "delta_rules_c.h"
+#include "delta_fpu.h"
 #include "evv_land.h"
 #include "evv_arena.h"
 
@@ -52,7 +53,7 @@ enum {
     OP_CALL, OP_JUMP, OP_BRANCH, OP_CMP, OP_ALU2, OP_ALU1, OP_LOAD,
     OP_STORE, OP_SWITCH, OP_MAP, OP_RETURN, OP_SCALE, OP_ADDK, OP_MUL,
     OP_DIV, OP_WIDEN, OP_SETCC, OP_PUSH, OP_SETARG, OP_POPN, OP_POPREG,
-    OP_FTOL, OP_MULDIV
+    OP_FTOL, OP_MULDIV, OP_FPU
 };
 
 /* The argument area is kept as it was rather than worked out per call. The
@@ -90,6 +91,7 @@ typedef struct {
     int32_t        answer;
     int            done;
     delta_flags    fl;
+    delta_fpu      fpu;           /* a 6.1 rule's x87, empty on entry */
 } interp;
 
 /* The flags are in src/delta/delta_flags.h, written as inline. They were here,
@@ -634,6 +636,38 @@ static void step(interp *st)
         unsigned char code = *p++;
 
         reg_write(st, code, delta_muldiv(a, b, c, round));
+        break;
+    }
+    /* One x87 instruction of a rule lifted from ETI-Eloquence 6.1. What
+       it does is in delta_fpu.h, shared with the rules written as C; here
+       is only what it is handed. */
+    case OP_FPU: {
+        int code = *p++;
+        void *at = 0;
+        double k = 0;
+        int i = 0;
+
+        switch (fpu_class(code)) {
+        case 'k': {
+            union { uint64_t bits; double d; } c;
+
+            c.bits = (uint32_t)delta_rule_imm[get16(p)];
+            c.bits |= (uint64_t)(uint32_t)delta_rule_imm[get16(p + 2)] << 32;
+            p += 4;
+            k = c.d;
+            break;
+        }
+        case 's':
+            i = *p++;
+            break;
+        case 'm':
+            at = operand_place(st, &p);
+            break;
+        default:
+            break;
+        }
+        delta_fpu_op(&st->fpu, &st->fl, code, at, k, i, st->arg,
+                     st->argn, &st->reg[0]);
         break;
     }
 
@@ -1217,6 +1251,25 @@ int32_t delta_rule_called(int which, const int32_t *stack, int argn, int want)
         fprintf(stderr, ")\n");
         fflush(stderr);
     }
+    /* At three, what each one answered as well. */
+    if (delta_rule_trace > 2) {
+        int j;
+
+        for (j = 1; j < want && j < MAXARG; j++)
+            if (((delta_rule_argmask[which] >> j) & 1u) && (uint32_t)a[j] > 0x1000
+                && *EVV_AT(const int16_t *, a[j]) == DK_DOUBLE) {
+                double x;
+                memcpy(&x, EVV_AT(const char *, a[j]) + 4, 8);
+                fprintf(stderr, "  DBL %d %.9g\n", j, x);
+            }
+        int32_t rc = call_entry(delta_rule_entry[which],
+                                delta_rule_argmask[which], a, want);
+
+        fprintf(stderr, "  -> %s %x\n", delta_rule_entry_name[which],
+                (unsigned)rc);
+        fflush(stderr);
+        return rc;
+    }
     return call_entry(delta_rule_entry[which],
                       delta_rule_argmask[which], a, want);
 }
@@ -1433,6 +1486,10 @@ int32_t delta_run_rule(void *state, const delta_rule *r, const int32_t *args,
         const char *e = getenv("DELTA_RULE_TRACE");
 
         delta_rule_trace = (e != 0) ? (atoi(e) > 100000 ? 2 : 1) : 0;
+        /* DELTA_RULE_RETURNS as well, at that level, says what each
+           primitive answered. */
+        if (delta_rule_trace == 2 && getenv("DELTA_RULE_RETURNS"))
+            delta_rule_trace = 3;
         delta_rule_limit = (e != 0 && *e) ? atol(e) : 0;
         if (delta_rule_trace)
             atexit(delta_rule_report);

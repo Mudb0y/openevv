@@ -22,7 +22,8 @@
 #include "evv_abi.h"
 
 enum { FRAME_SAMPLES = 2048, MAX_LANGUAGES = 32, VOICES_PER_LANGUAGE = 8 };
-enum { PARAM_TEXT_MODE = 2, PARAM_SAMPLE_RATE = 5, PARAM_WIDEBAND = 32 };
+enum { PARAM_TEXT_MODE = 2, PARAM_SAMPLE_RATE = 5, PARAM_LANGUAGE = 9,
+       PARAM_WIDEBAND = 32 };
 enum { TEXT_MODE_DEFAULT = 0, TEXT_MODE_ALPHA_SPELL = 1,
        TEXT_MODE_ALL_SPELL = 2 };
 enum { VOICE_GENDER, VOICE_HEAD_SIZE, VOICE_PITCH, VOICE_FLUCTUATION,
@@ -37,12 +38,16 @@ typedef struct {
     const char *tag;
     const char *locale;
     const char *name;
-    /* Whether the engine wants this language's text as UTF-8 rather than as
-     * the single bytes of its own code set. A language that declares code
-     * points of its own -- which is Polish and none of the nine IBM shipped
-     * -- has its text converted by the engine itself, so converting it here
-     * as well would turn every letter the Western set has not got into a
-     * question mark before the engine ever saw it. */
+    /* How the engine wants this language's text. TEXT_WESTERN is the single
+     * bytes of the Windows Western set, converted here. A language that
+     * declares code points of its own -- which is Polish and none of the nine
+     * IBM shipped -- has its text converted by the engine itself, so it is
+     * TEXT_UTF8 and passed on as it came: converting it here as well would
+     * turn every letter the Western set has not got into a question mark
+     * before the engine ever saw it. A language whose text goes through a
+     * romanizer -- Japanese, Korean and Mandarin -- is TEXT_UTF16: the instance is told
+     * the language with eciUnicodeCodeSet in it and handed UTF-16, which its
+     * romanizer converts to the code set it reads. */
     int wantsUtf8;
 } LanguageInfo;
 
@@ -65,12 +70,13 @@ typedef struct {
     size_t capacity;
 } TextBuffer;
 
-/* Japanese is deliberately not here, though it builds and speaks. Its text is
- * Shift-JIS, EUC-JP or one of three seven-bit JIS sets and its romanizer
- * recodes whichever it was given; none of those is UTF-8, and there is no
- * converter in this module for them. Advertising it would offer a screen
- * reader a language this module would mis-speak, which is worse than not
- * offering it. */
+#define TEXT_WESTERN 0
+#define TEXT_UTF8    1
+#define TEXT_UTF16   2
+
+/* eciUnicodeCodeSet: ORed into a language, it says the text is UTF-16. */
+#define UNICODE_CODE_SET 0x800
+
 static const LanguageInfo knownLanguages[] = {
     { 0x00010000, "enus", "en-US", "American English",     0 },
     { 0x00010001, "engb", "en-GB", "British English",      0 },
@@ -82,7 +88,10 @@ static const LanguageInfo knownLanguages[] = {
     { 0x00050000, "itit", "it-IT", "Italian",              0 },
     { 0x00090000, "fifi", "fi-FI", "Finnish",              0 },
     { 0x00070000, "ptbr", "pt-BR", "Brazilian Portuguese", 0 },
-    { 0x00110000, "plpl", "pl-PL", "Polish",               1 },
+    { 0x00110000, "plpl", "pl-PL", "Polish",               TEXT_UTF8 },
+    { 0x00080000, "jajp", "ja-JP", "Japanese",             TEXT_UTF16 },
+    { 0x000a0000, "kokr", "ko-KR", "Korean",               TEXT_UTF16 },
+    { 0x00060000, "zhcn", "zh-CN", "Mandarin Chinese",     TEXT_UTF16 },
 };
 
 static const char *const voiceNames[VOICES_PER_LANGUAGE] = {
@@ -321,6 +330,16 @@ static int open_engine(uint32_t language)
     engine = eo_newEx((int32_t)language);
     if (!engine)
         return -1;
+    /* The code set is asked for on the instance rather than in eciNewEx,
+     * which answers no instance for it. */
+    if (language_info(language)
+        && language_info(language)->wantsUtf8 == TEXT_UTF16
+        && ev_setParam(engine, PARAM_LANGUAGE,
+                       (int32_t)(language | UNICODE_CODE_SET)) < 0) {
+        es_delete(engine);
+        engine = NULL;
+        return -1;
+    }
     eo_registerCallback(engine, (void *)on_message, NULL);
     if (!ev_setOutputBuffer(engine, FRAME_SAMPLES, audioFrame)
         || (widebandEnabled
@@ -724,6 +743,59 @@ static char *text_for_engine(const char *text)
     return utf8_to_western(text);
 }
 
+/* Hand the engine a run of text. One opened in the UTF-16 code set is
+ * handed it as UTF-16, made here from the UTF-8 everything else in this
+ * module works in; an ill-formed byte becomes U+FFFD. */
+static int add_engine_text(const char *text)
+{
+    const LanguageInfo *info = language_info(currentLanguage);
+    const unsigned char *at = (const unsigned char *)text;
+    uint16_t *wide;
+    size_t n = 0;
+    int ok;
+
+    if (!info || info->wantsUtf8 != TEXT_UTF16)
+        return et_addText(engine, text);
+    wide = malloc((strlen(text) + 1) * 2 * sizeof *wide);
+    if (!wide)
+        return 0;
+    while (*at) {
+        uint32_t c = *at, need = 0, min = 0;
+
+        if (c < 0x80) {
+            at++;
+        } else {
+            if ((c & 0xe0) == 0xc0)
+                c &= 0x1f, need = 1, min = 0x80;
+            else if ((c & 0xf0) == 0xe0)
+                c &= 0x0f, need = 2, min = 0x800;
+            else if ((c & 0xf8) == 0xf0)
+                c &= 0x07, need = 3, min = 0x10000;
+            else
+                need = 0, c = 0xfffd;
+            at++;
+            while (need && (*at & 0xc0) == 0x80) {
+                c = (c << 6) | (*at++ & 0x3f);
+                need--;
+            }
+            if (need || (min && c < min) || c > 0x10ffff
+                || (c >= 0xd800 && c < 0xe000))
+                c = 0xfffd;
+        }
+        if (c >= 0x10000) {
+            c -= 0x10000;
+            wide[n++] = (uint16_t)(0xd800 | (c >> 10));
+            wide[n++] = (uint16_t)(0xdc00 | (c & 0x3ff));
+        } else {
+            wide[n++] = (uint16_t)c;
+        }
+    }
+    wide[n] = 0;
+    ok = et_addText(engine, (const char *)wide);
+    free(wide);
+    return ok;
+}
+
 static int add_text_with_capitals(const char *text, int suppressPunctuation)
 {
     int utf8 = engine_converts_text();
@@ -747,19 +819,19 @@ static int add_text_with_capitals(const char *text, int suppressPunctuation)
         letter[0] = *at;
         letter[1] = 0;
         *at = 0;
-        if (*segment && !et_addText(engine, segment))
+        if (*segment && !add_engine_text(segment))
             result = -1;
         if (result == 0 && settings.capitals == SPD_CAP_SPELL
-            && !et_addText(engine, " capital "))
+            && !add_engine_text(" capital "))
             result = -1;
         if (result == 0 && settings.capitals == SPD_CAP_ICON)
             result = add_icon_mark();
         *at = letter[0];
-        if (result == 0 && !et_addText(engine, letter))
+        if (result == 0 && !add_engine_text(letter))
             result = -1;
         segment = at + 1;
     }
-    if (result == 0 && *segment && !et_addText(engine, segment))
+    if (result == 0 && *segment && !add_engine_text(segment))
         result = -1;
     free(converted);
     return result;

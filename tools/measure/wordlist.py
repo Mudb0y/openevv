@@ -51,6 +51,16 @@ move underneath it.
     nix build --no-link nixpkgs#hunspellDicts.pt_BR
     tools/measure/wordlist.py ptbr > test/cases/words-ptbr.txt
 
+Korean and Mandarin are not in the store. Korean's words are hunspell-dict-ko's
+`ko.dic' (github.com/spellcheck-ko/hunspell-dict-ko, release 0.7.94), and
+Mandarin's are the words of the romanizer's own lexicon, which
+tools/module/zhwords.c prints. EVV_WORDLIST_SOURCE names either file:
+
+    EVV_WORDLIST_SOURCE=ko.dic tools/measure/wordlist.py kokr > test/cases/words-kokr.txt
+    cc -I rom/zhcn tools/module/zhwords.c rom/zhcn/chsdata.c -o zhwords
+    ./zhwords > zh.txt
+    EVV_WORDLIST_SOURCE=zh.txt tools/measure/wordlist.py zhcn > test/cases/words-zhcn.txt
+
 usage: tools/measure/wordlist.py <tag> [count]
 """
 
@@ -58,6 +68,7 @@ import glob
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -98,7 +109,15 @@ SOURCES = {
              'nixpkgs#voikko-fi.src', 'a-zåäö'),
     'ptbr': ('/nix/store/*-hunspell-dict-pt-br-*/share/hunspell/pt_BR.dic',
              'nixpkgs#hunspellDicts.pt_BR', 'a-záâãàçéêíóôõúü'),
+    # A Korean or Mandarin word is a few syllables, not a dozen letters, so
+    # the two keep words of two to eight. Korean's are Hangul syllables, which
+    # hunspell-dict-ko writes decomposed; Mandarin's are hanzi of GB2312.
+    'kokr': ('ko.dic', 'hunspell-dict-ko 0.7.94', '\uac00-\ud7a3'),
+    'zhcn': ('zhwords.txt', 'tools/module/zhwords.c', '\u4e00-\u9fff'),
 }
+
+# How many characters a word has, where that is not three to twelve.
+LENGTHS = {'kokr': (2, 8), 'zhcn': (2, 8)}
 
 # What a source is read as and what the list is written in, where that is not
 # UTF-8 in and the Windows Western set out. LibreOffice's Polish dictionary is
@@ -110,18 +129,22 @@ ENCODINGS = {
     # LibreOffice's Brazilian Portuguese is ISO 8859-1, which the Western set
     # holds every letter of.
     'ptbr': ('iso8859-1', 'cp1252'),
+    # And the two read what their romanizers read: EUC-KR (Unified Hangul
+    # Code, as 6.1 has it) and GBK.
+    'kokr': ('utf-8', 'cp949'),
+    'zhcn': ('gbk', 'gbk'),
 }
 
 
 def source_words(tag):
     """Every word of the language's spelling dictionary worth testing."""
     where, how, letters = SOURCES[tag]
-    found = sorted(glob.glob(where))
+    found = sorted(glob.glob(os.environ.get('EVV_WORDLIST_SOURCE') or where))
     if not found:
         print("wordlist: no source for %s in the store; nix shell %s"
               % (tag, how), file=sys.stderr)
         return None, None
-    keep = re.compile(r'[%s]{3,12}\Z' % letters)
+    keep = re.compile(r'[%s]{%d,%d}\Z' % ((letters,) + LENGTHS.get(tag, (3, 12))))
     words = set()
     read_as = ENCODINGS.get(tag, ('utf-8', 'cp1252'))[0]
     for line in open(found[0], encoding=read_as, errors='replace'):
@@ -132,7 +155,8 @@ def source_words(tag):
             m = re.search(r'<form>([^<]*)</form>', line)
             w = m.group(1).strip().lower() if m else ''
         else:
-            w = line.split('/')[0].strip().lower()
+            w = line.split('/')[0].split('\t')[0].strip().lower()
+            w = unicodedata.normalize('NFC', w)
         if keep.match(w):
             words.add(w)
     return sorted(words), os.path.basename(found[0])
@@ -200,7 +224,8 @@ def main(argv):
         picked = [words[(i * len(words)) // want] for i in range(want)]
 
     written_as = ENCODINGS.get(tag, ('utf-8', 'cp1252'))[1]
-    sys.stdout.reconfigure(encoding=written_as, errors="replace")
+    # And LF, which a Windows Python would not write otherwise.
+    sys.stdout.reconfigure(encoding=written_as, errors="replace", newline=chr(10))
     print("# %d words of %s, spread evenly through the %d in %s."
           % (len(picked), tag, len(words), source))
     carried = held(tag)

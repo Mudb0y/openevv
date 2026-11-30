@@ -108,11 +108,11 @@ runs on a device or an emulator, 68 checks: the engine through the JNI bridge, e
 
 The third is the gate everything else is held to, run on Android. `android/native/tools/probe-on-device.sh` stands in for the probe, so `test/matrix.sh` speaks every recorded case through a probe built with the NDK and running on the device, and holds what comes back against what this engine has said on x86:
 
-    make RULES=c LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr" \
+    make RULES=c LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr lang/kokr lang/zhcn" \
         BUILD=build/android-probe CFLAGS=-fsigned-char \
         CC="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=x86_64-linux-android21" probe
     adb exec-out mkdir -p /data/local/tmp/evvmatrix
-    adb push build/android-probe/probe-enus-engb-dede-eses-esus-frfr-frca-itit-plpl-jajp-fifi-ptbr /data/local/tmp/evvmatrix/probe
+    adb push build/android-probe/probe-enus-engb-dede-eses-esus-frfr-frca-itit-plpl-jajp-fifi-ptbr-kokr-zhcn /data/local/tmp/evvmatrix/probe
     EVV_MATRIX_NATIVE=$PWD/android/native/tools/probe-on-device.sh test/matrix.sh check
 
 An emulator for those, from the Android shell, with no window and no sound -- it never touches the machine's audio:

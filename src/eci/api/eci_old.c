@@ -26,6 +26,11 @@
 #include "evv_arena.h"
 #include "eci_old.h"
 #include "eci_hetero.h"
+#include "delta_lang.h"
+
+extern int32_t STDCALL ev_setParam(OldInst *h, int32_t which, int32_t value);
+extern int ev_checklang(int32_t want);
+extern int STDCALL es_delete(OldInst *h);
 
 /* Which call was refused. Every entry point has its own bit; the ones here
    share the same one because the original gives them the same one. */
@@ -584,9 +589,28 @@ OldInst *STDCALL eo_new(void)
     return eo_newInstance(g_DefaultEnvironment[9], 0);
 }
 
+/* ETI Eloquence 6.1's eciNewEx takes a language in any of its code sets --
+   Mandarin's Big5, pinyin and UTF-16, Korean's UTF-16 -- where IBM's takes
+   only the code set the engine is built for and answers no instance for the
+   rest. For a language lifted from 6.1 ours does as 6.1 does: the instance
+   is made in the language's own code set and then told the one asked for,
+   as eciSetParam would tell it. Every other language keeps IBM's answer. */
 OldInst *STDCALL eo_newEx(int32_t language)
 {
-    return eo_newInstance(language, 1);
+    int32_t  base = language & ~0xff00;
+    const delta_language *l = base != language ? delta_lang_by_id(base) : 0;
+    OldInst *h;
+
+    /* Not tried in the code set first: an instance refused leaves the
+       engine's state behind it, and the next one made says `vv0 first. */
+    if (!l || !l->settings_on_change || !ev_checklang(language))
+        return eo_newInstance(language, 1);
+    h = eo_newInstance(base, 1);
+    if (h && ev_setParam(h, 9, language) < 0) {
+        es_delete(h);
+        h = 0;
+    }
+    return h;
 }
 
 /* ---- the entry points ------------------------------------------------ */

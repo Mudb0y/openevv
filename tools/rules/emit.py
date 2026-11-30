@@ -40,13 +40,14 @@ def N(name):
 
 dl = sibling("rules/lift")
 dlk = sibling("module/link")
+fpu = sibling("rules/fpu")
 
 # The opcodes. Kept in one place so the interpreter can be checked against
 # this list by eye.
 OPS = [
     "CALL", "JUMP", "BRANCH", "CMP", "ALU2", "ALU1", "LOAD", "STORE",
     "SWITCH", "MAP", "RETURN", "SCALE", "ADDK", "MUL", "DIV", "WIDEN",
-    "SETCC", "PUSH", "SETARG", "POPN", "POPREG", "FTOL", "MULDIV",
+    "SETCC", "PUSH", "SETARG", "POPN", "POPREG", "FTOL", "MULDIV", "FPU",
 ]
 OP = {name: i for i, name in enumerate(OPS)}
 
@@ -70,7 +71,7 @@ CMPK = {name: i for i, name in enumerate(CMPS)}
 
 ALUS = ["addl", "addw", "subl", "subw", "andl", "andw", "orl", "orw",
         "incl", "incw", "decl", "decw", "shll", "shlw", "sarl", "sarw",
-        "negl", "negw", "sbbl", "imull", "imulw"]
+        "negl", "negw", "sbbl", "imull", "imulw", "andb"]
 ALUK = {name: i for i, name in enumerate(ALUS)}
 
 MOVS = ["movl", "movw", "movb", "movswl", "movzwl", "movsbl", "movzbl"]
@@ -341,6 +342,20 @@ class Emitter:
                     self.operand(op[3], d.pbase)
                     self.operand(op[4], d.pbase)
                     self.u8(reg_code(op[5]))
+                elif kind == "fpu":
+                    # One x87 instruction: which, then what it works on --
+                    # a place, a double's two halves in the constant pool,
+                    # or a stack register.
+                    self.u8(OP["FPU"])
+                    self.u8(fpu.CODE[op[1]])
+                    cls = fpu.CLASS[op[1]]
+                    if cls == "k":
+                        self.u16(self.imm.add(op[2][1] & 0xffffffff))
+                        self.u16(self.imm.add((op[2][1] >> 32) & 0xffffffff))
+                    elif cls == "s":
+                        self.u8(op[2][1])
+                    elif cls != "n":
+                        self.operand(op[2], d.pbase)
                 elif kind == "widen":
                     self.u8(OP["WIDEN"])
                     self.u8(1 if op[1] == "cltd" else 0)

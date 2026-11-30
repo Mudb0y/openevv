@@ -336,9 +336,17 @@ static int ed_volume(OldInst *h, void *dict, int32_t kind, const char *name,
 {
     OldInst *inst = h;
     int32_t rc;
+    void *narrow = (void *)name;
 
     if (!h || !dict || !name)
         return DICT_NOT_SUPPORTED;
+
+    /* On a wide instance the file is named in UTF-16, as everything else it
+       is handed is: ETI Eloquence 6.1 converts the name as it converts a
+       word. Read narrow, a UTF-16 name was one letter long. */
+    if (UnicodeConverter(h, name, &narrow, 1) || !narrow)
+        return DICT_NOT_SUPPORTED;
+    name = narrow;
 
     if (api_check_synth(OI_NEW(inst)) == SYNTH_BUSY) {
         OI_REFUSED(inst) = 0x2000;
@@ -383,22 +391,33 @@ int STDCALL ed_saveDict(OldInst *h, void *dict, int32_t kind,
  * plain road, and asking it for the extended volume answers that the volume
  * is wrong.
  *
- * One thing in it is IBM's own slip and is kept. Chinese code set two
- * reaches the extended road in its second dialect and not its first --
- * 0x60201 is in the switch and 0x60200 is not -- so one language in one code
- * set answers differently by dialect. No build of this tree can show it:
- * this SDK has no family six at all.
+ * One thing in it was IBM's own slip. Chinese code set two reaches the
+ * extended road in its second dialect and not its first -- 0x60201 is in
+ * IBM's switch and 0x60200 is not. IBM's SDK has no family six, so nothing
+ * could show it; Mandarin here is ETI Eloquence 6.1's, and 6.1's interface
+ * takes the extended calls on a pinyin instance, so ours does too.
  */
 #define DICT_ROAD_PLAIN  0     /* the plain calls only */
 #define DICT_ROAD_EXT    1     /* both, whichever the volume asks for */
 #define DICT_ROAD_WIDE   2     /* the extended calls only */
+
+/* Whether a language is one only ETI Eloquence 6.1 ever had, Chinese or
+   Korean: IBM's SDK has neither family, so how 6.1's interface treats their
+   dictionaries is the only answer there is. 6.1's plain calls refuse the
+   extended volume, as its Ex calls refuse the other three (below). */
+static int ed_only61(int32_t lang)
+{
+    int32_t family = (lang >> 16) & 0xff;
+
+    return family == 0x06 || family == 0x0a;
+}
 
 static int ed_road(int32_t lang)
 {
     switch (lang) {
     case 0x60000: case 0x60001:          /* Chinese, code set nought */
     case 0x60100: case 0x60101:          /* and one */
-    case 0x60201:                        /* and two, second dialect only */
+    case 0x60200: case 0x60201:          /* and two (IBM's had 0x60201) */
     case 0x60800: case 0x60801:          /* and wide */
     case 0xa0000: case 0xa0800:          /* Korean, narrow and wide */
         return DICT_ROAD_EXT;
@@ -434,6 +453,46 @@ static int32_t ed_plainPos(OldInst *h, void *dict)
  * it allocated rather than what the source holds, so it reads two bytes past
  * the string. It is left because it is what the original does and nothing in
  * this tree can reach it. */
+static int ed_only61(int32_t lang);
+
+/* ETI Eloquence 6.1's plain calls convert nothing, in any code set: the
+   key and the translation go down as the caller's bytes, measured as C
+   strings, and what was found comes back as the layer left it. On a wide
+   instance that measures a UTF-16 word by its first nought byte, so a word
+   in Latin letters is its first letter, and ours does the same for the
+   languages lifted from 6.1. The translation is taken from its first
+   letter that is not a space, which is 6.1's also. */
+static int ed_raw61(OldInst *h)
+{
+    return ed_only61(eo_getParam(h, ENV_LANGUAGE));
+}
+
+static int32_t ed_update61(OldInst *h, void *dict, int32_t volume,
+                           const void *key, const void *xlat)
+{
+    const char *x = xlat;
+    int32_t     keylen = key ? (int32_t)strlen(key) : 0;
+
+    while (x && *x == ' ')
+        x++;
+    return ed_rc_to_ECIDictError(
+        api_update_dict(OI_NEW(h), dict, volume, (void *)key, keylen,
+                        (void *)x, x ? (int32_t)strlen(x) : 0,
+                        ed_plainPos(h, dict)));
+}
+
+static const char *ed_lookup61(OldInst *h, void *dict, int32_t volume,
+                               const void *key)
+{
+    int32_t room = OI_DICT_XLATLEN(h);
+
+    if (api_lookup_dict(OI_NEW(h), dict, volume, (void *)key,
+                        key ? (int32_t)strlen(key) : 0, &OI_DICT_XLAT(h),
+                        &room, ed_plainPos(h, dict)) != 0 || room == 0)
+        return 0;
+    return OI_DICT_XLAT(h);
+}
+
 static int ed_ownCopy(void **owned, const void *from, int32_t len, int wide)
 {
     uint32_t room = wide ? (uint32_t)len * 2 + 2 : (uint32_t)len + 1;
@@ -465,6 +524,8 @@ static const char *ed_lookup(OldInst *h, void *dict, int32_t volume,
     int32_t len;
     int32_t room;
 
+    if (ed_raw61(h))
+        return ed_lookup61(h, dict, volume, key);
     if (UnicodeConverter(h, key, &wide, 1))
         return 0;
 
@@ -560,6 +621,11 @@ static int32_t ed_findEntry(OldInst *h, void *dict, int32_t volume,
     if (rc != 0)
         return ed_rc_to_ECIDictError(rc);
 
+    if (ed_raw61(h)) {
+        *keyOut = OI_DICT_KEY(h);
+        *xlatOut = OI_DICT_XLAT(h);
+        return ed_rc_to_ECIDictError(rc);
+    }
     if (MBCSConverter(h, OI_DICT_KEY(h), &key))
         return DICT_NOT_SUPPORTED;
 
@@ -653,6 +719,8 @@ static int32_t ed_update(OldInst *h, void *dict, int32_t volume,
     void   *own;
     int32_t keylen, xlatlen;
 
+    if (ed_raw61(h))
+        return ed_update61(h, dict, volume, key, xlat);
     if (UnicodeConverter(h, key, &widekey, 1))
         return ed_rc_to_ECIDictError(DICT_RC_CONVERSION);
 
@@ -736,14 +804,18 @@ const char *STDCALL ed_dictLookup(OldInst *h, void *dict, int32_t volume,
 
     /* Alone among the eight this one refuses a wide code set outright,
        before it has looked at the language's road at all -- so the two roads
-       that only a wide language takes are unreachable from here. */
-    if (isUnicodeCodeSet(0x800, lang))
+       that only a wide language takes are unreachable from here. 6.1's
+       does not, and the languages lifted from it are answered as 6.1
+       answers them (ed_raw61). */
+    if (isUnicodeCodeSet(0x800, lang) && !ed_only61(lang))
         return 0;
 
     switch (ed_road(lang)) {
     case DICT_ROAD_EXT:
         if (volume == DICT_VOLUME_EXT) {
-            if (ed_lookupExt(h, dict, volume, key, &answer, &pos) != 0)
+            if (ed_only61(lang))
+                answer = 0;
+            else if (ed_lookupExt(h, dict, volume, key, &answer, &pos) != 0)
                 answer = 0;
         } else {
             answer = ed_lookup(h, dict, volume, key);
@@ -813,18 +885,52 @@ int32_t STDCALL ed_dictLookupA(OldInst *h, void *dict, int32_t volume,
     return rc;
 }
 
+/* ETI Eloquence 6.1's eciDictLookupEx (eci.dll 6.1.0.2, at 0x10006734),
+ * which is not eciDictLookupA renamed. It takes no road by language and
+ * hands every volume to the extended lookup; an answer other than success
+ * goes back through rc_to_ECIDictError, so a word the romanizer has not got
+ * (its five) answers nought and leaves the caller's string and part of
+ * speech as they were; and only a success with nothing in it is no entry. */
+int32_t STDCALL ed_dictLookupEx(OldInst *h, void *dict, int32_t volume,
+                                const void *key, const char **out,
+                                int32_t *pos)
+{
+    void   *wide = (void *)key;
+    int32_t rc;
+    int32_t len;
+
+    UnicodeConverter(h, key, &wide, 1);
+    OI_DICT_XLAT(h) = 0;
+    OI_DICT_XLATLEN(h) = 0;
+    len = key && wide ? (int32_t)strlen(wide) : 0;
+
+    rc = api_lookup_dict_ext(OI_NEW(h), dict, volume, wide, len,
+                             &OI_DICT_XLAT(h), &OI_DICT_XLATLEN(h),
+                             &OI_DICT_POS(h), OI_LANG(h));
+    if (rc != 0)
+        return ed_rc_to_ECIDictError(rc);
+    if (OI_DICT_XLATLEN(h) == 0)
+        return DICT_NO_ENTRY;
+    MBCSConverter(h, OI_DICT_XLAT(h), out);
+    *pos = OI_DICT_POS(h);
+    return ed_rc_to_ECIDictError(rc);
+}
+
 static int32_t ed_findPublic(OldInst *h, void *dict, int32_t volume,
                              const char **keyOut, const char **xlatOut,
                              int32_t *pos, int first)
 {
     int32_t lang = eo_getParam(h, ENV_LANGUAGE);
     int32_t here = 0;
+    int     plain = pos == 0;
 
     if (pos == 0)
         pos = &here;
 
     switch (ed_road(lang)) {
     case DICT_ROAD_EXT:
+        if (volume == DICT_VOLUME_EXT && plain && ed_only61(lang))
+            return DICT_NOT_SUPPORTED;
         return (volume == DICT_VOLUME_EXT)
              ? ed_findEntryExt(h, dict, volume, keyOut, xlatOut, pos, first)
              : ed_findEntry(h, dict, volume, keyOut, xlatOut, first);
@@ -868,12 +974,15 @@ int32_t STDCALL ed_dictFindNextA(OldInst *h, void *dict, int32_t volume,
 }
 
 static int32_t ed_updatePublic(OldInst *h, void *dict, int32_t volume,
-                               const void *key, const void *xlat, int32_t pos)
+                               const void *key, const void *xlat, int32_t pos,
+                               int plain)
 {
     int32_t lang = eo_getParam(h, ENV_LANGUAGE);
 
     switch (ed_road(lang)) {
     case DICT_ROAD_EXT:
+        if (volume == DICT_VOLUME_EXT && plain && ed_only61(lang))
+            return DICT_NOT_SUPPORTED;
         return (volume == DICT_VOLUME_EXT)
              ? ed_updateExt(h, dict, volume, key, xlat, pos)
              : ed_update(h, dict, volume, key, xlat);
@@ -893,13 +1002,58 @@ static int32_t ed_updatePublic(OldInst *h, void *dict, int32_t volume,
 int32_t STDCALL ed_updateDict(OldInst *h, void *dict, int32_t volume,
                               const void *key, const void *xlat)
 {
-    return ed_updatePublic(h, dict, volume, key, xlat, 0);
+    return ed_updatePublic(h, dict, volume, key, xlat, 0, 1);
 }
 
 int32_t STDCALL ed_updateDictA(OldInst *h, void *dict, int32_t volume,
                                const void *key, const void *xlat, int32_t pos)
 {
-    return ed_updatePublic(h, dict, volume, key, xlat, pos);
+    return ed_updatePublic(h, dict, volume, key, xlat, pos, 0);
+}
+
+/* ETI Eloquence 6.1's three Ex forms beside its lookup. They are not the A
+ * forms renamed: in every language, English as well, they take the extended
+ * volume and nothing else, and refuse the other three with
+ * eciDictAccessError where the A forms take whichever the language's road
+ * allows. A language with no extended volume refuses it too. Measured
+ * through 6.1's own eci.dll for English, Mandarin and Korean. */
+static int ed_exOk(OldInst *h, int32_t volume)
+{
+    return volume == DICT_VOLUME_EXT
+        && ed_road(eo_getParam(h, ENV_LANGUAGE)) != DICT_ROAD_PLAIN;
+}
+
+int32_t STDCALL ed_dictFindFirstEx(OldInst *h, void *dict, int32_t volume,
+                                   const char **keyOut, const char **xlatOut,
+                                   int32_t *pos)
+{
+    int32_t here = 0;
+
+    if (!ed_exOk(h, volume))
+        return DICT_NOT_SUPPORTED;
+    return ed_findEntryExt(h, dict, volume, keyOut, xlatOut,
+                           pos ? pos : &here, 1);
+}
+
+int32_t STDCALL ed_dictFindNextEx(OldInst *h, void *dict, int32_t volume,
+                                  const char **keyOut, const char **xlatOut,
+                                  int32_t *pos)
+{
+    int32_t here = 0;
+
+    if (!ed_exOk(h, volume))
+        return DICT_NOT_SUPPORTED;
+    return ed_findEntryExt(h, dict, volume, keyOut, xlatOut,
+                           pos ? pos : &here, 0);
+}
+
+int32_t STDCALL ed_updateDictEx(OldInst *h, void *dict, int32_t volume,
+                                const void *key, const void *xlat,
+                                int32_t pos)
+{
+    if (!ed_exOk(h, volume))
+        return DICT_NOT_SUPPORTED;
+    return ed_updateExt(h, dict, volume, key, xlat, pos);
 }
 
 /* Wide characters off a stream, which is IBM's own helper for reading a

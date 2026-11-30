@@ -5,7 +5,7 @@ import java.util.Properties
 // engine gives that one to a caller who asks for no language in particular,
 // and the settings screen's preview is such a caller.
 val ALL_LANGUAGES = listOf(
-	"enus", "engb", "eses", "esus", "frfr", "frca", "dede", "itit", "fifi", "ptbr", "plpl", "jajp"
+	"enus", "engb", "eses", "esus", "frfr", "frca", "dede", "itit", "fifi", "ptbr", "plpl", "jajp", "kokr", "zhcn"
 )
 
 plugins {

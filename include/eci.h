@@ -459,6 +459,24 @@ ECIAPI int ECICALL eciUpdateDictA(ECIHand handle, ECIDictHand dict,
                                   const void *translation,
                                   ECIPartOfSpeech part);
 
+/* ETI Eloquence 6.1's names for the four A forms, which it exports instead
+   of them. Same arguments, same answers. */
+ECIAPI int ECICALL eciDictLookupEx(ECIHand handle, ECIDictHand dict,
+                                   int volume, const void *key,
+                                   const char **out, ECIPartOfSpeech *part);
+ECIAPI int ECICALL eciDictFindFirstEx(ECIHand handle, ECIDictHand dict,
+                                      int volume, const char **key,
+                                      const char **translation,
+                                      ECIPartOfSpeech *part);
+ECIAPI int ECICALL eciDictFindNextEx(ECIHand handle, ECIDictHand dict,
+                                     int volume, const char **key,
+                                     const char **translation,
+                                     ECIPartOfSpeech *part);
+ECIAPI int ECICALL eciUpdateDictEx(ECIHand handle, ECIDictHand dict,
+                                   int volume, const void *key,
+                                   const void *translation,
+                                   ECIPartOfSpeech part);
+
 /* What went wrong, which none of these will tell you.
  *
  * All five are empty in IBM's own object and are transcribed empty here:

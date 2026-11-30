@@ -79,6 +79,18 @@ typedef struct EvvRomOps {
        take a word rather than a stretch of text. */
     int32_t  (*mbcs2Rom)(EvvRom *r, const char *in, char **out);  /* 0x74 */
     int32_t  (*rom2Mbcs)(EvvRom *r, const char *in, char **out);  /* 0x78 */
+    /* Not a slot but which volumes go through those two. IBM's engine
+       passes its convert functions a one and sends every volume's words
+       through them; ETI Eloquence 6.1's passes the volume in that place, so
+       only the root volume's (one) are converted and the main and
+       abbreviation volumes keep the bytes they were given. A romanizer out
+       of 6.1 sets this; nought, which every older one leaves it, is IBM's. */
+    int32_t  rootOnly;
+    /* And back: the romanizer's own text as UTF-16, for what a dictionary
+       call on a wide instance answers. ETI Eloquence 6.1's interface asks
+       the romanizer; IBM's answered nothing, and a romanizer of IBM's leaves
+       this nought. */
+    int32_t  (*MBCSToUCS2)(EvvRom *r, const char *in, uint16_t **out);
 } EvvRomOps;
 
 /* Every romanizer instance begins with its table, which is what the manager

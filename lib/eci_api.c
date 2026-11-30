@@ -113,6 +113,18 @@ int32_t  STDCALL ed_updateDict(OldInst *h, void *dict, int32_t volume,
 int32_t  STDCALL ed_updateDictA(OldInst *h, void *dict, int32_t volume,
                                 const void *key, const void *xlat,
                                 int32_t pos);
+int32_t  STDCALL ed_dictLookupEx(OldInst *h, void *dict, int32_t volume,
+                                 const void *key, const char **out,
+                                 int32_t *pos);
+int32_t  STDCALL ed_dictFindFirstEx(OldInst *h, void *dict, int32_t volume,
+                                    const char **key, const char **xlat,
+                                    int32_t *pos);
+int32_t  STDCALL ed_dictFindNextEx(OldInst *h, void *dict, int32_t volume,
+                                   const char **key, const char **xlat,
+                                   int32_t *pos);
+int32_t  STDCALL ed_updateDictEx(OldInst *h, void *dict, int32_t volume,
+                                 const void *key, const void *xlat,
+                                 int32_t pos);
 int      STDCALL vc_registerVoice(OldInst *h, int32_t voice, void *data,
                                   void *attrib);
 int      STDCALL vc_unregisterVoice(OldInst *h, int32_t voice, void *attrib,
@@ -278,6 +290,37 @@ ECIAPI int ECICALL eciUpdateDictA(void *h, void *dict, int volume,
                                   const void *key, const void *xlat, int pos)
 {
     return ed_updateDictA(h, dict, volume, key, xlat, pos);
+}
+
+/* ETI Eloquence 6.1 exports these four in place of the A forms, with the
+   same six arguments (each returns with ret 0x18). All four are 6.1's own:
+   the lookup differs on a miss, and the other three take the extended
+   volume alone, in every language. */
+ECIAPI int ECICALL eciDictLookupEx(void *h, void *dict, int volume,
+                                   const void *key, const char **out,
+                                   int *pos)
+{
+    return ed_dictLookupEx(h, dict, volume, key, out, (int32_t *)pos);
+}
+
+ECIAPI int ECICALL eciDictFindFirstEx(void *h, void *dict, int volume,
+                                      const char **key, const char **xlat,
+                                      int *pos)
+{
+    return ed_dictFindFirstEx(h, dict, volume, key, xlat, (int32_t *)pos);
+}
+
+ECIAPI int ECICALL eciDictFindNextEx(void *h, void *dict, int volume,
+                                     const char **key, const char **xlat,
+                                     int *pos)
+{
+    return ed_dictFindNextEx(h, dict, volume, key, xlat, (int32_t *)pos);
+}
+
+ECIAPI int ECICALL eciUpdateDictEx(void *h, void *dict, int volume,
+                                   const void *key, const void *xlat, int pos)
+{
+    return ed_updateDictEx(h, dict, volume, key, xlat, pos);
 }
 
 /* The two filter queries, and both are empty in IBM's own object: it clears

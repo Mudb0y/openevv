@@ -16,7 +16,7 @@
 #include "evv_arena.h"
 
 /* The name stack: eight bytes an entry, and room for this many. */
-#define NAME_STACK_BYTES 0x28
+#define NAME_STACK_BYTES 0x50  /* five slots of 16 (src/delta/delta.c NAME_SLOT) */
 
 /* How big the stack and the heap start out. The heap grows a segment at a
    time; the stack never does, so its size is how many alternatives a rule

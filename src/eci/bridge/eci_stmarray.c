@@ -432,6 +432,27 @@ int32_t addStreamArraySsValC(void *d, const int16_t *stream,
                           (uint32_t)value_of_cell(second), when[1]) == 0;
 }
 
+/* 6.1's two (fin.syn 1009d870 and 1009d910): the same, with the moment
+   held in a double and truncated by __ftol2. The value is still a field. */
+int32_t addStreamArrayPtValD(void *d, const int16_t *stream,
+                             const int16_t *value, const void *when)
+{
+    return sa_appendValue(&GEN_LIST(d)->streams[stream[1]],
+                          (uint32_t)delta_loc_ftol(when), value[1]) == 0;
+}
+
+int32_t addStreamArraySsValD(void *d, const int16_t *stream,
+                             const int16_t *value, const void *first,
+                             const void *second)
+{
+    if (!sa_appendValue(&GEN_LIST(d)->streams[stream[1]],
+                        (uint32_t)delta_loc_ftol(first), value[1]))
+        return 1;
+
+    return sa_appendValue(&GEN_LIST(d)->streams[stream[1]],
+                          (uint32_t)delta_loc_ftol(second), value[1]) == 0;
+}
+
 /* The original prints nothing here. */
 int32_t printStreamArrays(void)
 {

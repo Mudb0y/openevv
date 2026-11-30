@@ -123,6 +123,17 @@ static void std_name(LangIdentifier *l, int32_t language)
 
 /* ---- turning the caller's text into what each side wants ------------- */
 
+/* The flag the convert functions are handed: always one in IBM's engine,
+   the volume in ETI Eloquence 6.1's, whose romanizers say so (rootOnly in
+   eci_rom.h). Either way it is one that sends a word through the
+   romanizer. */
+static int32_t std_translate(const Dict *dict, int32_t volume)
+{
+    if (dict->rom && dict->rom->ops->rootOnly)
+        return volume == 1;
+    return 1;
+}
+
 /* From whatever the caller handed down into plain bytes.
 
    Mode nought means it already is bytes and only wants copying. Mode ten
@@ -471,9 +482,9 @@ THIS int32_t std_updateDict(SynthThread *t, Dict *dict, int32_t volume,
     if (!key || keyLen <= 0 || valueLen < 0)
         return rc;
 
-    rc = std_convertToChar(t, key, keyLen, mode, &k, dict, 1);
+    rc = std_convertToChar(t, key, keyLen, mode, &k, dict, std_translate(dict, volume));
     if (rc == OK && value)
-        rc = std_convertToChar(t, value, valueLen, mode, &v, dict, 1);
+        rc = std_convertToChar(t, value, valueLen, mode, &v, dict, std_translate(dict, volume));
 
     if (rc == OK) {
         EngUpdate update = (EngUpdate)VT_AT(dict->engine, ENG_UPDATE);
@@ -516,7 +527,7 @@ THIS int32_t std_lookupDict(SynthThread *t, Dict *dict, int32_t volume,
     *out = 0;
     ST_LASTLOOKUP(t) = 0;
 
-    rc = std_convertToChar(t, key, keyLen, mode, &k, dict, 1);
+    rc = std_convertToChar(t, key, keyLen, mode, &k, dict, std_translate(dict, volume));
     if (rc != OK)
         return rc;
 
@@ -526,7 +537,7 @@ THIS int32_t std_lookupDict(SynthThread *t, Dict *dict, int32_t volume,
     if (found) {
         rc = std_convertToECIinputText(t, found, mode,
                                        (void **)&ST_LASTLOOKUP(t), outLen,
-                                       dict, 1);
+                                       dict, std_translate(dict, volume));
         if (rc == OK)
             *out = ST_LASTLOOKUP(t);
     } else {
@@ -580,11 +591,11 @@ THIS int32_t std_findDictEntry(SynthThread *t, Dict *dict, int32_t volume,
         return DICT_NO_ENTRY;
 
     rc = std_convertToECIinputText(t, k, mode, (void **)&ST_LASTKEY(t),
-                                   keyLen, dict, 1);
+                                   keyLen, dict, std_translate(dict, volume));
     if (rc != OK)
         return rc;
     rc = std_convertToECIinputText(t, v, mode, (void **)&ST_LASTVALUE(t),
-                                   valueLen, dict, 1);
+                                   valueLen, dict, std_translate(dict, volume));
     if (rc != OK)
         return rc;
     *key = ST_LASTKEY(t);

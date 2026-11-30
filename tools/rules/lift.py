@@ -217,6 +217,15 @@ class Decoder:
         # off as a truncated int. Anything deeper or any other operation is not
         # decoded and shows as a hole rather than being guessed at.
         self.fpu = []
+        # ETI-Eloquence 6.1's rules use the x87 for real: a quarter of them,
+        # with doubles in variables, eight registers deep and comparisons
+        # branched on. Those come in as `x87' items, already decoded from
+        # their bytes (the register forms of fsub and fdiv are spelt the
+        # other way round by GAS), and each becomes one `fpu' operation on a
+        # modelled x87 stack. IBM's 4.3 objects never produce such an item,
+        # so nothing above is touched by it.
+        self.x87_seen = False
+        self.status_word = False
         self.blocks = []
         self.regs = {}
         # The argument area as the compiler sees it: every slot that is
@@ -594,6 +603,24 @@ class Decoder:
                              bits))
             return i
 
+        if mnem == "x87":
+            return self.x87(i, ops, reloc)
+
+        if mnem == "sahf" and self.status_word:
+            self.status_word = False
+            self.emit(("fpu", "sahf", None))
+            return i
+
+        if mnem in ("calll", "call") and reloc \
+                and reloc.lstrip("_") == "ftol2" and self.x87_seen \
+                and not self.fpu:
+            # The whole x87 stack is modelled, so __ftol2 is one more
+            # operation on it: the top, truncated into %eax, and popped.
+            self.emit(("fpu", "toint", None))
+            for r in ("%eax", "%ecx", "%edx"):
+                self.drop(r)
+            return i
+
         if mnem in ("calll", "call") and reloc \
                 and reloc.lstrip("_") == "ftol2":
             if not self.fpu:
@@ -764,6 +791,67 @@ class Decoder:
             return i
 
         self.hole("%s %s" % (mnem, ops))
+        return i
+
+    # What each x87 sub-operation stores rather than reads.
+    X87_STORES = ("st", "stp", "stf", "stpf", "sti", "stpi", "sth", "stph")
+
+    def x87(self, i, ops, reloc):
+        """One x87 instruction, decoded from its bytes by whoever made the
+        items: `<sub>', `<sub> <st index>' or `<sub> <type> <memory>'."""
+        self.x87_seen = True
+        w = ops.split(" ", 2)
+        sub = w[0]
+        if sub == "nstsw":
+            # fnstsw %ax, which the compiler only ever follows with sahf.
+            self.drop("%eax")
+            self.status_word = True
+            return i
+        if len(w) == 1:
+            self.emit(("fpu", sub, None))
+            return i
+        if len(w) == 2:
+            self.emit(("fpu", sub, ("imm", int(w[1]))))
+            return i
+        cls, text = w[1], w[2]
+        if reloc and reloc.lstrip("_").startswith("real@"):
+            if sub in self.X87_STORES:
+                self.hole("x87 %s into a constant" % sub)
+                return i
+            bits = int(reloc.lstrip("_").split("@", 1)[1], 16)
+            # A float constant was widened to the double it loads as, so
+            # either kind is one constant operation.
+            base = "ld" if sub == "ldf" else (sub[:-1] if cls == "m32" else sub)
+            self.emit(("fpu", base + "k", ("dbl", bits)))
+            return i
+        if sub in self.X87_STORES:
+            where = self.mem(text)
+            if where is None:
+                self.hole("x87 %s %s" % (sub, text))
+                return i
+            if where[0] == "pending":
+                # A double handed to a call: the low half in this slot, the
+                # high half in the one above it.
+                if sub != "stp" or where[1] < 1:
+                    self.hole("x87 %s into the argument area" % sub)
+                    return i
+                self.stack[where[1]] = [("fpu",), True]
+                self.stack[where[1] - 1] = [("fpu",), True]
+                self.emit(("fpu", "stparg",
+                           ("imm", len(self.stack) - 1 - where[1])))
+                return i
+            self.emit(("fpu", sub, where))
+            return i
+        v = self.value(text)
+        if v is not None and v[0] == "pending":
+            if cls != "i32":
+                self.hole("x87 %s of a %s in the argument area" % (sub, cls))
+                return i
+            v = self.stack[v[1]][0]
+        if v is None or v[0] in ("imm", "sym"):
+            self.hole("x87 %s %s" % (sub, text))
+            return i
+        self.emit(("fpu", sub, v))
         return i
 
     def move(self, i, mnem, ops, reloc=None):

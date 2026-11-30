@@ -422,6 +422,7 @@ static inline int32_t delta_muldiv(int32_t a, int32_t b, int32_t c, int round)
     q = round ? (an + ad / 2) / ad : an / ad;
     return (int32_t)((n < 0) != (c < 0) ? -q : q);
 }
+#define DG_DOUBLE    (-7)   /* 6.1's real double, in a twelve-byte cell; 6.1 calls it -5, which is DG_FIXED here, so a language lifted from a Windows .syn has its -5 turned into this */
 
 /* Where the cells start, which is the first byte of delta_state the fields
    above do not name -- so it follows the struct rather than the struct being
@@ -567,6 +568,11 @@ typedef struct {
 #define DK_LONG   (-3)
 #define DK_SHORT2 (-4)
 #define DK_FIXED  (-5)   /* ten-thousandths, as DG_FIXED says */
+/* A double, which ETI-Eloquence 6.1 added and 4.3 never had: eight bytes,
+   held where a long's value is (+4 of a location), so a location holding one
+   is twelve bytes. Its undefined value is the bits 0x0010000000000000, which
+   6.1 turns into a long's 0x80000001 and a short's 0x8001 and back. */
+#define DK_DOUBLE (-7)
 #define DK_SYNC   (-6)
 
 /* A compiled location: what a rule names when it refers to a variable. A
@@ -848,6 +854,8 @@ void seqscan(delta_state *d, delta_seqctl *c);
 int  advance_tok(delta_state *d);
 int  forall_cont_from(delta_state *d, int16_t tag, int16_t loop,
                       int32_t unused, delta_loc *dst, const delta_loc *src);
+int  forall_cont_from61(delta_state *d, int16_t tag, int16_t loop,
+                        delta_loc *dst, const delta_loc *src);
 void savescptr(delta_state *d, int16_t tag, delta_loc *v);
 int  get_parm(delta_state *d, delta_loc *out, delta_loc *loc, int16_t kind);
 int  test_synch(delta_state *d, int16_t tag, uint8_t n, const uint8_t *list);
@@ -873,6 +881,8 @@ int  lpta_tstmover(delta_state *d, uint8_t f);
 int  rpta_tstmover(delta_state *d, uint8_t f);
 int  rpta_tstmovel(delta_state *d, uint8_t f);
 int  setscan_l(delta_state *d, uint8_t f);
+int  lpta_loadp__setscan_l(delta_state *d, const delta_token *p, uint8_t f);
+int  lpta_loadp__setscan_r(delta_state *d, const delta_token *p, uint8_t f);
 int  setscan_r(delta_state *d, uint8_t f);
 int  setscan_nof_l(delta_state *d, uint8_t f);
 int  setscan_nof_r(delta_state *d, uint8_t f);
@@ -973,6 +983,10 @@ void insert_l(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
               uint8_t dup);
 void insert_r(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
               uint8_t dup);
+void insert_lt(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
+               uint8_t dup);
+void insert_rt(delta_state *d, int8_t f, uint8_t n, const uint8_t *str,
+               uint8_t dup);
 int  insert_2pt_s(delta_state *d, uint8_t f, uint8_t n, const uint8_t *str,
                   uint8_t mode);
 int  insert_2pt_l(delta_state *d, uint8_t f, uint8_t n, const uint8_t *str,
@@ -1007,9 +1021,20 @@ int32_t fixed_exp2(delta_state *d, int32_t x);
 int32_t fixed_log(delta_state *d, int32_t x);
 int32_t fixed_pow(delta_state *d, int32_t x, int32_t y);
 void move_lng(delta_state *d, delta_loc *loc, int32_t value);
+void move_dbl(delta_state *d, delta_loc *loc, uint32_t lo, uint32_t hi);
 void pause(delta_state *d);
 int  actd_goto(delta_state *d);
 void npush_lng(delta_state *d, int32_t v);
+void npush_dbl(delta_state *d, uint32_t lo, uint32_t hi);
+/* A double location's value (6.1's kind -5, held at +4 here), and the same
+   truncated to a long the way 6.1's __ftol2 does. */
+double  delta_loc_dbl(const void *loc);
+int32_t delta_loc_ftol(const void *loc);
+int32_t addStreamArrayPtValD(void *d, const int16_t *stream,
+                             const int16_t *value, const void *when);
+int32_t addStreamArraySsValD(void *d, const int16_t *stream,
+                             const int16_t *value, const void *first,
+                             const void *second);
 void npush_l(delta_state *d, int32_t x);
 void ncompare(delta_state *d);
 int  back(delta_state *d);

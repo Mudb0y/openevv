@@ -48,6 +48,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from evv import ROOT, sibling
 
 census = sibling("rules/patterns")
+fpu = sibling("rules/fpu")
 
 # Beside the language it was read from, unless told otherwise. Writing it
 # anywhere else puts one language's rules where another language's build
@@ -249,7 +250,7 @@ MOV_WIDTH = {'movl': (4, True), 'movw': (2, True), 'movb': (1, True),
              'movswl': (2, True), 'movzwl': (2, False),
              'movsbl': (1, True), 'movzbl': (1, False)}
 
-ALU_WIDTH = {'l': 4, 'w': 2}
+ALU_WIDTH = {'l': 4, 'w': 2, 'b': 1}
 
 ALU_OP = {'add': '+', 'sub': '-', 'and': '&', 'or': '|',
           'shl': '<<', 'sar': '>>', 'imul': '*'}
@@ -371,6 +372,28 @@ def emit(rule):
                                            term)
             body.append('    ' + rule.reg_write(
                 rule.raw(last), '(int32_t)(%s)' % expr))
+        elif op == 'fpu':
+            # One x87 instruction of a rule lifted from 6.1, made by the very
+            # code the interpreter makes it with (src/delta/delta_fpu.h), on
+            # the rule's own x87: the place a memory form works on, the
+            # constant a constant form uses, or the register a stack form
+            # names. Only toint answers in r0, so only it is handed r0.
+            sub = shape[1]
+            cls = fpu.CLASS[sub]
+            at, k, i = '0', '0', '0'
+            if cls == 'k':
+                bits = ((rule.c.imm[vals[1]] & 0xffffffff) << 32) \
+                       | (rule.c.imm[vals[0]] & 0xffffffff)
+                k = 'EVV_DBL(0x%016xULL)' % bits
+            elif cls == 's':
+                i = '%d' % vals[0]
+            elif cls != 'n':
+                o = ops[0]
+                lv, _w = rule.place(o[0], o[1], 4, o[2])
+                at = '(void *)&(%s)' % lv
+            eax = '(int32_t *)&r0' if sub == 'toint' else '0'
+            body.append('    FPUOP(FPU_%s, %s, %s, %s, %s);'
+                        % (sub.upper(), at, k, i, eax))
         elif op == 'muldiv':
             body.append('    ' + rule.reg_write(
                 rule.raw(last), 'delta_muldiv(%s, %s, %s, %d)'
@@ -580,6 +603,9 @@ def write(names):
             text.append('    volatile int32_t %s;\n'
                         % ', '.join('r%d = 0' % r for r in sorted(bad)))
         text.append('    delta_flags fl;\n')
+        x87 = any('FPUOP(' in l for l in named)
+        if x87:
+            text.append('    delta_fpu fpu;\n')
         text.append('    int i;\n\n')
         # The arena can run out, and then there is no frame. The interpreter
         # answers nought here rather than writing through the nought it was
@@ -596,6 +622,8 @@ def write(names):
                     % ('own' if loose else 'frame', room))
         text.append('    memset(arg, 0, sizeof arg);\n')
         text.append('    memset(&fl, 0, sizeof fl);\n')
+        if x87:
+            text.append('    memset(&fpu, 0, sizeof fpu);\n')
         text.append('    for (i = 0; i < nargs && i < %d; i++)\n' % params)
         text.append('        memcpy(base + %d + 4 * i, &args[i], 4);\n\n'
                     % pbase)
@@ -1189,7 +1217,7 @@ def cells(base):
     if not os.path.exists(path):
         return []
     text = open(path, encoding="utf-8").read()
-    kinds = re.findall(r'DG_(WORD|LONG|SHORT|COMPOUND|FIXED)', text)
+    kinds = re.findall(r'DG_(WORD|LONG|SHORT|COMPOUND|FIXED|DOUBLE)', text)
     decls = re.findall(r'\{\s*(\d+),\s*(\d+)\s*\}',
                        text[text.index('delta_compounds[]'):])
     inits = [int(a) for a, _b in decls]
@@ -1200,10 +1228,17 @@ def cells(base):
 
     out = []
     at = base
-    n = {'WORD': 0, 'LONG': 0, 'SHORT': 0, 'COMPOUND': 0, 'FIXED': 0}
+    n = {'WORD': 0, 'LONG': 0, 'SHORT': 0, 'COMPOUND': 0, 'FIXED': 0,
+         'DOUBLE': 0}
     for k in kinds:
         i = n[k]
-        if k in ('WORD', 'LONG', 'FIXED'):
+        if k == 'DOUBLE':
+            # 6.1's real double: a twelve-byte cell on four, its eight bytes
+            # of value four in, as tools/module/globals.py lays it out.
+            at = up(at, 4)
+            out.append((at, 12, 'd%d' % i, 4))
+            at += 12
+        elif k in ('WORD', 'LONG', 'FIXED'):
             at = up(at, 4)
             out.append((at, 8, '%s%d' % (k[0].lower(), i), 4))
             at += 8
@@ -2727,6 +2762,10 @@ def _kills(line, what):
     comparison that has already been made. A register it writes, or a store
     where the operand reads memory -- and a call can store anywhere."""
     _kind, _w, a, b = what
+    if 'FPUOP(' in line:
+        # It stores through an address and, for toint, into r0; nothing
+        # here follows where to, so it is taken to have moved everything.
+        return True
     both = a + ' ' + b
     for reg in set(re.findall(r'\br\d\b', both)):
         if _writes(line, reg):
@@ -2788,6 +2827,11 @@ def direct_tests(body):
             continue
         if 'CMP(' in t:
             gen[i] = (ALL_FLAGS, None, False)
+            continue
+        if t.startswith('FPUOP(FPU_SAHF,'):
+            # fnstsw; sahf: the x87's condition into the carry, the zero and
+            # the sign, and the overflow left as it was.
+            gen[i] = (frozenset(('cf', 'zf', 'sf')), None, False)
             continue
         m = re.search(r'\bALU\((\w+),', t)
         if m:

@@ -143,8 +143,11 @@ const int32_t ev_realWorldVoiceParamRange[8][2] = {
 static int checkone(int32_t have, int32_t want)
 {
     switch (have) {
+    /* Pinyin, 0x60200, is not in IBM's table for the first dialect; it is
+       in 6.1's, whose chsrom reads it, and family six is 6.1's alone here. */
     case 0x60000:
-        return want == 0x60000 || want == 0x60100 || want == 0x60800;
+        return want == 0x60000 || want == 0x60100 || want == 0x60200
+            || want == 0x60800;
     case 0x60001:
         return want == 0x60001 || want == 0x60101 || want == 0x60201
             || want == 0x60801;
@@ -483,10 +486,14 @@ int ev_setDefaultEnvironment(OldInst *h, int32_t unused)
 
 /* A language lifted from 6.1 is never sent a setting the caller has not
    changed, even the first time it speaks: 6.1's interface does not, and its
-   rules read one as part of the text. */
+   rules read one as part of the text. The language is asked without its
+   code set, which is no part of a language's number: Mandarin in Big5 is
+   still Mandarin, and taken for a language of IBM's it was sent every
+   setting, `vv0 first. */
 static int32_t ev_mayForce(OldInst *h, int32_t force)
 {
-    const delta_language *l = delta_lang_by_id(OI_ENV(h)[ENV_LANGUAGE]);
+    const delta_language *l =
+        delta_lang_by_id(OI_ENV(h)[ENV_LANGUAGE] & ~0xff00);
 
     return force && !(l && l->settings_on_change);
 }
@@ -547,8 +554,22 @@ int ev_sendChangedEnvironment(OldInst *h, Environment env, int32_t force)
         }
     }
 
+    /* Not for a language lifted from 6.1, whose interface sends none of
+       these six. Each would reach the engine as a sentence of its own, and
+       the rules can read the sentence after one otherwise. Through a
+       romanizer, the first would also take the `ic or `ip chsrom opens
+       with, which 6.1's engine is handed with the caller's text. Its rules
+       start with the abbreviation dictionary and phrase prediction on,
+       whatever the engine's opening line said, so that is what is taken to
+       have been sent, and the loop below sends either one that is wanted
+       otherwise -- which, by this engine's defaults, both are. */
     if (OI_READY2(h) == 1) {
-        ev_setDefaultEnvironment(h, 0);
+        if (ev_mayForce(h, 1)) {
+            ev_setDefaultEnvironment(h, 0);
+        } else {
+            sent[ENV_DICTIONARY] = 1;
+            sent[11] = 1;
+        }
         OI_READY2(h) = 0;
     }
 

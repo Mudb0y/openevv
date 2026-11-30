@@ -18,22 +18,37 @@
  * what 6.1 does and what ours does not unless asked (docs/quirks.md says
  * why), and the dictionary a language of ours carries is turned off, since
  * 6.1 carries none and the question here is what the rules make of a
- * sentence. Phrase prediction is left as each engine has it: eciSetParam
- * refuses eleven in ours as it did in IBM's, and 6.1 has no parameter 11 at
- * all. It has no parameter 34 either, so that is set only on ours.
+ * sentence. Phrase prediction is turned on as well, which is 6.1's default
+ * and not ours: eciSetParam refuses eleven in ours as it did in IBM's, so it
+ * is asked of eciSetDefaultParam, before any instance is made. 6.1 has no
+ * parameter 34, so that is set only on ours.
  */
 
-#include <dlfcn.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-typedef void *(*NewEx)(int);
-typedef void *(*Delete)(void *);
-typedef void (*Register)(void *, void *, void *);
-typedef int (*SetParam)(void *, int, int);
-typedef int (*AddText)(void *, const char *);
-typedef int (*Generate)(void *, int, void *);
+/* Windows, where 6.1 is ETI's own 32-bit eci.dll and ours is the DLL of the
+   same name: loaded the Windows way, and stdcall, which every ECI entry and
+   its callback is on 32-bit Windows and which is nothing on 64. */
+#ifdef _WIN32
+#include <windows.h>
+#define ECICALL __stdcall
+#define dlopen(name, how) ((void *)LoadLibraryA(name))
+#define dlsym(lib, name) ((void *)GetProcAddress((HMODULE)(lib), name))
+#define dlerror() "it would not load"
+#else
+#include <dlfcn.h>
+#define ECICALL
+#endif
+
+typedef void *(ECICALL *NewEx)(int);
+typedef void *(ECICALL *Delete)(void *);
+typedef void (ECICALL *Register)(void *, void *, void *);
+typedef int (ECICALL *SetParam)(void *, int, int);
+typedef int (ECICALL *SetDefault)(int, int);
+typedef int (ECICALL *AddText)(void *, const char *);
+typedef int (ECICALL *Generate)(void *, int, void *);
 
 static char phon[8192];
 static char said[65536];
@@ -41,7 +56,7 @@ static char said[65536];
 /* Phonemes come back a buffer at a time in message 1. The parameter is a
    long on a 64-bit engine built for the Mac and an int on ours; only the low
    half is read. */
-static int on_message(void *h, int msg, long param, void *data)
+static int ECICALL on_message(void *h, int msg, long param, void *data)
 {
     (void)h;
     (void)data;
@@ -80,6 +95,15 @@ int main(int argc, char **argv)
     if (!newEx || !del || !reg || !set || !add || !gen) {
         fprintf(stderr, "eti: %s lacks an entry this needs\n", argv[1]);
         return 1;
+    }
+    if (argc > 3) {
+        SetDefault def = (SetDefault)dlsym(lib, "eciSetDefaultParam");
+
+        if (def == NULL) {
+            fprintf(stderr, "eti: %s lacks eciSetDefaultParam\n", argv[1]);
+            return 1;
+        }
+        def(11, 1);
     }
     f = fopen(argv[2], "r");
     if (f == NULL) {

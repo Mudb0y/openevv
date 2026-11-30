@@ -20,6 +20,7 @@
 
 #include <stdint.h>
 #include <stdlib.h>
+#include <string.h>
 #include "delta.h"
 #include "delta_rules_c.h"
 
@@ -148,6 +149,20 @@ delta_state *delta_new(void)
             EVV_AT(int32_t **, d->fixed)[f] = EVV_AT(int32_t **, d->fixed)[f + nfixed] = (int32_t *)(cell + 4);
             f++;
             at += 8;
+            break;
+
+        case DG_DOUBLE:
+            /* 6.1's kind, which 4.3 never had: the tag, then the value where
+               a word keeps its own, at +4, eight bytes of it. 6.1's delta_new
+               starts it at nought (fin.syn, an fldz into every one). 6.1 also
+               keeps a fifth index for these; nothing in openevv reads a
+               variable by number for this kind, so none is kept here. */
+            at   = ALIGN_UP(at, 4);
+            cell = (unsigned char *)d + at;
+            *(int16_t *)cell = DG_DOUBLE;
+            *(int16_t *)(cell + 2) = 0;
+            memset(cell + 4, 0, 8);
+            at += 12;
             break;
 
         case DG_COMPOUND:

@@ -269,6 +269,9 @@ def main():
             "fr-CA": "L'été à Montréal.",
             "fr-FR": "L'été à Paris.",
             "it-IT": "Perché è così.",
+            "ja-JP": "こんにちは、東京。",
+            "ko-KR": "안녕하세요, 서울.",
+            "zh-CN": "你好，北京。",
             "pl-PL": "Zażółć gęślą jaźń.",
         }
         for language in sorted(languages):
@@ -301,6 +304,27 @@ def main():
                 "Polish through the module is not the length of direct "
                 "synthesis; its text is being converted twice or not at all "
                 f"({len(polishAudio)} versus {len(polishDirect) - 44} PCM "
+                "bytes)"
+            )
+            module.set(language="en-US")
+
+        # Korean is handed to the engine as UTF-16, which its romanizer turns
+        # into the EUC-KR it reads, so it has to come out as the same EUC-KR
+        # handed over directly would. Held by length, as Polish is above.
+        if "ko-KR" in languages:
+            print("speechd: Korean reaches the engine as UTF-16", flush=True)
+            module.set(language="ko-KR")
+            koreanAudio, _, _, event = module.speak(samples["ko-KR"])
+            assert event == "702 END" and koreanAudio
+            koreanDirect = subprocess.check_output([
+                directBinary.encode(),
+                b"-L", b"0xa0000", b"-v", b"1", b"-o", b"-",
+                samples["ko-KR"].encode("cp949"),
+            ])
+            assert len(koreanAudio) == len(koreanDirect) - 44, (
+                "Korean through the module is not the length of direct "
+                "synthesis from EUC-KR "
+                f"({len(koreanAudio)} versus {len(koreanDirect) - 44} PCM "
                 "bytes)"
             )
             module.set(language="en-US")

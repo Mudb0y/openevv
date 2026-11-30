@@ -723,6 +723,8 @@ THIS int rz_MBCSToUnicode(RomanizerManager *m, uint32_t lang,
         return -1;
     if (!found)
         return -1;
+    if ((lang & 0xff00) == 0x800 && found->ops->MBCSToUCS2 && out)
+        return found->ops->MBCSToUCS2(found, in, out);
     if (out)
         *out = 0;
     return 0;
@@ -829,6 +831,13 @@ THIS int32_t rz_processSentence(RomanizerManager *m, char **out,
         fflush(f);
     }
     return rc;
+}
+
+/* Ours: whether a romanizer of a language's own is in front of the engine,
+   rather than the byte table every other language goes through. */
+int rz_isActive(RomanizerManager *m)
+{
+    return m != 0 && RM_ACTIVE(m) != 0;
 }
 
 THIS int32_t rz_processRemaining(RomanizerManager *m, char **out)
