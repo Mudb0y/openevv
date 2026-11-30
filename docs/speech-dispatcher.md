@@ -26,7 +26,7 @@ module and exercise each one:
     make -j"$(nproc)" RULES=bytecode speechd-test-all
 
 The all-language executable is
-`build/sd_openevv-enus-engb-dede-eses-esus-frfr-frca-itit-plpl-jajp-fifi-ptbr`. Omit
+`build/sd_openevv-enus-engb-dede-eses-esus-frfr-frca-itit-plpl-jajp-fifi-ptbr-kokr-zhcn`. Omit
 `RULES=bytecode` for the faster-speaking compiled-rule build; generating it
 takes substantially longer, and the suite passes in both forms.
 
@@ -40,20 +40,14 @@ passes a smoke test. Quote the whole assignment as one word. What caught it was
 it, which failed with `AssertionError: {'en-US'}` -- the argument for stating a
 count rather than computing one from the same thing you are trying to check.
 
-Ten languages are linked and nine are offered. Japanese is deliberately left
-out of the module's table: its text is Shift-JIS, EUC-JP or one of three
-seven-bit JIS sets and its romanizer recodes whichever it was given, none of
-which is UTF-8, and there is no converter here for them. Offering it would
-hand a screen reader a language this module would mis-speak. `speechd-test-all`
-therefore states the count it expects rather than counting `LANGS`, so a
-language that quietly stopped being offered fails the check.
+Fourteen languages are linked and all fourteen are offered. Japanese, Korean and Mandarin are read through a romanizer in Shift-JIS, EUC-KR and GBK, none of which is UTF-8, so the module opens their instances in ECI's UTF-16 code set -- the language with `eciUnicodeCodeSet`, 0x800, in it -- and hands them UTF-16 made from the UTF-8 it was given; the romanizer converts that to its own code set, and the samples are the same as for the code set handed over directly. Polish is handed its UTF-8 as it came, and the rest the Windows Western set. `speechd-test-all` states the count it expects rather than counting `LANGS`, so a language that quietly stopped being offered fails the check.
 
 ## Install
 
 For a user-local compiled-rule installation with every language, use absolute
 paths appropriate to the account:
 
-    make -j"$(nproc)" RULES=c LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr" PREFIX=/home/Username/.local SPEECHD_CONFDIR=/home/Username/.config/speech-dispatcher/modules speechd-install
+    make -j"$(nproc)" RULES=c LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr lang/kokr lang/zhcn" PREFIX=/home/Username/.local SPEECHD_CONFDIR=/home/Username/.config/speech-dispatcher/modules speechd-install
 
 This installs `sd_openevv` below the chosen module directory and `openevv.conf` below the chosen configuration directory. Distribution packagers can set `DESTDIR`, `SPEECHD_MODULEDIR`, and `SPEECHD_CONFDIR` directly. Nothing further is needed to make the module visible: Speech Dispatcher walks its user and system module directories itself and loads what it finds there, so an installed module is offered the next time the daemon starts.
 

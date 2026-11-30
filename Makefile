@@ -187,15 +187,17 @@ LANGLIST := $(BUILD)/delta_langs_$(subst $(space),_,$(TAGS)).c
 
 # A language written in another script has a romanizer, which is code of ours
 # rather than data of IBM's and so does not live in lang/. It is built exactly
-# when its language is: rom/<tag> beside lang/<tag>. Nothing but Japanese has
-# one, and an English build carries none of it.
+# when its language is: rom/<tag> beside lang/<tag>. Japanese, Korean and
+# Mandarin have one, and an English build carries none of it.
 ROMS := $(sort $(foreach l,$(LANGS),$(wildcard rom/$(notdir $(l))/*.c)))
 
 # And which of them is linked, said to the one file that has to know how a
 # romanizer is found. IBM answers that question with the presence of a
 # link-time symbol; a build of ours can hold several languages, so it is
 # answered by name.
-ROMDEFS := $(if $(filter jajp,$(TAGS)),-DEVV_ROM_JAJP)
+ROMDEFS := $(if $(filter jajp,$(TAGS)),-DEVV_ROM_JAJP) \
+           $(if $(filter kokr,$(TAGS)),-DEVV_ROM_KOKR) \
+           $(if $(filter zhcn,$(TAGS)),-DEVV_ROM_ZHCN)
 
 # The engine, plus every language beside it. port_win32.c is the Windows
 # porting layer and belongs to the reference build; the two rule tables are
@@ -583,13 +585,13 @@ speechd-test: $(BUILD)/sd_openevv$(SUF) $(BUILD)/evv
 	   python3 test/speechd.py $(BUILD)/sd_openevv$(SUF) speechd/openevv.conf
 
 # And with every language in it, which is the configuration a release ships.
-# Twelve are linked and eleven are advertised: Japanese builds and speaks but its
-# text is not UTF-8 in any of its three code sets, and speechd/openevv.c says
-# why it is deliberately not offered. So the count is stated rather than taken
-# from LANGS, and a language that stopped being advertised would fail here.
+# Fourteen are linked and all fourteen are advertised; Japanese, Korean and
+# Mandarin are handed to the engine as UTF-16, which their romanizers convert.
+# The count is stated rather than taken from LANGS, so a language that stopped
+# being advertised would fail here.
 speechd-test-all:
-	@$(MAKE) RULES=$(RULES) SPEECHD_LANGUAGES=11 \
-	   LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr" \
+	@$(MAKE) RULES=$(RULES) SPEECHD_LANGUAGES=14 \
+	   LANGS="lang/enus lang/engb lang/dede lang/eses lang/esus lang/frfr lang/frca lang/itit lang/plpl lang/jajp lang/fifi lang/ptbr lang/kokr lang/zhcn" \
 	   speechd-test
 
 # A dictionary read in from a file, which nothing else here does: cli/probe.c
@@ -1390,7 +1392,11 @@ $(BUILD)/libevv-win$(SUF).a: $(OBJECTSWIN) $(RULESTAMP)
 	   case " $(OBJECTSWIN) " in *" $$o "*) ;; *) rm -f "$$o" ;; esac; \
 	 done
 	@rm -f $@
-	@$(ARWIN) rcs $@ $(OBJECTSWIN)
+	@# The list through a file: thirteen languages' objects make a command line
+	@# longer than Windows' thirty-two thousand characters.
+	$(file >$@.objs,$(OBJECTSWIN))
+	@$(ARWIN) rcs $@ @$@.objs
+	@rm -f $@.objs
 	@echo "built $@ from $(words $(OBJECTSWIN)) objects"
 
 # The same library thirty-two bit, which is what a screen reader driver that

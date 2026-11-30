@@ -1,0 +1,10 @@
+<speak version="1.0" xml:lang="zh-CN"><speak version="1.0" xml:lang="zh-CN">你好。</speak>
+<speak version="1.0" xml:lang="zh-CN"><prosody rate="slow">现在慢慢地。</prosody> 又回到平常。</speak>
+<speak version="1.0" xml:lang="zh-CN"><prosody pitch="high" range="x-high" volume="loud">四件事一起来。</prosody></speak>
+<speak version="1.0" xml:lang="zh-CN"><emphasis level="strong">这个</emphasis>，不是那个。</speak>
+<speak version="1.0" xml:lang="zh-CN"><voice gender="female">她说了。</voice> 可是他没有。</speak>
+<speak version="1.0" xml:lang="zh-CN">停顿<break time="500ms"/>以后继续。</speak>
+<speak version="1.0" xml:lang="zh-CN"><say-as interpret-as="letters">ABC</say-as> 和 123。</speak>
+<speak version="1.0" xml:lang="zh-CN">&lt;括号&gt; &amp; 符号。</speak>
+<speak version="1.0" xml:lang="zh-CN"><prosody rate="fast" pitch="low">又快又低。</prosody></speak>
+<speak version="1.0" xml:lang="zh-CN"><s>第一句。</s><s>第二句。</s></speak>

@@ -1,0 +1,10 @@
+<speak version="1.0" xml:lang="ko-KR">안녕하세요.</speak>
+<speak version="1.0" xml:lang="ko-KR"><prosody rate="slow">이제 천천히.</prosody> 다시 보통으로.</speak>
+<speak version="1.0" xml:lang="ko-KR"><prosody pitch="high" range="x-high" volume="loud">네 가지를 한꺼번에.</prosody></speak>
+<speak version="1.0" xml:lang="ko-KR"><emphasis level="strong">이것</emphasis>, 저것 말고.</speak>
+<speak version="1.0" xml:lang="ko-KR"><voice gender="female">그녀가 말했다.</voice> 그런데 그는 아니다.</speak>
+<speak version="1.0" xml:lang="ko-KR">쉼<break time="500ms"/>뒤에 계속.</speak>
+<speak version="1.0" xml:lang="ko-KR"><say-as interpret-as="letters">ABC</say-as> 그리고 123.</speak>
+<speak version="1.0" xml:lang="ko-KR">&lt;괄호&gt; &amp; 기호.</speak>
+<speak version="1.0" xml:lang="ko-KR"><prosody rate="fast" pitch="low">빠르고 낮게.</prosody></speak>
+<speak version="1.0" xml:lang="ko-KR"><s>첫 문장.</s><s>둘째 문장.</s></speak>

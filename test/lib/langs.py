@@ -44,6 +44,10 @@ else:
 
 FRAME = 2048
 
+# Korean's text is EUC-KR and Mandarin's GBK, which their romanizers read,
+# whatever the machine's own code page is.
+CODE_SETS = {0xa0000: "cp949", 0x60000: "gbk"}
+
 # What the caller says: a sentence of the language that speaks it, for
 # whichever of them a library turns out to have. A language with no line
 # here is spoken the English one, which still answers the question this is
@@ -59,6 +63,8 @@ SAY = {
     0x50000: "La rapida volpe marrone salta sopra il cane pigro.",
     0x90000: "Nopea ruskea kettu hyppää laiskan koiran yli.",
     0x70000: "O rápido cachorro marrom pula sobre o cão preguiçoso.",
+    0xa0000: "다람쥐 헌 쳇바퀴에 타고파.",
+    0x60000: "敏捷的棕色狐狸跳过了懒狗。",
 }
 FALLBACK = SAY[0x10000]
 
@@ -111,7 +117,8 @@ class Voice:
             raise SystemExit("langs.py: 0x%x refused a sample buffer" % lang)
 
     def speak(self, text):
-        if not self.dll.eciAddText(self.h, text.encode(CODEC)):
+        codec = CODE_SETS.get(self.lang, CODEC)
+        if not self.dll.eciAddText(self.h, text.encode(codec)):
             raise SystemExit("langs.py: 0x%x refused the text" % self.lang)
         if not self.dll.eciSynthesize(self.h):
             raise SystemExit("langs.py: 0x%x refused to speak" % self.lang)

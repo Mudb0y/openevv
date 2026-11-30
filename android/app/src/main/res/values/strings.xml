@@ -11,6 +11,8 @@
 	<string name="sample_text_fin">Hei, täällä puhuu Open EVV.</string>
 	<string name="sample_text_por">Olá, aqui fala Open EVV.</string>
 	<string name="sample_text_jpn">こんにちは。オープンイーブイブイです。</string>
+	<string name="sample_text_kor">안녕하세요, 오픈 이브이브이입니다.</string>
+	<string name="sample_text_cmn">你好，这里是 Open EVV。</string>
 	<string name="preview_text">Hello from OpenEVV. This is a test of the current voice.</string>
 	<string name="preview_text_spa">Hola, soy Open EVV. Esta es una prueba de la voz actual.</string>
 	<string name="preview_text_fra">Bonjour, ici Open EVV. Ceci est un essai de la voix actuelle.</string>
@@ -20,6 +22,8 @@
 	<string name="preview_text_fin">Hei, täällä puhuu Open EVV. Tämä on nykyisen äänen koe.</string>
 	<string name="preview_text_por">Olá, aqui fala Open EVV. Este é um teste da voz atual.</string>
 	<string name="preview_text_jpn">こんにちは。オープンイーブイブイです。これは現在の声のテストです。</string>
+	<string name="preview_text_kor">안녕하세요, 오픈 이브이브이입니다. 이것은 현재 목소리의 시험입니다.</string>
+	<string name="preview_text_cmn">你好，这里是 Open EVV。这是对当前声音的测试。</string>
 
 	<string name="voice_label">Voice</string>
 	<string name="preview_language_label">Preview language</string>

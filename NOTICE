@@ -203,6 +203,24 @@ transcription and on the same footing. None of it is ours to license.
 terms, read out of the Portuguese module Apple ships, and the one rule in its
 `rules/written.up` is the same transcription as Finnish's.
 
+`lang/kokr`, Korean, is ETI Eloquence 6.1's on the same terms, lifted by
+`tools/syn61` out of the Windows `kor.syn` (6.1.0.2) rather than out of a
+module Apple ships. Its romanizer, `rom/kokr`, is a transcription of the
+Windows `korrom.dll` of the same release, read with the symbols Apple's build
+of it keeps; the transcription is on the same footing as the rest of
+`lang/kokr`, and the tables in `rom/kokr/kordata.c`, which
+`tools/module/korrom.py` writes out of that DLL, are ETI's data outright. None
+of it is ours to license.
+
+`lang/zhcn`, Mandarin, is ETI Eloquence 6.1's on the same terms, lifted by
+`tools/syn61` out of the Windows `chs.syn` of the same release. Its romanizer,
+`rom/zhcn`, is a transcription of that release's Windows `chsrom.dll`, read
+with the symbols Apple's build of it keeps, and is on the same footing as the
+rest of `lang/zhcn`. The tables in `rom/zhcn/chsdata.c` are written out of
+that DLL by `tools/module/chsrom.py`: its dictionary, symbols, homographs,
+special words and their rules, the Big5 table and the Unicode tables are ETI's
+data outright. None of it is ours to license.
+
 The dictionary US English carries
 ---------------------------------
 
@@ -271,6 +289,16 @@ Brazilian Portuguese spelling dictionary LibreOffice ships, copyright
 Raimundo Santos Moura and published under the GNU Lesser General Public
 License, version 3, and the Mozilla Public License. Only the words are here,
 lowercased, chosen the same way.
+
+`test/cases/words-kokr.txt` is twenty thousand words spread through
+hunspell-dict-ko 0.7.94 (https://github.com/spellcheck-ko/hunspell-dict-ko),
+whose word list comes from the National Institute of Korean Language and
+which is published under the GNU General Public License, version 3. Only
+the words are here, chosen the same way.
+
+`test/cases/words-zhcn.txt` is twenty thousand words spread through the
+lexicon of ETI's `chsrom.dll`, which `rom/zhcn/chsdata.c` holds and
+`tools/module/zhwords.c` prints. It is ETI's, as that file is.
 
 The Polish intonation numbers in `docs/status.md` were measured from FLEURS
 (https://huggingface.co/datasets/google/fleurs), read speech published by

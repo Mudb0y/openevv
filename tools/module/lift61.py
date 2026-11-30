@@ -40,7 +40,9 @@ LANG_NAMES = {"fifi": "Finnish", "ptbr": "Brazilian Portuguese",
 # of the eci.ini Apple's engine reads -- and the library name its settings
 # carry.
 LANG_NUMBERS = {"fifi": (9, 0, "Static Engine FIN"),
-                "ptbr": (7, 0, "Static Engine PTB")}
+                "ptbr": (7, 0, "Static Engine PTB"),
+                "kokr": (10, 0, "Static Engine KOR"),
+                "zhcn": (6, 0, "Static Engine CHS")}
 
 
 # ---- reading the module ---------------------------------------------------

@@ -111,9 +111,11 @@ object Eci {
 		"Reed", "Shelley", "Bobby", "Rocko", "Glen", "Sandy", "Grandma", "Grandpa"
 	)
 
-	/** The two languages that do not read the Windows Western byte set.
+	/** The four languages that do not read the Windows Western byte set.
 	 *  [EngineText] says what each of them takes instead. */
+	const val MANDARIN = 0x00060000
 	const val JAPANESE = 0x00080000
+	const val KOREAN = 0x000a0000
 	const val POLISH = 0x00110000
 
 	/** A language word is the family in the top half, the code set in the third

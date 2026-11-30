@@ -15,7 +15,9 @@ import java.text.Normalizer
  *
  * Every language IBM shipped bar one reads the Windows Western set. Japanese
  * has a romanizer in front of the engine, and that reads Shift-JIS in
- * Microsoft's form of it, which is fixed when the instance is made. Polish
+ * Microsoft's form of it, which is fixed when the instance is made. Korean's
+ * romanizer reads EUC-KR, in Microsoft's form of it as well, and
+ * Mandarin's reads GBK. Polish
  * declares letters of its own and the engine converts its text from UTF-8
  * itself, so Polish is handed UTF-8.
  *
@@ -41,6 +43,8 @@ object EngineText {
 		return when (Eci.baseLanguage(language)) {
 			Eci.POLISH -> laid.toByteArray(Charsets.UTF_8)
 			Eci.JAPANESE -> into(laid, JAPANESE_SET ?: WESTERN, latin = false)
+			Eci.KOREAN -> into(laid, KOREAN_SET ?: WESTERN, latin = false)
+			Eci.MANDARIN -> into(laid, MANDARIN_SET ?: WESTERN, latin = false)
 			else -> into(laid, WESTERN, latin = true)
 		}
 	}
@@ -50,6 +54,14 @@ object EngineText {
 	private val JAPANESE_SET: Charset? =
 		runCatching { Charset.forName("windows-31j") }.getOrNull()
 			?: runCatching { Charset.forName("Shift_JIS") }.getOrNull()
+
+	private val KOREAN_SET: Charset? =
+		runCatching { Charset.forName("x-windows-949") }.getOrNull()
+			?: runCatching { Charset.forName("EUC-KR") }.getOrNull()
+
+	private val MANDARIN_SET: Charset? =
+		runCatching { Charset.forName("GBK") }.getOrNull()
+			?: runCatching { Charset.forName("GB2312") }.getOrNull()
 
 	/** Characters that lay text out and say nothing, and the few that lay it
 	 *  out and stand for something the code sets have. */
