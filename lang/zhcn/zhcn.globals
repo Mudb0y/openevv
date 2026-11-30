@@ -1,0 +1,107 @@
+# The machine's global variables, as zhcn declares them.
+#
+# Lifted from ETI-Eloquence 6.1's zhcn by tools/syn61/varmap.py: the
+# list delta_new lays out, read off its stores. `double' is a kind 6.1
+# added and 4.3 never had: a tag and an eight-byte value.
+
+word 19
+short 1
+word 5
+short 12
+word 10
+short 26
+double 6
+short 1
+word 3
+short 2
+word 1
+short 3
+word 45
+double 2
+compound 1 5
+compound 1 5
+compound 1 5
+compound 7 6
+compound 8 2
+compound 0 6
+short 42
+double 11
+short 5
+word 3
+short 3
+compound 1 5
+short 18
+word 4
+short 1
+word 1
+short 136
+compound 5 12
+compound 5 12
+compound 5 12
+short 40
+word 1
+short 3
+double 2
+short 43
+long 1
+compound 4 20
+compound 6 42
+compound 4 20
+double 1
+short 1
+compound 1 5
+short 1
+long 1
+short 3
+word 1
+short 5
+long 1
+short 10
+word 6
+short 2
+double 1
+short 6
+double 10
+short 11
+double 1
+short 84
+word 1
+double 2
+word 1
+short 9
+compound 6 42
+compound 6 42
+compound 6 42
+short 2
+word 1
+double 2
+short 2
+word 4
+short 1
+double 1
+short 1
+word 1
+short 15
+double 3
+word 1
+short 2
+compound 5 12
+compound 4 20
+compound 4 20
+short 1
+double 3
+short 6
+double 1
+short 101
+word 1
+short 1
+double 11
+short 3
+word 1
+short 1
+compound 7 6
+short 14
+word 1
+short 16
+compound 2 17
+compound 1 5

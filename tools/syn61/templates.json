@@ -1,0 +1,357 @@
+{
+ "anchors": {
+  "100a03f0": "if_testeq_v_i",
+  "100a19d0": "lpta_loadp+setscan_l",
+  "100a0450": "if_testge_v_i",
+  "1009ff20": "npush_v",
+  "1000e1e2": "f0_step",
+  "100a02c0": "bspush_ca_scan",
+  "100a0fa0": "test_string_s",
+  "100a0110": "npop",
+  "100a1a70": "lpta_loadp+setscan_r",
+  "100a03e0": "bspop_boa",
+  "100a1570": "settvar_s",
+  "100a05d0": "testeq_tvars",
+  "100a0270": "bspush_ca",
+  "100a1660": "savescptr",
+  "100a2e30": "advance_tok",
+  "100a12e0": "test_synch",
+  "100a07d0": "testFldeq",
+  "100a2c30": "lpta_storep",
+  "1009ff60": "npush_s",
+  "100a0a40": "bspush_ca_scan_boa",
+  "1002ff35": "fence",
+  "100a0dd0": "insert_2pt_s",
+  "100a2f40": "proj_l",
+  "100a1630": "c_assvar",
+  "100b0e20": "setjmp3",
+  "1009f830": "ventproc"
+ },
+ "templates": {
+  "100a3950": {
+   "template": "actd_goto",
+   "votes": 6,
+   "of": 8
+  },
+  "100a37f0": {
+   "template": "actd_lookup",
+   "votes": 11,
+   "of": 13
+  },
+  "100a2e10": {
+   "template": "advance_strm",
+   "votes": 391,
+   "of": 397
+  },
+  "1009f3f0": {
+   "template": "backtrack_function",
+   "votes": 854,
+   "of": 1074
+  },
+  "10099530": {
+   "template": "backtrack_function",
+   "votes": 36,
+   "of": 36
+  },
+  "100a0210": {
+   "template": "bsclear",
+   "votes": 6,
+   "of": 6
+  },
+  "100a0360": {
+   "template": "bspush_boa",
+   "votes": 51,
+   "of": 51
+  },
+  "100a03a0": {
+   "template": "bspush_nboa",
+   "votes": 50,
+   "of": 55
+  },
+  "100a2cf0": {
+   "template": "chstream",
+   "votes": 412,
+   "of": 431
+  },
+  "100a0f20": {
+   "template": "compare_ptas",
+   "votes": 97,
+   "of": 97
+  },
+  "nofin-10": {
+   "template": "conj_merge",
+   "votes": 4,
+   "of": 5
+  },
+  "100a15b0": {
+   "template": "copyvar",
+   "votes": 221,
+   "of": 233
+  },
+  "100a30d0": {
+   "template": "delete_2pt",
+   "votes": 8,
+   "of": 8
+  },
+  "100a3720": {
+   "template": "dur_expr",
+   "votes": 42,
+   "of": 46
+  },
+  "100a25f0": {
+   "template": "for_adv",
+   "votes": 4,
+   "of": 4
+  },
+  "100a26f0": {
+   "template": "for_test",
+   "votes": 8,
+   "of": 8
+  },
+  "100a24f0": {
+   "template": "forall_cont_from",
+   "votes": 11,
+   "of": 12
+  },
+  "100a2470": {
+   "template": "forall_to_test",
+   "votes": 143,
+   "of": 147
+  },
+  "nofin-18": {
+   "template": "forto_adv_l",
+   "votes": 4,
+   "of": 4
+  },
+  "100a21b0": {
+   "template": "forto_adv_r",
+   "votes": 15,
+   "of": 15
+  },
+  "100a22e0": {
+   "template": "forto_adv_upto_r",
+   "votes": 47,
+   "of": 48
+  },
+  "1009f0f0": {
+   "template": "get_parm",
+   "votes": 425,
+   "of": 458
+  },
+  "100a05f0": {
+   "template": "if_testeq",
+   "votes": 215,
+   "of": 217
+  },
+  "100a06e0": {
+   "template": "if_testge",
+   "votes": 40,
+   "of": 40
+  },
+  "100a0690": {
+   "template": "if_testgt",
+   "votes": 50,
+   "of": 57
+  },
+  "100a0780": {
+   "template": "if_testle",
+   "votes": 37,
+   "of": 41
+  },
+  "100a0730": {
+   "template": "if_testlt",
+   "votes": 36,
+   "of": 46
+  },
+  "100a0640": {
+   "template": "if_testneq",
+   "votes": 37,
+   "of": 41
+  },
+  "100a3310": {
+   "template": "insert_2ptv",
+   "votes": 33,
+   "of": 38
+  },
+  "100a3530": {
+   "template": "insert_lv",
+   "votes": 5,
+   "of": 6
+  },
+  "100a2910": {
+   "template": "lpta_ctxtl",
+   "votes": 60,
+   "of": 60
+  },
+  "100a29d0": {
+   "template": "lpta_ctxtr",
+   "votes": 58,
+   "of": 58
+  },
+  "100a2bb0": {
+   "template": "lpta_loadp",
+   "votes": 4,
+   "of": 5
+  },
+  "100a3090": {
+   "template": "lpta_loadp+delete_1pt",
+   "votes": 4,
+   "of": 5
+  },
+  "100a2af0": {
+   "template": "lpta_loadp+lpta_tstctxtl",
+   "votes": 13,
+   "of": 15
+  },
+  "100a2b50": {
+   "template": "lpta_loadp+lpta_tstctxtr",
+   "votes": 15,
+   "of": 15
+  },
+  "100a2bf0": {
+   "template": "lpta_loadp+lpta_tstmover",
+   "votes": 7,
+   "of": 9
+  },
+  "100a2f00": {
+   "template": "lpta_loadp+proj_def",
+   "votes": 9,
+   "of": 9
+  },
+  "100a1b10": {
+   "template": "lpta_loadp+setscan_nof_l",
+   "votes": 60,
+   "of": 62
+  },
+  "100a1ba0": {
+   "template": "lpta_loadp+setscan_nof_r",
+   "votes": 156,
+   "of": 168
+  },
+  "100a1280": {
+   "template": "lpta_loadp+test_ptr",
+   "votes": 427,
+   "of": 512
+  },
+  "100a2880": {
+   "template": "lpta_loadpn",
+   "votes": 307,
+   "of": 362
+  },
+  "100a2a30": {
+   "template": "lpta_movel",
+   "votes": 28,
+   "of": 28
+  },
+  "100a2ab0": {
+   "template": "lpta_mover",
+   "votes": 157,
+   "of": 159
+  },
+  "100a38e0": {
+   "template": "lpta_rpta_loadp+setd_lookup",
+   "votes": 89,
+   "of": 112
+  },
+  "100a3290": {
+   "template": "mark_i",
+   "votes": 4,
+   "of": 5
+  },
+  "100a3210": {
+   "template": "mark_s",
+   "votes": 155,
+   "of": 195
+  },
+  "100a3120": {
+   "template": "mark_v",
+   "votes": 21,
+   "of": 23
+  },
+  "100b0e48": {
+   "template": "memcpy",
+   "votes": 10,
+   "of": 10
+  },
+  "100b0e26": {
+   "template": "memset",
+   "votes": 101,
+   "of": 113
+  },
+  "100a0180": {
+   "template": "ncompare_s",
+   "votes": 48,
+   "of": 48
+  },
+  "100a0020": {
+   "template": "npush_fld",
+   "votes": 492,
+   "of": 503
+  },
+  "1009ffc0": {
+   "template": "npush_i",
+   "votes": 271,
+   "of": 272
+  },
+  "1009f300": {
+   "template": "push_ptr_init",
+   "votes": 635,
+   "of": 642
+  },
+  "100a3490": {
+   "template": "rpta_loadp+insert_l",
+   "votes": 41,
+   "of": 56
+  },
+  "100a28a0": {
+   "template": "rpta_loadpn",
+   "votes": 97,
+   "of": 97
+  },
+  "100a1720": {
+   "template": "savetok",
+   "votes": 162,
+   "of": 184
+  },
+  "100a18b0": {
+   "template": "setscan_l",
+   "votes": 5,
+   "of": 7
+  },
+  "100a1940": {
+   "template": "setscan_r",
+   "votes": 4,
+   "of": 4
+  },
+  "100a1c30": {
+   "template": "startloop",
+   "votes": 122,
+   "of": 122
+  },
+  "100a0e20": {
+   "template": "starttest",
+   "votes": 7224,
+   "of": 7687
+  },
+  "100b0e30": {
+   "template": "starttest",
+   "votes": 67,
+   "of": 85
+  },
+  "100a1140": {
+   "template": "test_string_i",
+   "votes": 40,
+   "of": 48
+  },
+  "100a0ee0": {
+   "template": "testeq",
+   "votes": 125,
+   "of": 128
+  },
+  "100a0f00": {
+   "template": "testneq",
+   "votes": 34,
+   "of": 36
+  }
+ }
+}

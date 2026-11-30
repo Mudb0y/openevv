@@ -127,7 +127,7 @@
             # The CMU Pronouncing Dictionary is what tools/measure/referee.py
             # settles a disputed English word by, and what test/words.sh counts
             # agreement with when it records.
-            (pkgs.python3.withPackages (ps: [ ps.cmudict ]))
+            (pkgs.python3.withPackages (ps: [ ps.cmudict ps.pefile ps.capstone ]))
 
             # The rules as C are written again whole when anything they are
             # made from changes, and most of the files come out as they were;

@@ -1,0 +1,26 @@
+{
+ "fin": {
+  "1001ea4e": "DeltaProc_start",
+  "1001fe37": "DeltaProc_end",
+  "10003811": "DeltaProc_flush",
+  "1001eb9a": "DeltaProc_process_sentences",
+  "1001eaec": "DeltaProc_process_remaining"
+ },
+ "_how": "2026-11-28: the rules 6.1's C++ object (getObject vtable at fin 100b265c) runs, matched to 4.3's DeltaProc_* by what they call: start runs init_platform/init_user_dicts/initStreamArrays/resetStreamArrayC; end runs close_platform; flush runs init_delta and read_end; process_input is handed 3 by process_sentences and 0 by process_remaining, as in 4.3. 6.1 has no DeltaProc_main (only the debugger's deltaMain calls it), so lift61 writes a minimal one.",
+ "kor": {
+  "10021319": "DeltaProc_start",
+  "10022a2c": "DeltaProc_end",
+  "10004cac": "DeltaProc_flush",
+  "10021465": "DeltaProc_process_sentences",
+  "100213b7": "DeltaProc_process_remaining"
+ },
+ "_how_kor": "2026-11-29: the non-rule callers of rules in kor.syn (ent61b.py) sit at the same distances as fin.syn's getObject methods: start 10176830 (+0), end +0x160, process_sentences +0x1c0, process_remaining +0x250, flush +0x550; each calls one rule.",
+ "chs": {
+  "100214fb": "DeltaProc_start",
+  "10022c45": "DeltaProc_end",
+  "100049eb": "DeltaProc_flush",
+  "10021647": "DeltaProc_process_sentences",
+  "10021599": "DeltaProc_process_remaining"
+ },
+ "_how_chs": "2026-11-29: chs.syn's getObject methods at 10165560 (+0), +0x160, +0x1c0, +0x250 and +0x550 call these, the same distances as fin's and kor's (ent61b.py chs)."
+}
