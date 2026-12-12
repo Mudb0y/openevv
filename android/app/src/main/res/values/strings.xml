@@ -44,6 +44,7 @@
 	<string name="pauses_all">Shorten all pauses</string>
 	<string name="phrase_prediction_label">Phrase prediction</string>
 	<string name="abbreviations_label">Expand abbreviations</string>
+	<string name="emoji_label">Read emoji</string>
 
 	<string name="dictionary_main">Main dictionary</string>
 	<string name="dictionary_root">Root dictionary</string>

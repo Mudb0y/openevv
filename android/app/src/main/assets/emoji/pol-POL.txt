@@ -1,0 +1,3976 @@
+# What the Android voice calls each emoji in pol-POL: code points, a tab, a name.
+# Written by tools/android/emoji.py out of Unicode CLDR 49 and Emoji 18.0.
+# Copyright (c) 1991-2026 Unicode, Inc. SPDX-License-Identifier: Unicode-3.0
+# The licence is in LICENSE beside this file.
+1F600	szeroko uśmiechnięta twarz
+1F603	uśmiechnięta twarz z otwartymi ustami
+1F604	uśmiechnięta twarz z otwartymi ustami i roześmianymi oczami
+1F601	szeroko uśmiechnięta twarz o roześmianych oczach
+1F606	uśmiechnięta twarz z przymrużonymi oczami
+1F605	uśmiechnięta twarz z otwartymi ustami, oblana zimnym potem
+1F923	tarza się ze śmiechu
+1F602	twarz ze łzami radości
+1F642	lekko uśmiechnięta twarz
+1F643	odwrócona twarz
+1FAE0	roztapiająca się twarz
+1FAEB	popękana twarz
+1F609	twarz puszczająca oko
+1F60A	uśmiechnięta twarz o roześmianych oczach
+1F607	uśmiechnięta twarz z aureolą
+1F970	uśmiechnięta buźka z sercami
+1F60D	uśmiechnięta twarz z oczami w kształcie serca
+1F929	zafascynowany
+1F618	twarz przesyłająca całusa
+1F617	całująca twarz
+263A	uśmiechnięta twarz
+1F61A	całująca twarz z zamkniętymi oczami
+1F619	całująca twarz o roześmianych oczach
+1F972	uśmiechnięta buźka ze łzą
+1F60B	twarz delektująca się pysznym jedzeniem
+1F61B	twarz wystawiająca język
+1F61C	twarz wystawiająca język i puszczająca oko
+1F92A	szalona twarz
+1F61D	twarz ze zmrużonymi oczami wystawiająca język
+1F911	twarz z pieniędzmi na ustach
+1F917	twarz z gestem przytulania
+1F92D	twarz z ręką na ustach
+1FAE2	twarz z otwartymi oczami i ręką na ustach
+1FAE3	twarz z podglądającym okiem
+1F92B	uciszająca twarz
+1F914	myśląca twarz
+1FAE1	salutująca twarz
+1F910	twarz z zamkiem błyskawicznym na ustach
+1F928	twarz z podniesioną brwią
+1F610	neutralna twarz
+1F611	twarz bez wyrazu
+1F636	twarz bez ust
+1FAE5	twarz otoczona linią przerywaną
+1F636 200D 1F32B	twarz w chmurach
+1F60F	twarz z uśmieszkiem
+1F612	niezadowolona twarz
+1F644	twarz przewracająca oczami
+1F62C	twarz z grymasem
+1F62E 200D 1F4A8	twarz wypuszczająca powietrze
+1F925	twarz kłamcy
+1FAE8	wstrząśnięta twarz
+1F642 200D 2194	głowa kręcąca się poziomo
+1F642 200D 2195	głowa kiwająca się pionowo
+1F60C	twarz z wyrazem ulgi
+1F614	zamyślona twarz
+1F62A	senna twarz
+1F924	śliniąca się twarz
+1F634	śpiąca twarz
+1FAE9	twarz z workami pod oczami
+1F637	twarz w masce medycznej
+1F912	twarz z termometrem
+1F915	twarz z bandażem
+1F922	twarz z mdłościami
+1F92E	wymiotująca twarz
+1F927	kichająca twarz
+1F975	rozgrzana twarz
+1F976	zmarznięta twarz
+1F974	zamroczona twarz
+1F635	oszołomiona twarz
+1F635 200D 1F4AB	twarz ze spiralnymi oczami
+1F92F	eksplodująca głowa
+1F920	głowa w kapeluszu kowbojskim
+1F973	świętująca twarz
+1F978	buźka w przebraniu
+1F60E	uśmiechnięta twarz w okularach przeciwsłonecznych
+1F913	kujon
+1F9D0	twarz z monoklem
+1F615	zdezorientowana twarz
+1FAE4	twarz z ukośnymi ustami
+1F61F	zmartwiona twarz
+1F641	lekko zachmurzona twarz
+2639	zachmurzona twarz
+1F62E	twarz z otwartymi ustami
+1F62F	zdumiona twarz
+1F632	zadziwiona twarz
+1F633	twarz z rumieńcami
+1FAEA	wykrzywiona twarz
+1F97A	błagająca twarz
+1F979	twarz powstrzymująca łzy
+1F626	zachmurzona twarz z otwartymi ustami
+1F627	udręczona twarz
+1F628	przestraszona twarz
+1F630	zaniepokojona twarz oblana potem
+1F625	smutna twarz z wyrazem ulgi
+1F622	płacząca twarz
+1F62D	głośno płacząca twarz
+1F631	twarz krzycząca ze strachu
+1F616	zakłopotana twarz
+1F623	uparta twarz
+1F61E	rozczarowana twarz
+1F613	twarz ze spuszczonymi oczami oblana potem
+1F629	znużona twarz
+1F62B	zmęczona twarz
+1F971	ziewająca twarz
+1F624	prychająca twarz
+1F621	nadąsana twarz
+1F620	zagniewana twarz
+1F92C	twarz z symbolami na ustach
+1F608	uśmiechnięta twarz z rogami
+1F47F	zagniewana twarz z rogami
+1F480	czaszka
+2620	czaszka z piszczelami
+1F4A9	kupa
+1F921	twarz klauna
+1F479	ogr
+1F47A	goblin
+1F47B	duch
+1F47D	ufoludek
+1F47E	kosmiczny potwór
+1F916	głowa robota
+1F63A	uśmiechnięty kot
+1F638	uśmiechnięty kot o wesołych oczach
+1F639	kot ze łzami radości
+1F63B	uśmiechnięty kot z oczami w kształcie serca
+1F63C	kot z drwiącym uśmiechem
+1F63D	kot przesyłający całusa
+1F640	przestraszony kot
+1F63F	płaczący kot
+1F63E	nadąsany kot
+1F648	małpa zasłaniająca oczy
+1F649	małpa zasłaniająca uszy
+1F64A	małpa zasłaniająca pyszczek
+1F48C	list miłosny
+1F498	serce przebite strzałą
+1F49D	serce ze wstążką
+1F496	migoczące serce
+1F497	rosnące serce
+1F493	bijące serce
+1F49E	wirujące serca
+1F495	dwa serca
+1F49F	dekoracja z sercem
+2763	wykrzyknik w kształcie serca
+1F494	złamane serce
+2764 200D 1F525	serce w płomieniach
+2764 200D 1FA79	uleczone serce
+2764	czerwone serce
+1FA77	różowe serce
+1F9E1	pomarańczowe serce
+1F49B	żółte serce
+1F49A	zielone serce
+1F499	niebieskie serce
+1FA75	jasnoniebieskie serce
+1F49C	purpurowe serce
+1F90E	brązowe serce
+1F5A4	czarne serce
+1FA76	szare serce
+1F90D	białe serce
+1F48B	ślad po pocałunku
+1F4AF	sto punktów
+1F4A2	symbol gniewu
+1FAEF	chmura walki
+1F4A5	kolizja
+1F4AB	zawroty głowy
+1F4A6	krople potu
+1F4A8	szybkie poruszanie się
+1F573	otwór
+1F4AC	dymek
+1F441 200D 1F5E8	oko w dymku
+1F5E8	lewostronny dymek
+1F5EF	prawostronny dymek złości
+1F4AD	dymek myśli
+1F4A4	chrapanie
+1F44B	machająca dłoń
+1F44B 1F3FB	machająca dłoń: karnacja jasna
+1F44B 1F3FC	machająca dłoń: karnacja średnio jasna
+1F44B 1F3FD	machająca dłoń: karnacja średnia
+1F44B 1F3FE	machająca dłoń: karnacja średnio ciemna
+1F44B 1F3FF	machająca dłoń: karnacja ciemna
+1F91A	wzniesiony grzbiet dłoni
+1F91A 1F3FB	wzniesiony grzbiet dłoni: karnacja jasna
+1F91A 1F3FC	wzniesiony grzbiet dłoni: karnacja średnio jasna
+1F91A 1F3FD	wzniesiony grzbiet dłoni: karnacja średnia
+1F91A 1F3FE	wzniesiony grzbiet dłoni: karnacja średnio ciemna
+1F91A 1F3FF	wzniesiony grzbiet dłoni: karnacja ciemna
+1F590	uniesiona otwarta dłoń
+1F590 1F3FB	uniesiona otwarta dłoń: karnacja jasna
+1F590 1F3FC	uniesiona otwarta dłoń: karnacja średnio jasna
+1F590 1F3FD	uniesiona otwarta dłoń: karnacja średnia
+1F590 1F3FE	uniesiona otwarta dłoń: karnacja średnio ciemna
+1F590 1F3FF	uniesiona otwarta dłoń: karnacja ciemna
+270B	wzniesiona dłoń
+270B 1F3FB	wzniesiona dłoń: karnacja jasna
+270B 1F3FC	wzniesiona dłoń: karnacja średnio jasna
+270B 1F3FD	wzniesiona dłoń: karnacja średnia
+270B 1F3FE	wzniesiona dłoń: karnacja średnio ciemna
+270B 1F3FF	wzniesiona dłoń: karnacja ciemna
+1F596	salut wolkański
+1F596 1F3FB	salut wolkański: karnacja jasna
+1F596 1F3FC	salut wolkański: karnacja średnio jasna
+1F596 1F3FD	salut wolkański: karnacja średnia
+1F596 1F3FE	salut wolkański: karnacja średnio ciemna
+1F596 1F3FF	salut wolkański: karnacja ciemna
+1FAF1	dłoń skierowana w prawo
+1FAF1 1F3FB	dłoń skierowana w prawo: karnacja jasna
+1FAF1 1F3FC	dłoń skierowana w prawo: karnacja średnio jasna
+1FAF1 1F3FD	dłoń skierowana w prawo: karnacja średnia
+1FAF1 1F3FE	dłoń skierowana w prawo: karnacja średnio ciemna
+1FAF1 1F3FF	dłoń skierowana w prawo: karnacja ciemna
+1FAF2	dłoń skierowana w lewo
+1FAF2 1F3FB	dłoń skierowana w lewo: karnacja jasna
+1FAF2 1F3FC	dłoń skierowana w lewo: karnacja średnio jasna
+1FAF2 1F3FD	dłoń skierowana w lewo: karnacja średnia
+1FAF2 1F3FE	dłoń skierowana w lewo: karnacja średnio ciemna
+1FAF2 1F3FF	dłoń skierowana w lewo: karnacja ciemna
+1FAF3	dłoń skierowana w dół
+1FAF3 1F3FB	dłoń skierowana w dół: karnacja jasna
+1FAF3 1F3FC	dłoń skierowana w dół: karnacja średnio jasna
+1FAF3 1F3FD	dłoń skierowana w dół: karnacja średnia
+1FAF3 1F3FE	dłoń skierowana w dół: karnacja średnio ciemna
+1FAF3 1F3FF	dłoń skierowana w dół: karnacja ciemna
+1FAF4	dłoń skierowana w górę
+1FAF4 1F3FB	dłoń skierowana w górę: karnacja jasna
+1FAF4 1F3FC	dłoń skierowana w górę: karnacja średnio jasna
+1FAF4 1F3FD	dłoń skierowana w górę: karnacja średnia
+1FAF4 1F3FE	dłoń skierowana w górę: karnacja średnio ciemna
+1FAF4 1F3FF	dłoń skierowana w górę: karnacja ciemna
+1FAF7	dłoń pchająca w lewo
+1FAF7 1F3FB	dłoń pchająca w lewo: karnacja jasna
+1FAF7 1F3FC	dłoń pchająca w lewo: karnacja średnio jasna
+1FAF7 1F3FD	dłoń pchająca w lewo: karnacja średnia
+1FAF7 1F3FE	dłoń pchająca w lewo: karnacja średnio ciemna
+1FAF7 1F3FF	dłoń pchająca w lewo: karnacja ciemna
+1FAF8	dłoń pchająca w prawo
+1FAF8 1F3FB	dłoń pchająca w prawo: karnacja jasna
+1FAF8 1F3FC	dłoń pchająca w prawo: karnacja średnio jasna
+1FAF8 1F3FD	dłoń pchająca w prawo: karnacja średnia
+1FAF8 1F3FE	dłoń pchająca w prawo: karnacja średnio ciemna
+1FAF8 1F3FF	dłoń pchająca w prawo: karnacja ciemna
+1F44C	dłoń z gestem OK
+1F44C 1F3FB	dłoń z gestem OK: karnacja jasna
+1F44C 1F3FC	dłoń z gestem OK: karnacja średnio jasna
+1F44C 1F3FD	dłoń z gestem OK: karnacja średnia
+1F44C 1F3FE	dłoń z gestem OK: karnacja średnio ciemna
+1F44C 1F3FF	dłoń z gestem OK: karnacja ciemna
+1F90C	złączone palce
+1F90C 1F3FB	złączone palce: karnacja jasna
+1F90C 1F3FC	złączone palce: karnacja średnio jasna
+1F90C 1F3FD	złączone palce: karnacja średnia
+1F90C 1F3FE	złączone palce: karnacja średnio ciemna
+1F90C 1F3FF	złączone palce: karnacja ciemna
+1F90F	dłoń z gestem „trochę”
+1F90F 1F3FB	dłoń z gestem „trochę”: karnacja jasna
+1F90F 1F3FC	dłoń z gestem „trochę”: karnacja średnio jasna
+1F90F 1F3FD	dłoń z gestem „trochę”: karnacja średnia
+1F90F 1F3FE	dłoń z gestem „trochę”: karnacja średnio ciemna
+1F90F 1F3FF	dłoń z gestem „trochę”: karnacja ciemna
+270C	gest V
+270C 1F3FB	gest V: karnacja jasna
+270C 1F3FC	gest V: karnacja średnio jasna
+270C 1F3FD	gest V: karnacja średnia
+270C 1F3FE	gest V: karnacja średnio ciemna
+270C 1F3FF	gest V: karnacja ciemna
+1F91E	skrzyżowane palce
+1F91E 1F3FB	skrzyżowane palce: karnacja jasna
+1F91E 1F3FC	skrzyżowane palce: karnacja średnio jasna
+1F91E 1F3FD	skrzyżowane palce: karnacja średnia
+1F91E 1F3FE	skrzyżowane palce: karnacja średnio ciemna
+1F91E 1F3FF	skrzyżowane palce: karnacja ciemna
+1FAF0	dłoń ze skrzyżowanym palcem wskazującym i kciukiem
+1FAF0 1F3FB	dłoń ze skrzyżowanym palcem wskazującym i kciukiem: karnacja jasna
+1FAF0 1F3FC	dłoń ze skrzyżowanym palcem wskazującym i kciukiem: karnacja średnio jasna
+1FAF0 1F3FD	dłoń ze skrzyżowanym palcem wskazującym i kciukiem: karnacja średnia
+1FAF0 1F3FE	dłoń ze skrzyżowanym palcem wskazującym i kciukiem: karnacja średnio ciemna
+1FAF0 1F3FF	dłoń ze skrzyżowanym palcem wskazującym i kciukiem: karnacja ciemna
+1F91F	gest Kocham cię
+1F91F 1F3FB	gest Kocham cię: karnacja jasna
+1F91F 1F3FC	gest Kocham cię: karnacja średnio jasna
+1F91F 1F3FD	gest Kocham cię: karnacja średnia
+1F91F 1F3FE	gest Kocham cię: karnacja średnio ciemna
+1F91F 1F3FF	gest Kocham cię: karnacja ciemna
+1F918	gest rogów
+1F918 1F3FB	gest rogów: karnacja jasna
+1F918 1F3FC	gest rogów: karnacja średnio jasna
+1F918 1F3FD	gest rogów: karnacja średnia
+1F918 1F3FE	gest rogów: karnacja średnio ciemna
+1F918 1F3FF	gest rogów: karnacja ciemna
+1F919	dłoń w geście „Zadzwoń do mnie”
+1F919 1F3FB	dłoń w geście „Zadzwoń do mnie”: karnacja jasna
+1F919 1F3FC	dłoń w geście „Zadzwoń do mnie”: karnacja średnio jasna
+1F919 1F3FD	dłoń w geście „Zadzwoń do mnie”: karnacja średnia
+1F919 1F3FE	dłoń w geście „Zadzwoń do mnie”: karnacja średnio ciemna
+1F919 1F3FF	dłoń w geście „Zadzwoń do mnie”: karnacja ciemna
+1F448	dłoń z palcem wskazującym w lewo
+1F448 1F3FB	dłoń z palcem wskazującym w lewo: karnacja jasna
+1F448 1F3FC	dłoń z palcem wskazującym w lewo: karnacja średnio jasna
+1F448 1F3FD	dłoń z palcem wskazującym w lewo: karnacja średnia
+1F448 1F3FE	dłoń z palcem wskazującym w lewo: karnacja średnio ciemna
+1F448 1F3FF	dłoń z palcem wskazującym w lewo: karnacja ciemna
+1F449	dłoń z palcem wskazującym w prawo
+1F449 1F3FB	dłoń z palcem wskazującym w prawo: karnacja jasna
+1F449 1F3FC	dłoń z palcem wskazującym w prawo: karnacja średnio jasna
+1F449 1F3FD	dłoń z palcem wskazującym w prawo: karnacja średnia
+1F449 1F3FE	dłoń z palcem wskazującym w prawo: karnacja średnio ciemna
+1F449 1F3FF	dłoń z palcem wskazującym w prawo: karnacja ciemna
+1F446	dłoń z palcem wskazującym w górę
+1F446 1F3FB	dłoń z palcem wskazującym w górę: karnacja jasna
+1F446 1F3FC	dłoń z palcem wskazującym w górę: karnacja średnio jasna
+1F446 1F3FD	dłoń z palcem wskazującym w górę: karnacja średnia
+1F446 1F3FE	dłoń z palcem wskazującym w górę: karnacja średnio ciemna
+1F446 1F3FF	dłoń z palcem wskazującym w górę: karnacja ciemna
+1F595	środkowy palec
+1F595 1F3FB	środkowy palec: karnacja jasna
+1F595 1F3FC	środkowy palec: karnacja średnio jasna
+1F595 1F3FD	środkowy palec: karnacja średnia
+1F595 1F3FE	środkowy palec: karnacja średnio ciemna
+1F595 1F3FF	środkowy palec: karnacja ciemna
+1F447	dłoń z palcem wskazującym w dół
+1F447 1F3FB	dłoń z palcem wskazującym w dół: karnacja jasna
+1F447 1F3FC	dłoń z palcem wskazującym w dół: karnacja średnio jasna
+1F447 1F3FD	dłoń z palcem wskazującym w dół: karnacja średnia
+1F447 1F3FE	dłoń z palcem wskazującym w dół: karnacja średnio ciemna
+1F447 1F3FF	dłoń z palcem wskazującym w dół: karnacja ciemna
+261D	palec wskazujący w górę
+261D 1F3FB	palec wskazujący w górę: karnacja jasna
+261D 1F3FC	palec wskazujący w górę: karnacja średnio jasna
+261D 1F3FD	palec wskazujący w górę: karnacja średnia
+261D 1F3FE	palec wskazujący w górę: karnacja średnio ciemna
+261D 1F3FF	palec wskazujący w górę: karnacja ciemna
+1FAF5	palec wskazujący skierowany na patrzącego
+1FAF5 1F3FB	palec wskazujący skierowany na patrzącego: karnacja jasna
+1FAF5 1F3FC	palec wskazujący skierowany na patrzącego: karnacja średnio jasna
+1FAF5 1F3FD	palec wskazujący skierowany na patrzącego: karnacja średnia
+1FAF5 1F3FE	palec wskazujący skierowany na patrzącego: karnacja średnio ciemna
+1FAF5 1F3FF	palec wskazujący skierowany na patrzącego: karnacja ciemna
+1F44D	kciuk w górę
+1F44D 1F3FB	kciuk w górę: karnacja jasna
+1F44D 1F3FC	kciuk w górę: karnacja średnio jasna
+1F44D 1F3FD	kciuk w górę: karnacja średnia
+1F44D 1F3FE	kciuk w górę: karnacja średnio ciemna
+1F44D 1F3FF	kciuk w górę: karnacja ciemna
+1F44E	kciuk w dół
+1F44E 1F3FB	kciuk w dół: karnacja jasna
+1F44E 1F3FC	kciuk w dół: karnacja średnio jasna
+1F44E 1F3FD	kciuk w dół: karnacja średnia
+1F44E 1F3FE	kciuk w dół: karnacja średnio ciemna
+1F44E 1F3FF	kciuk w dół: karnacja ciemna
+1FAF9	gest kciuka w lewo
+1FAF9 1F3FB	gest kciuka w lewo: karnacja jasna
+1FAF9 1F3FC	gest kciuka w lewo: karnacja średnio jasna
+1FAF9 1F3FD	gest kciuka w lewo: karnacja średnia
+1FAF9 1F3FE	gest kciuka w lewo: karnacja średnio ciemna
+1FAF9 1F3FF	gest kciuka w lewo: karnacja ciemna
+1FAFA	gest kciuka w prawo
+1FAFA 1F3FB	gest kciuka w prawo: karnacja jasna
+1FAFA 1F3FC	gest kciuka w prawo: karnacja średnio jasna
+1FAFA 1F3FD	gest kciuka w prawo: karnacja średnia
+1FAFA 1F3FE	gest kciuka w prawo: karnacja średnio ciemna
+1FAFA 1F3FF	gest kciuka w prawo: karnacja ciemna
+270A	wzniesiona pięść
+270A 1F3FB	wzniesiona pięść: karnacja jasna
+270A 1F3FC	wzniesiona pięść: karnacja średnio jasna
+270A 1F3FD	wzniesiona pięść: karnacja średnia
+270A 1F3FE	wzniesiona pięść: karnacja średnio ciemna
+270A 1F3FF	wzniesiona pięść: karnacja ciemna
+1F44A	pięść od przodu
+1F44A 1F3FB	pięść od przodu: karnacja jasna
+1F44A 1F3FC	pięść od przodu: karnacja średnio jasna
+1F44A 1F3FD	pięść od przodu: karnacja średnia
+1F44A 1F3FE	pięść od przodu: karnacja średnio ciemna
+1F44A 1F3FF	pięść od przodu: karnacja ciemna
+1F91B	pięść skierowana w lewo
+1F91B 1F3FB	pięść skierowana w lewo: karnacja jasna
+1F91B 1F3FC	pięść skierowana w lewo: karnacja średnio jasna
+1F91B 1F3FD	pięść skierowana w lewo: karnacja średnia
+1F91B 1F3FE	pięść skierowana w lewo: karnacja średnio ciemna
+1F91B 1F3FF	pięść skierowana w lewo: karnacja ciemna
+1F91C	pięść skierowana w prawo
+1F91C 1F3FB	pięść skierowana w prawo: karnacja jasna
+1F91C 1F3FC	pięść skierowana w prawo: karnacja średnio jasna
+1F91C 1F3FD	pięść skierowana w prawo: karnacja średnia
+1F91C 1F3FE	pięść skierowana w prawo: karnacja średnio ciemna
+1F91C 1F3FF	pięść skierowana w prawo: karnacja ciemna
+1F44F	klaskanie
+1F44F 1F3FB	klaskanie: karnacja jasna
+1F44F 1F3FC	klaskanie: karnacja średnio jasna
+1F44F 1F3FD	klaskanie: karnacja średnia
+1F44F 1F3FE	klaskanie: karnacja średnio ciemna
+1F44F 1F3FF	klaskanie: karnacja ciemna
+1F64C	wzniesione ręce
+1F64C 1F3FB	wzniesione ręce: karnacja jasna
+1F64C 1F3FC	wzniesione ręce: karnacja średnio jasna
+1F64C 1F3FD	wzniesione ręce: karnacja średnia
+1F64C 1F3FE	wzniesione ręce: karnacja średnio ciemna
+1F64C 1F3FF	wzniesione ręce: karnacja ciemna
+1FAF6	dłonie tworzące serce
+1FAF6 1F3FB	dłonie tworzące serce: karnacja jasna
+1FAF6 1F3FC	dłonie tworzące serce: karnacja średnio jasna
+1FAF6 1F3FD	dłonie tworzące serce: karnacja średnia
+1FAF6 1F3FE	dłonie tworzące serce: karnacja średnio ciemna
+1FAF6 1F3FF	dłonie tworzące serce: karnacja ciemna
+1F450	otwarte dłonie
+1F450 1F3FB	otwarte dłonie: karnacja jasna
+1F450 1F3FC	otwarte dłonie: karnacja średnio jasna
+1F450 1F3FD	otwarte dłonie: karnacja średnia
+1F450 1F3FE	otwarte dłonie: karnacja średnio ciemna
+1F450 1F3FF	otwarte dłonie: karnacja ciemna
+1F932	dłonie do góry razem
+1F932 1F3FB	dłonie do góry razem: karnacja jasna
+1F932 1F3FC	dłonie do góry razem: karnacja średnio jasna
+1F932 1F3FD	dłonie do góry razem: karnacja średnia
+1F932 1F3FE	dłonie do góry razem: karnacja średnio ciemna
+1F932 1F3FF	dłonie do góry razem: karnacja ciemna
+1F91D	uścisk dłoni
+1F91D 1F3FB	uścisk dłoni: karnacja jasna
+1F91D 1F3FC	uścisk dłoni: karnacja średnio jasna
+1F91D 1F3FD	uścisk dłoni: karnacja średnia
+1F91D 1F3FE	uścisk dłoni: karnacja średnio ciemna
+1F91D 1F3FF	uścisk dłoni: karnacja ciemna
+1FAF1 1F3FB 200D 1FAF2 1F3FC	uścisk dłoni: karnacja jasna i karnacja średnio jasna
+1FAF1 1F3FB 200D 1FAF2 1F3FD	uścisk dłoni: karnacja jasna i karnacja średnia
+1FAF1 1F3FB 200D 1FAF2 1F3FE	uścisk dłoni: karnacja jasna i karnacja średnio ciemna
+1FAF1 1F3FB 200D 1FAF2 1F3FF	uścisk dłoni: karnacja jasna i karnacja ciemna
+1FAF1 1F3FC 200D 1FAF2 1F3FB	uścisk dłoni: karnacja średnio jasna i karnacja jasna
+1FAF1 1F3FC 200D 1FAF2 1F3FD	uścisk dłoni: karnacja średnio jasna i karnacja średnia
+1FAF1 1F3FC 200D 1FAF2 1F3FE	uścisk dłoni: karnacja średnio jasna i karnacja średnio ciemna
+1FAF1 1F3FC 200D 1FAF2 1F3FF	uścisk dłoni: karnacja średnio jasna i karnacja ciemna
+1FAF1 1F3FD 200D 1FAF2 1F3FB	uścisk dłoni: karnacja średnia i karnacja jasna
+1FAF1 1F3FD 200D 1FAF2 1F3FC	uścisk dłoni: karnacja średnia i karnacja średnio jasna
+1FAF1 1F3FD 200D 1FAF2 1F3FE	uścisk dłoni: karnacja średnia i karnacja średnio ciemna
+1FAF1 1F3FD 200D 1FAF2 1F3FF	uścisk dłoni: karnacja średnia i karnacja ciemna
+1FAF1 1F3FE 200D 1FAF2 1F3FB	uścisk dłoni: karnacja średnio ciemna i karnacja jasna
+1FAF1 1F3FE 200D 1FAF2 1F3FC	uścisk dłoni: karnacja średnio ciemna i karnacja średnio jasna
+1FAF1 1F3FE 200D 1FAF2 1F3FD	uścisk dłoni: karnacja średnio ciemna i karnacja średnia
+1FAF1 1F3FE 200D 1FAF2 1F3FF	uścisk dłoni: karnacja średnio ciemna i karnacja ciemna
+1FAF1 1F3FF 200D 1FAF2 1F3FB	uścisk dłoni: karnacja ciemna i karnacja jasna
+1FAF1 1F3FF 200D 1FAF2 1F3FC	uścisk dłoni: karnacja ciemna i karnacja średnio jasna
+1FAF1 1F3FF 200D 1FAF2 1F3FD	uścisk dłoni: karnacja ciemna i karnacja średnia
+1FAF1 1F3FF 200D 1FAF2 1F3FE	uścisk dłoni: karnacja ciemna i karnacja średnio ciemna
+1F64F	złożone ręce
+1F64F 1F3FB	złożone ręce: karnacja jasna
+1F64F 1F3FC	złożone ręce: karnacja średnio jasna
+1F64F 1F3FD	złożone ręce: karnacja średnia
+1F64F 1F3FE	złożone ręce: karnacja średnio ciemna
+1F64F 1F3FF	złożone ręce: karnacja ciemna
+270D	pisząca dłoń
+270D 1F3FB	pisząca dłoń: karnacja jasna
+270D 1F3FC	pisząca dłoń: karnacja średnio jasna
+270D 1F3FD	pisząca dłoń: karnacja średnia
+270D 1F3FE	pisząca dłoń: karnacja średnio ciemna
+270D 1F3FF	pisząca dłoń: karnacja ciemna
+1F485	lakier do paznokci
+1F485 1F3FB	lakier do paznokci: karnacja jasna
+1F485 1F3FC	lakier do paznokci: karnacja średnio jasna
+1F485 1F3FD	lakier do paznokci: karnacja średnia
+1F485 1F3FE	lakier do paznokci: karnacja średnio ciemna
+1F485 1F3FF	lakier do paznokci: karnacja ciemna
+1F933	selfie
+1F933 1F3FB	selfie: karnacja jasna
+1F933 1F3FC	selfie: karnacja średnio jasna
+1F933 1F3FD	selfie: karnacja średnia
+1F933 1F3FE	selfie: karnacja średnio ciemna
+1F933 1F3FF	selfie: karnacja ciemna
+1F4AA	napięty biceps
+1F4AA 1F3FB	napięty biceps: karnacja jasna
+1F4AA 1F3FC	napięty biceps: karnacja średnio jasna
+1F4AA 1F3FD	napięty biceps: karnacja średnia
+1F4AA 1F3FE	napięty biceps: karnacja średnio ciemna
+1F4AA 1F3FF	napięty biceps: karnacja ciemna
+1F9BE	mechaniczne ramię
+1F9BF	proteza nogi
+1F9B5	noga
+1F9B5 1F3FB	noga: karnacja jasna
+1F9B5 1F3FC	noga: karnacja średnio jasna
+1F9B5 1F3FD	noga: karnacja średnia
+1F9B5 1F3FE	noga: karnacja średnio ciemna
+1F9B5 1F3FF	noga: karnacja ciemna
+1F9B6	stopa
+1F9B6 1F3FB	stopa: karnacja jasna
+1F9B6 1F3FC	stopa: karnacja średnio jasna
+1F9B6 1F3FD	stopa: karnacja średnia
+1F9B6 1F3FE	stopa: karnacja średnio ciemna
+1F9B6 1F3FF	stopa: karnacja ciemna
+1F442	ucho
+1F442 1F3FB	ucho: karnacja jasna
+1F442 1F3FC	ucho: karnacja średnio jasna
+1F442 1F3FD	ucho: karnacja średnia
+1F442 1F3FE	ucho: karnacja średnio ciemna
+1F442 1F3FF	ucho: karnacja ciemna
+1F9BB	ucho z aparatem słuchowym
+1F9BB 1F3FB	ucho z aparatem słuchowym: karnacja jasna
+1F9BB 1F3FC	ucho z aparatem słuchowym: karnacja średnio jasna
+1F9BB 1F3FD	ucho z aparatem słuchowym: karnacja średnia
+1F9BB 1F3FE	ucho z aparatem słuchowym: karnacja średnio ciemna
+1F9BB 1F3FF	ucho z aparatem słuchowym: karnacja ciemna
+1F443	nos
+1F443 1F3FB	nos: karnacja jasna
+1F443 1F3FC	nos: karnacja średnio jasna
+1F443 1F3FD	nos: karnacja średnia
+1F443 1F3FE	nos: karnacja średnio ciemna
+1F443 1F3FF	nos: karnacja ciemna
+1F9E0	mózg
+1FAC0	serce
+1FAC1	płuca
+1F9B7	ząb
+1F9B4	kość
+1F440	oczy
+1F441	oko
+1F445	język
+1F444	usta
+1FAE6	przygryzanie wargi
+1F476	niemowlę
+1F476 1F3FB	niemowlę: karnacja jasna
+1F476 1F3FC	niemowlę: karnacja średnio jasna
+1F476 1F3FD	niemowlę: karnacja średnia
+1F476 1F3FE	niemowlę: karnacja średnio ciemna
+1F476 1F3FF	niemowlę: karnacja ciemna
+1F9D2	dziecko
+1F9D2 1F3FB	dziecko: karnacja jasna
+1F9D2 1F3FC	dziecko: karnacja średnio jasna
+1F9D2 1F3FD	dziecko: karnacja średnia
+1F9D2 1F3FE	dziecko: karnacja średnio ciemna
+1F9D2 1F3FF	dziecko: karnacja ciemna
+1F466	chłopiec
+1F466 1F3FB	chłopiec: karnacja jasna
+1F466 1F3FC	chłopiec: karnacja średnio jasna
+1F466 1F3FD	chłopiec: karnacja średnia
+1F466 1F3FE	chłopiec: karnacja średnio ciemna
+1F466 1F3FF	chłopiec: karnacja ciemna
+1F467	dziewczynka
+1F467 1F3FB	dziewczynka: karnacja jasna
+1F467 1F3FC	dziewczynka: karnacja średnio jasna
+1F467 1F3FD	dziewczynka: karnacja średnia
+1F467 1F3FE	dziewczynka: karnacja średnio ciemna
+1F467 1F3FF	dziewczynka: karnacja ciemna
+1F9D1	dorosły
+1F9D1 1F3FB	dorosły: karnacja jasna
+1F9D1 1F3FC	dorosły: karnacja średnio jasna
+1F9D1 1F3FD	dorosły: karnacja średnia
+1F9D1 1F3FE	dorosły: karnacja średnio ciemna
+1F9D1 1F3FF	dorosły: karnacja ciemna
+1F471	osoba z włosami blond
+1F471 1F3FB	osoba z włosami blond: karnacja jasna
+1F471 1F3FC	osoba z włosami blond: karnacja średnio jasna
+1F471 1F3FD	osoba z włosami blond: karnacja średnia
+1F471 1F3FE	osoba z włosami blond: karnacja średnio ciemna
+1F471 1F3FF	osoba z włosami blond: karnacja ciemna
+1F468	mężczyzna
+1F468 1F3FB	mężczyzna: karnacja jasna
+1F468 1F3FC	mężczyzna: karnacja średnio jasna
+1F468 1F3FD	mężczyzna: karnacja średnia
+1F468 1F3FE	mężczyzna: karnacja średnio ciemna
+1F468 1F3FF	mężczyzna: karnacja ciemna
+1F9D4	osoba z brodą
+1F9D4 1F3FB	osoba z brodą: karnacja jasna
+1F9D4 1F3FC	osoba z brodą: karnacja średnio jasna
+1F9D4 1F3FD	osoba z brodą: karnacja średnia
+1F9D4 1F3FE	osoba z brodą: karnacja średnio ciemna
+1F9D4 1F3FF	osoba z brodą: karnacja ciemna
+1F9D4 200D 2642	mężczyzna z brodą
+1F9D4 1F3FB 200D 2642	mężczyzna z brodą: karnacja jasna
+1F9D4 1F3FC 200D 2642	mężczyzna z brodą: karnacja średnio jasna
+1F9D4 1F3FD 200D 2642	mężczyzna z brodą: karnacja średnia
+1F9D4 1F3FE 200D 2642	mężczyzna z brodą: karnacja średnio ciemna
+1F9D4 1F3FF 200D 2642	mężczyzna z brodą: karnacja ciemna
+1F9D4 200D 2640	kobieta z brodą
+1F9D4 1F3FB 200D 2640	kobieta z brodą: karnacja jasna
+1F9D4 1F3FC 200D 2640	kobieta z brodą: karnacja średnio jasna
+1F9D4 1F3FD 200D 2640	kobieta z brodą: karnacja średnia
+1F9D4 1F3FE 200D 2640	kobieta z brodą: karnacja średnio ciemna
+1F9D4 1F3FF 200D 2640	kobieta z brodą: karnacja ciemna
+1F468 200D 1F9B0	mężczyzna: rude włosy
+1F468 1F3FB 200D 1F9B0	mężczyzna: karnacja jasna i rude włosy
+1F468 1F3FC 200D 1F9B0	mężczyzna: karnacja średnio jasna i rude włosy
+1F468 1F3FD 200D 1F9B0	mężczyzna: karnacja średnia i rude włosy
+1F468 1F3FE 200D 1F9B0	mężczyzna: karnacja średnio ciemna i rude włosy
+1F468 1F3FF 200D 1F9B0	mężczyzna: karnacja ciemna i rude włosy
+1F468 200D 1F9B1	mężczyzna: kręcone włosy
+1F468 1F3FB 200D 1F9B1	mężczyzna: karnacja jasna i kręcone włosy
+1F468 1F3FC 200D 1F9B1	mężczyzna: karnacja średnio jasna i kręcone włosy
+1F468 1F3FD 200D 1F9B1	mężczyzna: karnacja średnia i kręcone włosy
+1F468 1F3FE 200D 1F9B1	mężczyzna: karnacja średnio ciemna i kręcone włosy
+1F468 1F3FF 200D 1F9B1	mężczyzna: karnacja ciemna i kręcone włosy
+1F468 200D 1F9B3	mężczyzna: białe włosy
+1F468 1F3FB 200D 1F9B3	mężczyzna: karnacja jasna i białe włosy
+1F468 1F3FC 200D 1F9B3	mężczyzna: karnacja średnio jasna i białe włosy
+1F468 1F3FD 200D 1F9B3	mężczyzna: karnacja średnia i białe włosy
+1F468 1F3FE 200D 1F9B3	mężczyzna: karnacja średnio ciemna i białe włosy
+1F468 1F3FF 200D 1F9B3	mężczyzna: karnacja ciemna i białe włosy
+1F468 200D 1F9B2	mężczyzna: łysy
+1F468 1F3FB 200D 1F9B2	mężczyzna: karnacja jasna i łysy
+1F468 1F3FC 200D 1F9B2	mężczyzna: karnacja średnio jasna i łysy
+1F468 1F3FD 200D 1F9B2	mężczyzna: karnacja średnia i łysy
+1F468 1F3FE 200D 1F9B2	mężczyzna: karnacja średnio ciemna i łysy
+1F468 1F3FF 200D 1F9B2	mężczyzna: karnacja ciemna i łysy
+1F469	kobieta
+1F469 1F3FB	kobieta: karnacja jasna
+1F469 1F3FC	kobieta: karnacja średnio jasna
+1F469 1F3FD	kobieta: karnacja średnia
+1F469 1F3FE	kobieta: karnacja średnio ciemna
+1F469 1F3FF	kobieta: karnacja ciemna
+1F469 200D 1F9B0	kobieta: rude włosy
+1F469 1F3FB 200D 1F9B0	kobieta: karnacja jasna i rude włosy
+1F469 1F3FC 200D 1F9B0	kobieta: karnacja średnio jasna i rude włosy
+1F469 1F3FD 200D 1F9B0	kobieta: karnacja średnia i rude włosy
+1F469 1F3FE 200D 1F9B0	kobieta: karnacja średnio ciemna i rude włosy
+1F469 1F3FF 200D 1F9B0	kobieta: karnacja ciemna i rude włosy
+1F9D1 200D 1F9B0	dorosły: rude włosy
+1F9D1 1F3FB 200D 1F9B0	dorosły: karnacja jasna i rude włosy
+1F9D1 1F3FC 200D 1F9B0	dorosły: karnacja średnio jasna i rude włosy
+1F9D1 1F3FD 200D 1F9B0	dorosły: karnacja średnia i rude włosy
+1F9D1 1F3FE 200D 1F9B0	dorosły: karnacja średnio ciemna i rude włosy
+1F9D1 1F3FF 200D 1F9B0	dorosły: karnacja ciemna i rude włosy
+1F469 200D 1F9B1	kobieta: kręcone włosy
+1F469 1F3FB 200D 1F9B1	kobieta: karnacja jasna i kręcone włosy
+1F469 1F3FC 200D 1F9B1	kobieta: karnacja średnio jasna i kręcone włosy
+1F469 1F3FD 200D 1F9B1	kobieta: karnacja średnia i kręcone włosy
+1F469 1F3FE 200D 1F9B1	kobieta: karnacja średnio ciemna i kręcone włosy
+1F469 1F3FF 200D 1F9B1	kobieta: karnacja ciemna i kręcone włosy
+1F9D1 200D 1F9B1	dorosły: kręcone włosy
+1F9D1 1F3FB 200D 1F9B1	dorosły: karnacja jasna i kręcone włosy
+1F9D1 1F3FC 200D 1F9B1	dorosły: karnacja średnio jasna i kręcone włosy
+1F9D1 1F3FD 200D 1F9B1	dorosły: karnacja średnia i kręcone włosy
+1F9D1 1F3FE 200D 1F9B1	dorosły: karnacja średnio ciemna i kręcone włosy
+1F9D1 1F3FF 200D 1F9B1	dorosły: karnacja ciemna i kręcone włosy
+1F469 200D 1F9B3	kobieta: białe włosy
+1F469 1F3FB 200D 1F9B3	kobieta: karnacja jasna i białe włosy
+1F469 1F3FC 200D 1F9B3	kobieta: karnacja średnio jasna i białe włosy
+1F469 1F3FD 200D 1F9B3	kobieta: karnacja średnia i białe włosy
+1F469 1F3FE 200D 1F9B3	kobieta: karnacja średnio ciemna i białe włosy
+1F469 1F3FF 200D 1F9B3	kobieta: karnacja ciemna i białe włosy
+1F9D1 200D 1F9B3	dorosły: białe włosy
+1F9D1 1F3FB 200D 1F9B3	dorosły: karnacja jasna i białe włosy
+1F9D1 1F3FC 200D 1F9B3	dorosły: karnacja średnio jasna i białe włosy
+1F9D1 1F3FD 200D 1F9B3	dorosły: karnacja średnia i białe włosy
+1F9D1 1F3FE 200D 1F9B3	dorosły: karnacja średnio ciemna i białe włosy
+1F9D1 1F3FF 200D 1F9B3	dorosły: karnacja ciemna i białe włosy
+1F469 200D 1F9B2	kobieta: łysy
+1F469 1F3FB 200D 1F9B2	kobieta: karnacja jasna i łysy
+1F469 1F3FC 200D 1F9B2	kobieta: karnacja średnio jasna i łysy
+1F469 1F3FD 200D 1F9B2	kobieta: karnacja średnia i łysy
+1F469 1F3FE 200D 1F9B2	kobieta: karnacja średnio ciemna i łysy
+1F469 1F3FF 200D 1F9B2	kobieta: karnacja ciemna i łysy
+1F9D1 200D 1F9B2	dorosły: łysy
+1F9D1 1F3FB 200D 1F9B2	dorosły: karnacja jasna i łysy
+1F9D1 1F3FC 200D 1F9B2	dorosły: karnacja średnio jasna i łysy
+1F9D1 1F3FD 200D 1F9B2	dorosły: karnacja średnia i łysy
+1F9D1 1F3FE 200D 1F9B2	dorosły: karnacja średnio ciemna i łysy
+1F9D1 1F3FF 200D 1F9B2	dorosły: karnacja ciemna i łysy
+1F471 200D 2640	blondynka
+1F471 1F3FB 200D 2640	blondynka: karnacja jasna
+1F471 1F3FC 200D 2640	blondynka: karnacja średnio jasna
+1F471 1F3FD 200D 2640	blondynka: karnacja średnia
+1F471 1F3FE 200D 2640	blondynka: karnacja średnio ciemna
+1F471 1F3FF 200D 2640	blondynka: karnacja ciemna
+1F471 200D 2642	blondyn
+1F471 1F3FB 200D 2642	blondyn: karnacja jasna
+1F471 1F3FC 200D 2642	blondyn: karnacja średnio jasna
+1F471 1F3FD 200D 2642	blondyn: karnacja średnia
+1F471 1F3FE 200D 2642	blondyn: karnacja średnio ciemna
+1F471 1F3FF 200D 2642	blondyn: karnacja ciemna
+1F9D3	starsza osoba
+1F9D3 1F3FB	starsza osoba: karnacja jasna
+1F9D3 1F3FC	starsza osoba: karnacja średnio jasna
+1F9D3 1F3FD	starsza osoba: karnacja średnia
+1F9D3 1F3FE	starsza osoba: karnacja średnio ciemna
+1F9D3 1F3FF	starsza osoba: karnacja ciemna
+1F474	starszy mężczyzna
+1F474 1F3FB	starszy mężczyzna: karnacja jasna
+1F474 1F3FC	starszy mężczyzna: karnacja średnio jasna
+1F474 1F3FD	starszy mężczyzna: karnacja średnia
+1F474 1F3FE	starszy mężczyzna: karnacja średnio ciemna
+1F474 1F3FF	starszy mężczyzna: karnacja ciemna
+1F475	starsza kobieta
+1F475 1F3FB	starsza kobieta: karnacja jasna
+1F475 1F3FC	starsza kobieta: karnacja średnio jasna
+1F475 1F3FD	starsza kobieta: karnacja średnia
+1F475 1F3FE	starsza kobieta: karnacja średnio ciemna
+1F475 1F3FF	starsza kobieta: karnacja ciemna
+1F64D	zachmurzona osoba
+1F64D 1F3FB	zachmurzona osoba: karnacja jasna
+1F64D 1F3FC	zachmurzona osoba: karnacja średnio jasna
+1F64D 1F3FD	zachmurzona osoba: karnacja średnia
+1F64D 1F3FE	zachmurzona osoba: karnacja średnio ciemna
+1F64D 1F3FF	zachmurzona osoba: karnacja ciemna
+1F64D 200D 2642	zachmurzony mężczyzna
+1F64D 1F3FB 200D 2642	zachmurzony mężczyzna: karnacja jasna
+1F64D 1F3FC 200D 2642	zachmurzony mężczyzna: karnacja średnio jasna
+1F64D 1F3FD 200D 2642	zachmurzony mężczyzna: karnacja średnia
+1F64D 1F3FE 200D 2642	zachmurzony mężczyzna: karnacja średnio ciemna
+1F64D 1F3FF 200D 2642	zachmurzony mężczyzna: karnacja ciemna
+1F64D 200D 2640	zachmurzona kobieta
+1F64D 1F3FB 200D 2640	zachmurzona kobieta: karnacja jasna
+1F64D 1F3FC 200D 2640	zachmurzona kobieta: karnacja średnio jasna
+1F64D 1F3FD 200D 2640	zachmurzona kobieta: karnacja średnia
+1F64D 1F3FE 200D 2640	zachmurzona kobieta: karnacja średnio ciemna
+1F64D 1F3FF 200D 2640	zachmurzona kobieta: karnacja ciemna
+1F64E	nadąsana osoba
+1F64E 1F3FB	nadąsana osoba: karnacja jasna
+1F64E 1F3FC	nadąsana osoba: karnacja średnio jasna
+1F64E 1F3FD	nadąsana osoba: karnacja średnia
+1F64E 1F3FE	nadąsana osoba: karnacja średnio ciemna
+1F64E 1F3FF	nadąsana osoba: karnacja ciemna
+1F64E 200D 2642	nadąsany mężczyzna
+1F64E 1F3FB 200D 2642	nadąsany mężczyzna: karnacja jasna
+1F64E 1F3FC 200D 2642	nadąsany mężczyzna: karnacja średnio jasna
+1F64E 1F3FD 200D 2642	nadąsany mężczyzna: karnacja średnia
+1F64E 1F3FE 200D 2642	nadąsany mężczyzna: karnacja średnio ciemna
+1F64E 1F3FF 200D 2642	nadąsany mężczyzna: karnacja ciemna
+1F64E 200D 2640	nadąsana kobieta
+1F64E 1F3FB 200D 2640	nadąsana kobieta: karnacja jasna
+1F64E 1F3FC 200D 2640	nadąsana kobieta: karnacja średnio jasna
+1F64E 1F3FD 200D 2640	nadąsana kobieta: karnacja średnia
+1F64E 1F3FE 200D 2640	nadąsana kobieta: karnacja średnio ciemna
+1F64E 1F3FF 200D 2640	nadąsana kobieta: karnacja ciemna
+1F645	osoba pokazująca gest NIE
+1F645 1F3FB	osoba pokazująca gest NIE: karnacja jasna
+1F645 1F3FC	osoba pokazująca gest NIE: karnacja średnio jasna
+1F645 1F3FD	osoba pokazująca gest NIE: karnacja średnia
+1F645 1F3FE	osoba pokazująca gest NIE: karnacja średnio ciemna
+1F645 1F3FF	osoba pokazująca gest NIE: karnacja ciemna
+1F645 200D 2642	mężczyzna pokazujący gest NIE
+1F645 1F3FB 200D 2642	mężczyzna pokazujący gest NIE: karnacja jasna
+1F645 1F3FC 200D 2642	mężczyzna pokazujący gest NIE: karnacja średnio jasna
+1F645 1F3FD 200D 2642	mężczyzna pokazujący gest NIE: karnacja średnia
+1F645 1F3FE 200D 2642	mężczyzna pokazujący gest NIE: karnacja średnio ciemna
+1F645 1F3FF 200D 2642	mężczyzna pokazujący gest NIE: karnacja ciemna
+1F645 200D 2640	kobieta pokazująca gest NIE
+1F645 1F3FB 200D 2640	kobieta pokazująca gest NIE: karnacja jasna
+1F645 1F3FC 200D 2640	kobieta pokazująca gest NIE: karnacja średnio jasna
+1F645 1F3FD 200D 2640	kobieta pokazująca gest NIE: karnacja średnia
+1F645 1F3FE 200D 2640	kobieta pokazująca gest NIE: karnacja średnio ciemna
+1F645 1F3FF 200D 2640	kobieta pokazująca gest NIE: karnacja ciemna
+1F646	osoba pokazująca gest OK
+1F646 1F3FB	osoba pokazująca gest OK: karnacja jasna
+1F646 1F3FC	osoba pokazująca gest OK: karnacja średnio jasna
+1F646 1F3FD	osoba pokazująca gest OK: karnacja średnia
+1F646 1F3FE	osoba pokazująca gest OK: karnacja średnio ciemna
+1F646 1F3FF	osoba pokazująca gest OK: karnacja ciemna
+1F646 200D 2642	mężczyzna pokazujący gest OK
+1F646 1F3FB 200D 2642	mężczyzna pokazujący gest OK: karnacja jasna
+1F646 1F3FC 200D 2642	mężczyzna pokazujący gest OK: karnacja średnio jasna
+1F646 1F3FD 200D 2642	mężczyzna pokazujący gest OK: karnacja średnia
+1F646 1F3FE 200D 2642	mężczyzna pokazujący gest OK: karnacja średnio ciemna
+1F646 1F3FF 200D 2642	mężczyzna pokazujący gest OK: karnacja ciemna
+1F646 200D 2640	kobieta pokazująca gest OK
+1F646 1F3FB 200D 2640	kobieta pokazująca gest OK: karnacja jasna
+1F646 1F3FC 200D 2640	kobieta pokazująca gest OK: karnacja średnio jasna
+1F646 1F3FD 200D 2640	kobieta pokazująca gest OK: karnacja średnia
+1F646 1F3FE 200D 2640	kobieta pokazująca gest OK: karnacja średnio ciemna
+1F646 1F3FF 200D 2640	kobieta pokazująca gest OK: karnacja ciemna
+1F481	osoba z wystawioną dłonią
+1F481 1F3FB	osoba z wystawioną dłonią: karnacja jasna
+1F481 1F3FC	osoba z wystawioną dłonią: karnacja średnio jasna
+1F481 1F3FD	osoba z wystawioną dłonią: karnacja średnia
+1F481 1F3FE	osoba z wystawioną dłonią: karnacja średnio ciemna
+1F481 1F3FF	osoba z wystawioną dłonią: karnacja ciemna
+1F481 200D 2642	mężczyzna z wystawioną dłonią
+1F481 1F3FB 200D 2642	mężczyzna z wystawioną dłonią: karnacja jasna
+1F481 1F3FC 200D 2642	mężczyzna z wystawioną dłonią: karnacja średnio jasna
+1F481 1F3FD 200D 2642	mężczyzna z wystawioną dłonią: karnacja średnia
+1F481 1F3FE 200D 2642	mężczyzna z wystawioną dłonią: karnacja średnio ciemna
+1F481 1F3FF 200D 2642	mężczyzna z wystawioną dłonią: karnacja ciemna
+1F481 200D 2640	kobieta z wystawioną dłonią
+1F481 1F3FB 200D 2640	kobieta z wystawioną dłonią: karnacja jasna
+1F481 1F3FC 200D 2640	kobieta z wystawioną dłonią: karnacja średnio jasna
+1F481 1F3FD 200D 2640	kobieta z wystawioną dłonią: karnacja średnia
+1F481 1F3FE 200D 2640	kobieta z wystawioną dłonią: karnacja średnio ciemna
+1F481 1F3FF 200D 2640	kobieta z wystawioną dłonią: karnacja ciemna
+1F64B	osoba podnosząca rękę
+1F64B 1F3FB	osoba podnosząca rękę: karnacja jasna
+1F64B 1F3FC	osoba podnosząca rękę: karnacja średnio jasna
+1F64B 1F3FD	osoba podnosząca rękę: karnacja średnia
+1F64B 1F3FE	osoba podnosząca rękę: karnacja średnio ciemna
+1F64B 1F3FF	osoba podnosząca rękę: karnacja ciemna
+1F64B 200D 2642	mężczyzna podnoszący rękę
+1F64B 1F3FB 200D 2642	mężczyzna podnoszący rękę: karnacja jasna
+1F64B 1F3FC 200D 2642	mężczyzna podnoszący rękę: karnacja średnio jasna
+1F64B 1F3FD 200D 2642	mężczyzna podnoszący rękę: karnacja średnia
+1F64B 1F3FE 200D 2642	mężczyzna podnoszący rękę: karnacja średnio ciemna
+1F64B 1F3FF 200D 2642	mężczyzna podnoszący rękę: karnacja ciemna
+1F64B 200D 2640	kobieta podnosząca rękę
+1F64B 1F3FB 200D 2640	kobieta podnosząca rękę: karnacja jasna
+1F64B 1F3FC 200D 2640	kobieta podnosząca rękę: karnacja średnio jasna
+1F64B 1F3FD 200D 2640	kobieta podnosząca rękę: karnacja średnia
+1F64B 1F3FE 200D 2640	kobieta podnosząca rękę: karnacja średnio ciemna
+1F64B 1F3FF 200D 2640	kobieta podnosząca rękę: karnacja ciemna
+1F9CF	osoba głucha
+1F9CF 1F3FB	osoba głucha: karnacja jasna
+1F9CF 1F3FC	osoba głucha: karnacja średnio jasna
+1F9CF 1F3FD	osoba głucha: karnacja średnia
+1F9CF 1F3FE	osoba głucha: karnacja średnio ciemna
+1F9CF 1F3FF	osoba głucha: karnacja ciemna
+1F9CF 200D 2642	głuchy mężczyzna
+1F9CF 1F3FB 200D 2642	głuchy mężczyzna: karnacja jasna
+1F9CF 1F3FC 200D 2642	głuchy mężczyzna: karnacja średnio jasna
+1F9CF 1F3FD 200D 2642	głuchy mężczyzna: karnacja średnia
+1F9CF 1F3FE 200D 2642	głuchy mężczyzna: karnacja średnio ciemna
+1F9CF 1F3FF 200D 2642	głuchy mężczyzna: karnacja ciemna
+1F9CF 200D 2640	głucha kobieta
+1F9CF 1F3FB 200D 2640	głucha kobieta: karnacja jasna
+1F9CF 1F3FC 200D 2640	głucha kobieta: karnacja średnio jasna
+1F9CF 1F3FD 200D 2640	głucha kobieta: karnacja średnia
+1F9CF 1F3FE 200D 2640	głucha kobieta: karnacja średnio ciemna
+1F9CF 1F3FF 200D 2640	głucha kobieta: karnacja ciemna
+1F647	osoba w ukłonie
+1F647 1F3FB	osoba w ukłonie: karnacja jasna
+1F647 1F3FC	osoba w ukłonie: karnacja średnio jasna
+1F647 1F3FD	osoba w ukłonie: karnacja średnia
+1F647 1F3FE	osoba w ukłonie: karnacja średnio ciemna
+1F647 1F3FF	osoba w ukłonie: karnacja ciemna
+1F647 200D 2642	mężczyzna w ukłonie
+1F647 1F3FB 200D 2642	mężczyzna w ukłonie: karnacja jasna
+1F647 1F3FC 200D 2642	mężczyzna w ukłonie: karnacja średnio jasna
+1F647 1F3FD 200D 2642	mężczyzna w ukłonie: karnacja średnia
+1F647 1F3FE 200D 2642	mężczyzna w ukłonie: karnacja średnio ciemna
+1F647 1F3FF 200D 2642	mężczyzna w ukłonie: karnacja ciemna
+1F647 200D 2640	kobieta w ukłonie
+1F647 1F3FB 200D 2640	kobieta w ukłonie: karnacja jasna
+1F647 1F3FC 200D 2640	kobieta w ukłonie: karnacja średnio jasna
+1F647 1F3FD 200D 2640	kobieta w ukłonie: karnacja średnia
+1F647 1F3FE 200D 2640	kobieta w ukłonie: karnacja średnio ciemna
+1F647 1F3FF 200D 2640	kobieta w ukłonie: karnacja ciemna
+1F926	osoba trzymająca się za czoło
+1F926 1F3FB	osoba trzymająca się za czoło: karnacja jasna
+1F926 1F3FC	osoba trzymająca się za czoło: karnacja średnio jasna
+1F926 1F3FD	osoba trzymająca się za czoło: karnacja średnia
+1F926 1F3FE	osoba trzymająca się za czoło: karnacja średnio ciemna
+1F926 1F3FF	osoba trzymająca się za czoło: karnacja ciemna
+1F926 200D 2642	mężczyzna trzymający się za czoło
+1F926 1F3FB 200D 2642	mężczyzna trzymający się za czoło: karnacja jasna
+1F926 1F3FC 200D 2642	mężczyzna trzymający się za czoło: karnacja średnio jasna
+1F926 1F3FD 200D 2642	mężczyzna trzymający się za czoło: karnacja średnia
+1F926 1F3FE 200D 2642	mężczyzna trzymający się za czoło: karnacja średnio ciemna
+1F926 1F3FF 200D 2642	mężczyzna trzymający się za czoło: karnacja ciemna
+1F926 200D 2640	kobieta trzymająca się za czoło
+1F926 1F3FB 200D 2640	kobieta trzymająca się za czoło: karnacja jasna
+1F926 1F3FC 200D 2640	kobieta trzymająca się za czoło: karnacja średnio jasna
+1F926 1F3FD 200D 2640	kobieta trzymająca się za czoło: karnacja średnia
+1F926 1F3FE 200D 2640	kobieta trzymająca się za czoło: karnacja średnio ciemna
+1F926 1F3FF 200D 2640	kobieta trzymająca się za czoło: karnacja ciemna
+1F937	osoba wzruszająca ramionami
+1F937 1F3FB	osoba wzruszająca ramionami: karnacja jasna
+1F937 1F3FC	osoba wzruszająca ramionami: karnacja średnio jasna
+1F937 1F3FD	osoba wzruszająca ramionami: karnacja średnia
+1F937 1F3FE	osoba wzruszająca ramionami: karnacja średnio ciemna
+1F937 1F3FF	osoba wzruszająca ramionami: karnacja ciemna
+1F937 200D 2642	mężczyzna wzruszający ramionami
+1F937 1F3FB 200D 2642	mężczyzna wzruszający ramionami: karnacja jasna
+1F937 1F3FC 200D 2642	mężczyzna wzruszający ramionami: karnacja średnio jasna
+1F937 1F3FD 200D 2642	mężczyzna wzruszający ramionami: karnacja średnia
+1F937 1F3FE 200D 2642	mężczyzna wzruszający ramionami: karnacja średnio ciemna
+1F937 1F3FF 200D 2642	mężczyzna wzruszający ramionami: karnacja ciemna
+1F937 200D 2640	kobieta wzruszająca ramionami
+1F937 1F3FB 200D 2640	kobieta wzruszająca ramionami: karnacja jasna
+1F937 1F3FC 200D 2640	kobieta wzruszająca ramionami: karnacja średnio jasna
+1F937 1F3FD 200D 2640	kobieta wzruszająca ramionami: karnacja średnia
+1F937 1F3FE 200D 2640	kobieta wzruszająca ramionami: karnacja średnio ciemna
+1F937 1F3FF 200D 2640	kobieta wzruszająca ramionami: karnacja ciemna
+1F9D1 200D 2695	pracownik służby zdrowia
+1F9D1 1F3FB 200D 2695	pracownik służby zdrowia: karnacja jasna
+1F9D1 1F3FC 200D 2695	pracownik służby zdrowia: karnacja średnio jasna
+1F9D1 1F3FD 200D 2695	pracownik służby zdrowia: karnacja średnia
+1F9D1 1F3FE 200D 2695	pracownik służby zdrowia: karnacja średnio ciemna
+1F9D1 1F3FF 200D 2695	pracownik służby zdrowia: karnacja ciemna
+1F468 200D 2695	lekarz
+1F468 1F3FB 200D 2695	lekarz: karnacja jasna
+1F468 1F3FC 200D 2695	lekarz: karnacja średnio jasna
+1F468 1F3FD 200D 2695	lekarz: karnacja średnia
+1F468 1F3FE 200D 2695	lekarz: karnacja średnio ciemna
+1F468 1F3FF 200D 2695	lekarz: karnacja ciemna
+1F469 200D 2695	lekarka
+1F469 1F3FB 200D 2695	lekarka: karnacja jasna
+1F469 1F3FC 200D 2695	lekarka: karnacja średnio jasna
+1F469 1F3FD 200D 2695	lekarka: karnacja średnia
+1F469 1F3FE 200D 2695	lekarka: karnacja średnio ciemna
+1F469 1F3FF 200D 2695	lekarka: karnacja ciemna
+1F9D1 200D 1F393	student
+1F9D1 1F3FB 200D 1F393	student: karnacja jasna
+1F9D1 1F3FC 200D 1F393	student: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F393	student: karnacja średnia
+1F9D1 1F3FE 200D 1F393	student: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F393	student: karnacja ciemna
+1F468 200D 1F393	mężczyzna student
+1F468 1F3FB 200D 1F393	mężczyzna student: karnacja jasna
+1F468 1F3FC 200D 1F393	mężczyzna student: karnacja średnio jasna
+1F468 1F3FD 200D 1F393	mężczyzna student: karnacja średnia
+1F468 1F3FE 200D 1F393	mężczyzna student: karnacja średnio ciemna
+1F468 1F3FF 200D 1F393	mężczyzna student: karnacja ciemna
+1F469 200D 1F393	studentka
+1F469 1F3FB 200D 1F393	studentka: karnacja jasna
+1F469 1F3FC 200D 1F393	studentka: karnacja średnio jasna
+1F469 1F3FD 200D 1F393	studentka: karnacja średnia
+1F469 1F3FE 200D 1F393	studentka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F393	studentka: karnacja ciemna
+1F9D1 200D 1F3EB	nauczyciel
+1F9D1 1F3FB 200D 1F3EB	nauczyciel: karnacja jasna
+1F9D1 1F3FC 200D 1F3EB	nauczyciel: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F3EB	nauczyciel: karnacja średnia
+1F9D1 1F3FE 200D 1F3EB	nauczyciel: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F3EB	nauczyciel: karnacja ciemna
+1F468 200D 1F3EB	mężczyzna nauczyciel
+1F468 1F3FB 200D 1F3EB	mężczyzna nauczyciel: karnacja jasna
+1F468 1F3FC 200D 1F3EB	mężczyzna nauczyciel: karnacja średnio jasna
+1F468 1F3FD 200D 1F3EB	mężczyzna nauczyciel: karnacja średnia
+1F468 1F3FE 200D 1F3EB	mężczyzna nauczyciel: karnacja średnio ciemna
+1F468 1F3FF 200D 1F3EB	mężczyzna nauczyciel: karnacja ciemna
+1F469 200D 1F3EB	nauczycielka
+1F469 1F3FB 200D 1F3EB	nauczycielka: karnacja jasna
+1F469 1F3FC 200D 1F3EB	nauczycielka: karnacja średnio jasna
+1F469 1F3FD 200D 1F3EB	nauczycielka: karnacja średnia
+1F469 1F3FE 200D 1F3EB	nauczycielka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F3EB	nauczycielka: karnacja ciemna
+1F9D1 200D 2696	sędzia
+1F9D1 1F3FB 200D 2696	sędzia: karnacja jasna
+1F9D1 1F3FC 200D 2696	sędzia: karnacja średnio jasna
+1F9D1 1F3FD 200D 2696	sędzia: karnacja średnia
+1F9D1 1F3FE 200D 2696	sędzia: karnacja średnio ciemna
+1F9D1 1F3FF 200D 2696	sędzia: karnacja ciemna
+1F468 200D 2696	mężczyzna sędzia
+1F468 1F3FB 200D 2696	mężczyzna sędzia: karnacja jasna
+1F468 1F3FC 200D 2696	mężczyzna sędzia: karnacja średnio jasna
+1F468 1F3FD 200D 2696	mężczyzna sędzia: karnacja średnia
+1F468 1F3FE 200D 2696	mężczyzna sędzia: karnacja średnio ciemna
+1F468 1F3FF 200D 2696	mężczyzna sędzia: karnacja ciemna
+1F469 200D 2696	kobieta sędzia
+1F469 1F3FB 200D 2696	kobieta sędzia: karnacja jasna
+1F469 1F3FC 200D 2696	kobieta sędzia: karnacja średnio jasna
+1F469 1F3FD 200D 2696	kobieta sędzia: karnacja średnia
+1F469 1F3FE 200D 2696	kobieta sędzia: karnacja średnio ciemna
+1F469 1F3FF 200D 2696	kobieta sędzia: karnacja ciemna
+1F9D1 200D 1F33E	rolnik
+1F9D1 1F3FB 200D 1F33E	rolnik: karnacja jasna
+1F9D1 1F3FC 200D 1F33E	rolnik: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F33E	rolnik: karnacja średnia
+1F9D1 1F3FE 200D 1F33E	rolnik: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F33E	rolnik: karnacja ciemna
+1F468 200D 1F33E	mężczyzna rolnik
+1F468 1F3FB 200D 1F33E	mężczyzna rolnik: karnacja jasna
+1F468 1F3FC 200D 1F33E	mężczyzna rolnik: karnacja średnio jasna
+1F468 1F3FD 200D 1F33E	mężczyzna rolnik: karnacja średnia
+1F468 1F3FE 200D 1F33E	mężczyzna rolnik: karnacja średnio ciemna
+1F468 1F3FF 200D 1F33E	mężczyzna rolnik: karnacja ciemna
+1F469 200D 1F33E	rolniczka
+1F469 1F3FB 200D 1F33E	rolniczka: karnacja jasna
+1F469 1F3FC 200D 1F33E	rolniczka: karnacja średnio jasna
+1F469 1F3FD 200D 1F33E	rolniczka: karnacja średnia
+1F469 1F3FE 200D 1F33E	rolniczka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F33E	rolniczka: karnacja ciemna
+1F9D1 200D 1F373	kucharz
+1F9D1 1F3FB 200D 1F373	kucharz: karnacja jasna
+1F9D1 1F3FC 200D 1F373	kucharz: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F373	kucharz: karnacja średnia
+1F9D1 1F3FE 200D 1F373	kucharz: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F373	kucharz: karnacja ciemna
+1F468 200D 1F373	mężczyzna kucharz
+1F468 1F3FB 200D 1F373	mężczyzna kucharz: karnacja jasna
+1F468 1F3FC 200D 1F373	mężczyzna kucharz: karnacja średnio jasna
+1F468 1F3FD 200D 1F373	mężczyzna kucharz: karnacja średnia
+1F468 1F3FE 200D 1F373	mężczyzna kucharz: karnacja średnio ciemna
+1F468 1F3FF 200D 1F373	mężczyzna kucharz: karnacja ciemna
+1F469 200D 1F373	kucharka
+1F469 1F3FB 200D 1F373	kucharka: karnacja jasna
+1F469 1F3FC 200D 1F373	kucharka: karnacja średnio jasna
+1F469 1F3FD 200D 1F373	kucharka: karnacja średnia
+1F469 1F3FE 200D 1F373	kucharka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F373	kucharka: karnacja ciemna
+1F9D1 200D 1F527	mechanik
+1F9D1 1F3FB 200D 1F527	mechanik: karnacja jasna
+1F9D1 1F3FC 200D 1F527	mechanik: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F527	mechanik: karnacja średnia
+1F9D1 1F3FE 200D 1F527	mechanik: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F527	mechanik: karnacja ciemna
+1F468 200D 1F527	mężczyzna elektryk
+1F468 1F3FB 200D 1F527	mężczyzna elektryk: karnacja jasna
+1F468 1F3FC 200D 1F527	mężczyzna elektryk: karnacja średnio jasna
+1F468 1F3FD 200D 1F527	mężczyzna elektryk: karnacja średnia
+1F468 1F3FE 200D 1F527	mężczyzna elektryk: karnacja średnio ciemna
+1F468 1F3FF 200D 1F527	mężczyzna elektryk: karnacja ciemna
+1F469 200D 1F527	kobieta elektryk
+1F469 1F3FB 200D 1F527	kobieta elektryk: karnacja jasna
+1F469 1F3FC 200D 1F527	kobieta elektryk: karnacja średnio jasna
+1F469 1F3FD 200D 1F527	kobieta elektryk: karnacja średnia
+1F469 1F3FE 200D 1F527	kobieta elektryk: karnacja średnio ciemna
+1F469 1F3FF 200D 1F527	kobieta elektryk: karnacja ciemna
+1F9D1 200D 1F3ED	pracownik fabryki
+1F9D1 1F3FB 200D 1F3ED	pracownik fabryki: karnacja jasna
+1F9D1 1F3FC 200D 1F3ED	pracownik fabryki: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F3ED	pracownik fabryki: karnacja średnia
+1F9D1 1F3FE 200D 1F3ED	pracownik fabryki: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F3ED	pracownik fabryki: karnacja ciemna
+1F468 200D 1F3ED	mężczyzna pracownik fabryki
+1F468 1F3FB 200D 1F3ED	mężczyzna pracownik fabryki: karnacja jasna
+1F468 1F3FC 200D 1F3ED	mężczyzna pracownik fabryki: karnacja średnio jasna
+1F468 1F3FD 200D 1F3ED	mężczyzna pracownik fabryki: karnacja średnia
+1F468 1F3FE 200D 1F3ED	mężczyzna pracownik fabryki: karnacja średnio ciemna
+1F468 1F3FF 200D 1F3ED	mężczyzna pracownik fabryki: karnacja ciemna
+1F469 200D 1F3ED	pracownica fabryki
+1F469 1F3FB 200D 1F3ED	pracownica fabryki: karnacja jasna
+1F469 1F3FC 200D 1F3ED	pracownica fabryki: karnacja średnio jasna
+1F469 1F3FD 200D 1F3ED	pracownica fabryki: karnacja średnia
+1F469 1F3FE 200D 1F3ED	pracownica fabryki: karnacja średnio ciemna
+1F469 1F3FF 200D 1F3ED	pracownica fabryki: karnacja ciemna
+1F9D1 200D 1F4BC	pracownik biurowy
+1F9D1 1F3FB 200D 1F4BC	pracownik biurowy: karnacja jasna
+1F9D1 1F3FC 200D 1F4BC	pracownik biurowy: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F4BC	pracownik biurowy: karnacja średnia
+1F9D1 1F3FE 200D 1F4BC	pracownik biurowy: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F4BC	pracownik biurowy: karnacja ciemna
+1F468 200D 1F4BC	mężczyzna pracownik biurowy
+1F468 1F3FB 200D 1F4BC	mężczyzna pracownik biurowy: karnacja jasna
+1F468 1F3FC 200D 1F4BC	mężczyzna pracownik biurowy: karnacja średnio jasna
+1F468 1F3FD 200D 1F4BC	mężczyzna pracownik biurowy: karnacja średnia
+1F468 1F3FE 200D 1F4BC	mężczyzna pracownik biurowy: karnacja średnio ciemna
+1F468 1F3FF 200D 1F4BC	mężczyzna pracownik biurowy: karnacja ciemna
+1F469 200D 1F4BC	pracownica biurowa
+1F469 1F3FB 200D 1F4BC	pracownica biurowa: karnacja jasna
+1F469 1F3FC 200D 1F4BC	pracownica biurowa: karnacja średnio jasna
+1F469 1F3FD 200D 1F4BC	pracownica biurowa: karnacja średnia
+1F469 1F3FE 200D 1F4BC	pracownica biurowa: karnacja średnio ciemna
+1F469 1F3FF 200D 1F4BC	pracownica biurowa: karnacja ciemna
+1F9D1 200D 1F52C	naukowiec
+1F9D1 1F3FB 200D 1F52C	naukowiec: karnacja jasna
+1F9D1 1F3FC 200D 1F52C	naukowiec: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F52C	naukowiec: karnacja średnia
+1F9D1 1F3FE 200D 1F52C	naukowiec: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F52C	naukowiec: karnacja ciemna
+1F468 200D 1F52C	mężczyzna naukowiec
+1F468 1F3FB 200D 1F52C	mężczyzna naukowiec: karnacja jasna
+1F468 1F3FC 200D 1F52C	mężczyzna naukowiec: karnacja średnio jasna
+1F468 1F3FD 200D 1F52C	mężczyzna naukowiec: karnacja średnia
+1F468 1F3FE 200D 1F52C	mężczyzna naukowiec: karnacja średnio ciemna
+1F468 1F3FF 200D 1F52C	mężczyzna naukowiec: karnacja ciemna
+1F469 200D 1F52C	kobieta naukowiec
+1F469 1F3FB 200D 1F52C	kobieta naukowiec: karnacja jasna
+1F469 1F3FC 200D 1F52C	kobieta naukowiec: karnacja średnio jasna
+1F469 1F3FD 200D 1F52C	kobieta naukowiec: karnacja średnia
+1F469 1F3FE 200D 1F52C	kobieta naukowiec: karnacja średnio ciemna
+1F469 1F3FF 200D 1F52C	kobieta naukowiec: karnacja ciemna
+1F9D1 200D 1F4BB	technolog
+1F9D1 1F3FB 200D 1F4BB	technolog: karnacja jasna
+1F9D1 1F3FC 200D 1F4BB	technolog: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F4BB	technolog: karnacja średnia
+1F9D1 1F3FE 200D 1F4BB	technolog: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F4BB	technolog: karnacja ciemna
+1F468 200D 1F4BB	mężczyzna technolog
+1F468 1F3FB 200D 1F4BB	mężczyzna technolog: karnacja jasna
+1F468 1F3FC 200D 1F4BB	mężczyzna technolog: karnacja średnio jasna
+1F468 1F3FD 200D 1F4BB	mężczyzna technolog: karnacja średnia
+1F468 1F3FE 200D 1F4BB	mężczyzna technolog: karnacja średnio ciemna
+1F468 1F3FF 200D 1F4BB	mężczyzna technolog: karnacja ciemna
+1F469 200D 1F4BB	kobieta technolog
+1F469 1F3FB 200D 1F4BB	kobieta technolog: karnacja jasna
+1F469 1F3FC 200D 1F4BB	kobieta technolog: karnacja średnio jasna
+1F469 1F3FD 200D 1F4BB	kobieta technolog: karnacja średnia
+1F469 1F3FE 200D 1F4BB	kobieta technolog: karnacja średnio ciemna
+1F469 1F3FF 200D 1F4BB	kobieta technolog: karnacja ciemna
+1F9D1 200D 1F3A4	piosenkarz
+1F9D1 1F3FB 200D 1F3A4	piosenkarz: karnacja jasna
+1F9D1 1F3FC 200D 1F3A4	piosenkarz: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F3A4	piosenkarz: karnacja średnia
+1F9D1 1F3FE 200D 1F3A4	piosenkarz: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F3A4	piosenkarz: karnacja ciemna
+1F468 200D 1F3A4	mężczyzna piosenkarz
+1F468 1F3FB 200D 1F3A4	mężczyzna piosenkarz: karnacja jasna
+1F468 1F3FC 200D 1F3A4	mężczyzna piosenkarz: karnacja średnio jasna
+1F468 1F3FD 200D 1F3A4	mężczyzna piosenkarz: karnacja średnia
+1F468 1F3FE 200D 1F3A4	mężczyzna piosenkarz: karnacja średnio ciemna
+1F468 1F3FF 200D 1F3A4	mężczyzna piosenkarz: karnacja ciemna
+1F469 200D 1F3A4	piosenkarka
+1F469 1F3FB 200D 1F3A4	piosenkarka: karnacja jasna
+1F469 1F3FC 200D 1F3A4	piosenkarka: karnacja średnio jasna
+1F469 1F3FD 200D 1F3A4	piosenkarka: karnacja średnia
+1F469 1F3FE 200D 1F3A4	piosenkarka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F3A4	piosenkarka: karnacja ciemna
+1F9D1 200D 1F3A8	artysta
+1F9D1 1F3FB 200D 1F3A8	artysta: karnacja jasna
+1F9D1 1F3FC 200D 1F3A8	artysta: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F3A8	artysta: karnacja średnia
+1F9D1 1F3FE 200D 1F3A8	artysta: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F3A8	artysta: karnacja ciemna
+1F468 200D 1F3A8	mężczyzna artysta
+1F468 1F3FB 200D 1F3A8	mężczyzna artysta: karnacja jasna
+1F468 1F3FC 200D 1F3A8	mężczyzna artysta: karnacja średnio jasna
+1F468 1F3FD 200D 1F3A8	mężczyzna artysta: karnacja średnia
+1F468 1F3FE 200D 1F3A8	mężczyzna artysta: karnacja średnio ciemna
+1F468 1F3FF 200D 1F3A8	mężczyzna artysta: karnacja ciemna
+1F469 200D 1F3A8	artystka
+1F469 1F3FB 200D 1F3A8	artystka: karnacja jasna
+1F469 1F3FC 200D 1F3A8	artystka: karnacja średnio jasna
+1F469 1F3FD 200D 1F3A8	artystka: karnacja średnia
+1F469 1F3FE 200D 1F3A8	artystka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F3A8	artystka: karnacja ciemna
+1F9D1 200D 2708	pilot
+1F9D1 1F3FB 200D 2708	pilot: karnacja jasna
+1F9D1 1F3FC 200D 2708	pilot: karnacja średnio jasna
+1F9D1 1F3FD 200D 2708	pilot: karnacja średnia
+1F9D1 1F3FE 200D 2708	pilot: karnacja średnio ciemna
+1F9D1 1F3FF 200D 2708	pilot: karnacja ciemna
+1F468 200D 2708	mężczyzna pilot
+1F468 1F3FB 200D 2708	mężczyzna pilot: karnacja jasna
+1F468 1F3FC 200D 2708	mężczyzna pilot: karnacja średnio jasna
+1F468 1F3FD 200D 2708	mężczyzna pilot: karnacja średnia
+1F468 1F3FE 200D 2708	mężczyzna pilot: karnacja średnio ciemna
+1F468 1F3FF 200D 2708	mężczyzna pilot: karnacja ciemna
+1F469 200D 2708	kobieta pilot
+1F469 1F3FB 200D 2708	kobieta pilot: karnacja jasna
+1F469 1F3FC 200D 2708	kobieta pilot: karnacja średnio jasna
+1F469 1F3FD 200D 2708	kobieta pilot: karnacja średnia
+1F469 1F3FE 200D 2708	kobieta pilot: karnacja średnio ciemna
+1F469 1F3FF 200D 2708	kobieta pilot: karnacja ciemna
+1F9D1 200D 1F680	astronauta
+1F9D1 1F3FB 200D 1F680	astronauta: karnacja jasna
+1F9D1 1F3FC 200D 1F680	astronauta: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F680	astronauta: karnacja średnia
+1F9D1 1F3FE 200D 1F680	astronauta: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F680	astronauta: karnacja ciemna
+1F468 200D 1F680	mężczyzna astronauta
+1F468 1F3FB 200D 1F680	mężczyzna astronauta: karnacja jasna
+1F468 1F3FC 200D 1F680	mężczyzna astronauta: karnacja średnio jasna
+1F468 1F3FD 200D 1F680	mężczyzna astronauta: karnacja średnia
+1F468 1F3FE 200D 1F680	mężczyzna astronauta: karnacja średnio ciemna
+1F468 1F3FF 200D 1F680	mężczyzna astronauta: karnacja ciemna
+1F469 200D 1F680	astronautka
+1F469 1F3FB 200D 1F680	astronautka: karnacja jasna
+1F469 1F3FC 200D 1F680	astronautka: karnacja średnio jasna
+1F469 1F3FD 200D 1F680	astronautka: karnacja średnia
+1F469 1F3FE 200D 1F680	astronautka: karnacja średnio ciemna
+1F469 1F3FF 200D 1F680	astronautka: karnacja ciemna
+1F9D1 200D 1F692	strażak
+1F9D1 1F3FB 200D 1F692	strażak: karnacja jasna
+1F9D1 1F3FC 200D 1F692	strażak: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F692	strażak: karnacja średnia
+1F9D1 1F3FE 200D 1F692	strażak: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F692	strażak: karnacja ciemna
+1F468 200D 1F692	mężczyzna strażak
+1F468 1F3FB 200D 1F692	mężczyzna strażak: karnacja jasna
+1F468 1F3FC 200D 1F692	mężczyzna strażak: karnacja średnio jasna
+1F468 1F3FD 200D 1F692	mężczyzna strażak: karnacja średnia
+1F468 1F3FE 200D 1F692	mężczyzna strażak: karnacja średnio ciemna
+1F468 1F3FF 200D 1F692	mężczyzna strażak: karnacja ciemna
+1F469 200D 1F692	kobieta strażak
+1F469 1F3FB 200D 1F692	kobieta strażak: karnacja jasna
+1F469 1F3FC 200D 1F692	kobieta strażak: karnacja średnio jasna
+1F469 1F3FD 200D 1F692	kobieta strażak: karnacja średnia
+1F469 1F3FE 200D 1F692	kobieta strażak: karnacja średnio ciemna
+1F469 1F3FF 200D 1F692	kobieta strażak: karnacja ciemna
+1F46E	policjant
+1F46E 1F3FB	policjant: karnacja jasna
+1F46E 1F3FC	policjant: karnacja średnio jasna
+1F46E 1F3FD	policjant: karnacja średnia
+1F46E 1F3FE	policjant: karnacja średnio ciemna
+1F46E 1F3FF	policjant: karnacja ciemna
+1F46E 200D 2642	mężczyzna policjant
+1F46E 1F3FB 200D 2642	mężczyzna policjant: karnacja jasna
+1F46E 1F3FC 200D 2642	mężczyzna policjant: karnacja średnio jasna
+1F46E 1F3FD 200D 2642	mężczyzna policjant: karnacja średnia
+1F46E 1F3FE 200D 2642	mężczyzna policjant: karnacja średnio ciemna
+1F46E 1F3FF 200D 2642	mężczyzna policjant: karnacja ciemna
+1F46E 200D 2640	kobieta policjant
+1F46E 1F3FB 200D 2640	kobieta policjant: karnacja jasna
+1F46E 1F3FC 200D 2640	kobieta policjant: karnacja średnio jasna
+1F46E 1F3FD 200D 2640	kobieta policjant: karnacja średnia
+1F46E 1F3FE 200D 2640	kobieta policjant: karnacja średnio ciemna
+1F46E 1F3FF 200D 2640	kobieta policjant: karnacja ciemna
+1F575	detektyw
+1F575 1F3FB	detektyw: karnacja jasna
+1F575 1F3FC	detektyw: karnacja średnio jasna
+1F575 1F3FD	detektyw: karnacja średnia
+1F575 1F3FE	detektyw: karnacja średnio ciemna
+1F575 1F3FF	detektyw: karnacja ciemna
+1F575 200D 2642	mężczyzna detektyw
+1F575 1F3FB 200D 2642	mężczyzna detektyw: karnacja jasna
+1F575 1F3FC 200D 2642	mężczyzna detektyw: karnacja średnio jasna
+1F575 1F3FD 200D 2642	mężczyzna detektyw: karnacja średnia
+1F575 1F3FE 200D 2642	mężczyzna detektyw: karnacja średnio ciemna
+1F575 1F3FF 200D 2642	mężczyzna detektyw: karnacja ciemna
+1F575 200D 2640	kobieta detektyw
+1F575 1F3FB 200D 2640	kobieta detektyw: karnacja jasna
+1F575 1F3FC 200D 2640	kobieta detektyw: karnacja średnio jasna
+1F575 1F3FD 200D 2640	kobieta detektyw: karnacja średnia
+1F575 1F3FE 200D 2640	kobieta detektyw: karnacja średnio ciemna
+1F575 1F3FF 200D 2640	kobieta detektyw: karnacja ciemna
+1F482	gwardzista
+1F482 1F3FB	gwardzista: karnacja jasna
+1F482 1F3FC	gwardzista: karnacja średnio jasna
+1F482 1F3FD	gwardzista: karnacja średnia
+1F482 1F3FE	gwardzista: karnacja średnio ciemna
+1F482 1F3FF	gwardzista: karnacja ciemna
+1F482 200D 2642	mężczyzna gwardzista
+1F482 1F3FB 200D 2642	mężczyzna gwardzista: karnacja jasna
+1F482 1F3FC 200D 2642	mężczyzna gwardzista: karnacja średnio jasna
+1F482 1F3FD 200D 2642	mężczyzna gwardzista: karnacja średnia
+1F482 1F3FE 200D 2642	mężczyzna gwardzista: karnacja średnio ciemna
+1F482 1F3FF 200D 2642	mężczyzna gwardzista: karnacja ciemna
+1F482 200D 2640	kobieta gwardzista
+1F482 1F3FB 200D 2640	kobieta gwardzista: karnacja jasna
+1F482 1F3FC 200D 2640	kobieta gwardzista: karnacja średnio jasna
+1F482 1F3FD 200D 2640	kobieta gwardzista: karnacja średnia
+1F482 1F3FE 200D 2640	kobieta gwardzista: karnacja średnio ciemna
+1F482 1F3FF 200D 2640	kobieta gwardzista: karnacja ciemna
+1F977	ninja
+1F977 1F3FB	ninja: karnacja jasna
+1F977 1F3FC	ninja: karnacja średnio jasna
+1F977 1F3FD	ninja: karnacja średnia
+1F977 1F3FE	ninja: karnacja średnio ciemna
+1F977 1F3FF	ninja: karnacja ciemna
+1F477	budowlaniec
+1F477 1F3FB	budowlaniec: karnacja jasna
+1F477 1F3FC	budowlaniec: karnacja średnio jasna
+1F477 1F3FD	budowlaniec: karnacja średnia
+1F477 1F3FE	budowlaniec: karnacja średnio ciemna
+1F477 1F3FF	budowlaniec: karnacja ciemna
+1F477 200D 2642	mężczyzna budowlaniec
+1F477 1F3FB 200D 2642	mężczyzna budowlaniec: karnacja jasna
+1F477 1F3FC 200D 2642	mężczyzna budowlaniec: karnacja średnio jasna
+1F477 1F3FD 200D 2642	mężczyzna budowlaniec: karnacja średnia
+1F477 1F3FE 200D 2642	mężczyzna budowlaniec: karnacja średnio ciemna
+1F477 1F3FF 200D 2642	mężczyzna budowlaniec: karnacja ciemna
+1F477 200D 2640	kobieta budowlaniec
+1F477 1F3FB 200D 2640	kobieta budowlaniec: karnacja jasna
+1F477 1F3FC 200D 2640	kobieta budowlaniec: karnacja średnio jasna
+1F477 1F3FD 200D 2640	kobieta budowlaniec: karnacja średnia
+1F477 1F3FE 200D 2640	kobieta budowlaniec: karnacja średnio ciemna
+1F477 1F3FF 200D 2640	kobieta budowlaniec: karnacja ciemna
+1FAC5	osoba w koronie
+1FAC5 1F3FB	osoba w koronie: karnacja jasna
+1FAC5 1F3FC	osoba w koronie: karnacja średnio jasna
+1FAC5 1F3FD	osoba w koronie: karnacja średnia
+1FAC5 1F3FE	osoba w koronie: karnacja średnio ciemna
+1FAC5 1F3FF	osoba w koronie: karnacja ciemna
+1F934	książę
+1F934 1F3FB	książę: karnacja jasna
+1F934 1F3FC	książę: karnacja średnio jasna
+1F934 1F3FD	książę: karnacja średnia
+1F934 1F3FE	książę: karnacja średnio ciemna
+1F934 1F3FF	książę: karnacja ciemna
+1F478	księżniczka
+1F478 1F3FB	księżniczka: karnacja jasna
+1F478 1F3FC	księżniczka: karnacja średnio jasna
+1F478 1F3FD	księżniczka: karnacja średnia
+1F478 1F3FE	księżniczka: karnacja średnio ciemna
+1F478 1F3FF	księżniczka: karnacja ciemna
+1F473	osoba w turbanie
+1F473 1F3FB	osoba w turbanie: karnacja jasna
+1F473 1F3FC	osoba w turbanie: karnacja średnio jasna
+1F473 1F3FD	osoba w turbanie: karnacja średnia
+1F473 1F3FE	osoba w turbanie: karnacja średnio ciemna
+1F473 1F3FF	osoba w turbanie: karnacja ciemna
+1F473 200D 2642	mężczyzna w turbanie
+1F473 1F3FB 200D 2642	mężczyzna w turbanie: karnacja jasna
+1F473 1F3FC 200D 2642	mężczyzna w turbanie: karnacja średnio jasna
+1F473 1F3FD 200D 2642	mężczyzna w turbanie: karnacja średnia
+1F473 1F3FE 200D 2642	mężczyzna w turbanie: karnacja średnio ciemna
+1F473 1F3FF 200D 2642	mężczyzna w turbanie: karnacja ciemna
+1F473 200D 2640	kobieta w turbanie
+1F473 1F3FB 200D 2640	kobieta w turbanie: karnacja jasna
+1F473 1F3FC 200D 2640	kobieta w turbanie: karnacja średnio jasna
+1F473 1F3FD 200D 2640	kobieta w turbanie: karnacja średnia
+1F473 1F3FE 200D 2640	kobieta w turbanie: karnacja średnio ciemna
+1F473 1F3FF 200D 2640	kobieta w turbanie: karnacja ciemna
+1F472	osoba w chińskiej czapce
+1F472 1F3FB	osoba w chińskiej czapce: karnacja jasna
+1F472 1F3FC	osoba w chińskiej czapce: karnacja średnio jasna
+1F472 1F3FD	osoba w chińskiej czapce: karnacja średnia
+1F472 1F3FE	osoba w chińskiej czapce: karnacja średnio ciemna
+1F472 1F3FF	osoba w chińskiej czapce: karnacja ciemna
+1F9D5	kobieta w chuście
+1F9D5 1F3FB	kobieta w chuście: karnacja jasna
+1F9D5 1F3FC	kobieta w chuście: karnacja średnio jasna
+1F9D5 1F3FD	kobieta w chuście: karnacja średnia
+1F9D5 1F3FE	kobieta w chuście: karnacja średnio ciemna
+1F9D5 1F3FF	kobieta w chuście: karnacja ciemna
+1F935	osoba w smokingu
+1F935 1F3FB	osoba w smokingu: karnacja jasna
+1F935 1F3FC	osoba w smokingu: karnacja średnio jasna
+1F935 1F3FD	osoba w smokingu: karnacja średnia
+1F935 1F3FE	osoba w smokingu: karnacja średnio ciemna
+1F935 1F3FF	osoba w smokingu: karnacja ciemna
+1F935 200D 2642	mężczyzna w smokingu
+1F935 1F3FB 200D 2642	mężczyzna w smokingu: karnacja jasna
+1F935 1F3FC 200D 2642	mężczyzna w smokingu: karnacja średnio jasna
+1F935 1F3FD 200D 2642	mężczyzna w smokingu: karnacja średnia
+1F935 1F3FE 200D 2642	mężczyzna w smokingu: karnacja średnio ciemna
+1F935 1F3FF 200D 2642	mężczyzna w smokingu: karnacja ciemna
+1F935 200D 2640	kobieta w smokingu
+1F935 1F3FB 200D 2640	kobieta w smokingu: karnacja jasna
+1F935 1F3FC 200D 2640	kobieta w smokingu: karnacja średnio jasna
+1F935 1F3FD 200D 2640	kobieta w smokingu: karnacja średnia
+1F935 1F3FE 200D 2640	kobieta w smokingu: karnacja średnio ciemna
+1F935 1F3FF 200D 2640	kobieta w smokingu: karnacja ciemna
+1F470	osoba w welonie
+1F470 1F3FB	osoba w welonie: karnacja jasna
+1F470 1F3FC	osoba w welonie: karnacja średnio jasna
+1F470 1F3FD	osoba w welonie: karnacja średnia
+1F470 1F3FE	osoba w welonie: karnacja średnio ciemna
+1F470 1F3FF	osoba w welonie: karnacja ciemna
+1F470 200D 2642	mężczyzna w welonie
+1F470 1F3FB 200D 2642	mężczyzna w welonie: karnacja jasna
+1F470 1F3FC 200D 2642	mężczyzna w welonie: karnacja średnio jasna
+1F470 1F3FD 200D 2642	mężczyzna w welonie: karnacja średnia
+1F470 1F3FE 200D 2642	mężczyzna w welonie: karnacja średnio ciemna
+1F470 1F3FF 200D 2642	mężczyzna w welonie: karnacja ciemna
+1F470 200D 2640	kobieta w welonie
+1F470 1F3FB 200D 2640	kobieta w welonie: karnacja jasna
+1F470 1F3FC 200D 2640	kobieta w welonie: karnacja średnio jasna
+1F470 1F3FD 200D 2640	kobieta w welonie: karnacja średnia
+1F470 1F3FE 200D 2640	kobieta w welonie: karnacja średnio ciemna
+1F470 1F3FF 200D 2640	kobieta w welonie: karnacja ciemna
+1F930	kobieta w ciąży
+1F930 1F3FB	kobieta w ciąży: karnacja jasna
+1F930 1F3FC	kobieta w ciąży: karnacja średnio jasna
+1F930 1F3FD	kobieta w ciąży: karnacja średnia
+1F930 1F3FE	kobieta w ciąży: karnacja średnio ciemna
+1F930 1F3FF	kobieta w ciąży: karnacja ciemna
+1FAC3	mężczyzna w ciąży
+1FAC3 1F3FB	mężczyzna w ciąży: karnacja jasna
+1FAC3 1F3FC	mężczyzna w ciąży: karnacja średnio jasna
+1FAC3 1F3FD	mężczyzna w ciąży: karnacja średnia
+1FAC3 1F3FE	mężczyzna w ciąży: karnacja średnio ciemna
+1FAC3 1F3FF	mężczyzna w ciąży: karnacja ciemna
+1FAC4	osoba w ciąży
+1FAC4 1F3FB	osoba w ciąży: karnacja jasna
+1FAC4 1F3FC	osoba w ciąży: karnacja średnio jasna
+1FAC4 1F3FD	osoba w ciąży: karnacja średnia
+1FAC4 1F3FE	osoba w ciąży: karnacja średnio ciemna
+1FAC4 1F3FF	osoba w ciąży: karnacja ciemna
+1F931	karmienie piersią
+1F931 1F3FB	karmienie piersią: karnacja jasna
+1F931 1F3FC	karmienie piersią: karnacja średnio jasna
+1F931 1F3FD	karmienie piersią: karnacja średnia
+1F931 1F3FE	karmienie piersią: karnacja średnio ciemna
+1F931 1F3FF	karmienie piersią: karnacja ciemna
+1F469 200D 1F37C	kobieta karmiąca niemowlę
+1F469 1F3FB 200D 1F37C	kobieta karmiąca niemowlę: karnacja jasna
+1F469 1F3FC 200D 1F37C	kobieta karmiąca niemowlę: karnacja średnio jasna
+1F469 1F3FD 200D 1F37C	kobieta karmiąca niemowlę: karnacja średnia
+1F469 1F3FE 200D 1F37C	kobieta karmiąca niemowlę: karnacja średnio ciemna
+1F469 1F3FF 200D 1F37C	kobieta karmiąca niemowlę: karnacja ciemna
+1F468 200D 1F37C	mężczyzna karmiący niemowlę
+1F468 1F3FB 200D 1F37C	mężczyzna karmiący niemowlę: karnacja jasna
+1F468 1F3FC 200D 1F37C	mężczyzna karmiący niemowlę: karnacja średnio jasna
+1F468 1F3FD 200D 1F37C	mężczyzna karmiący niemowlę: karnacja średnia
+1F468 1F3FE 200D 1F37C	mężczyzna karmiący niemowlę: karnacja średnio ciemna
+1F468 1F3FF 200D 1F37C	mężczyzna karmiący niemowlę: karnacja ciemna
+1F9D1 200D 1F37C	osoba karmiąca niemowlę
+1F9D1 1F3FB 200D 1F37C	osoba karmiąca niemowlę: karnacja jasna
+1F9D1 1F3FC 200D 1F37C	osoba karmiąca niemowlę: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F37C	osoba karmiąca niemowlę: karnacja średnia
+1F9D1 1F3FE 200D 1F37C	osoba karmiąca niemowlę: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F37C	osoba karmiąca niemowlę: karnacja ciemna
+1F47C	aniołek
+1F47C 1F3FB	aniołek: karnacja jasna
+1F47C 1F3FC	aniołek: karnacja średnio jasna
+1F47C 1F3FD	aniołek: karnacja średnia
+1F47C 1F3FE	aniołek: karnacja średnio ciemna
+1F47C 1F3FF	aniołek: karnacja ciemna
+1F385	Święty Mikołaj
+1F385 1F3FB	Święty Mikołaj: karnacja jasna
+1F385 1F3FC	Święty Mikołaj: karnacja średnio jasna
+1F385 1F3FD	Święty Mikołaj: karnacja średnia
+1F385 1F3FE	Święty Mikołaj: karnacja średnio ciemna
+1F385 1F3FF	Święty Mikołaj: karnacja ciemna
+1F936	żona św. Mikołaja
+1F936 1F3FB	żona św. Mikołaja: karnacja jasna
+1F936 1F3FC	żona św. Mikołaja: karnacja średnio jasna
+1F936 1F3FD	żona św. Mikołaja: karnacja średnia
+1F936 1F3FE	żona św. Mikołaja: karnacja średnio ciemna
+1F936 1F3FF	żona św. Mikołaja: karnacja ciemna
+1F9D1 200D 1F384	Mikołajka
+1F9D1 1F3FB 200D 1F384	Mikołajka: karnacja jasna
+1F9D1 1F3FC 200D 1F384	Mikołajka: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F384	Mikołajka: karnacja średnia
+1F9D1 1F3FE 200D 1F384	Mikołajka: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F384	Mikołajka: karnacja ciemna
+1F9B8	superbohater
+1F9B8 1F3FB	superbohater: karnacja jasna
+1F9B8 1F3FC	superbohater: karnacja średnio jasna
+1F9B8 1F3FD	superbohater: karnacja średnia
+1F9B8 1F3FE	superbohater: karnacja średnio ciemna
+1F9B8 1F3FF	superbohater: karnacja ciemna
+1F9B8 200D 2642	mężczyzna superbohater
+1F9B8 1F3FB 200D 2642	mężczyzna superbohater: karnacja jasna
+1F9B8 1F3FC 200D 2642	mężczyzna superbohater: karnacja średnio jasna
+1F9B8 1F3FD 200D 2642	mężczyzna superbohater: karnacja średnia
+1F9B8 1F3FE 200D 2642	mężczyzna superbohater: karnacja średnio ciemna
+1F9B8 1F3FF 200D 2642	mężczyzna superbohater: karnacja ciemna
+1F9B8 200D 2640	kobieta superbohater
+1F9B8 1F3FB 200D 2640	kobieta superbohater: karnacja jasna
+1F9B8 1F3FC 200D 2640	kobieta superbohater: karnacja średnio jasna
+1F9B8 1F3FD 200D 2640	kobieta superbohater: karnacja średnia
+1F9B8 1F3FE 200D 2640	kobieta superbohater: karnacja średnio ciemna
+1F9B8 1F3FF 200D 2640	kobieta superbohater: karnacja ciemna
+1F9B9	superłotr
+1F9B9 1F3FB	superłotr: karnacja jasna
+1F9B9 1F3FC	superłotr: karnacja średnio jasna
+1F9B9 1F3FD	superłotr: karnacja średnia
+1F9B9 1F3FE	superłotr: karnacja średnio ciemna
+1F9B9 1F3FF	superłotr: karnacja ciemna
+1F9B9 200D 2642	mężczyzna superłotr
+1F9B9 1F3FB 200D 2642	mężczyzna superłotr: karnacja jasna
+1F9B9 1F3FC 200D 2642	mężczyzna superłotr: karnacja średnio jasna
+1F9B9 1F3FD 200D 2642	mężczyzna superłotr: karnacja średnia
+1F9B9 1F3FE 200D 2642	mężczyzna superłotr: karnacja średnio ciemna
+1F9B9 1F3FF 200D 2642	mężczyzna superłotr: karnacja ciemna
+1F9B9 200D 2640	kobieta superłotr
+1F9B9 1F3FB 200D 2640	kobieta superłotr: karnacja jasna
+1F9B9 1F3FC 200D 2640	kobieta superłotr: karnacja średnio jasna
+1F9B9 1F3FD 200D 2640	kobieta superłotr: karnacja średnia
+1F9B9 1F3FE 200D 2640	kobieta superłotr: karnacja średnio ciemna
+1F9B9 1F3FF 200D 2640	kobieta superłotr: karnacja ciemna
+1F9D9	mag
+1F9D9 1F3FB	mag: karnacja jasna
+1F9D9 1F3FC	mag: karnacja średnio jasna
+1F9D9 1F3FD	mag: karnacja średnia
+1F9D9 1F3FE	mag: karnacja średnio ciemna
+1F9D9 1F3FF	mag: karnacja ciemna
+1F9D9 200D 2642	mężczyzna mag
+1F9D9 1F3FB 200D 2642	mężczyzna mag: karnacja jasna
+1F9D9 1F3FC 200D 2642	mężczyzna mag: karnacja średnio jasna
+1F9D9 1F3FD 200D 2642	mężczyzna mag: karnacja średnia
+1F9D9 1F3FE 200D 2642	mężczyzna mag: karnacja średnio ciemna
+1F9D9 1F3FF 200D 2642	mężczyzna mag: karnacja ciemna
+1F9D9 200D 2640	kobieta mag
+1F9D9 1F3FB 200D 2640	kobieta mag: karnacja jasna
+1F9D9 1F3FC 200D 2640	kobieta mag: karnacja średnio jasna
+1F9D9 1F3FD 200D 2640	kobieta mag: karnacja średnia
+1F9D9 1F3FE 200D 2640	kobieta mag: karnacja średnio ciemna
+1F9D9 1F3FF 200D 2640	kobieta mag: karnacja ciemna
+1F9DA	wróżka
+1F9DA 1F3FB	wróżka: karnacja jasna
+1F9DA 1F3FC	wróżka: karnacja średnio jasna
+1F9DA 1F3FD	wróżka: karnacja średnia
+1F9DA 1F3FE	wróżka: karnacja średnio ciemna
+1F9DA 1F3FF	wróżka: karnacja ciemna
+1F9DA 200D 2642	mężczyzna wróżka
+1F9DA 1F3FB 200D 2642	mężczyzna wróżka: karnacja jasna
+1F9DA 1F3FC 200D 2642	mężczyzna wróżka: karnacja średnio jasna
+1F9DA 1F3FD 200D 2642	mężczyzna wróżka: karnacja średnia
+1F9DA 1F3FE 200D 2642	mężczyzna wróżka: karnacja średnio ciemna
+1F9DA 1F3FF 200D 2642	mężczyzna wróżka: karnacja ciemna
+1F9DA 200D 2640	kobieta wróżka
+1F9DA 1F3FB 200D 2640	kobieta wróżka: karnacja jasna
+1F9DA 1F3FC 200D 2640	kobieta wróżka: karnacja średnio jasna
+1F9DA 1F3FD 200D 2640	kobieta wróżka: karnacja średnia
+1F9DA 1F3FE 200D 2640	kobieta wróżka: karnacja średnio ciemna
+1F9DA 1F3FF 200D 2640	kobieta wróżka: karnacja ciemna
+1F9DB	wampir
+1F9DB 1F3FB	wampir: karnacja jasna
+1F9DB 1F3FC	wampir: karnacja średnio jasna
+1F9DB 1F3FD	wampir: karnacja średnia
+1F9DB 1F3FE	wampir: karnacja średnio ciemna
+1F9DB 1F3FF	wampir: karnacja ciemna
+1F9DB 200D 2642	mężczyzna wampir
+1F9DB 1F3FB 200D 2642	mężczyzna wampir: karnacja jasna
+1F9DB 1F3FC 200D 2642	mężczyzna wampir: karnacja średnio jasna
+1F9DB 1F3FD 200D 2642	mężczyzna wampir: karnacja średnia
+1F9DB 1F3FE 200D 2642	mężczyzna wampir: karnacja średnio ciemna
+1F9DB 1F3FF 200D 2642	mężczyzna wampir: karnacja ciemna
+1F9DB 200D 2640	kobieta wampir
+1F9DB 1F3FB 200D 2640	kobieta wampir: karnacja jasna
+1F9DB 1F3FC 200D 2640	kobieta wampir: karnacja średnio jasna
+1F9DB 1F3FD 200D 2640	kobieta wampir: karnacja średnia
+1F9DB 1F3FE 200D 2640	kobieta wampir: karnacja średnio ciemna
+1F9DB 1F3FF 200D 2640	kobieta wampir: karnacja ciemna
+1F9DC	syrena
+1F9DC 1F3FB	syrena: karnacja jasna
+1F9DC 1F3FC	syrena: karnacja średnio jasna
+1F9DC 1F3FD	syrena: karnacja średnia
+1F9DC 1F3FE	syrena: karnacja średnio ciemna
+1F9DC 1F3FF	syrena: karnacja ciemna
+1F9DC 200D 2642	mężczyzna syrena
+1F9DC 1F3FB 200D 2642	mężczyzna syrena: karnacja jasna
+1F9DC 1F3FC 200D 2642	mężczyzna syrena: karnacja średnio jasna
+1F9DC 1F3FD 200D 2642	mężczyzna syrena: karnacja średnia
+1F9DC 1F3FE 200D 2642	mężczyzna syrena: karnacja średnio ciemna
+1F9DC 1F3FF 200D 2642	mężczyzna syrena: karnacja ciemna
+1F9DC 200D 2640	kobieta syrena
+1F9DC 1F3FB 200D 2640	kobieta syrena: karnacja jasna
+1F9DC 1F3FC 200D 2640	kobieta syrena: karnacja średnio jasna
+1F9DC 1F3FD 200D 2640	kobieta syrena: karnacja średnia
+1F9DC 1F3FE 200D 2640	kobieta syrena: karnacja średnio ciemna
+1F9DC 1F3FF 200D 2640	kobieta syrena: karnacja ciemna
+1F9DD	elf
+1F9DD 1F3FB	elf: karnacja jasna
+1F9DD 1F3FC	elf: karnacja średnio jasna
+1F9DD 1F3FD	elf: karnacja średnia
+1F9DD 1F3FE	elf: karnacja średnio ciemna
+1F9DD 1F3FF	elf: karnacja ciemna
+1F9DD 200D 2642	mężczyzna elf
+1F9DD 1F3FB 200D 2642	mężczyzna elf: karnacja jasna
+1F9DD 1F3FC 200D 2642	mężczyzna elf: karnacja średnio jasna
+1F9DD 1F3FD 200D 2642	mężczyzna elf: karnacja średnia
+1F9DD 1F3FE 200D 2642	mężczyzna elf: karnacja średnio ciemna
+1F9DD 1F3FF 200D 2642	mężczyzna elf: karnacja ciemna
+1F9DD 200D 2640	kobieta elf
+1F9DD 1F3FB 200D 2640	kobieta elf: karnacja jasna
+1F9DD 1F3FC 200D 2640	kobieta elf: karnacja średnio jasna
+1F9DD 1F3FD 200D 2640	kobieta elf: karnacja średnia
+1F9DD 1F3FE 200D 2640	kobieta elf: karnacja średnio ciemna
+1F9DD 1F3FF 200D 2640	kobieta elf: karnacja ciemna
+1F9DE	dżin
+1F9DE 200D 2642	mężczyzna dżin
+1F9DE 200D 2640	kobieta dżin
+1F9DF	zombie
+1F9DF 200D 2642	mężczyzna zombie
+1F9DF 200D 2640	kobieta zombie
+1F9CC	troll
+1FAC8	włochate stworzenie
+1F486	osoba podczas masażu
+1F486 1F3FB	osoba podczas masażu: karnacja jasna
+1F486 1F3FC	osoba podczas masażu: karnacja średnio jasna
+1F486 1F3FD	osoba podczas masażu: karnacja średnia
+1F486 1F3FE	osoba podczas masażu: karnacja średnio ciemna
+1F486 1F3FF	osoba podczas masażu: karnacja ciemna
+1F486 200D 2642	mężczyzna podczas masażu
+1F486 1F3FB 200D 2642	mężczyzna podczas masażu: karnacja jasna
+1F486 1F3FC 200D 2642	mężczyzna podczas masażu: karnacja średnio jasna
+1F486 1F3FD 200D 2642	mężczyzna podczas masażu: karnacja średnia
+1F486 1F3FE 200D 2642	mężczyzna podczas masażu: karnacja średnio ciemna
+1F486 1F3FF 200D 2642	mężczyzna podczas masażu: karnacja ciemna
+1F486 200D 2640	kobieta podczas masażu
+1F486 1F3FB 200D 2640	kobieta podczas masażu: karnacja jasna
+1F486 1F3FC 200D 2640	kobieta podczas masażu: karnacja średnio jasna
+1F486 1F3FD 200D 2640	kobieta podczas masażu: karnacja średnia
+1F486 1F3FE 200D 2640	kobieta podczas masażu: karnacja średnio ciemna
+1F486 1F3FF 200D 2640	kobieta podczas masażu: karnacja ciemna
+1F487	osoba podczas strzyżenia
+1F487 1F3FB	osoba podczas strzyżenia: karnacja jasna
+1F487 1F3FC	osoba podczas strzyżenia: karnacja średnio jasna
+1F487 1F3FD	osoba podczas strzyżenia: karnacja średnia
+1F487 1F3FE	osoba podczas strzyżenia: karnacja średnio ciemna
+1F487 1F3FF	osoba podczas strzyżenia: karnacja ciemna
+1F487 200D 2642	mężczyzna podczas strzyżenia
+1F487 1F3FB 200D 2642	mężczyzna podczas strzyżenia: karnacja jasna
+1F487 1F3FC 200D 2642	mężczyzna podczas strzyżenia: karnacja średnio jasna
+1F487 1F3FD 200D 2642	mężczyzna podczas strzyżenia: karnacja średnia
+1F487 1F3FE 200D 2642	mężczyzna podczas strzyżenia: karnacja średnio ciemna
+1F487 1F3FF 200D 2642	mężczyzna podczas strzyżenia: karnacja ciemna
+1F487 200D 2640	kobieta podczas strzyżenia
+1F487 1F3FB 200D 2640	kobieta podczas strzyżenia: karnacja jasna
+1F487 1F3FC 200D 2640	kobieta podczas strzyżenia: karnacja średnio jasna
+1F487 1F3FD 200D 2640	kobieta podczas strzyżenia: karnacja średnia
+1F487 1F3FE 200D 2640	kobieta podczas strzyżenia: karnacja średnio ciemna
+1F487 1F3FF 200D 2640	kobieta podczas strzyżenia: karnacja ciemna
+1F6B6	idąca osoba
+1F6B6 1F3FB	idąca osoba: karnacja jasna
+1F6B6 1F3FC	idąca osoba: karnacja średnio jasna
+1F6B6 1F3FD	idąca osoba: karnacja średnia
+1F6B6 1F3FE	idąca osoba: karnacja średnio ciemna
+1F6B6 1F3FF	idąca osoba: karnacja ciemna
+1F6B6 200D 2642	idący mężczyzna
+1F6B6 1F3FB 200D 2642	idący mężczyzna: karnacja jasna
+1F6B6 1F3FC 200D 2642	idący mężczyzna: karnacja średnio jasna
+1F6B6 1F3FD 200D 2642	idący mężczyzna: karnacja średnia
+1F6B6 1F3FE 200D 2642	idący mężczyzna: karnacja średnio ciemna
+1F6B6 1F3FF 200D 2642	idący mężczyzna: karnacja ciemna
+1F6B6 200D 2640	idąca kobieta
+1F6B6 1F3FB 200D 2640	idąca kobieta: karnacja jasna
+1F6B6 1F3FC 200D 2640	idąca kobieta: karnacja średnio jasna
+1F6B6 1F3FD 200D 2640	idąca kobieta: karnacja średnia
+1F6B6 1F3FE 200D 2640	idąca kobieta: karnacja średnio ciemna
+1F6B6 1F3FF 200D 2640	idąca kobieta: karnacja ciemna
+1F6B6 200D 27A1	idąca osoba: zwrócony w prawo
+1F6B6 1F3FB 200D 27A1	idąca osoba: karnacja jasna i zwrócony w prawo
+1F6B6 1F3FC 200D 27A1	idąca osoba: karnacja średnio jasna i zwrócony w prawo
+1F6B6 1F3FD 200D 27A1	idąca osoba: karnacja średnia i zwrócony w prawo
+1F6B6 1F3FE 200D 27A1	idąca osoba: karnacja średnio ciemna i zwrócony w prawo
+1F6B6 1F3FF 200D 27A1	idąca osoba: karnacja ciemna i zwrócony w prawo
+1F6B6 200D 2640 200D 27A1	idąca kobieta: zwrócony w prawo
+1F6B6 1F3FB 200D 2640 200D 27A1	idąca kobieta: karnacja jasna i zwrócony w prawo
+1F6B6 1F3FC 200D 2640 200D 27A1	idąca kobieta: karnacja średnio jasna i zwrócony w prawo
+1F6B6 1F3FD 200D 2640 200D 27A1	idąca kobieta: karnacja średnia i zwrócony w prawo
+1F6B6 1F3FE 200D 2640 200D 27A1	idąca kobieta: karnacja średnio ciemna i zwrócony w prawo
+1F6B6 1F3FF 200D 2640 200D 27A1	idąca kobieta: karnacja ciemna i zwrócony w prawo
+1F6B6 200D 2642 200D 27A1	idący mężczyzna: zwrócony w prawo
+1F6B6 1F3FB 200D 2642 200D 27A1	idący mężczyzna: karnacja jasna i zwrócony w prawo
+1F6B6 1F3FC 200D 2642 200D 27A1	idący mężczyzna: karnacja średnio jasna i zwrócony w prawo
+1F6B6 1F3FD 200D 2642 200D 27A1	idący mężczyzna: karnacja średnia i zwrócony w prawo
+1F6B6 1F3FE 200D 2642 200D 27A1	idący mężczyzna: karnacja średnio ciemna i zwrócony w prawo
+1F6B6 1F3FF 200D 2642 200D 27A1	idący mężczyzna: karnacja ciemna i zwrócony w prawo
+1F9CD	stojąca osoba
+1F9CD 1F3FB	stojąca osoba: karnacja jasna
+1F9CD 1F3FC	stojąca osoba: karnacja średnio jasna
+1F9CD 1F3FD	stojąca osoba: karnacja średnia
+1F9CD 1F3FE	stojąca osoba: karnacja średnio ciemna
+1F9CD 1F3FF	stojąca osoba: karnacja ciemna
+1F9CD 200D 2642	stojący mężczyzna
+1F9CD 1F3FB 200D 2642	stojący mężczyzna: karnacja jasna
+1F9CD 1F3FC 200D 2642	stojący mężczyzna: karnacja średnio jasna
+1F9CD 1F3FD 200D 2642	stojący mężczyzna: karnacja średnia
+1F9CD 1F3FE 200D 2642	stojący mężczyzna: karnacja średnio ciemna
+1F9CD 1F3FF 200D 2642	stojący mężczyzna: karnacja ciemna
+1F9CD 200D 2640	stojąca kobieta
+1F9CD 1F3FB 200D 2640	stojąca kobieta: karnacja jasna
+1F9CD 1F3FC 200D 2640	stojąca kobieta: karnacja średnio jasna
+1F9CD 1F3FD 200D 2640	stojąca kobieta: karnacja średnia
+1F9CD 1F3FE 200D 2640	stojąca kobieta: karnacja średnio ciemna
+1F9CD 1F3FF 200D 2640	stojąca kobieta: karnacja ciemna
+1F9CE	klęcząca osoba
+1F9CE 1F3FB	klęcząca osoba: karnacja jasna
+1F9CE 1F3FC	klęcząca osoba: karnacja średnio jasna
+1F9CE 1F3FD	klęcząca osoba: karnacja średnia
+1F9CE 1F3FE	klęcząca osoba: karnacja średnio ciemna
+1F9CE 1F3FF	klęcząca osoba: karnacja ciemna
+1F9CE 200D 2642	klęczący mężczyzna
+1F9CE 1F3FB 200D 2642	klęczący mężczyzna: karnacja jasna
+1F9CE 1F3FC 200D 2642	klęczący mężczyzna: karnacja średnio jasna
+1F9CE 1F3FD 200D 2642	klęczący mężczyzna: karnacja średnia
+1F9CE 1F3FE 200D 2642	klęczący mężczyzna: karnacja średnio ciemna
+1F9CE 1F3FF 200D 2642	klęczący mężczyzna: karnacja ciemna
+1F9CE 200D 2640	klęcząca kobieta
+1F9CE 1F3FB 200D 2640	klęcząca kobieta: karnacja jasna
+1F9CE 1F3FC 200D 2640	klęcząca kobieta: karnacja średnio jasna
+1F9CE 1F3FD 200D 2640	klęcząca kobieta: karnacja średnia
+1F9CE 1F3FE 200D 2640	klęcząca kobieta: karnacja średnio ciemna
+1F9CE 1F3FF 200D 2640	klęcząca kobieta: karnacja ciemna
+1F9CE 200D 27A1	klęcząca osoba: zwrócony w prawo
+1F9CE 1F3FB 200D 27A1	klęcząca osoba: karnacja jasna i zwrócony w prawo
+1F9CE 1F3FC 200D 27A1	klęcząca osoba: karnacja średnio jasna i zwrócony w prawo
+1F9CE 1F3FD 200D 27A1	klęcząca osoba: karnacja średnia i zwrócony w prawo
+1F9CE 1F3FE 200D 27A1	klęcząca osoba: karnacja średnio ciemna i zwrócony w prawo
+1F9CE 1F3FF 200D 27A1	klęcząca osoba: karnacja ciemna i zwrócony w prawo
+1F9CE 200D 2640 200D 27A1	klęcząca kobieta: zwrócony w prawo
+1F9CE 1F3FB 200D 2640 200D 27A1	klęcząca kobieta: karnacja jasna i zwrócony w prawo
+1F9CE 1F3FC 200D 2640 200D 27A1	klęcząca kobieta: karnacja średnio jasna i zwrócony w prawo
+1F9CE 1F3FD 200D 2640 200D 27A1	klęcząca kobieta: karnacja średnia i zwrócony w prawo
+1F9CE 1F3FE 200D 2640 200D 27A1	klęcząca kobieta: karnacja średnio ciemna i zwrócony w prawo
+1F9CE 1F3FF 200D 2640 200D 27A1	klęcząca kobieta: karnacja ciemna i zwrócony w prawo
+1F9CE 200D 2642 200D 27A1	klęczący mężczyzna: zwrócony w prawo
+1F9CE 1F3FB 200D 2642 200D 27A1	klęczący mężczyzna: karnacja jasna i zwrócony w prawo
+1F9CE 1F3FC 200D 2642 200D 27A1	klęczący mężczyzna: karnacja średnio jasna i zwrócony w prawo
+1F9CE 1F3FD 200D 2642 200D 27A1	klęczący mężczyzna: karnacja średnia i zwrócony w prawo
+1F9CE 1F3FE 200D 2642 200D 27A1	klęczący mężczyzna: karnacja średnio ciemna i zwrócony w prawo
+1F9CE 1F3FF 200D 2642 200D 27A1	klęczący mężczyzna: karnacja ciemna i zwrócony w prawo
+1F9D1 200D 1F9AF	osoba z białą laską
+1F9D1 1F3FB 200D 1F9AF	osoba z białą laską: karnacja jasna
+1F9D1 1F3FC 200D 1F9AF	osoba z białą laską: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F9AF	osoba z białą laską: karnacja średnia
+1F9D1 1F3FE 200D 1F9AF	osoba z białą laską: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F9AF	osoba z białą laską: karnacja ciemna
+1F9D1 200D 1F9AF 200D 27A1	osoba z białą laską: zwrócony w prawo
+1F9D1 1F3FB 200D 1F9AF 200D 27A1	osoba z białą laską: karnacja jasna i zwrócony w prawo
+1F9D1 1F3FC 200D 1F9AF 200D 27A1	osoba z białą laską: karnacja średnio jasna i zwrócony w prawo
+1F9D1 1F3FD 200D 1F9AF 200D 27A1	osoba z białą laską: karnacja średnia i zwrócony w prawo
+1F9D1 1F3FE 200D 1F9AF 200D 27A1	osoba z białą laską: karnacja średnio ciemna i zwrócony w prawo
+1F9D1 1F3FF 200D 1F9AF 200D 27A1	osoba z białą laską: karnacja ciemna i zwrócony w prawo
+1F468 200D 1F9AF	mężczyzna z białą laską
+1F468 1F3FB 200D 1F9AF	mężczyzna z białą laską: karnacja jasna
+1F468 1F3FC 200D 1F9AF	mężczyzna z białą laską: karnacja średnio jasna
+1F468 1F3FD 200D 1F9AF	mężczyzna z białą laską: karnacja średnia
+1F468 1F3FE 200D 1F9AF	mężczyzna z białą laską: karnacja średnio ciemna
+1F468 1F3FF 200D 1F9AF	mężczyzna z białą laską: karnacja ciemna
+1F468 200D 1F9AF 200D 27A1	mężczyzna z białą laską: zwrócony w prawo
+1F468 1F3FB 200D 1F9AF 200D 27A1	mężczyzna z białą laską: karnacja jasna i zwrócony w prawo
+1F468 1F3FC 200D 1F9AF 200D 27A1	mężczyzna z białą laską: karnacja średnio jasna i zwrócony w prawo
+1F468 1F3FD 200D 1F9AF 200D 27A1	mężczyzna z białą laską: karnacja średnia i zwrócony w prawo
+1F468 1F3FE 200D 1F9AF 200D 27A1	mężczyzna z białą laską: karnacja średnio ciemna i zwrócony w prawo
+1F468 1F3FF 200D 1F9AF 200D 27A1	mężczyzna z białą laską: karnacja ciemna i zwrócony w prawo
+1F469 200D 1F9AF	kobieta z białą laską
+1F469 1F3FB 200D 1F9AF	kobieta z białą laską: karnacja jasna
+1F469 1F3FC 200D 1F9AF	kobieta z białą laską: karnacja średnio jasna
+1F469 1F3FD 200D 1F9AF	kobieta z białą laską: karnacja średnia
+1F469 1F3FE 200D 1F9AF	kobieta z białą laską: karnacja średnio ciemna
+1F469 1F3FF 200D 1F9AF	kobieta z białą laską: karnacja ciemna
+1F469 200D 1F9AF 200D 27A1	kobieta z białą laską: zwrócony w prawo
+1F469 1F3FB 200D 1F9AF 200D 27A1	kobieta z białą laską: karnacja jasna i zwrócony w prawo
+1F469 1F3FC 200D 1F9AF 200D 27A1	kobieta z białą laską: karnacja średnio jasna i zwrócony w prawo
+1F469 1F3FD 200D 1F9AF 200D 27A1	kobieta z białą laską: karnacja średnia i zwrócony w prawo
+1F469 1F3FE 200D 1F9AF 200D 27A1	kobieta z białą laską: karnacja średnio ciemna i zwrócony w prawo
+1F469 1F3FF 200D 1F9AF 200D 27A1	kobieta z białą laską: karnacja ciemna i zwrócony w prawo
+1F9D1 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim
+1F9D1 1F3FB 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim: karnacja jasna
+1F9D1 1F3FC 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim: karnacja średnia
+1F9D1 1F3FE 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F9BC	osoba na elektrycznym wózku inwalidzkim: karnacja ciemna
+1F9D1 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: zwrócony w prawo
+1F9D1 1F3FB 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F9D1 1F3FC 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F9D1 1F3FD 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F9D1 1F3FE 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F9D1 1F3FF 200D 1F9BC 200D 27A1	osoba na elektrycznym wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F468 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim
+1F468 1F3FB 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim: karnacja jasna
+1F468 1F3FC 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnio jasna
+1F468 1F3FD 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnia
+1F468 1F3FE 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnio ciemna
+1F468 1F3FF 200D 1F9BC	mężczyzna na elektrycznym wózku inwalidzkim: karnacja ciemna
+1F468 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: zwrócony w prawo
+1F468 1F3FB 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F468 1F3FC 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F468 1F3FD 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F468 1F3FE 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F468 1F3FF 200D 1F9BC 200D 27A1	mężczyzna na elektrycznym wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F469 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim
+1F469 1F3FB 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim: karnacja jasna
+1F469 1F3FC 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim: karnacja średnio jasna
+1F469 1F3FD 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim: karnacja średnia
+1F469 1F3FE 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim: karnacja średnio ciemna
+1F469 1F3FF 200D 1F9BC	kobieta na elektrycznym wózku inwalidzkim: karnacja ciemna
+1F469 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: zwrócony w prawo
+1F469 1F3FB 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F469 1F3FC 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F469 1F3FD 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F469 1F3FE 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F469 1F3FF 200D 1F9BC 200D 27A1	kobieta na elektrycznym wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F9D1 200D 1F9BD	osoba na wózku inwalidzkim
+1F9D1 1F3FB 200D 1F9BD	osoba na wózku inwalidzkim: karnacja jasna
+1F9D1 1F3FC 200D 1F9BD	osoba na wózku inwalidzkim: karnacja średnio jasna
+1F9D1 1F3FD 200D 1F9BD	osoba na wózku inwalidzkim: karnacja średnia
+1F9D1 1F3FE 200D 1F9BD	osoba na wózku inwalidzkim: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F9BD	osoba na wózku inwalidzkim: karnacja ciemna
+1F9D1 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: zwrócony w prawo
+1F9D1 1F3FB 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F9D1 1F3FC 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F9D1 1F3FD 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F9D1 1F3FE 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F9D1 1F3FF 200D 1F9BD 200D 27A1	osoba na wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F468 200D 1F9BD	mężczyzna na wózku inwalidzkim
+1F468 1F3FB 200D 1F9BD	mężczyzna na wózku inwalidzkim: karnacja jasna
+1F468 1F3FC 200D 1F9BD	mężczyzna na wózku inwalidzkim: karnacja średnio jasna
+1F468 1F3FD 200D 1F9BD	mężczyzna na wózku inwalidzkim: karnacja średnia
+1F468 1F3FE 200D 1F9BD	mężczyzna na wózku inwalidzkim: karnacja średnio ciemna
+1F468 1F3FF 200D 1F9BD	mężczyzna na wózku inwalidzkim: karnacja ciemna
+1F468 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: zwrócony w prawo
+1F468 1F3FB 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F468 1F3FC 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F468 1F3FD 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F468 1F3FE 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F468 1F3FF 200D 1F9BD 200D 27A1	mężczyzna na wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F469 200D 1F9BD	kobieta na wózku inwalidzkim
+1F469 1F3FB 200D 1F9BD	kobieta na wózku inwalidzkim: karnacja jasna
+1F469 1F3FC 200D 1F9BD	kobieta na wózku inwalidzkim: karnacja średnio jasna
+1F469 1F3FD 200D 1F9BD	kobieta na wózku inwalidzkim: karnacja średnia
+1F469 1F3FE 200D 1F9BD	kobieta na wózku inwalidzkim: karnacja średnio ciemna
+1F469 1F3FF 200D 1F9BD	kobieta na wózku inwalidzkim: karnacja ciemna
+1F469 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: zwrócony w prawo
+1F469 1F3FB 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: karnacja jasna i zwrócony w prawo
+1F469 1F3FC 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: karnacja średnio jasna i zwrócony w prawo
+1F469 1F3FD 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: karnacja średnia i zwrócony w prawo
+1F469 1F3FE 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: karnacja średnio ciemna i zwrócony w prawo
+1F469 1F3FF 200D 1F9BD 200D 27A1	kobieta na wózku inwalidzkim: karnacja ciemna i zwrócony w prawo
+1F3C3	biegnąca osoba
+1F3C3 1F3FB	biegnąca osoba: karnacja jasna
+1F3C3 1F3FC	biegnąca osoba: karnacja średnio jasna
+1F3C3 1F3FD	biegnąca osoba: karnacja średnia
+1F3C3 1F3FE	biegnąca osoba: karnacja średnio ciemna
+1F3C3 1F3FF	biegnąca osoba: karnacja ciemna
+1F3C3 200D 2642	biegnący mężczyzna
+1F3C3 1F3FB 200D 2642	biegnący mężczyzna: karnacja jasna
+1F3C3 1F3FC 200D 2642	biegnący mężczyzna: karnacja średnio jasna
+1F3C3 1F3FD 200D 2642	biegnący mężczyzna: karnacja średnia
+1F3C3 1F3FE 200D 2642	biegnący mężczyzna: karnacja średnio ciemna
+1F3C3 1F3FF 200D 2642	biegnący mężczyzna: karnacja ciemna
+1F3C3 200D 2640	biegnąca kobieta
+1F3C3 1F3FB 200D 2640	biegnąca kobieta: karnacja jasna
+1F3C3 1F3FC 200D 2640	biegnąca kobieta: karnacja średnio jasna
+1F3C3 1F3FD 200D 2640	biegnąca kobieta: karnacja średnia
+1F3C3 1F3FE 200D 2640	biegnąca kobieta: karnacja średnio ciemna
+1F3C3 1F3FF 200D 2640	biegnąca kobieta: karnacja ciemna
+1F3C3 200D 27A1	biegnąca osoba: zwrócony w prawo
+1F3C3 1F3FB 200D 27A1	biegnąca osoba: karnacja jasna i zwrócony w prawo
+1F3C3 1F3FC 200D 27A1	biegnąca osoba: karnacja średnio jasna i zwrócony w prawo
+1F3C3 1F3FD 200D 27A1	biegnąca osoba: karnacja średnia i zwrócony w prawo
+1F3C3 1F3FE 200D 27A1	biegnąca osoba: karnacja średnio ciemna i zwrócony w prawo
+1F3C3 1F3FF 200D 27A1	biegnąca osoba: karnacja ciemna i zwrócony w prawo
+1F3C3 200D 2640 200D 27A1	biegnąca kobieta: zwrócony w prawo
+1F3C3 1F3FB 200D 2640 200D 27A1	biegnąca kobieta: karnacja jasna i zwrócony w prawo
+1F3C3 1F3FC 200D 2640 200D 27A1	biegnąca kobieta: karnacja średnio jasna i zwrócony w prawo
+1F3C3 1F3FD 200D 2640 200D 27A1	biegnąca kobieta: karnacja średnia i zwrócony w prawo
+1F3C3 1F3FE 200D 2640 200D 27A1	biegnąca kobieta: karnacja średnio ciemna i zwrócony w prawo
+1F3C3 1F3FF 200D 2640 200D 27A1	biegnąca kobieta: karnacja ciemna i zwrócony w prawo
+1F3C3 200D 2642 200D 27A1	biegnący mężczyzna: zwrócony w prawo
+1F3C3 1F3FB 200D 2642 200D 27A1	biegnący mężczyzna: karnacja jasna i zwrócony w prawo
+1F3C3 1F3FC 200D 2642 200D 27A1	biegnący mężczyzna: karnacja średnio jasna i zwrócony w prawo
+1F3C3 1F3FD 200D 2642 200D 27A1	biegnący mężczyzna: karnacja średnia i zwrócony w prawo
+1F3C3 1F3FE 200D 2642 200D 27A1	biegnący mężczyzna: karnacja średnio ciemna i zwrócony w prawo
+1F3C3 1F3FF 200D 2642 200D 27A1	biegnący mężczyzna: karnacja ciemna i zwrócony w prawo
+1F9D1 200D 1FA70	baletnica
+1F9D1 1F3FB 200D 1FA70	baletnica: karnacja jasna
+1F9D1 1F3FC 200D 1FA70	baletnica: karnacja średnio jasna
+1F9D1 1F3FD 200D 1FA70	baletnica: karnacja średnia
+1F9D1 1F3FE 200D 1FA70	baletnica: karnacja średnio ciemna
+1F9D1 1F3FF 200D 1FA70	baletnica: karnacja ciemna
+1F483	tańcząca kobieta
+1F483 1F3FB	tańcząca kobieta: karnacja jasna
+1F483 1F3FC	tańcząca kobieta: karnacja średnio jasna
+1F483 1F3FD	tańcząca kobieta: karnacja średnia
+1F483 1F3FE	tańcząca kobieta: karnacja średnio ciemna
+1F483 1F3FF	tańcząca kobieta: karnacja ciemna
+1F57A	tańczący mężczyzna
+1F57A 1F3FB	tańczący mężczyzna: karnacja jasna
+1F57A 1F3FC	tańczący mężczyzna: karnacja średnio jasna
+1F57A 1F3FD	tańczący mężczyzna: karnacja średnia
+1F57A 1F3FE	tańczący mężczyzna: karnacja średnio ciemna
+1F57A 1F3FF	tańczący mężczyzna: karnacja ciemna
+1F574	lewitujący mężczyzna w garniturze
+1F574 1F3FB	lewitujący mężczyzna w garniturze: karnacja jasna
+1F574 1F3FC	lewitujący mężczyzna w garniturze: karnacja średnio jasna
+1F574 1F3FD	lewitujący mężczyzna w garniturze: karnacja średnia
+1F574 1F3FE	lewitujący mężczyzna w garniturze: karnacja średnio ciemna
+1F574 1F3FF	lewitujący mężczyzna w garniturze: karnacja ciemna
+1F46F	osoby z uszami królika na przyjęciu
+1F46F 1F3FB	osoby z uszami królika na przyjęciu: karnacja jasna
+1F46F 1F3FC	osoby z uszami królika na przyjęciu: karnacja średnio jasna
+1F46F 1F3FD	osoby z uszami królika na przyjęciu: karnacja średnia
+1F46F 1F3FE	osoby z uszami królika na przyjęciu: karnacja średnio ciemna
+1F46F 1F3FF	osoby z uszami królika na przyjęciu: karnacja ciemna
+1F46F 200D 2642	mężczyźni z uszami królika na przyjęciu
+1F46F 1F3FB 200D 2642	mężczyźni z uszami królika na przyjęciu: karnacja jasna
+1F46F 1F3FC 200D 2642	mężczyźni z uszami królika na przyjęciu: karnacja średnio jasna
+1F46F 1F3FD 200D 2642	mężczyźni z uszami królika na przyjęciu: karnacja średnia
+1F46F 1F3FE 200D 2642	mężczyźni z uszami królika na przyjęciu: karnacja średnio ciemna
+1F46F 1F3FF 200D 2642	mężczyźni z uszami królika na przyjęciu: karnacja ciemna
+1F46F 200D 2640	kobiety z uszami królika na przyjęciu
+1F46F 1F3FB 200D 2640	kobiety z uszami królika na przyjęciu: karnacja jasna
+1F46F 1F3FC 200D 2640	kobiety z uszami królika na przyjęciu: karnacja średnio jasna
+1F46F 1F3FD 200D 2640	kobiety z uszami królika na przyjęciu: karnacja średnia
+1F46F 1F3FE 200D 2640	kobiety z uszami królika na przyjęciu: karnacja średnio ciemna
+1F46F 1F3FF 200D 2640	kobiety z uszami królika na przyjęciu: karnacja ciemna
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FC	osoby z uszami królika na przyjęciu: karnacja jasna i karnacja średnio jasna
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FD	osoby z uszami królika na przyjęciu: karnacja jasna i karnacja średnia
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FE	osoby z uszami królika na przyjęciu: karnacja jasna i karnacja średnio ciemna
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FF	osoby z uszami królika na przyjęciu: karnacja jasna i karnacja ciemna
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FB	osoby z uszami królika na przyjęciu: karnacja średnio jasna i karnacja jasna
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FD	osoby z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnia
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FE	osoby z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnio ciemna
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FF	osoby z uszami królika na przyjęciu: karnacja średnio jasna i karnacja ciemna
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FB	osoby z uszami królika na przyjęciu: karnacja średnia i karnacja jasna
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FC	osoby z uszami królika na przyjęciu: karnacja średnia i karnacja średnio jasna
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FE	osoby z uszami królika na przyjęciu: karnacja średnia i karnacja średnio ciemna
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FF	osoby z uszami królika na przyjęciu: karnacja średnia i karnacja ciemna
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FB	osoby z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja jasna
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FC	osoby z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnio jasna
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FD	osoby z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnia
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FF	osoby z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja ciemna
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FB	osoby z uszami królika na przyjęciu: karnacja ciemna i karnacja jasna
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FC	osoby z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio jasna
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FD	osoby z uszami królika na przyjęciu: karnacja ciemna i karnacja średnia
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FE	osoby z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio ciemna
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FC	mężczyźni z uszami królika na przyjęciu: karnacja jasna i karnacja średnio jasna
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FD	mężczyźni z uszami królika na przyjęciu: karnacja jasna i karnacja średnia
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FE	mężczyźni z uszami królika na przyjęciu: karnacja jasna i karnacja średnio ciemna
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FF	mężczyźni z uszami królika na przyjęciu: karnacja jasna i karnacja ciemna
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FB	mężczyźni z uszami królika na przyjęciu: karnacja średnio jasna i karnacja jasna
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FD	mężczyźni z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnia
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FE	mężczyźni z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnio ciemna
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FF	mężczyźni z uszami królika na przyjęciu: karnacja średnio jasna i karnacja ciemna
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FB	mężczyźni z uszami królika na przyjęciu: karnacja średnia i karnacja jasna
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FC	mężczyźni z uszami królika na przyjęciu: karnacja średnia i karnacja średnio jasna
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FE	mężczyźni z uszami królika na przyjęciu: karnacja średnia i karnacja średnio ciemna
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FF	mężczyźni z uszami królika na przyjęciu: karnacja średnia i karnacja ciemna
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FB	mężczyźni z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja jasna
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FC	mężczyźni z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnio jasna
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FD	mężczyźni z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnia
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FF	mężczyźni z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja ciemna
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FB	mężczyźni z uszami królika na przyjęciu: karnacja ciemna i karnacja jasna
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FC	mężczyźni z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio jasna
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FD	mężczyźni z uszami królika na przyjęciu: karnacja ciemna i karnacja średnia
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FE	mężczyźni z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FC	kobiety z uszami królika na przyjęciu: karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FD	kobiety z uszami królika na przyjęciu: karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FE	kobiety z uszami królika na przyjęciu: karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FF	kobiety z uszami królika na przyjęciu: karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FB	kobiety z uszami królika na przyjęciu: karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FD	kobiety z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FE	kobiety z uszami królika na przyjęciu: karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FF	kobiety z uszami królika na przyjęciu: karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FB	kobiety z uszami królika na przyjęciu: karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FC	kobiety z uszami królika na przyjęciu: karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FE	kobiety z uszami królika na przyjęciu: karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FF	kobiety z uszami królika na przyjęciu: karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FB	kobiety z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FC	kobiety z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FD	kobiety z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FF	kobiety z uszami królika na przyjęciu: karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FB	kobiety z uszami królika na przyjęciu: karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FC	kobiety z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FD	kobiety z uszami królika na przyjęciu: karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FE	kobiety z uszami królika na przyjęciu: karnacja ciemna i karnacja średnio ciemna
+1F9D6	osoba w zaparowanym pomieszczeniu
+1F9D6 1F3FB	osoba w zaparowanym pomieszczeniu: karnacja jasna
+1F9D6 1F3FC	osoba w zaparowanym pomieszczeniu: karnacja średnio jasna
+1F9D6 1F3FD	osoba w zaparowanym pomieszczeniu: karnacja średnia
+1F9D6 1F3FE	osoba w zaparowanym pomieszczeniu: karnacja średnio ciemna
+1F9D6 1F3FF	osoba w zaparowanym pomieszczeniu: karnacja ciemna
+1F9D6 200D 2642	mężczyzna w zaparowanym pomieszczeniu
+1F9D6 1F3FB 200D 2642	mężczyzna w zaparowanym pomieszczeniu: karnacja jasna
+1F9D6 1F3FC 200D 2642	mężczyzna w zaparowanym pomieszczeniu: karnacja średnio jasna
+1F9D6 1F3FD 200D 2642	mężczyzna w zaparowanym pomieszczeniu: karnacja średnia
+1F9D6 1F3FE 200D 2642	mężczyzna w zaparowanym pomieszczeniu: karnacja średnio ciemna
+1F9D6 1F3FF 200D 2642	mężczyzna w zaparowanym pomieszczeniu: karnacja ciemna
+1F9D6 200D 2640	kobieta w zaparowanym pomieszczeniu
+1F9D6 1F3FB 200D 2640	kobieta w zaparowanym pomieszczeniu: karnacja jasna
+1F9D6 1F3FC 200D 2640	kobieta w zaparowanym pomieszczeniu: karnacja średnio jasna
+1F9D6 1F3FD 200D 2640	kobieta w zaparowanym pomieszczeniu: karnacja średnia
+1F9D6 1F3FE 200D 2640	kobieta w zaparowanym pomieszczeniu: karnacja średnio ciemna
+1F9D6 1F3FF 200D 2640	kobieta w zaparowanym pomieszczeniu: karnacja ciemna
+1F9D7	osoba wspinająca się
+1F9D7 1F3FB	osoba wspinająca się: karnacja jasna
+1F9D7 1F3FC	osoba wspinająca się: karnacja średnio jasna
+1F9D7 1F3FD	osoba wspinająca się: karnacja średnia
+1F9D7 1F3FE	osoba wspinająca się: karnacja średnio ciemna
+1F9D7 1F3FF	osoba wspinająca się: karnacja ciemna
+1F9D7 200D 2642	mężczyzna wspinający się
+1F9D7 1F3FB 200D 2642	mężczyzna wspinający się: karnacja jasna
+1F9D7 1F3FC 200D 2642	mężczyzna wspinający się: karnacja średnio jasna
+1F9D7 1F3FD 200D 2642	mężczyzna wspinający się: karnacja średnia
+1F9D7 1F3FE 200D 2642	mężczyzna wspinający się: karnacja średnio ciemna
+1F9D7 1F3FF 200D 2642	mężczyzna wspinający się: karnacja ciemna
+1F9D7 200D 2640	kobieta wspinająca się
+1F9D7 1F3FB 200D 2640	kobieta wspinająca się: karnacja jasna
+1F9D7 1F3FC 200D 2640	kobieta wspinająca się: karnacja średnio jasna
+1F9D7 1F3FD 200D 2640	kobieta wspinająca się: karnacja średnia
+1F9D7 1F3FE 200D 2640	kobieta wspinająca się: karnacja średnio ciemna
+1F9D7 1F3FF 200D 2640	kobieta wspinająca się: karnacja ciemna
+1F93A	osoba uprawiająca szermierkę
+1F3C7	wyścigi konne
+1F3C7 1F3FB	wyścigi konne: karnacja jasna
+1F3C7 1F3FC	wyścigi konne: karnacja średnio jasna
+1F3C7 1F3FD	wyścigi konne: karnacja średnia
+1F3C7 1F3FE	wyścigi konne: karnacja średnio ciemna
+1F3C7 1F3FF	wyścigi konne: karnacja ciemna
+26F7	narciarz
+1F3C2	snowboardzista
+1F3C2 1F3FB	snowboardzista: karnacja jasna
+1F3C2 1F3FC	snowboardzista: karnacja średnio jasna
+1F3C2 1F3FD	snowboardzista: karnacja średnia
+1F3C2 1F3FE	snowboardzista: karnacja średnio ciemna
+1F3C2 1F3FF	snowboardzista: karnacja ciemna
+1F3CC	osoba grająca w golfa
+1F3CC 1F3FB	osoba grająca w golfa: karnacja jasna
+1F3CC 1F3FC	osoba grająca w golfa: karnacja średnio jasna
+1F3CC 1F3FD	osoba grająca w golfa: karnacja średnia
+1F3CC 1F3FE	osoba grająca w golfa: karnacja średnio ciemna
+1F3CC 1F3FF	osoba grająca w golfa: karnacja ciemna
+1F3CC 200D 2642	mężczyzna grający w golfa
+1F3CC 1F3FB 200D 2642	mężczyzna grający w golfa: karnacja jasna
+1F3CC 1F3FC 200D 2642	mężczyzna grający w golfa: karnacja średnio jasna
+1F3CC 1F3FD 200D 2642	mężczyzna grający w golfa: karnacja średnia
+1F3CC 1F3FE 200D 2642	mężczyzna grający w golfa: karnacja średnio ciemna
+1F3CC 1F3FF 200D 2642	mężczyzna grający w golfa: karnacja ciemna
+1F3CC 200D 2640	kobieta grająca w golfa
+1F3CC 1F3FB 200D 2640	kobieta grająca w golfa: karnacja jasna
+1F3CC 1F3FC 200D 2640	kobieta grająca w golfa: karnacja średnio jasna
+1F3CC 1F3FD 200D 2640	kobieta grająca w golfa: karnacja średnia
+1F3CC 1F3FE 200D 2640	kobieta grająca w golfa: karnacja średnio ciemna
+1F3CC 1F3FF 200D 2640	kobieta grająca w golfa: karnacja ciemna
+1F3C4	surfująca osoba
+1F3C4 1F3FB	surfująca osoba: karnacja jasna
+1F3C4 1F3FC	surfująca osoba: karnacja średnio jasna
+1F3C4 1F3FD	surfująca osoba: karnacja średnia
+1F3C4 1F3FE	surfująca osoba: karnacja średnio ciemna
+1F3C4 1F3FF	surfująca osoba: karnacja ciemna
+1F3C4 200D 2642	surfujący mężczyzna
+1F3C4 1F3FB 200D 2642	surfujący mężczyzna: karnacja jasna
+1F3C4 1F3FC 200D 2642	surfujący mężczyzna: karnacja średnio jasna
+1F3C4 1F3FD 200D 2642	surfujący mężczyzna: karnacja średnia
+1F3C4 1F3FE 200D 2642	surfujący mężczyzna: karnacja średnio ciemna
+1F3C4 1F3FF 200D 2642	surfujący mężczyzna: karnacja ciemna
+1F3C4 200D 2640	surfująca kobieta
+1F3C4 1F3FB 200D 2640	surfująca kobieta: karnacja jasna
+1F3C4 1F3FC 200D 2640	surfująca kobieta: karnacja średnio jasna
+1F3C4 1F3FD 200D 2640	surfująca kobieta: karnacja średnia
+1F3C4 1F3FE 200D 2640	surfująca kobieta: karnacja średnio ciemna
+1F3C4 1F3FF 200D 2640	surfująca kobieta: karnacja ciemna
+1F6A3	osoba wiosłująca w łodzi
+1F6A3 1F3FB	osoba wiosłująca w łodzi: karnacja jasna
+1F6A3 1F3FC	osoba wiosłująca w łodzi: karnacja średnio jasna
+1F6A3 1F3FD	osoba wiosłująca w łodzi: karnacja średnia
+1F6A3 1F3FE	osoba wiosłująca w łodzi: karnacja średnio ciemna
+1F6A3 1F3FF	osoba wiosłująca w łodzi: karnacja ciemna
+1F6A3 200D 2642	mężczyzna wiosłujący w łodzi
+1F6A3 1F3FB 200D 2642	mężczyzna wiosłujący w łodzi: karnacja jasna
+1F6A3 1F3FC 200D 2642	mężczyzna wiosłujący w łodzi: karnacja średnio jasna
+1F6A3 1F3FD 200D 2642	mężczyzna wiosłujący w łodzi: karnacja średnia
+1F6A3 1F3FE 200D 2642	mężczyzna wiosłujący w łodzi: karnacja średnio ciemna
+1F6A3 1F3FF 200D 2642	mężczyzna wiosłujący w łodzi: karnacja ciemna
+1F6A3 200D 2640	kobieta wiosłująca w łodzi
+1F6A3 1F3FB 200D 2640	kobieta wiosłująca w łodzi: karnacja jasna
+1F6A3 1F3FC 200D 2640	kobieta wiosłująca w łodzi: karnacja średnio jasna
+1F6A3 1F3FD 200D 2640	kobieta wiosłująca w łodzi: karnacja średnia
+1F6A3 1F3FE 200D 2640	kobieta wiosłująca w łodzi: karnacja średnio ciemna
+1F6A3 1F3FF 200D 2640	kobieta wiosłująca w łodzi: karnacja ciemna
+1F3CA	pływająca osoba
+1F3CA 1F3FB	pływająca osoba: karnacja jasna
+1F3CA 1F3FC	pływająca osoba: karnacja średnio jasna
+1F3CA 1F3FD	pływająca osoba: karnacja średnia
+1F3CA 1F3FE	pływająca osoba: karnacja średnio ciemna
+1F3CA 1F3FF	pływająca osoba: karnacja ciemna
+1F3CA 200D 2642	pływający mężczyzna
+1F3CA 1F3FB 200D 2642	pływający mężczyzna: karnacja jasna
+1F3CA 1F3FC 200D 2642	pływający mężczyzna: karnacja średnio jasna
+1F3CA 1F3FD 200D 2642	pływający mężczyzna: karnacja średnia
+1F3CA 1F3FE 200D 2642	pływający mężczyzna: karnacja średnio ciemna
+1F3CA 1F3FF 200D 2642	pływający mężczyzna: karnacja ciemna
+1F3CA 200D 2640	pływająca kobieta
+1F3CA 1F3FB 200D 2640	pływająca kobieta: karnacja jasna
+1F3CA 1F3FC 200D 2640	pływająca kobieta: karnacja średnio jasna
+1F3CA 1F3FD 200D 2640	pływająca kobieta: karnacja średnia
+1F3CA 1F3FE 200D 2640	pływająca kobieta: karnacja średnio ciemna
+1F3CA 1F3FF 200D 2640	pływająca kobieta: karnacja ciemna
+26F9	osoba kozłująca piłkę
+26F9 1F3FB	osoba kozłująca piłkę: karnacja jasna
+26F9 1F3FC	osoba kozłująca piłkę: karnacja średnio jasna
+26F9 1F3FD	osoba kozłująca piłkę: karnacja średnia
+26F9 1F3FE	osoba kozłująca piłkę: karnacja średnio ciemna
+26F9 1F3FF	osoba kozłująca piłkę: karnacja ciemna
+26F9 200D 2642	mężczyzna kozłujący piłkę
+26F9 1F3FB 200D 2642	mężczyzna kozłujący piłkę: karnacja jasna
+26F9 1F3FC 200D 2642	mężczyzna kozłujący piłkę: karnacja średnio jasna
+26F9 1F3FD 200D 2642	mężczyzna kozłujący piłkę: karnacja średnia
+26F9 1F3FE 200D 2642	mężczyzna kozłujący piłkę: karnacja średnio ciemna
+26F9 1F3FF 200D 2642	mężczyzna kozłujący piłkę: karnacja ciemna
+26F9 200D 2640	kobieta kozłująca piłkę
+26F9 1F3FB 200D 2640	kobieta kozłująca piłkę: karnacja jasna
+26F9 1F3FC 200D 2640	kobieta kozłująca piłkę: karnacja średnio jasna
+26F9 1F3FD 200D 2640	kobieta kozłująca piłkę: karnacja średnia
+26F9 1F3FE 200D 2640	kobieta kozłująca piłkę: karnacja średnio ciemna
+26F9 1F3FF 200D 2640	kobieta kozłująca piłkę: karnacja ciemna
+1F3CB	osoba podnosząca ciężary
+1F3CB 1F3FB	osoba podnosząca ciężary: karnacja jasna
+1F3CB 1F3FC	osoba podnosząca ciężary: karnacja średnio jasna
+1F3CB 1F3FD	osoba podnosząca ciężary: karnacja średnia
+1F3CB 1F3FE	osoba podnosząca ciężary: karnacja średnio ciemna
+1F3CB 1F3FF	osoba podnosząca ciężary: karnacja ciemna
+1F3CB 200D 2642	mężczyzna podnoszący ciężary
+1F3CB 1F3FB 200D 2642	mężczyzna podnoszący ciężary: karnacja jasna
+1F3CB 1F3FC 200D 2642	mężczyzna podnoszący ciężary: karnacja średnio jasna
+1F3CB 1F3FD 200D 2642	mężczyzna podnoszący ciężary: karnacja średnia
+1F3CB 1F3FE 200D 2642	mężczyzna podnoszący ciężary: karnacja średnio ciemna
+1F3CB 1F3FF 200D 2642	mężczyzna podnoszący ciężary: karnacja ciemna
+1F3CB 200D 2640	kobieta podnosząca ciężary
+1F3CB 1F3FB 200D 2640	kobieta podnosząca ciężary: karnacja jasna
+1F3CB 1F3FC 200D 2640	kobieta podnosząca ciężary: karnacja średnio jasna
+1F3CB 1F3FD 200D 2640	kobieta podnosząca ciężary: karnacja średnia
+1F3CB 1F3FE 200D 2640	kobieta podnosząca ciężary: karnacja średnio ciemna
+1F3CB 1F3FF 200D 2640	kobieta podnosząca ciężary: karnacja ciemna
+1F6B4	osoba na rowerze
+1F6B4 1F3FB	osoba na rowerze: karnacja jasna
+1F6B4 1F3FC	osoba na rowerze: karnacja średnio jasna
+1F6B4 1F3FD	osoba na rowerze: karnacja średnia
+1F6B4 1F3FE	osoba na rowerze: karnacja średnio ciemna
+1F6B4 1F3FF	osoba na rowerze: karnacja ciemna
+1F6B4 200D 2642	mężczyzna na rowerze
+1F6B4 1F3FB 200D 2642	mężczyzna na rowerze: karnacja jasna
+1F6B4 1F3FC 200D 2642	mężczyzna na rowerze: karnacja średnio jasna
+1F6B4 1F3FD 200D 2642	mężczyzna na rowerze: karnacja średnia
+1F6B4 1F3FE 200D 2642	mężczyzna na rowerze: karnacja średnio ciemna
+1F6B4 1F3FF 200D 2642	mężczyzna na rowerze: karnacja ciemna
+1F6B4 200D 2640	kobieta na rowerze
+1F6B4 1F3FB 200D 2640	kobieta na rowerze: karnacja jasna
+1F6B4 1F3FC 200D 2640	kobieta na rowerze: karnacja średnio jasna
+1F6B4 1F3FD 200D 2640	kobieta na rowerze: karnacja średnia
+1F6B4 1F3FE 200D 2640	kobieta na rowerze: karnacja średnio ciemna
+1F6B4 1F3FF 200D 2640	kobieta na rowerze: karnacja ciemna
+1F6B5	osoba na rowerze górskim
+1F6B5 1F3FB	osoba na rowerze górskim: karnacja jasna
+1F6B5 1F3FC	osoba na rowerze górskim: karnacja średnio jasna
+1F6B5 1F3FD	osoba na rowerze górskim: karnacja średnia
+1F6B5 1F3FE	osoba na rowerze górskim: karnacja średnio ciemna
+1F6B5 1F3FF	osoba na rowerze górskim: karnacja ciemna
+1F6B5 200D 2642	mężczyzna na rowerze górskim
+1F6B5 1F3FB 200D 2642	mężczyzna na rowerze górskim: karnacja jasna
+1F6B5 1F3FC 200D 2642	mężczyzna na rowerze górskim: karnacja średnio jasna
+1F6B5 1F3FD 200D 2642	mężczyzna na rowerze górskim: karnacja średnia
+1F6B5 1F3FE 200D 2642	mężczyzna na rowerze górskim: karnacja średnio ciemna
+1F6B5 1F3FF 200D 2642	mężczyzna na rowerze górskim: karnacja ciemna
+1F6B5 200D 2640	kobieta na rowerze górskim
+1F6B5 1F3FB 200D 2640	kobieta na rowerze górskim: karnacja jasna
+1F6B5 1F3FC 200D 2640	kobieta na rowerze górskim: karnacja średnio jasna
+1F6B5 1F3FD 200D 2640	kobieta na rowerze górskim: karnacja średnia
+1F6B5 1F3FE 200D 2640	kobieta na rowerze górskim: karnacja średnio ciemna
+1F6B5 1F3FF 200D 2640	kobieta na rowerze górskim: karnacja ciemna
+1F938	osoba robiąca gwiazdę
+1F938 1F3FB	osoba robiąca gwiazdę: karnacja jasna
+1F938 1F3FC	osoba robiąca gwiazdę: karnacja średnio jasna
+1F938 1F3FD	osoba robiąca gwiazdę: karnacja średnia
+1F938 1F3FE	osoba robiąca gwiazdę: karnacja średnio ciemna
+1F938 1F3FF	osoba robiąca gwiazdę: karnacja ciemna
+1F938 200D 2642	mężczyzna robiący gwiazdę
+1F938 1F3FB 200D 2642	mężczyzna robiący gwiazdę: karnacja jasna
+1F938 1F3FC 200D 2642	mężczyzna robiący gwiazdę: karnacja średnio jasna
+1F938 1F3FD 200D 2642	mężczyzna robiący gwiazdę: karnacja średnia
+1F938 1F3FE 200D 2642	mężczyzna robiący gwiazdę: karnacja średnio ciemna
+1F938 1F3FF 200D 2642	mężczyzna robiący gwiazdę: karnacja ciemna
+1F938 200D 2640	kobieta robiąca gwiazdę
+1F938 1F3FB 200D 2640	kobieta robiąca gwiazdę: karnacja jasna
+1F938 1F3FC 200D 2640	kobieta robiąca gwiazdę: karnacja średnio jasna
+1F938 1F3FD 200D 2640	kobieta robiąca gwiazdę: karnacja średnia
+1F938 1F3FE 200D 2640	kobieta robiąca gwiazdę: karnacja średnio ciemna
+1F938 1F3FF 200D 2640	kobieta robiąca gwiazdę: karnacja ciemna
+1F93C	osoby uprawiające zapasy
+1F93C 1F3FB	osoby uprawiające zapasy: karnacja jasna
+1F93C 1F3FC	osoby uprawiające zapasy: karnacja średnio jasna
+1F93C 1F3FD	osoby uprawiające zapasy: karnacja średnia
+1F93C 1F3FE	osoby uprawiające zapasy: karnacja średnio ciemna
+1F93C 1F3FF	osoby uprawiające zapasy: karnacja ciemna
+1F93C 200D 2642	mężczyźni uprawiający zapasy
+1F93C 1F3FB 200D 2642	mężczyźni uprawiający zapasy: karnacja jasna
+1F93C 1F3FC 200D 2642	mężczyźni uprawiający zapasy: karnacja średnio jasna
+1F93C 1F3FD 200D 2642	mężczyźni uprawiający zapasy: karnacja średnia
+1F93C 1F3FE 200D 2642	mężczyźni uprawiający zapasy: karnacja średnio ciemna
+1F93C 1F3FF 200D 2642	mężczyźni uprawiający zapasy: karnacja ciemna
+1F93C 200D 2640	kobiety uprawiające zapasy
+1F93C 1F3FB 200D 2640	kobiety uprawiające zapasy: karnacja jasna
+1F93C 1F3FC 200D 2640	kobiety uprawiające zapasy: karnacja średnio jasna
+1F93C 1F3FD 200D 2640	kobiety uprawiające zapasy: karnacja średnia
+1F93C 1F3FE 200D 2640	kobiety uprawiające zapasy: karnacja średnio ciemna
+1F93C 1F3FF 200D 2640	kobiety uprawiające zapasy: karnacja ciemna
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FC	osoby uprawiające zapasy: karnacja jasna i karnacja średnio jasna
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FD	osoby uprawiające zapasy: karnacja jasna i karnacja średnia
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FE	osoby uprawiające zapasy: karnacja jasna i karnacja średnio ciemna
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FF	osoby uprawiające zapasy: karnacja jasna i karnacja ciemna
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FB	osoby uprawiające zapasy: karnacja średnio jasna i karnacja jasna
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FD	osoby uprawiające zapasy: karnacja średnio jasna i karnacja średnia
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FE	osoby uprawiające zapasy: karnacja średnio jasna i karnacja średnio ciemna
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FF	osoby uprawiające zapasy: karnacja średnio jasna i karnacja ciemna
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FB	osoby uprawiające zapasy: karnacja średnia i karnacja jasna
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FC	osoby uprawiające zapasy: karnacja średnia i karnacja średnio jasna
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FE	osoby uprawiające zapasy: karnacja średnia i karnacja średnio ciemna
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FF	osoby uprawiające zapasy: karnacja średnia i karnacja ciemna
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FB	osoby uprawiające zapasy: karnacja średnio ciemna i karnacja jasna
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FC	osoby uprawiające zapasy: karnacja średnio ciemna i karnacja średnio jasna
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FD	osoby uprawiające zapasy: karnacja średnio ciemna i karnacja średnia
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FF	osoby uprawiające zapasy: karnacja średnio ciemna i karnacja ciemna
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FB	osoby uprawiające zapasy: karnacja ciemna i karnacja jasna
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FC	osoby uprawiające zapasy: karnacja ciemna i karnacja średnio jasna
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FD	osoby uprawiające zapasy: karnacja ciemna i karnacja średnia
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FE	osoby uprawiające zapasy: karnacja ciemna i karnacja średnio ciemna
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FC	mężczyźni uprawiający zapasy: karnacja jasna i karnacja średnio jasna
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FD	mężczyźni uprawiający zapasy: karnacja jasna i karnacja średnia
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FE	mężczyźni uprawiający zapasy: karnacja jasna i karnacja średnio ciemna
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FF	mężczyźni uprawiający zapasy: karnacja jasna i karnacja ciemna
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FB	mężczyźni uprawiający zapasy: karnacja średnio jasna i karnacja jasna
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FD	mężczyźni uprawiający zapasy: karnacja średnio jasna i karnacja średnia
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FE	mężczyźni uprawiający zapasy: karnacja średnio jasna i karnacja średnio ciemna
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FF	mężczyźni uprawiający zapasy: karnacja średnio jasna i karnacja ciemna
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FB	mężczyźni uprawiający zapasy: karnacja średnia i karnacja jasna
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FC	mężczyźni uprawiający zapasy: karnacja średnia i karnacja średnio jasna
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FE	mężczyźni uprawiający zapasy: karnacja średnia i karnacja średnio ciemna
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FF	mężczyźni uprawiający zapasy: karnacja średnia i karnacja ciemna
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FB	mężczyźni uprawiający zapasy: karnacja średnio ciemna i karnacja jasna
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FC	mężczyźni uprawiający zapasy: karnacja średnio ciemna i karnacja średnio jasna
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FD	mężczyźni uprawiający zapasy: karnacja średnio ciemna i karnacja średnia
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FF	mężczyźni uprawiający zapasy: karnacja średnio ciemna i karnacja ciemna
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FB	mężczyźni uprawiający zapasy: karnacja ciemna i karnacja jasna
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FC	mężczyźni uprawiający zapasy: karnacja ciemna i karnacja średnio jasna
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FD	mężczyźni uprawiający zapasy: karnacja ciemna i karnacja średnia
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FE	mężczyźni uprawiający zapasy: karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FC	kobiety uprawiające zapasy: karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FD	kobiety uprawiające zapasy: karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FE	kobiety uprawiające zapasy: karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FF	kobiety uprawiające zapasy: karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FB	kobiety uprawiające zapasy: karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FD	kobiety uprawiające zapasy: karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FE	kobiety uprawiające zapasy: karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FF	kobiety uprawiające zapasy: karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FB	kobiety uprawiające zapasy: karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FC	kobiety uprawiające zapasy: karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FE	kobiety uprawiające zapasy: karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FF	kobiety uprawiające zapasy: karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FB	kobiety uprawiające zapasy: karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FC	kobiety uprawiające zapasy: karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FD	kobiety uprawiające zapasy: karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FF	kobiety uprawiające zapasy: karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FB	kobiety uprawiające zapasy: karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FC	kobiety uprawiające zapasy: karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FD	kobiety uprawiające zapasy: karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FE	kobiety uprawiające zapasy: karnacja ciemna i karnacja średnio ciemna
+1F93D	osoba grająca w piłkę wodną
+1F93D 1F3FB	osoba grająca w piłkę wodną: karnacja jasna
+1F93D 1F3FC	osoba grająca w piłkę wodną: karnacja średnio jasna
+1F93D 1F3FD	osoba grająca w piłkę wodną: karnacja średnia
+1F93D 1F3FE	osoba grająca w piłkę wodną: karnacja średnio ciemna
+1F93D 1F3FF	osoba grająca w piłkę wodną: karnacja ciemna
+1F93D 200D 2642	mężczyzna grający w piłkę wodną
+1F93D 1F3FB 200D 2642	mężczyzna grający w piłkę wodną: karnacja jasna
+1F93D 1F3FC 200D 2642	mężczyzna grający w piłkę wodną: karnacja średnio jasna
+1F93D 1F3FD 200D 2642	mężczyzna grający w piłkę wodną: karnacja średnia
+1F93D 1F3FE 200D 2642	mężczyzna grający w piłkę wodną: karnacja średnio ciemna
+1F93D 1F3FF 200D 2642	mężczyzna grający w piłkę wodną: karnacja ciemna
+1F93D 200D 2640	kobieta grająca w piłkę wodną
+1F93D 1F3FB 200D 2640	kobieta grająca w piłkę wodną: karnacja jasna
+1F93D 1F3FC 200D 2640	kobieta grająca w piłkę wodną: karnacja średnio jasna
+1F93D 1F3FD 200D 2640	kobieta grająca w piłkę wodną: karnacja średnia
+1F93D 1F3FE 200D 2640	kobieta grająca w piłkę wodną: karnacja średnio ciemna
+1F93D 1F3FF 200D 2640	kobieta grająca w piłkę wodną: karnacja ciemna
+1F93E	osoba grająca w piłkę ręczną
+1F93E 1F3FB	osoba grająca w piłkę ręczną: karnacja jasna
+1F93E 1F3FC	osoba grająca w piłkę ręczną: karnacja średnio jasna
+1F93E 1F3FD	osoba grająca w piłkę ręczną: karnacja średnia
+1F93E 1F3FE	osoba grająca w piłkę ręczną: karnacja średnio ciemna
+1F93E 1F3FF	osoba grająca w piłkę ręczną: karnacja ciemna
+1F93E 200D 2642	mężczyzna grający w piłkę ręczną
+1F93E 1F3FB 200D 2642	mężczyzna grający w piłkę ręczną: karnacja jasna
+1F93E 1F3FC 200D 2642	mężczyzna grający w piłkę ręczną: karnacja średnio jasna
+1F93E 1F3FD 200D 2642	mężczyzna grający w piłkę ręczną: karnacja średnia
+1F93E 1F3FE 200D 2642	mężczyzna grający w piłkę ręczną: karnacja średnio ciemna
+1F93E 1F3FF 200D 2642	mężczyzna grający w piłkę ręczną: karnacja ciemna
+1F93E 200D 2640	kobieta grająca w piłkę ręczną
+1F93E 1F3FB 200D 2640	kobieta grająca w piłkę ręczną: karnacja jasna
+1F93E 1F3FC 200D 2640	kobieta grająca w piłkę ręczną: karnacja średnio jasna
+1F93E 1F3FD 200D 2640	kobieta grająca w piłkę ręczną: karnacja średnia
+1F93E 1F3FE 200D 2640	kobieta grająca w piłkę ręczną: karnacja średnio ciemna
+1F93E 1F3FF 200D 2640	kobieta grająca w piłkę ręczną: karnacja ciemna
+1F939	żonglująca osoba
+1F939 1F3FB	żonglująca osoba: karnacja jasna
+1F939 1F3FC	żonglująca osoba: karnacja średnio jasna
+1F939 1F3FD	żonglująca osoba: karnacja średnia
+1F939 1F3FE	żonglująca osoba: karnacja średnio ciemna
+1F939 1F3FF	żonglująca osoba: karnacja ciemna
+1F939 200D 2642	żonglujący mężczyzna
+1F939 1F3FB 200D 2642	żonglujący mężczyzna: karnacja jasna
+1F939 1F3FC 200D 2642	żonglujący mężczyzna: karnacja średnio jasna
+1F939 1F3FD 200D 2642	żonglujący mężczyzna: karnacja średnia
+1F939 1F3FE 200D 2642	żonglujący mężczyzna: karnacja średnio ciemna
+1F939 1F3FF 200D 2642	żonglujący mężczyzna: karnacja ciemna
+1F939 200D 2640	żonglująca kobieta
+1F939 1F3FB 200D 2640	żonglująca kobieta: karnacja jasna
+1F939 1F3FC 200D 2640	żonglująca kobieta: karnacja średnio jasna
+1F939 1F3FD 200D 2640	żonglująca kobieta: karnacja średnia
+1F939 1F3FE 200D 2640	żonglująca kobieta: karnacja średnio ciemna
+1F939 1F3FF 200D 2640	żonglująca kobieta: karnacja ciemna
+1F9D8	osoba w pozycji lotosu
+1F9D8 1F3FB	osoba w pozycji lotosu: karnacja jasna
+1F9D8 1F3FC	osoba w pozycji lotosu: karnacja średnio jasna
+1F9D8 1F3FD	osoba w pozycji lotosu: karnacja średnia
+1F9D8 1F3FE	osoba w pozycji lotosu: karnacja średnio ciemna
+1F9D8 1F3FF	osoba w pozycji lotosu: karnacja ciemna
+1F9D8 200D 2642	mężczyzna w pozycji lotosu
+1F9D8 1F3FB 200D 2642	mężczyzna w pozycji lotosu: karnacja jasna
+1F9D8 1F3FC 200D 2642	mężczyzna w pozycji lotosu: karnacja średnio jasna
+1F9D8 1F3FD 200D 2642	mężczyzna w pozycji lotosu: karnacja średnia
+1F9D8 1F3FE 200D 2642	mężczyzna w pozycji lotosu: karnacja średnio ciemna
+1F9D8 1F3FF 200D 2642	mężczyzna w pozycji lotosu: karnacja ciemna
+1F9D8 200D 2640	kobieta w pozycji lotosu
+1F9D8 1F3FB 200D 2640	kobieta w pozycji lotosu: karnacja jasna
+1F9D8 1F3FC 200D 2640	kobieta w pozycji lotosu: karnacja średnio jasna
+1F9D8 1F3FD 200D 2640	kobieta w pozycji lotosu: karnacja średnia
+1F9D8 1F3FE 200D 2640	kobieta w pozycji lotosu: karnacja średnio ciemna
+1F9D8 1F3FF 200D 2640	kobieta w pozycji lotosu: karnacja ciemna
+1F6C0	osoba biorąca kąpiel
+1F6C0 1F3FB	osoba biorąca kąpiel: karnacja jasna
+1F6C0 1F3FC	osoba biorąca kąpiel: karnacja średnio jasna
+1F6C0 1F3FD	osoba biorąca kąpiel: karnacja średnia
+1F6C0 1F3FE	osoba biorąca kąpiel: karnacja średnio ciemna
+1F6C0 1F3FF	osoba biorąca kąpiel: karnacja ciemna
+1F6CC	osoba w łóżku
+1F6CC 1F3FB	osoba w łóżku: karnacja jasna
+1F6CC 1F3FC	osoba w łóżku: karnacja średnio jasna
+1F6CC 1F3FD	osoba w łóżku: karnacja średnia
+1F6CC 1F3FE	osoba w łóżku: karnacja średnio ciemna
+1F6CC 1F3FF	osoba w łóżku: karnacja ciemna
+1F9D1 200D 1F91D 200D 1F9D1	osoby trzymające się za ręce
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FB	osoby trzymające się za ręce: karnacja jasna
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FC	osoby trzymające się za ręce: karnacja jasna i karnacja średnio jasna
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FD	osoby trzymające się za ręce: karnacja jasna i karnacja średnia
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FE	osoby trzymające się za ręce: karnacja jasna i karnacja średnio ciemna
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FF	osoby trzymające się za ręce: karnacja jasna i karnacja ciemna
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FB	osoby trzymające się za ręce: karnacja średnio jasna i karnacja jasna
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FC	osoby trzymające się za ręce: karnacja średnio jasna
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FD	osoby trzymające się za ręce: karnacja średnio jasna i karnacja średnia
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FE	osoby trzymające się za ręce: karnacja średnio jasna i karnacja średnio ciemna
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FF	osoby trzymające się za ręce: karnacja średnio jasna i karnacja ciemna
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FB	osoby trzymające się za ręce: karnacja średnia i karnacja jasna
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FC	osoby trzymające się za ręce: karnacja średnia i karnacja średnio jasna
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FD	osoby trzymające się za ręce: karnacja średnia
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FE	osoby trzymające się za ręce: karnacja średnia i karnacja średnio ciemna
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FF	osoby trzymające się za ręce: karnacja średnia i karnacja ciemna
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FB	osoby trzymające się za ręce: karnacja średnio ciemna i karnacja jasna
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FC	osoby trzymające się za ręce: karnacja średnio ciemna i karnacja średnio jasna
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FD	osoby trzymające się za ręce: karnacja średnio ciemna i karnacja średnia
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FE	osoby trzymające się za ręce: karnacja średnio ciemna
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FF	osoby trzymające się za ręce: karnacja średnio ciemna i karnacja ciemna
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FB	osoby trzymające się za ręce: karnacja ciemna i karnacja jasna
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FC	osoby trzymające się za ręce: karnacja ciemna i karnacja średnio jasna
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FD	osoby trzymające się za ręce: karnacja ciemna i karnacja średnia
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FE	osoby trzymające się za ręce: karnacja ciemna i karnacja średnio ciemna
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FF	osoby trzymające się za ręce: karnacja ciemna
+1F46D	kobiety trzymające się za ręce
+1F46D 1F3FB	kobiety trzymające się za ręce: karnacja jasna
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FC	kobiety trzymające się za ręce: karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FD	kobiety trzymające się za ręce: karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FE	kobiety trzymające się za ręce: karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FF	kobiety trzymające się za ręce: karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FB	kobiety trzymające się za ręce: karnacja średnio jasna i karnacja jasna
+1F46D 1F3FC	kobiety trzymające się za ręce: karnacja średnio jasna
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FD	kobiety trzymające się za ręce: karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FE	kobiety trzymające się za ręce: karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FF	kobiety trzymające się za ręce: karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FB	kobiety trzymające się za ręce: karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FC	kobiety trzymające się za ręce: karnacja średnia i karnacja średnio jasna
+1F46D 1F3FD	kobiety trzymające się za ręce: karnacja średnia
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FE	kobiety trzymające się za ręce: karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FF	kobiety trzymające się za ręce: karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FB	kobiety trzymające się za ręce: karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FC	kobiety trzymające się za ręce: karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FD	kobiety trzymające się za ręce: karnacja średnio ciemna i karnacja średnia
+1F46D 1F3FE	kobiety trzymające się za ręce: karnacja średnio ciemna
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FF	kobiety trzymające się za ręce: karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FB	kobiety trzymające się za ręce: karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FC	kobiety trzymające się za ręce: karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FD	kobiety trzymające się za ręce: karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FE	kobiety trzymające się za ręce: karnacja ciemna i karnacja średnio ciemna
+1F46D 1F3FF	kobiety trzymające się za ręce: karnacja ciemna
+1F46B	mężczyzna i kobieta trzymający się za ręce
+1F46B 1F3FB	mężczyzna i kobieta trzymający się za ręce: karnacja jasna
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FC	mężczyzna i kobieta trzymający się za ręce: karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FD	mężczyzna i kobieta trzymający się za ręce: karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FE	mężczyzna i kobieta trzymający się za ręce: karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FF	mężczyzna i kobieta trzymający się za ręce: karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FB	mężczyzna i kobieta trzymający się za ręce: karnacja średnio jasna i karnacja jasna
+1F46B 1F3FC	mężczyzna i kobieta trzymający się za ręce: karnacja średnio jasna
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FD	mężczyzna i kobieta trzymający się za ręce: karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FE	mężczyzna i kobieta trzymający się za ręce: karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FF	mężczyzna i kobieta trzymający się za ręce: karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FB	mężczyzna i kobieta trzymający się za ręce: karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FC	mężczyzna i kobieta trzymający się za ręce: karnacja średnia i karnacja średnio jasna
+1F46B 1F3FD	mężczyzna i kobieta trzymający się za ręce: karnacja średnia
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FE	mężczyzna i kobieta trzymający się za ręce: karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FF	mężczyzna i kobieta trzymający się za ręce: karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FB	mężczyzna i kobieta trzymający się za ręce: karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FC	mężczyzna i kobieta trzymający się za ręce: karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FD	mężczyzna i kobieta trzymający się za ręce: karnacja średnio ciemna i karnacja średnia
+1F46B 1F3FE	mężczyzna i kobieta trzymający się za ręce: karnacja średnio ciemna
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FF	mężczyzna i kobieta trzymający się za ręce: karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FB	mężczyzna i kobieta trzymający się za ręce: karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FC	mężczyzna i kobieta trzymający się za ręce: karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FD	mężczyzna i kobieta trzymający się za ręce: karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FE	mężczyzna i kobieta trzymający się za ręce: karnacja ciemna i karnacja średnio ciemna
+1F46B 1F3FF	mężczyzna i kobieta trzymający się za ręce: karnacja ciemna
+1F46C	dwóch mężczyzn trzymających się za ręce
+1F46C 1F3FB	dwóch mężczyzn trzymających się za ręce: karnacja jasna
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FC	dwóch mężczyzn trzymających się za ręce: karnacja jasna i karnacja średnio jasna
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FD	dwóch mężczyzn trzymających się za ręce: karnacja jasna i karnacja średnia
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FE	dwóch mężczyzn trzymających się za ręce: karnacja jasna i karnacja średnio ciemna
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FF	dwóch mężczyzn trzymających się za ręce: karnacja jasna i karnacja ciemna
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FB	dwóch mężczyzn trzymających się za ręce: karnacja średnio jasna i karnacja jasna
+1F46C 1F3FC	dwóch mężczyzn trzymających się za ręce: karnacja średnio jasna
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FD	dwóch mężczyzn trzymających się za ręce: karnacja średnio jasna i karnacja średnia
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FE	dwóch mężczyzn trzymających się za ręce: karnacja średnio jasna i karnacja średnio ciemna
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FF	dwóch mężczyzn trzymających się za ręce: karnacja średnio jasna i karnacja ciemna
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FB	dwóch mężczyzn trzymających się za ręce: karnacja średnia i karnacja jasna
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FC	dwóch mężczyzn trzymających się za ręce: karnacja średnia i karnacja średnio jasna
+1F46C 1F3FD	dwóch mężczyzn trzymających się za ręce: karnacja średnia
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FE	dwóch mężczyzn trzymających się za ręce: karnacja średnia i karnacja średnio ciemna
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FF	dwóch mężczyzn trzymających się za ręce: karnacja średnia i karnacja ciemna
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FB	dwóch mężczyzn trzymających się za ręce: karnacja średnio ciemna i karnacja jasna
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FC	dwóch mężczyzn trzymających się za ręce: karnacja średnio ciemna i karnacja średnio jasna
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FD	dwóch mężczyzn trzymających się za ręce: karnacja średnio ciemna i karnacja średnia
+1F46C 1F3FE	dwóch mężczyzn trzymających się za ręce: karnacja średnio ciemna
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FF	dwóch mężczyzn trzymających się za ręce: karnacja średnio ciemna i karnacja ciemna
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FB	dwóch mężczyzn trzymających się za ręce: karnacja ciemna i karnacja jasna
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FC	dwóch mężczyzn trzymających się za ręce: karnacja ciemna i karnacja średnio jasna
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FD	dwóch mężczyzn trzymających się za ręce: karnacja ciemna i karnacja średnia
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FE	dwóch mężczyzn trzymających się za ręce: karnacja ciemna i karnacja średnio ciemna
+1F46C 1F3FF	dwóch mężczyzn trzymających się za ręce: karnacja ciemna
+1F48F	pocałunek
+1F48F 1F3FB	pocałunek: karnacja jasna
+1F48F 1F3FC	pocałunek: karnacja średnio jasna
+1F48F 1F3FD	pocałunek: karnacja średnia
+1F48F 1F3FE	pocałunek: karnacja średnio ciemna
+1F48F 1F3FF	pocałunek: karnacja ciemna
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pocałunek: dorosły, dorosły, karnacja jasna i karnacja średnio jasna
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pocałunek: dorosły, dorosły, karnacja jasna i karnacja średnia
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pocałunek: dorosły, dorosły, karnacja jasna i karnacja średnio ciemna
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pocałunek: dorosły, dorosły, karnacja jasna i karnacja ciemna
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pocałunek: dorosły, dorosły, karnacja średnio jasna i karnacja jasna
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pocałunek: dorosły, dorosły, karnacja średnio jasna i karnacja średnia
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pocałunek: dorosły, dorosły, karnacja średnio jasna i karnacja średnio ciemna
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pocałunek: dorosły, dorosły, karnacja średnio jasna i karnacja ciemna
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pocałunek: dorosły, dorosły, karnacja średnia i karnacja jasna
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pocałunek: dorosły, dorosły, karnacja średnia i karnacja średnio jasna
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pocałunek: dorosły, dorosły, karnacja średnia i karnacja średnio ciemna
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pocałunek: dorosły, dorosły, karnacja średnia i karnacja ciemna
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pocałunek: dorosły, dorosły, karnacja średnio ciemna i karnacja jasna
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pocałunek: dorosły, dorosły, karnacja średnio ciemna i karnacja średnio jasna
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pocałunek: dorosły, dorosły, karnacja średnio ciemna i karnacja średnia
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pocałunek: dorosły, dorosły, karnacja średnio ciemna i karnacja ciemna
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pocałunek: dorosły, dorosły, karnacja ciemna i karnacja jasna
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pocałunek: dorosły, dorosły, karnacja ciemna i karnacja średnio jasna
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pocałunek: dorosły, dorosły, karnacja ciemna i karnacja średnia
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pocałunek: dorosły, dorosły, karnacja ciemna i karnacja średnio ciemna
+1F469 200D 2764 200D 1F48B 200D 1F468	pocałunek: kobieta i mężczyzna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: kobieta, mężczyzna i karnacja jasna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: kobieta, mężczyzna, karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: kobieta, mężczyzna, karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: kobieta, mężczyzna, karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: kobieta, mężczyzna, karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: kobieta, mężczyzna, karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: kobieta, mężczyzna i karnacja średnio jasna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: kobieta, mężczyzna, karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: kobieta, mężczyzna, karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: kobieta, mężczyzna, karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: kobieta, mężczyzna, karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: kobieta, mężczyzna, karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: kobieta, mężczyzna i karnacja średnia
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: kobieta, mężczyzna, karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: kobieta, mężczyzna, karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: kobieta, mężczyzna, karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: kobieta, mężczyzna, karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: kobieta, mężczyzna, karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: kobieta, mężczyzna i karnacja średnio ciemna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: kobieta, mężczyzna, karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: kobieta, mężczyzna, karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: kobieta, mężczyzna, karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: kobieta, mężczyzna, karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: kobieta, mężczyzna, karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: kobieta, mężczyzna i karnacja ciemna
+1F468 200D 2764 200D 1F48B 200D 1F468	pocałunek: mężczyzna i mężczyzna
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: mężczyzna, mężczyzna i karnacja jasna
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: mężczyzna, mężczyzna, karnacja jasna i karnacja średnio jasna
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: mężczyzna, mężczyzna, karnacja jasna i karnacja średnia
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: mężczyzna, mężczyzna, karnacja jasna i karnacja średnio ciemna
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: mężczyzna, mężczyzna, karnacja jasna i karnacja ciemna
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja jasna
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: mężczyzna, mężczyzna i karnacja średnio jasna
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja średnia
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja średnio ciemna
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja ciemna
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: mężczyzna, mężczyzna, karnacja średnia i karnacja jasna
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: mężczyzna, mężczyzna, karnacja średnia i karnacja średnio jasna
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: mężczyzna, mężczyzna i karnacja średnia
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: mężczyzna, mężczyzna, karnacja średnia i karnacja średnio ciemna
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: mężczyzna, mężczyzna, karnacja średnia i karnacja ciemna
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja jasna
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja średnio jasna
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja średnia
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: mężczyzna, mężczyzna i karnacja średnio ciemna
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja ciemna
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	pocałunek: mężczyzna, mężczyzna, karnacja ciemna i karnacja jasna
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	pocałunek: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnio jasna
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	pocałunek: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnia
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	pocałunek: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnio ciemna
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	pocałunek: mężczyzna, mężczyzna i karnacja ciemna
+1F469 200D 2764 200D 1F48B 200D 1F469	pocałunek: kobieta i kobieta
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FB	pocałunek: kobieta, kobieta i karnacja jasna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FC	pocałunek: kobieta, kobieta, karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FD	pocałunek: kobieta, kobieta, karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FE	pocałunek: kobieta, kobieta, karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FF	pocałunek: kobieta, kobieta, karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FB	pocałunek: kobieta, kobieta, karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FC	pocałunek: kobieta, kobieta i karnacja średnio jasna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FD	pocałunek: kobieta, kobieta, karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FE	pocałunek: kobieta, kobieta, karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FF	pocałunek: kobieta, kobieta, karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FB	pocałunek: kobieta, kobieta, karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FC	pocałunek: kobieta, kobieta, karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FD	pocałunek: kobieta, kobieta i karnacja średnia
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FE	pocałunek: kobieta, kobieta, karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FF	pocałunek: kobieta, kobieta, karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FB	pocałunek: kobieta, kobieta, karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FC	pocałunek: kobieta, kobieta, karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FD	pocałunek: kobieta, kobieta, karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FE	pocałunek: kobieta, kobieta i karnacja średnio ciemna
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FF	pocałunek: kobieta, kobieta, karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FB	pocałunek: kobieta, kobieta, karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FC	pocałunek: kobieta, kobieta, karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FD	pocałunek: kobieta, kobieta, karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FE	pocałunek: kobieta, kobieta, karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FF	pocałunek: kobieta, kobieta i karnacja ciemna
+1F491	para z sercem
+1F491 1F3FB	para z sercem: karnacja jasna
+1F491 1F3FC	para z sercem: karnacja średnio jasna
+1F491 1F3FD	para z sercem: karnacja średnia
+1F491 1F3FE	para z sercem: karnacja średnio ciemna
+1F491 1F3FF	para z sercem: karnacja ciemna
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FC	para z sercem: dorosły, dorosły, karnacja jasna i karnacja średnio jasna
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FD	para z sercem: dorosły, dorosły, karnacja jasna i karnacja średnia
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FE	para z sercem: dorosły, dorosły, karnacja jasna i karnacja średnio ciemna
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FF	para z sercem: dorosły, dorosły, karnacja jasna i karnacja ciemna
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FB	para z sercem: dorosły, dorosły, karnacja średnio jasna i karnacja jasna
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FD	para z sercem: dorosły, dorosły, karnacja średnio jasna i karnacja średnia
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FE	para z sercem: dorosły, dorosły, karnacja średnio jasna i karnacja średnio ciemna
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FF	para z sercem: dorosły, dorosły, karnacja średnio jasna i karnacja ciemna
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FB	para z sercem: dorosły, dorosły, karnacja średnia i karnacja jasna
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FC	para z sercem: dorosły, dorosły, karnacja średnia i karnacja średnio jasna
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FE	para z sercem: dorosły, dorosły, karnacja średnia i karnacja średnio ciemna
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FF	para z sercem: dorosły, dorosły, karnacja średnia i karnacja ciemna
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FB	para z sercem: dorosły, dorosły, karnacja średnio ciemna i karnacja jasna
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FC	para z sercem: dorosły, dorosły, karnacja średnio ciemna i karnacja średnio jasna
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FD	para z sercem: dorosły, dorosły, karnacja średnio ciemna i karnacja średnia
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FF	para z sercem: dorosły, dorosły, karnacja średnio ciemna i karnacja ciemna
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FB	para z sercem: dorosły, dorosły, karnacja ciemna i karnacja jasna
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FC	para z sercem: dorosły, dorosły, karnacja ciemna i karnacja średnio jasna
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FD	para z sercem: dorosły, dorosły, karnacja ciemna i karnacja średnia
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FE	para z sercem: dorosły, dorosły, karnacja ciemna i karnacja średnio ciemna
+1F469 200D 2764 200D 1F468	para z sercem: kobieta i mężczyzna
+1F469 1F3FB 200D 2764 200D 1F468 1F3FB	para z sercem: kobieta, mężczyzna i karnacja jasna
+1F469 1F3FB 200D 2764 200D 1F468 1F3FC	para z sercem: kobieta, mężczyzna, karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 2764 200D 1F468 1F3FD	para z sercem: kobieta, mężczyzna, karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 2764 200D 1F468 1F3FE	para z sercem: kobieta, mężczyzna, karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 2764 200D 1F468 1F3FF	para z sercem: kobieta, mężczyzna, karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 2764 200D 1F468 1F3FB	para z sercem: kobieta, mężczyzna, karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 2764 200D 1F468 1F3FC	para z sercem: kobieta, mężczyzna i karnacja średnio jasna
+1F469 1F3FC 200D 2764 200D 1F468 1F3FD	para z sercem: kobieta, mężczyzna, karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 2764 200D 1F468 1F3FE	para z sercem: kobieta, mężczyzna, karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 2764 200D 1F468 1F3FF	para z sercem: kobieta, mężczyzna, karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 2764 200D 1F468 1F3FB	para z sercem: kobieta, mężczyzna, karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 2764 200D 1F468 1F3FC	para z sercem: kobieta, mężczyzna, karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 2764 200D 1F468 1F3FD	para z sercem: kobieta, mężczyzna i karnacja średnia
+1F469 1F3FD 200D 2764 200D 1F468 1F3FE	para z sercem: kobieta, mężczyzna, karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 2764 200D 1F468 1F3FF	para z sercem: kobieta, mężczyzna, karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 2764 200D 1F468 1F3FB	para z sercem: kobieta, mężczyzna, karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 2764 200D 1F468 1F3FC	para z sercem: kobieta, mężczyzna, karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 2764 200D 1F468 1F3FD	para z sercem: kobieta, mężczyzna, karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 2764 200D 1F468 1F3FE	para z sercem: kobieta, mężczyzna i karnacja średnio ciemna
+1F469 1F3FE 200D 2764 200D 1F468 1F3FF	para z sercem: kobieta, mężczyzna, karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 2764 200D 1F468 1F3FB	para z sercem: kobieta, mężczyzna, karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 2764 200D 1F468 1F3FC	para z sercem: kobieta, mężczyzna, karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 2764 200D 1F468 1F3FD	para z sercem: kobieta, mężczyzna, karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 2764 200D 1F468 1F3FE	para z sercem: kobieta, mężczyzna, karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FF 200D 2764 200D 1F468 1F3FF	para z sercem: kobieta, mężczyzna i karnacja ciemna
+1F468 200D 2764 200D 1F468	para z sercem: mężczyzna i mężczyzna
+1F468 1F3FB 200D 2764 200D 1F468 1F3FB	para z sercem: mężczyzna, mężczyzna i karnacja jasna
+1F468 1F3FB 200D 2764 200D 1F468 1F3FC	para z sercem: mężczyzna, mężczyzna, karnacja jasna i karnacja średnio jasna
+1F468 1F3FB 200D 2764 200D 1F468 1F3FD	para z sercem: mężczyzna, mężczyzna, karnacja jasna i karnacja średnia
+1F468 1F3FB 200D 2764 200D 1F468 1F3FE	para z sercem: mężczyzna, mężczyzna, karnacja jasna i karnacja średnio ciemna
+1F468 1F3FB 200D 2764 200D 1F468 1F3FF	para z sercem: mężczyzna, mężczyzna, karnacja jasna i karnacja ciemna
+1F468 1F3FC 200D 2764 200D 1F468 1F3FB	para z sercem: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja jasna
+1F468 1F3FC 200D 2764 200D 1F468 1F3FC	para z sercem: mężczyzna, mężczyzna i karnacja średnio jasna
+1F468 1F3FC 200D 2764 200D 1F468 1F3FD	para z sercem: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja średnia
+1F468 1F3FC 200D 2764 200D 1F468 1F3FE	para z sercem: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja średnio ciemna
+1F468 1F3FC 200D 2764 200D 1F468 1F3FF	para z sercem: mężczyzna, mężczyzna, karnacja średnio jasna i karnacja ciemna
+1F468 1F3FD 200D 2764 200D 1F468 1F3FB	para z sercem: mężczyzna, mężczyzna, karnacja średnia i karnacja jasna
+1F468 1F3FD 200D 2764 200D 1F468 1F3FC	para z sercem: mężczyzna, mężczyzna, karnacja średnia i karnacja średnio jasna
+1F468 1F3FD 200D 2764 200D 1F468 1F3FD	para z sercem: mężczyzna, mężczyzna i karnacja średnia
+1F468 1F3FD 200D 2764 200D 1F468 1F3FE	para z sercem: mężczyzna, mężczyzna, karnacja średnia i karnacja średnio ciemna
+1F468 1F3FD 200D 2764 200D 1F468 1F3FF	para z sercem: mężczyzna, mężczyzna, karnacja średnia i karnacja ciemna
+1F468 1F3FE 200D 2764 200D 1F468 1F3FB	para z sercem: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja jasna
+1F468 1F3FE 200D 2764 200D 1F468 1F3FC	para z sercem: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja średnio jasna
+1F468 1F3FE 200D 2764 200D 1F468 1F3FD	para z sercem: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja średnia
+1F468 1F3FE 200D 2764 200D 1F468 1F3FE	para z sercem: mężczyzna, mężczyzna i karnacja średnio ciemna
+1F468 1F3FE 200D 2764 200D 1F468 1F3FF	para z sercem: mężczyzna, mężczyzna, karnacja średnio ciemna i karnacja ciemna
+1F468 1F3FF 200D 2764 200D 1F468 1F3FB	para z sercem: mężczyzna, mężczyzna, karnacja ciemna i karnacja jasna
+1F468 1F3FF 200D 2764 200D 1F468 1F3FC	para z sercem: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnio jasna
+1F468 1F3FF 200D 2764 200D 1F468 1F3FD	para z sercem: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnia
+1F468 1F3FF 200D 2764 200D 1F468 1F3FE	para z sercem: mężczyzna, mężczyzna, karnacja ciemna i karnacja średnio ciemna
+1F468 1F3FF 200D 2764 200D 1F468 1F3FF	para z sercem: mężczyzna, mężczyzna i karnacja ciemna
+1F469 200D 2764 200D 1F469	para z sercem: kobieta i kobieta
+1F469 1F3FB 200D 2764 200D 1F469 1F3FB	para z sercem: kobieta, kobieta i karnacja jasna
+1F469 1F3FB 200D 2764 200D 1F469 1F3FC	para z sercem: kobieta, kobieta, karnacja jasna i karnacja średnio jasna
+1F469 1F3FB 200D 2764 200D 1F469 1F3FD	para z sercem: kobieta, kobieta, karnacja jasna i karnacja średnia
+1F469 1F3FB 200D 2764 200D 1F469 1F3FE	para z sercem: kobieta, kobieta, karnacja jasna i karnacja średnio ciemna
+1F469 1F3FB 200D 2764 200D 1F469 1F3FF	para z sercem: kobieta, kobieta, karnacja jasna i karnacja ciemna
+1F469 1F3FC 200D 2764 200D 1F469 1F3FB	para z sercem: kobieta, kobieta, karnacja średnio jasna i karnacja jasna
+1F469 1F3FC 200D 2764 200D 1F469 1F3FC	para z sercem: kobieta, kobieta i karnacja średnio jasna
+1F469 1F3FC 200D 2764 200D 1F469 1F3FD	para z sercem: kobieta, kobieta, karnacja średnio jasna i karnacja średnia
+1F469 1F3FC 200D 2764 200D 1F469 1F3FE	para z sercem: kobieta, kobieta, karnacja średnio jasna i karnacja średnio ciemna
+1F469 1F3FC 200D 2764 200D 1F469 1F3FF	para z sercem: kobieta, kobieta, karnacja średnio jasna i karnacja ciemna
+1F469 1F3FD 200D 2764 200D 1F469 1F3FB	para z sercem: kobieta, kobieta, karnacja średnia i karnacja jasna
+1F469 1F3FD 200D 2764 200D 1F469 1F3FC	para z sercem: kobieta, kobieta, karnacja średnia i karnacja średnio jasna
+1F469 1F3FD 200D 2764 200D 1F469 1F3FD	para z sercem: kobieta, kobieta i karnacja średnia
+1F469 1F3FD 200D 2764 200D 1F469 1F3FE	para z sercem: kobieta, kobieta, karnacja średnia i karnacja średnio ciemna
+1F469 1F3FD 200D 2764 200D 1F469 1F3FF	para z sercem: kobieta, kobieta, karnacja średnia i karnacja ciemna
+1F469 1F3FE 200D 2764 200D 1F469 1F3FB	para z sercem: kobieta, kobieta, karnacja średnio ciemna i karnacja jasna
+1F469 1F3FE 200D 2764 200D 1F469 1F3FC	para z sercem: kobieta, kobieta, karnacja średnio ciemna i karnacja średnio jasna
+1F469 1F3FE 200D 2764 200D 1F469 1F3FD	para z sercem: kobieta, kobieta, karnacja średnio ciemna i karnacja średnia
+1F469 1F3FE 200D 2764 200D 1F469 1F3FE	para z sercem: kobieta, kobieta i karnacja średnio ciemna
+1F469 1F3FE 200D 2764 200D 1F469 1F3FF	para z sercem: kobieta, kobieta, karnacja średnio ciemna i karnacja ciemna
+1F469 1F3FF 200D 2764 200D 1F469 1F3FB	para z sercem: kobieta, kobieta, karnacja ciemna i karnacja jasna
+1F469 1F3FF 200D 2764 200D 1F469 1F3FC	para z sercem: kobieta, kobieta, karnacja ciemna i karnacja średnio jasna
+1F469 1F3FF 200D 2764 200D 1F469 1F3FD	para z sercem: kobieta, kobieta, karnacja ciemna i karnacja średnia
+1F469 1F3FF 200D 2764 200D 1F469 1F3FE	para z sercem: kobieta, kobieta, karnacja ciemna i karnacja średnio ciemna
+1F469 1F3FF 200D 2764 200D 1F469 1F3FF	para z sercem: kobieta, kobieta i karnacja ciemna
+1F468 200D 1F469 200D 1F466	rodzina: mężczyzna, kobieta i chłopiec
+1F468 200D 1F469 200D 1F467	rodzina: mężczyzna, kobieta i dziewczynka
+1F468 200D 1F469 200D 1F467 200D 1F466	rodzina: mężczyzna, kobieta, dziewczynka i chłopiec
+1F468 200D 1F469 200D 1F466 200D 1F466	rodzina: mężczyzna, kobieta, chłopiec i chłopiec
+1F468 200D 1F469 200D 1F467 200D 1F467	rodzina: mężczyzna, kobieta, dziewczynka i dziewczynka
+1F468 200D 1F468 200D 1F466	rodzina: mężczyzna, mężczyzna i chłopiec
+1F468 200D 1F468 200D 1F467	rodzina: mężczyzna, mężczyzna i dziewczynka
+1F468 200D 1F468 200D 1F467 200D 1F466	rodzina: mężczyzna, mężczyzna, dziewczynka i chłopiec
+1F468 200D 1F468 200D 1F466 200D 1F466	rodzina: mężczyzna, mężczyzna, chłopiec i chłopiec
+1F468 200D 1F468 200D 1F467 200D 1F467	rodzina: mężczyzna, mężczyzna, dziewczynka i dziewczynka
+1F469 200D 1F469 200D 1F466	rodzina: kobieta, kobieta i chłopiec
+1F469 200D 1F469 200D 1F467	rodzina: kobieta, kobieta i dziewczynka
+1F469 200D 1F469 200D 1F467 200D 1F466	rodzina: kobieta, kobieta, dziewczynka i chłopiec
+1F469 200D 1F469 200D 1F466 200D 1F466	rodzina: kobieta, kobieta, chłopiec i chłopiec
+1F469 200D 1F469 200D 1F467 200D 1F467	rodzina: kobieta, kobieta, dziewczynka i dziewczynka
+1F468 200D 1F466	rodzina: mężczyzna i chłopiec
+1F468 200D 1F466 200D 1F466	rodzina: mężczyzna, chłopiec i chłopiec
+1F468 200D 1F467	rodzina: mężczyzna i dziewczynka
+1F468 200D 1F467 200D 1F466	rodzina: mężczyzna, dziewczynka i chłopiec
+1F468 200D 1F467 200D 1F467	rodzina: mężczyzna, dziewczynka i dziewczynka
+1F469 200D 1F466	rodzina: kobieta i chłopiec
+1F469 200D 1F466 200D 1F466	rodzina: kobieta, chłopiec i chłopiec
+1F469 200D 1F467	rodzina: kobieta i dziewczynka
+1F469 200D 1F467 200D 1F466	rodzina: kobieta, dziewczynka i chłopiec
+1F469 200D 1F467 200D 1F467	rodzina: kobieta, dziewczynka i dziewczynka
+1F5E3	mówiąca głowa
+1F464	sylwetka popiersia
+1F465	sylwetki popiersi
+1FAC2	obejmujące się osoby
+1F46A	rodzina
+1F9D1 200D 1F9D1 200D 1F9D2	rodzina: dorosły, dorosły, dziecko
+1F9D1 200D 1F9D1 200D 1F9D2 200D 1F9D2	rodzina: dorosły, dorosły, dziecko, dziecko
+1F9D1 200D 1F9D2	rodzina: dorosły, dziecko
+1F9D1 200D 1F9D2 200D 1F9D2	rodzina: dorosły, dziecko, dziecko
+1F463	ślady stóp
+1FAC6	odcisk palca
+1F3FB	karnacja jasna
+1F3FC	karnacja średnio jasna
+1F3FD	karnacja średnia
+1F3FE	karnacja średnio ciemna
+1F3FF	karnacja ciemna
+1F9B0	rude włosy
+1F9B1	kręcone włosy
+1F9B3	białe włosy
+1F9B2	łysy
+1F435	głowa małpy
+1F412	małpa
+1F98D	goryl
+1F9A7	orangutan
+1F436	głowa psa
+1F415	pies
+1F9AE	pies przewodnik
+1F415 200D 1F9BA	pies pomocnik
+1F429	pudel
+1F43A	głowa wilka
+1F98A	głowa lisa
+1F99D	szop
+1F431	głowa kota
+1F408	kot
+1F408 200D 2B1B	czarny kot
+1F981	głowa lwa
+1F42F	głowa tygrysa
+1F405	tygrys
+1F406	lampart
+1F434	głowa konia
+1FACE	łoś
+1FACF	osioł
+1F40E	koń
+1F984	głowa jednorożca
+1F993	zebra
+1F98C	jeleń
+1F9AC	żubr
+1F42E	głowa krowy
+1F402	wół
+1F403	wół domowy
+1F404	krowa
+1F437	głowa świni
+1F416	świnia
+1F417	dzik
+1F43D	ryj świni
+1F40F	biały baran
+1F411	owca
+1F410	koza
+1F42A	wielbłąd
+1F42B	wielbłąd dwugarbny
+1F999	lama
+1F992	żyrafa
+1F418	słoń
+1F9A3	mamut
+1F98F	nosorożec
+1F99B	hipopotam
+1F42D	głowa myszy
+1F401	mysz
+1F400	szczur
+1F439	głowa chomika
+1F430	głowa królika
+1F407	królik
+1F43F	pręgowiec
+1F9AB	bóbr
+1F994	jeż
+1F987	nietoperz
+1F43B	głowa niedźwiedzia
+1F43B 200D 2744	niedźwiedź polarny
+1F428	koala
+1F43C	głowa pandy
+1F9A5	leniwiec
+1F9A6	wydra
+1F9A8	skunks
+1F998	kangur
+1F9A1	borsuk
+1F43E	ślady łap
+1F983	indyk
+1F414	kura
+1F413	kogut
+1F423	wykluwające się kurczątko
+1F424	kurczątko
+1F425	kurczątko od przodu
+1F426	ptak
+1F427	pingwin
+1F54A	gołąb
+1F985	orzeł
+1F986	kaczka
+1F9A2	łabędź
+1F989	sowa
+1F9A4	dodo
+1FAB6	pióro
+1F9A9	flaming
+1F99A	paw
+1F99C	papuga
+1FABD	skrzydło
+1F426 200D 2B1B	czarny ptak
+1FABF	gęś
+1F426 200D 1F525	feniks
+1F438	głowa żaby
+1F40A	krokodyl
+1F422	żółw
+1F98E	jaszczurka
+1F40D	wąż
+1F432	głowa smoka
+1F409	smok
+1F995	zauropod
+1F996	t-rex
+1F433	wieloryb tryskający wodą
+1F40B	wieloryb
+1F42C	delfin
+1FACD	orka
+1F9AD	foka
+1F41F	ryba
+1F420	ryba tropikalna
+1F421	ryba rozdymka
+1F988	rekin
+1F419	ośmiornica
+1F41A	muszla spiralna
+1FAB8	koralowiec
+1FABC	meduza
+1F980	krab
+1F99E	homar
+1F990	krewetka
+1F991	kałamarnica
+1F9AA	ostryga
+1F40C	ślimak
+1F98B	motyl
+1FACC	monarcha
+1F41B	gąsienica
+1F41C	mrówka
+1F41D	pszczoła
+1FAB2	chrząszcz
+1F41E	biedronka
+1F997	świerszcz
+1FAB3	karaluch
+1F577	pająk
+1F578	pajęczyna
+1F982	brązowy skorpion
+1F99F	komar
+1FAB0	mucha
+1FAB1	robak
+1F9A0	zarazek
+1F490	bukiet kwiatów
+1F338	kwiat wiśni
+1F4AE	biały kwiat
+1FAB7	lotos
+1F3F5	rozeta
+1F339	róża
+1F940	zwiędły kwiat
+1F33A	kwiat hibiskusa
+1F33B	słonecznik
+1F33C	kwiat
+1F337	tulipan
+1FABB	hiacynt
+1F331	sadzonka
+1FAB4	roślina doniczkowa
+1F332	wiecznie zielone drzewo
+1F333	drzewo liściaste
+1F334	palma
+1F335	kaktus
+1F33E	pędy ryżu
+1F33F	zioło
+2618	koniczyna
+1F340	czterolistna koniczyna
+1F341	liść klonowy
+1F342	spadające liście
+1F343	liście na wietrze
+1FAB9	puste gniazdo
+1FABA	gniazdo z jajkami
+1F344	grzyb
+1FABE	drzewo bez liści
+1F347	winogrona
+1F348	melon
+1F349	arbuz
+1F34A	mandarynka
+1F34B	cytryna
+1F34B 200D 1F7E9	limonka
+1F34C	banan
+1F34D	ananas
+1F96D	mango
+1F34E	czerwone jabłko
+1F34F	zielone jabłko
+1F350	gruszka
+1F351	brzoskwinia
+1F352	wiśnie
+1F353	truskawka
+1FAD0	borówka amerykańska
+1F95D	owoc kiwi
+1F345	pomidor
+1FAD2	oliwka
+1F965	kokos
+1F951	awokado
+1F346	bakłażan
+1F954	ziemniak
+1F955	marchew
+1F33D	kolba kukurydzy
+1F336	ostra papryka
+1FAD1	papryka
+1F952	ogórek
+1FADD	ogórek kiszony
+1F96C	warzywo liściaste
+1F966	brokuł
+1F9C4	czosnek
+1F9C5	cebula
+1F95C	orzeszki ziemne
+1FAD8	fasola
+1F330	kasztan
+1FADA	korzeń imbiru
+1FADB	strąk grochu
+1F344 200D 1F7EB	brązowy grzyb
+1FADC	warzywo korzeniowe
+1F35E	chleb
+1F950	rogalik
+1F956	bagietka
+1FAD3	pita
+1F968	precel
+1F96F	bajgiel
+1F95E	naleśniki
+1F9C7	gofr
+1F9C0	kawałek sera
+1F356	mięso z kością
+1F357	udko kurczaka
+1F969	kawałek mięsa
+1F953	boczek
+1F354	hamburger
+1F35F	frytki
+1F355	pizza
+1F32D	hot dog
+1F96A	kanapka
+1F32E	taco
+1F32F	burrito
+1FAD4	tamales
+1F959	wrap
+1F9C6	falafel
+1F95A	jajko
+1F373	gotowanie
+1F958	danie z patelni
+1F372	garnek z jedzeniem
+1FAD5	fondue
+1F963	miska z łyżką
+1F957	sałatka
+1F37F	popcorn
+1F9C8	masło
+1F9C2	sól
+1F96B	jedzenie w puszce
+1F371	pudełko bento
+1F358	krakers ryżowy
+1F359	kulka ryżowa
+1F35A	gotowany ryż
+1F35B	ryż curry
+1F35C	miska parującego jedzenia
+1F35D	spaghetti
+1F360	pieczony batat
+1F362	oden
+1F363	sushi
+1F364	smażona krewetka
+1F365	ciastko rybne
+1F96E	ciasteczko księżycowe
+1F361	dango
+1F95F	pieróg
+1F960	ciastko z wróżbą
+1F961	pudełko na wynos
+1F366	lody włoskie
+1F367	lody hawajskie
+1F368	lody
+1F369	pączek z dziurką
+1F36A	ciastko
+1F382	tort urodzinowy
+1F370	tort
+1F9C1	babeczka
+1F967	ciasto
+1F36B	tabliczka czekolady
+1F36C	cukierek
+1F36D	lizak
+1F36E	deser typu krem angielski
+1F36F	garnek miodu
+1F37C	butelka ze smoczkiem
+1F95B	szklanka mleka
+2615	gorący napój
+1FAD6	czajniczek
+1F375	filiżanka bez uszka
+1F376	sake
+1F37E	butelka z wystrzelającym korkiem
+1F377	kieliszek wina
+1F378	kieliszek z koktajlem
+1F379	drink tropikalny
+1F37A	kufel piwa
+1F37B	stukające się kufle piwa
+1F942	stukające się kieliszki
+1F943	szklanka z grubym dnem
+1FAD7	nalewanie płynu
+1F964	szklanka ze słomką
+1F9CB	napój bubble tea
+1F9C3	napój w kartoniku
+1F9C9	yerba mate
+1F9CA	kostka lodu
+1F962	pałeczki
+1F37D	talerz z nożem i widelcem
+1F374	widelec i nóż
+1F944	łyżka
+1F52A	nóż kuchenny
+1FAD9	słoik
+1F3FA	amfora
+1F30D	kula ziemska przedstawiająca Europę i Afrykę
+1F30E	kula ziemska przedstawiająca Ameryki
+1F30F	kula ziemska przedstawiająca Azję i Australię
+1F310	kula ziemska z południkami
+1F5FA	mapa świata
+1F5FE	mapa Japonii
+1F9ED	kompas
+1F3D4	góra z czapą lodową
+26F0	góra
+1F6D8	osuwisko
+1F30B	wulkan
+1F5FB	góra Fudżi
+1F3D5	kemping
+1F3D6	parasol na plaży
+1F3DC	pustynia
+1F3DD	bezludna wyspa
+1F3DE	park narodowy
+1F3DF	stadion
+1F3DB	klasyczna budowla
+1F3D7	dźwig budowlany
+1F9F1	cegła
+1FAA8	skała
+1FAB5	drewno
+1F6D6	chata
+1F3D8	domki
+1F3DA	stary dom
+1F3E0	dom
+1F3E1	dom z ogrodem
+1F3E2	biurowiec
+1F3E3	japońska poczta
+1F3E4	urząd pocztowy
+1F3E5	szpital
+1F3E6	bank
+1F3E8	hotel
+1F3E9	hotel miłości
+1F3EA	sklep całodobowy
+1F3EB	szkoła
+1F3EC	dom towarowy
+1F3ED	fabryka
+1F3EF	japoński zamek
+1F3F0	zamek
+1F492	ślub
+1F5FC	Tokyo Tower
+1F5FD	Statua Wolności
+26EA	kościół
+1F54C	meczet
+1F6D5	świątynia hinduistyczna
+1F54D	synagoga
+26E9	świątynia shinto
+1F54B	kaaba
+26F2	fontanna
+26FA	namiot
+1F301	zamglenie
+1F303	noc z gwiazdami
+1F3D9	drapacze chmur
+1F304	wschód słońca zza gór
+1F305	wschód słońca
+1F306	miasto o zmierzchu
+1F307	zachód słońca
+1F309	most nocą
+2668	gorące źródła
+1F3A0	koń z karuzeli
+1F6DD	zjeżdżalnia
+1F3A1	diabelski młyn
+1F3A2	kolejka górska
+1F488	słup fryzjerski
+1F3AA	namiot cyrkowy
+1F682	lokomotywa
+1F683	wagon kolejowy
+1F684	szybki pociąg
+1F685	szybki pociąg z zaokrąglonym przodem
+1F686	pociąg
+1F687	metro
+1F688	kolej miejska
+1F689	stacja
+1F68A	tramwaj
+1F69D	kolej jednoszynowa
+1F69E	kolej górska
+1F68B	wagon tramwajowy
+1F68C	autobus
+1F68D	nadjeżdżający autobus
+1F68E	trolejbus
+1F690	minibus
+1F691	karetka pogotowia
+1F692	samochód strażacki
+1F693	samochód policyjny
+1F694	nadjeżdżający radiowóz
+1F695	taksówka
+1F696	nadjeżdżająca taksówka
+1F697	samochód
+1F698	nadjeżdżający samochód
+1F699	samochód SUV
+1F6FB	pick-up
+1F69A	samochód dostawczy
+1F69B	samochód ciężarowy
+1F69C	ciągnik
+1F3CE	samochód wyścigowy
+1F3CD	motocykl
+1F6F5	skuter
+1F9BD	wózek inwalidzki ręczny
+1F9BC	wózek inwalidzki elektryczny
+1F6FA	autoriksza
+1F6B2	rower
+1F6F4	hulajnoga
+1F6F9	deskorolka
+1F6FC	wrotka
+1F68F	przystanek autobusowy
+1F6E3	autostrada
+1F6E4	tor kolejowy
+1F6E2	beczka oleju
+26FD	dystrybutor paliwa
+1F6DE	koło pojazdu
+1F6A8	kogut policyjny
+1F6A5	pozioma sygnalizacja uliczna
+1F6A6	pionowa sygnalizacja uliczna
+1F6D1	znak stopu
+1F6A7	prace drogowe
+1F6D9	latarnia morska
+2693	kotwica
+1F6DF	koło ratunkowe
+26F5	żaglówka
+1F6F6	kajak
+1F6A4	ścigacz wodny
+1F6F3	statek pasażerski
+26F4	prom
+1F6E5	motorówka
+1F6A2	statek
+2708	samolot
+1F6E9	mały samolot
+1F6EB	odlot samolotu
+1F6EC	przylot samolotu
+1FA82	spadochron
+1F4BA	fotel
+1F681	helikopter
+1F69F	kolej podwieszana
+1F6A0	górska kolej linowa
+1F6A1	kolej linowa
+1F6F0	satelita
+1F680	rakieta
+1F6F8	latający talerz
+1F6CE	dzwonek w recepcji
+1F9F3	bagaż
+231B	klepsydra
+23F3	klepsydra z przesypującym się piaskiem
+231A	zegarek
+23F0	budzik
+23F1	stoper
+23F2	minutnik
+1F570	zegar kominkowy
+1F55B	godzina 12:00
+1F567	godzina 12:30
+1F550	godzina 1:00
+1F55C	godzina 1:30
+1F551	godzina 2:00
+1F55D	godzina 2:30
+1F552	godzina 3:00
+1F55E	godzina 3:30
+1F553	godzina 4:00
+1F55F	godzina 4:30
+1F554	godzina 5:00
+1F560	godzina 5:30
+1F555	godzina 6:00
+1F561	godzina 6:30
+1F556	godzina 7:00
+1F562	godzina 7:30
+1F557	godzina 8:00
+1F563	godzina 8:30
+1F558	godzina 9:00
+1F564	godzina 9:30
+1F559	godzina 10:00
+1F565	godzina 10:30
+1F55A	godzina 11:00
+1F566	godzina 11:30
+1F311	nów
+1F312	narastający półksiężyc
+1F313	pierwsza kwadra księżyca
+1F314	narastający księżyc między pierwszą kwadrą a pełnią
+1F315	pełnia
+1F316	zanikający księżyc między pełnią a ostatnią kwadrą
+1F317	ostatnia kwadra księżyca
+1F318	zanikający półksiężyc
+1F319	półksiężyc
+1F31A	nów z twarzą
+1F31B	pierwsza kwadra księżyca z twarzą
+1F31C	ostatnia kwadra księżyca z twarzą
+1F321	termometr
+2600	słońce
+1F31D	pełnia z twarzą
+1F31E	słońce z twarzą
+1FA90	planeta z pierścieniami
+2B50	gwiazda
+1F31F	błyszcząca gwiazda
+1F320	spadająca gwiazda
+1F30C	Droga Mleczna
+2601	chmura
+26C5	słońce zza chmury
+26C8	chmura z piorunem i deszczem
+1F324	słońce za chmurką
+1F325	słońce za chmurą
+1F326	słońce za chmurą i deszcz
+1F327	chmura i deszcz
+1F328	chmura i śnieg
+1F329	chmura i piorun
+1F32A	tornado
+1F32B	mgła
+1F32C	dmuchająca twarz wiatru
+1F300	cyklon
+1F308	tęcza
+1F302	złożony parasol
+2602	parasol
+2614	parasol z kroplami deszczu
+26F1	parasol plażowy wbity w ziemię
+26A1	wysokie napięcie
+2744	płatek śniegu
+2603	bałwanek i płatki śniegu
+26C4	bałwanek bez śniegu
+2604	kometa
+1FA8B	meteor
+1F525	ogień
+1F4A7	kropla
+1F30A	fala
+1F383	dynia na halloween
+1F384	choinka bożonarodzeniowa
+1F386	fajerwerki
+1F387	zimne ognie
+1F9E8	petarda
+2728	gwiazdki
+1F388	balon
+1F389	tuba z konfetti
+1F38A	kula z konfetti
+1F38B	drzewko na Tanabata
+1F38D	japońska dekoracja kadomatsu
+1F38E	japońskie lalki
+1F38F	flaga w kształcie karpia
+1F390	dzwonek wietrzny
+1F391	ceremonia oglądania księżyca
+1F9E7	czerwona koperta
+1F380	wstążka
+1F381	zapakowany prezent
+1F397	wstążka pamięci
+1F39F	bilety wstępu
+1F3AB	bilet
+1F396	order wojskowy
+1F3C6	puchar
+1F3C5	medal sportowy
+1F947	medal za 1. miejsce
+1F948	medal za 2. miejsce
+1F949	medal za 3. miejsce
+26BD	piłka nożna
+26BE	baseball
+1F94E	softball
+1F3C0	koszykówka
+1F3D0	siatkówka
+1F3C8	futbol amerykański
+1F3C9	piłka do rugby
+1F3BE	tenis
+1F94F	frisbee
+1F3B3	kręgle
+1F3CF	krykiet
+1F3D1	hokej na trawie
+1F3D2	hokej na lodzie
+1F94D	lacrosse
+1F3D3	tenis stołowy
+1F3F8	badminton
+1F94A	rękawica bokserska
+1F94B	strój do sztuk walki
+1F945	bramka
+26F3	flaga w dołku
+26F8	but z łyżwą
+1F3A3	wędka
+1F93F	maska do nurkowania
+1F3BD	koszulka do biegania
+1F3BF	narty
+1F6F7	sanie
+1F94C	kamień do curlingu
+1F3AF	strzał w 10
+1FA80	jojo
+1FA81	latawiec
+1F52B	pistolet na wodę
+1F3B1	bila 8
+1F52E	kryształowa kula
+1FA84	czarodziejska różdżka
+1F3AE	gra wideo
+1F579	dżojstik
+1F3B0	automat do gier
+1F3B2	kostka do gry
+1F9E9	element układanki
+1F9F8	miś pluszowy
+1FA85	piniata
+1FAA9	kula dyskotekowa
+1FA86	matrioszki
+2660	pik
+2665	kier
+2666	karo
+2663	trefl
+265F	pionek
+1F0CF	dżoker
+1F004	madżong: czerwony smok
+1F3B4	gra karciana hanafuda
+1F3AD	maski teatralne
+1F5BC	obrazek w ramce
+1F3A8	paleta malarska
+1F9F5	nić
+1FAA1	igła krawiecka
+1F9F6	włóczka
+1FAA2	węzeł
+1F453	okulary
+1F576	okulary słoneczne
+1F97D	okulary ochronne
+1F97C	biały fartuch
+1F9BA	kamizelka ratunkowa
+1F454	krawat
+1F455	koszulka
+1F456	dżinsy
+1F9E3	szalik
+1F9E4	rękawiczki
+1F9E5	płaszcz
+1F9E6	skarpetki
+1F457	sukienka
+1F458	kimono
+1F97B	sari
+1FA71	strój kąpielowy jednoczęściowy
+1FA72	kąpielówki
+1FA73	szorty
+1F459	bikini
+1F45A	ubranie damskie
+1FAAD	wachlarz
+1F45B	portmonetka
+1F45C	torebka
+1F45D	saszetka
+1F6CD	torby na zakupy
+1F392	tornister
+1FA74	japonka
+1F45E	but męski
+1F45F	but do biegania
+1F97E	but turystyczny
+1F97F	baleriny
+1F460	but na wysokim obcasie
+1F461	sandał damski
+1FA70	baletki
+1F462	kozak damski
+1FAAE	grzebień fryzjerski
+1F451	korona
+1F452	kapelusz damski
+1F3A9	cylinder
+1F393	biret
+1F9E2	bejsbolówka
+1FA96	hełm wojskowy
+26D1	kask z krzyżykiem
+1F4FF	sznur modlitewny
+1F484	szminka
+1F48D	pierścionek
+1F48E	kamień szlachetny
+1F507	wyciszony głośnik
+1F508	niska głośność głośnika
+1F509	średnia głośność głośnika
+1F50A	wysoka głośność głośnika
+1F4E2	głośnik
+1F4E3	megafon
+1F4EF	trąbka pocztowa
+1F514	dzwonek
+1F515	przekreślony dzwonek
+1F3BC	partytura
+1F3B5	nuta
+1F3B6	nuty
+1F399	mikrofon studyjny
+1F39A	suwak miksera dźwięku
+1F39B	pokrętła
+1F3A4	mikrofon
+1F3A7	słuchawki
+1F4FB	radio
+1F3B7	saksofon
+1F3BA	trąbka
+1FA8A	puzon
+1FA97	akordeon
+1F3B8	gitara
+1F3B9	klawisze
+1F3BB	skrzypce
+1FA95	banjo
+1F941	bęben
+1FA98	konga
+1FA87	marakasy
+1FA88	flet
+1FA89	harfa
+1F4F1	telefon komórkowy
+1F4F2	telefon komórkowy ze strzałką
+260E	telefon
+1F4DE	słuchawka telefoniczna
+1F4DF	pager
+1F4E0	faks
+1F50B	bateria
+1FAAB	słaba bateria
+1F50C	wtyczka elektryczna
+1F4BB	laptop
+1F5A5	komputer
+1F5A8	drukarka
+2328	klawiatura
+1F5B1	mysz komputerowa
+1F5B2	trackball
+1F4BD	dysk komputerowy
+1F4BE	dyskietka
+1F4BF	dysk optyczny
+1F4C0	DVD
+1F9EE	liczydło
+1F3A5	kamera filmowa
+1F39E	taśma filmowa
+1F4FD	projektor filmowy
+1F3AC	klaps
+1F4FA	telewizja
+1F4F7	aparat fotograficzny
+1F4F8	aparat fotograficzny z lampą błyskową
+1F4F9	kamera wideo
+1F4FC	kaseta wideo
+1F50D	lupa pochylona w lewo
+1F50E	lupa pochylona w prawo
+1F56F	świeca
+1F4A1	żarówka
+1F526	latarka
+1F3EE	czerwony lampion
+1FA94	dipa
+1F4D4	notes z dekoracyjną okładką
+1F4D5	zamknięta książka
+1F4D6	otwarta książka
+1F4D7	zielona książka
+1F4D8	niebieska książka
+1F4D9	pomarańczowa książka
+1F4DA	książki
+1F4D3	notes
+1F4D2	skoroszyt
+1F4C3	zawinięta strona
+1F4DC	zwój
+1F4C4	strona
+1F4F0	gazeta
+1F5DE	zwinięta gazeta
+1F4D1	karty zakładek
+1F516	zakładka
+1F3F7	przywieszka do kluczy
+1FA99	moneta
+1F4B0	worek z pieniędzmi
+1FA8E	skrzynia skarbów
+1F4B4	banknot jena
+1F4B5	banknot dolara
+1F4B6	banknot euro
+1F4B7	banknot funta
+1F4B8	uskrzydlone pieniądze
+1F4B3	karta kredytowa
+1F9FE	paragon
+1F4B9	wykres wzrostu z symbolem jena
+2709	koperta
+1F4E7	e-mail
+1F4E8	koperta przychodząca
+1F4E9	koperta ze strzałką
+1F4E4	skrzynka nadawcza
+1F4E5	skrzynka odbiorcza
+1F4E6	paczka
+1F4EB	zamknięta skrzynka pocztowa z podniesioną flagą
+1F4EA	zamknięta skrzynka pocztowa z opuszczoną flagą
+1F4EC	otwarta skrzynka pocztowa z podniesioną flagą
+1F4ED	otwarta skrzynka pocztowa z opuszczoną flagą
+1F4EE	skrzynka na listy
+1F5F3	urna wyborcza z głosem
+270F	ołówek
+2712	pióro z czarną stalówką
+1F58B	wieczne pióro
+1F58A	długopis
+1F58C	pędzel
+1F58D	kredka
+1F4DD	notatka
+1FA8C	gumka
+1F4BC	teczka
+1F4C1	folder
+1F4C2	otwarty folder
+1F5C2	rozdzielacze kartoteki
+1F4C5	kalendarz
+1F4C6	kalendarz z wyrywanymi kartkami
+1F5D2	kołonotatnik
+1F5D3	kalendarz na spirali
+1F4C7	wizytownik
+1F4C8	wykres wzrostu
+1F4C9	wykres spadku
+1F4CA	wykres słupkowy
+1F4CB	podkładka do pisania
+1F4CC	pinezka
+1F4CD	okrągła pinezka
+1F4CE	spinacz
+1F587	złączone spinacze
+1F4CF	linijka
+1F4D0	ekierka
+2702	nożyczki
+1F5C3	pudełko-kartoteka
+1F5C4	szafka-kartoteka
+1F5D1	kosz na śmieci
+1F512	zamknięta kłódka
+1F513	otwarta kłódka
+1F50F	zamknięta kłódka z piórem
+1F510	zamknięta kłódka z kluczem
+1F511	klucz
+1F5DD	staroświecki klucz
+1FA8D	siatka z rączką
+1F528	młotek
+1FA93	siekiera
+26CF	kilof
+2692	młoty
+1F6E0	młot i klucz
+1F5E1	sztylet
+2694	skrzyżowane miecze
+1F4A3	bomba
+1FA83	bumerang
+1F3F9	łuk i strzała
+1F6E1	tarcza
+1FA9A	piła do drewna
+1F527	klucz warsztatowy
+1FA9B	śrubokręt
+1F529	śruba i nakrętka
+2699	koło zębate
+1F5DC	ścisk
+2696	waga szalkowa
+1F9AF	biała laska
+1F517	ogniwa
+26D3 200D 1F4A5	zerwany łańcuch
+26D3	łańcuchy
+1FA9D	hak
+1F9F0	skrzynka na narzędzia
+1F9F2	magnes
+1FA9C	drabina
+1FA8F	łopata
+2697	alembik
+1F9EA	probówka
+1F9EB	płytka Petriego
+1F9EC	dna
+1F52C	mikroskop
+1F52D	teleskop
+1F4E1	antena satelitarna
+1F489	strzykawka
+1FA78	kropla krwi
+1F48A	kapsułka
+1FA79	plaster
+1FA7C	kula
+1FA7A	stetoskop
+1FA7B	zdjęcie rentgenowskie
+1F6AA	drzwi
+1F6D7	winda
+1FA9E	lustro
+1FA9F	okno
+1F6CF	łóżko
+1F6CB	kanapa i lampa
+1FA91	krzesło
+1F6BD	muszla klozetowa
+1FAA0	przepychacz
+1F6BF	prysznic
+1F6C1	wanna
+1FAA4	pułapka na myszy
+1FA92	brzytwa
+1F9F4	butelka z płynem
+1F9F7	agrafka
+1F9F9	miotła
+1F9FA	kosz
+1F9FB	rolka papieru
+1FAA3	wiadro
+1F9FC	mydło
+1FAE7	bąbelki
+1FAA5	szczoteczka do zębów
+1F9FD	gąbka
+1F9EF	gaśnica
+1F6D2	wózek sklepowy
+1F6AC	papieros
+26B0	trumna
+1FAA6	nagrobek
+26B1	urna na prochy
+1F9FF	amulet nazar
+1FAAC	chamsa
+1F5FF	moai
+1FAA7	tabliczka
+1FAAA	dowód tożsamości
+1F3E7	znak bankomatu
+1F6AE	znak kosza na śmieci
+1F6B0	woda pitna
+267F	symbol wózka inwalidzkiego
+1F6B9	toaleta męska
+1F6BA	toaleta damska
+1F6BB	toalety
+1F6BC	symbol niemowlęcia
+1F6BE	WC
+1F6C2	kontrola paszportowa
+1F6C3	kontrola celna
+1F6C4	odbiór bagażu
+1F6C5	przechowalnia bagażu
+26A0	ostrzeżenie
+1F6B8	dzieci przechodzące przez jezdnię
+26D4	zakaz wjazdu
+1F6AB	zakaz
+1F6B3	zakaz wjazdu rowerów
+1F6AD	zakaz palenia
+1F6AF	zakaz śmiecenia
+1F6B1	woda niezdatna do picia
+1F6B7	zakaz ruchu pieszych
+1F4F5	zakaz korzystania z telefonów komórkowych
+1F51E	zakaz poniżej osiemnastego roku życia
+2622	promieniowanie radioaktywne
+2623	zagrożenie ze strony organizmów żywych
+2B06 FE0F	strzałka w górę
+2197 FE0F	strzałka w górę w prawo
+27A1 FE0F	strzałka w prawo
+2198 FE0F	strzałka w dół w prawo
+2B07 FE0F	strzałka w dół
+2199 FE0F	strzałka w dół w lewo
+2B05 FE0F	strzałka w lewo
+2196 FE0F	strzałka w górę w lewo
+2195 FE0F	strzałka w górę i w dół
+2194 FE0F	strzałka w lewo i w prawo
+21A9 FE0F	strzałka zakręcona w lewo
+21AA FE0F	strzałka zakręcona w prawo
+2934 FE0F	strzałka w prawo skręcająca w górę
+2935 FE0F	strzałka w prawo skręcająca w dół
+1F503	pionowe strzałki zgodne z ruchem wskazówek zegara
+1F504	przycisk ze strzałkami przeciwnie do ruchu wskazówek zegara
+1F519	strzałka z napisem BACK
+1F51A	strzałka z napisem END
+1F51B	strzałka z napisem ON!
+1F51C	strzałka z napisem SOON
+1F51D	strzałka z napisem TOP
+1F6D0	miejsce kultu
+269B	symbol atomu
+1F549	om
+2721	gwiazda Dawida
+2638	koło dharmy
+262F	yin-yang
+271D	krzyż łaciński
+2626	krzyż prawosławny
+262A	gwiazda i półksiężyc
+262E	symbol pokoju
+1F54E	menora
+1F52F	gwiazda sześcioramienna z kropką
+1FAAF	khanda
+2648	Baran
+2649	Byk
+264A	Bliźnięta
+264B	Rak
+264C	Lew
+264D	Panna
+264E	Waga
+264F	Skorpion
+2650	Strzelec
+2651	Koziorożec
+2652	Wodnik
+2653	Ryby
+26CE	Wężownik
+1F500	przycisk losowego odtwarzania utworów
+1F501	przycisk powtarzania
+1F502	przycisk powtarzania jednokrotnego
+25B6 FE0F	odtwórz
+23E9	przycisk szybkiego przewijania do przodu
+23ED	następny utwór
+23EF	odtwórz lub wstrzymaj
+25C0 FE0F	wstecz
+23EA	przycisk szybkiego przewijania do tyłu
+23EE	poprzedni utwór
+1F53C	przycisk „w górę”
+23EB	przycisk „szybko w górę”
+1F53D	przycisk „w dół”
+23EC	przycisk „szybko w dół”
+23F8	pauza
+23F9	zatrzymaj
+23FA	nagraj
+23CF	wysuń
+1F3A6	kino
+1F505	przycisk małej jasności
+1F506	przycisk dużej jasności
+1F4F6	siła sygnału
+1F6DC	bezprzewodowy
+1F4F3	tryb wibracji
+1F4F4	wyłączony telefon komórkowy
+2640	znak kobiety
+2642	znak mężczyzny
+26A7	symbol transpłciowości
+2716	znak mnożenia
+2795	znak plus
+2796	znak minus
+2797	znak dzielenia
+1F7F0	gruby znak równości
+267E	nieskończoność
+203C FE0F	podwójny wykrzyknik
+2049 FE0F	wykrzyknik ze znakiem zapytania
+2753	czerwony znak zapytania
+2754	biały znak zapytania
+2755	biały wykrzyknik
+2757	czerwony wykrzyknik
+3030 FE0F	falista kreska
+1F4B1	wymiana walut
+1F4B2	gruby symbol dolara
+2695	symbol medycyny
+267B	recykling
+269C	lilijka
+1F531	emblemat z trójzębem
+1F4DB	plakietka
+1F530	japoński symbol początkującego kierowcy
+2B55	gruby czerwony okrąg
+2705	przycisk ze znacznikiem wyboru
+2611	pole ze znacznikiem wyboru
+2714	znacznik wyboru
+274C	znak krzyżyka
+274E	przycisk z krzyżykiem
+27B0	pętla
+27BF	podwójna pętla
+303D FE0F	początek partii wokalnej
+2733	gwiazdka ośmioramienna
+2734	gwiazda ośmioramienna
+2747	iskra
+00A9 FE0F	znak praw autorskich
+00AE FE0F	zarejestrowany znak towarowy
+2122 FE0F	znak towarowy
+1FADF	rozbryzg
+0023 20E3	klawisz: #
+002A 20E3	klawisz: *
+0030 20E3	klawisz: 0
+0031 20E3	klawisz: 1
+0032 20E3	klawisz: 2
+0033 20E3	klawisz: 3
+0034 20E3	klawisz: 4
+0035 20E3	klawisz: 5
+0036 20E3	klawisz: 6
+0037 20E3	klawisz: 7
+0038 20E3	klawisz: 8
+0039 20E3	klawisz: 9
+1F51F	klawisz: 10
+1F520	wielkie litery (alfabet łaciński)
+1F521	małe litery (alfabet łaciński)
+1F522	cyfry
+1F523	symbole
+1F524	litery (alfabet łaciński)
+1F170	grupa krwi A
+1F18E	grupa krwi AB
+1F171	grupa krwi B
+1F191	przycisk CL
+1F192	przycisk COOL
+1F193	przycisk FREE
+2139	informacja
+1F194	przycisk ID
+24C2	koło z literą M
+1F195	przycisk NEW
+1F196	przycisk NG
+1F17E	grupa krwi 0
+1F197	przycisk OK
+1F17F	parking
+1F198	przycisk SOS
+1F199	przycisk UP!
+1F19A	przycisk VS
+1F201	japoński przycisk „tutaj”
+1F202	japoński przycisk „usługa”
+1F237	ideogram księżyca
+1F236	japoński przycisk „płatne”
+1F22F	japoński przycisk „zarezerwowane”
+1F250	japoński przycisk „okazja”
+1F239	japoński przycisk „rabat”
+1F21A	japoński przycisk „bezpłatne”
+1F232	japoński przycisk „zabronione”
+1F251	japoński przycisk „dozwolone”
+1F238	japoński przycisk „wniosek”
+1F234	japoński przycisk „ocena pozytywna”
+1F233	japoński przycisk „wolne miejsce”
+3297	japoński przycisk „gratulacje”
+3299	japoński przycisk „tajemnica”
+1F23A	japoński przycisk „czynne”
+1F235	japoński przycisk „brak wolnych miejsc”
+1F534	czerwone koło
+1F7E0	pomarańczowe koło
+1F7E1	żółte koło
+1F7E2	zielone koło
+1F535	niebieskie koło
+1F7E3	fioletowe koło
+1F7E4	brązowe koło
+26AB	czarne koło
+26AA	białe koło
+1F7E5	czerwony kwadrat
+1F7E7	pomarańczowy kwadrat
+1F7E8	żółty kwadrat
+1F7E9	zielony kwadrat
+1F7E6	niebieski kwadrat
+1F7EA	fioletowy kwadrat
+1F7EB	brązowy kwadrat
+2B1B	duży czarny kwadrat
+2B1C	duży biały kwadrat
+25FC FE0F	średni czarny kwadrat
+25FB FE0F	średni biały kwadrat
+25FE	mały/średni czarny kwadrat
+25FD	mały/średni biały kwadrat
+25AA FE0F	mały czarny kwadrat
+25AB FE0F	mały biały kwadrat
+1F536	duży pomarańczowy romb
+1F537	duży niebieski romb
+1F538	mały pomarańczowy romb
+1F539	mały niebieski romb
+1F53A	czerwony trójkąt skierowany w górę
+1F53B	czerwony trójkąt skierowany w dół
+1F4A0	romb z kropką
+1F518	przycisk radiowy
+1F533	biały kwadratowy przycisk
+1F532	czarny kwadratowy przycisk
+1F3C1	flaga w szachownicę
+1F6A9	flaga trójkątna
+1F38C	skrzyżowane flagi
+1F3F4	czarna flaga
+1F3F3	biała flaga
+1F3F3 200D 1F308	tęczowa flaga
+1F3F3 200D 26A7	flaga osób transpłciowych
+1F3F4 200D 2620	piracka flaga
+1F1E6 1F1E8	flaga: Wyspa Wniebowstąpienia
+1F1E6 1F1E9	flaga: Andora
+1F1E6 1F1EA	flaga: Zjednoczone Emiraty Arabskie
+1F1E6 1F1EB	flaga: Afganistan
+1F1E6 1F1EC	flaga: Antigua i Barbuda
+1F1E6 1F1EE	flaga: Anguilla
+1F1E6 1F1F1	flaga: Albania
+1F1E6 1F1F2	flaga: Armenia
+1F1E6 1F1F4	flaga: Angola
+1F1E6 1F1F6	flaga: Antarktyda
+1F1E6 1F1F7	flaga: Argentyna
+1F1E6 1F1F8	flaga: Samoa Amerykańskie
+1F1E6 1F1F9	flaga: Austria
+1F1E6 1F1FA	flaga: Australia
+1F1E6 1F1FC	flaga: Aruba
+1F1E6 1F1FD	flaga: Wyspy Alandzkie
+1F1E6 1F1FF	flaga: Azerbejdżan
+1F1E7 1F1E6	flaga: Bośnia i Hercegowina
+1F1E7 1F1E7	flaga: Barbados
+1F1E7 1F1E9	flaga: Bangladesz
+1F1E7 1F1EA	flaga: Belgia
+1F1E7 1F1EB	flaga: Burkina Faso
+1F1E7 1F1EC	flaga: Bułgaria
+1F1E7 1F1ED	flaga: Bahrajn
+1F1E7 1F1EE	flaga: Burundi
+1F1E7 1F1EF	flaga: Benin
+1F1E7 1F1F1	flaga: Saint-Barthélemy
+1F1E7 1F1F2	flaga: Bermudy
+1F1E7 1F1F3	flaga: Brunei
+1F1E7 1F1F4	flaga: Boliwia
+1F1E7 1F1F6	flaga: Niderlandy Karaibskie
+1F1E7 1F1F7	flaga: Brazylia
+1F1E7 1F1F8	flaga: Bahamy
+1F1E7 1F1F9	flaga: Bhutan
+1F1E7 1F1FB	flaga: Wyspa Bouveta
+1F1E7 1F1FC	flaga: Botswana
+1F1E7 1F1FE	flaga: Białoruś
+1F1E7 1F1FF	flaga: Belize
+1F1E8 1F1E6	flaga: Kanada
+1F1E8 1F1E8	flaga: Wyspy Kokosowe
+1F1E8 1F1E9	flaga: Demokratyczna Republika Konga
+1F1E8 1F1EB	flaga: Republika Środkowoafrykańska
+1F1E8 1F1EC	flaga: Kongo
+1F1E8 1F1ED	flaga: Szwajcaria
+1F1E8 1F1EE	flaga: Côte d’Ivoire
+1F1E8 1F1F0	flaga: Wyspy Cooka
+1F1E8 1F1F1	flaga: Chile
+1F1E8 1F1F2	flaga: Kamerun
+1F1E8 1F1F3	flaga: Chiny
+1F1E8 1F1F4	flaga: Kolumbia
+1F1E8 1F1F5	flaga: Wyspa Clippertona
+1F1E8 1F1F6	flaga: Sark
+1F1E8 1F1F7	flaga: Kostaryka
+1F1E8 1F1FA	flaga: Kuba
+1F1E8 1F1FB	flaga: Republika Zielonego Przylądka
+1F1E8 1F1FC	flaga: Curaçao
+1F1E8 1F1FD	flaga: Wyspa Bożego Narodzenia
+1F1E8 1F1FE	flaga: Cypr
+1F1E8 1F1FF	flaga: Czechy
+1F1E9 1F1EA	flaga: Niemcy
+1F1E9 1F1EC	flaga: Diego Garcia
+1F1E9 1F1EF	flaga: Dżibuti
+1F1E9 1F1F0	flaga: Dania
+1F1E9 1F1F2	flaga: Dominika
+1F1E9 1F1F4	flaga: Dominikana
+1F1E9 1F1FF	flaga: Algieria
+1F1EA 1F1E6	flaga: Ceuta i Melilla
+1F1EA 1F1E8	flaga: Ekwador
+1F1EA 1F1EA	flaga: Estonia
+1F1EA 1F1EC	flaga: Egipt
+1F1EA 1F1ED	flaga: Sahara Zachodnia
+1F1EA 1F1F7	flaga: Erytrea
+1F1EA 1F1F8	flaga: Hiszpania
+1F1EA 1F1F9	flaga: Etiopia
+1F1EA 1F1FA	flaga: Unia Europejska
+1F1EB 1F1EE	flaga: Finlandia
+1F1EB 1F1EF	flaga: Fidżi
+1F1EB 1F1F0	flaga: Falklandy
+1F1EB 1F1F2	flaga: Mikronezja
+1F1EB 1F1F4	flaga: Wyspy Owcze
+1F1EB 1F1F7	flaga: Francja
+1F1EC 1F1E6	flaga: Gabon
+1F1EC 1F1E7	flaga: Wielka Brytania
+1F1EC 1F1E9	flaga: Grenada
+1F1EC 1F1EA	flaga: Gruzja
+1F1EC 1F1EB	flaga: Gujana Francuska
+1F1EC 1F1EC	flaga: Guernsey
+1F1EC 1F1ED	flaga: Ghana
+1F1EC 1F1EE	flaga: Gibraltar
+1F1EC 1F1F1	flaga: Grenlandia
+1F1EC 1F1F2	flaga: Gambia
+1F1EC 1F1F3	flaga: Gwinea
+1F1EC 1F1F5	flaga: Gwadelupa
+1F1EC 1F1F6	flaga: Gwinea Równikowa
+1F1EC 1F1F7	flaga: Grecja
+1F1EC 1F1F8	flaga: Georgia Południowa i Sandwich Południowy
+1F1EC 1F1F9	flaga: Gwatemala
+1F1EC 1F1FA	flaga: Guam
+1F1EC 1F1FC	flaga: Gwinea Bissau
+1F1EC 1F1FE	flaga: Gujana
+1F1ED 1F1F0	flaga: SRA Hongkong (Chiny)
+1F1ED 1F1F2	flaga: Wyspy Heard i McDonalda
+1F1ED 1F1F3	flaga: Honduras
+1F1ED 1F1F7	flaga: Chorwacja
+1F1ED 1F1F9	flaga: Haiti
+1F1ED 1F1FA	flaga: Węgry
+1F1EE 1F1E8	flaga: Wyspy Kanaryjskie
+1F1EE 1F1E9	flaga: Indonezja
+1F1EE 1F1EA	flaga: Irlandia
+1F1EE 1F1F1	flaga: Izrael
+1F1EE 1F1F2	flaga: Wyspa Man
+1F1EE 1F1F3	flaga: Indie
+1F1EE 1F1F4	flaga: Brytyjskie Terytorium Oceanu Indyjskiego
+1F1EE 1F1F6	flaga: Irak
+1F1EE 1F1F7	flaga: Iran
+1F1EE 1F1F8	flaga: Islandia
+1F1EE 1F1F9	flaga: Włochy
+1F1EF 1F1EA	flaga: Jersey
+1F1EF 1F1F2	flaga: Jamajka
+1F1EF 1F1F4	flaga: Jordania
+1F1EF 1F1F5	flaga: Japonia
+1F1F0 1F1EA	flaga: Kenia
+1F1F0 1F1EC	flaga: Kirgistan
+1F1F0 1F1ED	flaga: Kambodża
+1F1F0 1F1EE	flaga: Kiribati
+1F1F0 1F1F2	flaga: Komory
+1F1F0 1F1F3	flaga: Saint Kitts i Nevis
+1F1F0 1F1F5	flaga: Korea Północna
+1F1F0 1F1F7	flaga: Korea Południowa
+1F1F0 1F1FC	flaga: Kuwejt
+1F1F0 1F1FE	flaga: Kajmany
+1F1F0 1F1FF	flaga: Kazachstan
+1F1F1 1F1E6	flaga: Laos
+1F1F1 1F1E7	flaga: Liban
+1F1F1 1F1E8	flaga: Saint Lucia
+1F1F1 1F1EE	flaga: Liechtenstein
+1F1F1 1F1F0	flaga: Sri Lanka
+1F1F1 1F1F7	flaga: Liberia
+1F1F1 1F1F8	flaga: Lesotho
+1F1F1 1F1F9	flaga: Litwa
+1F1F1 1F1FA	flaga: Luksemburg
+1F1F1 1F1FB	flaga: Łotwa
+1F1F1 1F1FE	flaga: Libia
+1F1F2 1F1E6	flaga: Maroko
+1F1F2 1F1E8	flaga: Monako
+1F1F2 1F1E9	flaga: Mołdawia
+1F1F2 1F1EA	flaga: Czarnogóra
+1F1F2 1F1EB	flaga: Saint-Martin
+1F1F2 1F1EC	flaga: Madagaskar
+1F1F2 1F1ED	flaga: Wyspy Marshalla
+1F1F2 1F1F0	flaga: Macedonia Północna
+1F1F2 1F1F1	flaga: Mali
+1F1F2 1F1F2	flaga: Mjanma (Birma)
+1F1F2 1F1F3	flaga: Mongolia
+1F1F2 1F1F4	flaga: SRA Makau (Chiny)
+1F1F2 1F1F5	flaga: Mariany Północne
+1F1F2 1F1F6	flaga: Martynika
+1F1F2 1F1F7	flaga: Mauretania
+1F1F2 1F1F8	flaga: Montserrat
+1F1F2 1F1F9	flaga: Malta
+1F1F2 1F1FA	flaga: Mauritius
+1F1F2 1F1FB	flaga: Malediwy
+1F1F2 1F1FC	flaga: Malawi
+1F1F2 1F1FD	flaga: Meksyk
+1F1F2 1F1FE	flaga: Malezja
+1F1F2 1F1FF	flaga: Mozambik
+1F1F3 1F1E6	flaga: Namibia
+1F1F3 1F1E8	flaga: Nowa Kaledonia
+1F1F3 1F1EA	flaga: Niger
+1F1F3 1F1EB	flaga: Norfolk
+1F1F3 1F1EC	flaga: Nigeria
+1F1F3 1F1EE	flaga: Nikaragua
+1F1F3 1F1F1	flaga: Holandia
+1F1F3 1F1F4	flaga: Norwegia
+1F1F3 1F1F5	flaga: Nepal
+1F1F3 1F1F7	flaga: Nauru
+1F1F3 1F1FA	flaga: Niue
+1F1F3 1F1FF	flaga: Nowa Zelandia
+1F1F4 1F1F2	flaga: Oman
+1F1F5 1F1E6	flaga: Panama
+1F1F5 1F1EA	flaga: Peru
+1F1F5 1F1EB	flaga: Polinezja Francuska
+1F1F5 1F1EC	flaga: Papua-Nowa Gwinea
+1F1F5 1F1ED	flaga: Filipiny
+1F1F5 1F1F0	flaga: Pakistan
+1F1F5 1F1F1	flaga: Polska
+1F1F5 1F1F2	flaga: Saint-Pierre i Miquelon
+1F1F5 1F1F3	flaga: Pitcairn
+1F1F5 1F1F7	flaga: Portoryko
+1F1F5 1F1F8	flaga: Terytoria Palestyńskie
+1F1F5 1F1F9	flaga: Portugalia
+1F1F5 1F1FC	flaga: Palau
+1F1F5 1F1FE	flaga: Paragwaj
+1F1F6 1F1E6	flaga: Katar
+1F1F7 1F1EA	flaga: Reunion
+1F1F7 1F1F4	flaga: Rumunia
+1F1F7 1F1F8	flaga: Serbia
+1F1F7 1F1FA	flaga: Rosja
+1F1F7 1F1FC	flaga: Rwanda
+1F1F8 1F1E6	flaga: Arabia Saudyjska
+1F1F8 1F1E7	flaga: Wyspy Salomona
+1F1F8 1F1E8	flaga: Seszele
+1F1F8 1F1E9	flaga: Sudan
+1F1F8 1F1EA	flaga: Szwecja
+1F1F8 1F1EC	flaga: Singapur
+1F1F8 1F1ED	flaga: Wyspa Świętej Heleny
+1F1F8 1F1EE	flaga: Słowenia
+1F1F8 1F1EF	flaga: Svalbard i Jan Mayen
+1F1F8 1F1F0	flaga: Słowacja
+1F1F8 1F1F1	flaga: Sierra Leone
+1F1F8 1F1F2	flaga: San Marino
+1F1F8 1F1F3	flaga: Senegal
+1F1F8 1F1F4	flaga: Somalia
+1F1F8 1F1F7	flaga: Surinam
+1F1F8 1F1F8	flaga: Sudan Południowy
+1F1F8 1F1F9	flaga: Wyspy Świętego Tomasza i Książęca
+1F1F8 1F1FB	flaga: Salwador
+1F1F8 1F1FD	flaga: Sint Maarten
+1F1F8 1F1FE	flaga: Syria
+1F1F8 1F1FF	flaga: Eswatini
+1F1F9 1F1E6	flaga: Tristan da Cunha
+1F1F9 1F1E8	flaga: Turks i Caicos
+1F1F9 1F1E9	flaga: Czad
+1F1F9 1F1EB	flaga: Francuskie Terytoria Południowe i Antarktyczne
+1F1F9 1F1EC	flaga: Togo
+1F1F9 1F1ED	flaga: Tajlandia
+1F1F9 1F1EF	flaga: Tadżykistan
+1F1F9 1F1F0	flaga: Tokelau
+1F1F9 1F1F1	flaga: Timor Wschodni
+1F1F9 1F1F2	flaga: Turkmenistan
+1F1F9 1F1F3	flaga: Tunezja
+1F1F9 1F1F4	flaga: Tonga
+1F1F9 1F1F7	flaga: Turcja
+1F1F9 1F1F9	flaga: Trynidad i Tobago
+1F1F9 1F1FB	flaga: Tuvalu
+1F1F9 1F1FC	flaga: Tajwan
+1F1F9 1F1FF	flaga: Tanzania
+1F1FA 1F1E6	flaga: Ukraina
+1F1FA 1F1EC	flaga: Uganda
+1F1FA 1F1F2	flaga: Dalekie Wyspy Mniejsze Stanów Zjednoczonych
+1F1FA 1F1F3	flaga: Organizacja Narodów Zjednoczonych
+1F1FA 1F1F8	flaga: Stany Zjednoczone
+1F1FA 1F1FE	flaga: Urugwaj
+1F1FA 1F1FF	flaga: Uzbekistan
+1F1FB 1F1E6	flaga: Watykan
+1F1FB 1F1E8	flaga: Saint Vincent i Grenadyny
+1F1FB 1F1EA	flaga: Wenezuela
+1F1FB 1F1EC	flaga: Brytyjskie Wyspy Dziewicze
+1F1FB 1F1EE	flaga: Wyspy Dziewicze Stanów Zjednoczonych
+1F1FB 1F1F3	flaga: Wietnam
+1F1FB 1F1FA	flaga: Vanuatu
+1F1FC 1F1EB	flaga: Wallis i Futuna
+1F1FC 1F1F8	flaga: Samoa
+1F1FD 1F1F0	flaga: Kosowo
+1F1FE 1F1EA	flaga: Jemen
+1F1FE 1F1F9	flaga: Majotta
+1F1FF 1F1E6	flaga: Republika Południowej Afryki
+1F1FF 1F1F2	flaga: Zambia
+1F1FF 1F1FC	flaga: Zimbabwe
+1F3F4 E0067 E0062 E0065 E006E E0067 E007F	flaga: Anglia
+1F3F4 E0067 E0062 E0073 E0063 E0074 E007F	flaga: Szkocja
+1F3F4 E0067 E0062 E0077 E006C E0073 E007F	flaga: Walia

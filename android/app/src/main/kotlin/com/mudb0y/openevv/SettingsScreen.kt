@@ -169,6 +169,11 @@ fun SettingsScreen(state: SettingsModel) {
 				checked = state.abbreviations,
 				onChange = state::chooseAbbreviations
 			)
+			SwitchRow(
+				label = stringResource(R.string.emoji_label),
+				checked = state.emoji,
+				onChange = state::chooseEmoji
+			)
 
 			Gap()
 			for (volume in Eci.DICT_VOLUMES) {
