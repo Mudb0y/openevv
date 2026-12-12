@@ -1,0 +1,3976 @@
+# What the Android voice calls each emoji in fin-FIN: code points, a tab, a name.
+# Written by tools/android/emoji.py out of Unicode CLDR 49 and Emoji 18.0.
+# Copyright (c) 1991-2026 Unicode, Inc. SPDX-License-Identifier: Unicode-3.0
+# The licence is in LICENSE beside this file.
+1F600	leveä hymy
+1F603	hymy suu auki
+1F604	hymyilevät silmät ja suu
+1F601	virnistys ja hymyilevät silmät
+1F606	hymy ja tiukasti suljetut silmät
+1F605	hymy ja kylmänhiki
+1F923	nauraa kippurassa
+1F602	kasvot naurunkyynelissä
+1F642	pieni hymy
+1F643	ylösalainen naama
+1FAE0	sulava naama
+1FAEB	halkeileva naama
+1F609	silmänisku
+1F60A	punastunut hymy
+1F607	hymy ja sädekehä
+1F970	hymy ja kolme sydäntä
+1F60D	hymy ja sydänsilmät
+1F929	tähtisilmä
+1F618	lentosuukko
+1F617	pusunaama
+263A	hymynaama
+1F61A	pusunaama ja suljetut silmät
+1F619	pusunaama ja hymyilevät silmät
+1F972	hymyilevät kasvot ja kyynel
+1F60B	herkullista ruokaa nauttinut
+1F61B	kieli ulkona
+1F61C	kieli ulkona ja silmänisku
+1F92A	mielipuoli
+1F61D	kieli ulkona ja silmät tiukasti kiinni
+1F911	dollarisilmät ja rahasuu
+1F917	halaava naama
+1F92D	käsi suun edessä
+1FAE2	silmät pyöreinä käsi suun edessä
+1FAE3	kurkistus sormien takaa
+1F92B	hyssyttelevä
+1F914	mietteliäs
+1FAE1	kunnioittava tervehdys
+1F910	vetoketjusuu
+1F928	kohotetut kulmakarvat
+1F610	naama peruslukemilla
+1F611	ilmeetön
+1F636	naama ilman suuta
+1FAE5	katkoviivalla piirretty naama
+1F636 200D 1F32B	naama pilvissä
+1F60F	virnistys
+1F612	ei naurata
+1F644	silmien pyöritys
+1F62C	irvistävä
+1F62E 200D 1F4A8	hämmästynyt
+1F925	valehteleva
+1FAE8	tärisevä
+1F642 200D 2194	ravistaa päätä vaakasuunnassa
+1F642 200D 2195	ravistaa päätä pystysuunnassa
+1F60C	helpottunut
+1F614	pohdiskeleva
+1F62A	unelias
+1F924	kuolaava
+1F634	nukkuva
+1FAE9	silmäpussit
+1F637	naama ja hengityssuoja
+1F912	naama ja kuumemittari
+1F915	naama ja pääside
+1F922	pahoinvoiva
+1F92E	oksentava
+1F927	aivastava
+1F975	kuumottava
+1F976	paleleva
+1F974	tokkurainen naama
+1F635	tajuton
+1F635 200D 1F4AB	naama jolla spiraalisilmät
+1F92F	räjähdys päässä
+1F920	cowboy-hattu
+1F973	juhliva
+1F978	naamioitunut
+1F60E	aurinkolasihymy
+1F913	nörtti
+1F9D0	monokkeli silmässä
+1F615	hämmentynyt
+1FAE4	naama suu vinossa
+1F61F	huolestunut
+1F641	hieman surullinen
+2639	surullinen
+1F62E	yllättynyt
+1F62F	järkyttynyt
+1F632	ällistynyt
+1F633	punastunut naama
+1FAEA	vääristyneet kasvot
+1F97A	anova
+1F979	kyyneliä pidättelevä naama
+1F626	surullinen ja suu auki
+1F627	ahdistunut
+1F628	pelokas
+1F630	avoin suu ja kylmänhiki
+1F625	pettynyt mutta helpottunut
+1F622	itkevä
+1F62D	ääneen itkevä
+1F631	pelokas huuto
+1F616	tyrmistynyt
+1F623	kärsivä
+1F61E	pettynyt
+1F613	kylmänhiki
+1F629	uupunut
+1F62B	väsynyt
+1F971	haukotteleva naama
+1F624	höyryä nenästä
+1F621	mököttävä
+1F620	vihainen
+1F92C	sensuroitu suu
+1F608	pirullinen hymy ja sarvet
+1F47F	pikkupaholainen
+1F480	pääkallo
+2620	pääkallo ja reisiluut
+1F4A9	kakkakasa
+1F921	pelle
+1F479	peikko
+1F47A	hiisi
+1F47B	kummitus
+1F47D	avaruusolio
+1F47E	avaruushirviö
+1F916	robotti
+1F63A	leveästi hymyilevä kissa
+1F638	virnistävä kissa ja hymyilevät silmät
+1F639	kissa ja naurunkyyneleet
+1F63B	kissa ja sydänsilmät
+1F63C	vinosti hymyilevä kissa
+1F63D	kissan pusunaama ja suljetut silmät
+1F640	yllättynyt kissa
+1F63F	itkevä kissa
+1F63E	mököttävä kissa
+1F648	en näe pahaa
+1F649	en kuule pahaa
+1F64A	en puhu pahaa
+1F48C	rakkauskirje
+1F498	sydän ja nuoli
+1F49D	sydän ja lahjanauha
+1F496	kimaltava sydän
+1F497	kasvava sydän
+1F493	sykkivä sydän
+1F49E	toisiaan kiertävät sydämet
+1F495	kaksi sydäntä
+1F49F	sydänkoriste
+2763	sydänhuutomerkki
+1F494	särkynyt sydän
+2764 200D 1F525	palava sydän
+2764 200D 1FA79	parantuva sydän
+2764	punainen sydän
+1FA77	pinkki sydän
+1F9E1	oranssi sydän
+1F49B	keltainen sydän
+1F49A	vihreä sydän
+1F499	sininen sydän
+1FA75	vaaleansininen sydän
+1F49C	violetti sydän
+1F90E	ruskea sydän
+1F5A4	musta sydän
+1FA76	harmaa sydän
+1F90D	valkoinen sydän
+1F48B	huulipunajälki
+1F4AF	sata pistettä
+1F4A2	viha
+1FAEF	tappelupilvi
+1F4A5	törmäys
+1F4AB	pyörryttävä
+1F4A6	hikipisarat
+1F4A8	pikalähtö
+1F573	musta aukko
+1F4AC	puhekupla
+1F441 200D 1F5E8	puhekuplasilmä
+1F5E8	vasen puhekupla
+1F5EF	oikea vihainen puhekupla
+1F4AD	ajatuskupla
+1F4A4	zzz
+1F44B	käden heilautus
+1F44B 1F3FB	käden heilautus: vaalea iho
+1F44B 1F3FC	käden heilautus: keskivaalea iho
+1F44B 1F3FD	käden heilautus: tummanvaalea iho
+1F44B 1F3FE	käden heilautus: keskitumma iho
+1F44B 1F3FF	käden heilautus: tumma iho
+1F91A	kämmenselkä koholla
+1F91A 1F3FB	kämmenselkä koholla: vaalea iho
+1F91A 1F3FC	kämmenselkä koholla: keskivaalea iho
+1F91A 1F3FD	kämmenselkä koholla: tummanvaalea iho
+1F91A 1F3FE	kämmenselkä koholla: keskitumma iho
+1F91A 1F3FF	kämmenselkä koholla: tumma iho
+1F590	nostettu käsi ja sormet erillään
+1F590 1F3FB	nostettu käsi ja sormet erillään: vaalea iho
+1F590 1F3FC	nostettu käsi ja sormet erillään: keskivaalea iho
+1F590 1F3FD	nostettu käsi ja sormet erillään: tummanvaalea iho
+1F590 1F3FE	nostettu käsi ja sormet erillään: keskitumma iho
+1F590 1F3FF	nostettu käsi ja sormet erillään: tumma iho
+270B	nostettu käsi
+270B 1F3FB	nostettu käsi: vaalea iho
+270B 1F3FC	nostettu käsi: keskivaalea iho
+270B 1F3FD	nostettu käsi: tummanvaalea iho
+270B 1F3FE	nostettu käsi: keskitumma iho
+270B 1F3FF	nostettu käsi: tumma iho
+1F596	vulkanilaisten tervehdys
+1F596 1F3FB	vulkanilaisten tervehdys: vaalea iho
+1F596 1F3FC	vulkanilaisten tervehdys: keskivaalea iho
+1F596 1F3FD	vulkanilaisten tervehdys: tummanvaalea iho
+1F596 1F3FE	vulkanilaisten tervehdys: keskitumma iho
+1F596 1F3FF	vulkanilaisten tervehdys: tumma iho
+1FAF1	oikealle ojentuva käsi
+1FAF1 1F3FB	oikealle ojentuva käsi: vaalea iho
+1FAF1 1F3FC	oikealle ojentuva käsi: keskivaalea iho
+1FAF1 1F3FD	oikealle ojentuva käsi: tummanvaalea iho
+1FAF1 1F3FE	oikealle ojentuva käsi: keskitumma iho
+1FAF1 1F3FF	oikealle ojentuva käsi: tumma iho
+1FAF2	vasemmalle ojentuva käsi
+1FAF2 1F3FB	vasemmalle ojentuva käsi: vaalea iho
+1FAF2 1F3FC	vasemmalle ojentuva käsi: keskivaalea iho
+1FAF2 1F3FD	vasemmalle ojentuva käsi: tummanvaalea iho
+1FAF2 1F3FE	vasemmalle ojentuva käsi: keskitumma iho
+1FAF2 1F3FF	vasemmalle ojentuva käsi: tumma iho
+1FAF3	käsi kämmen alaspäin
+1FAF3 1F3FB	käsi kämmen alaspäin: vaalea iho
+1FAF3 1F3FC	käsi kämmen alaspäin: keskivaalea iho
+1FAF3 1F3FD	käsi kämmen alaspäin: tummanvaalea iho
+1FAF3 1F3FE	käsi kämmen alaspäin: keskitumma iho
+1FAF3 1F3FF	käsi kämmen alaspäin: tumma iho
+1FAF4	käsi kämmen ylöspäin
+1FAF4 1F3FB	käsi kämmen ylöspäin: vaalea iho
+1FAF4 1F3FC	käsi kämmen ylöspäin: keskivaalea iho
+1FAF4 1F3FD	käsi kämmen ylöspäin: tummanvaalea iho
+1FAF4 1F3FE	käsi kämmen ylöspäin: keskitumma iho
+1FAF4 1F3FF	käsi kämmen ylöspäin: tumma iho
+1FAF7	vasemmalle työntävä käsi
+1FAF7 1F3FB	vasemmalle työntävä käsi: vaalea iho
+1FAF7 1F3FC	vasemmalle työntävä käsi: keskivaalea iho
+1FAF7 1F3FD	vasemmalle työntävä käsi: tummanvaalea iho
+1FAF7 1F3FE	vasemmalle työntävä käsi: keskitumma iho
+1FAF7 1F3FF	vasemmalle työntävä käsi: tumma iho
+1FAF8	oikealle työntävä käsi
+1FAF8 1F3FB	oikealle työntävä käsi: vaalea iho
+1FAF8 1F3FC	oikealle työntävä käsi: keskivaalea iho
+1FAF8 1F3FD	oikealle työntävä käsi: tummanvaalea iho
+1FAF8 1F3FE	oikealle työntävä käsi: keskitumma iho
+1FAF8 1F3FF	oikealle työntävä käsi: tumma iho
+1F44C	ok-sormiele
+1F44C 1F3FB	ok-sormiele: vaalea iho
+1F44C 1F3FC	ok-sormiele: keskivaalea iho
+1F44C 1F3FD	ok-sormiele: tummanvaalea iho
+1F44C 1F3FE	ok-sormiele: keskitumma iho
+1F44C 1F3FF	ok-sormiele: tumma iho
+1F90C	sormet supussa
+1F90C 1F3FB	sormet supussa: vaalea iho
+1F90C 1F3FC	sormet supussa: keskivaalea iho
+1F90C 1F3FD	sormet supussa: tummanvaalea iho
+1F90C 1F3FE	sormet supussa: keskitumma iho
+1F90C 1F3FF	sormet supussa: tumma iho
+1F90F	nipistävä käsi
+1F90F 1F3FB	nipistävä käsi: vaalea iho
+1F90F 1F3FC	nipistävä käsi: keskivaalea iho
+1F90F 1F3FD	nipistävä käsi: tummanvaalea iho
+1F90F 1F3FE	nipistävä käsi: keskitumma iho
+1F90F 1F3FF	nipistävä käsi: tumma iho
+270C	voitonmerkki
+270C 1F3FB	voitonmerkki: vaalea iho
+270C 1F3FC	voitonmerkki: keskivaalea iho
+270C 1F3FD	voitonmerkki: tummanvaalea iho
+270C 1F3FE	voitonmerkki: keskitumma iho
+270C 1F3FF	voitonmerkki: tumma iho
+1F91E	sormet ristissä
+1F91E 1F3FB	sormet ristissä: vaalea iho
+1F91E 1F3FC	sormet ristissä: keskivaalea iho
+1F91E 1F3FD	sormet ristissä: tummanvaalea iho
+1F91E 1F3FE	sormet ristissä: keskitumma iho
+1F91E 1F3FF	sormet ristissä: tumma iho
+1FAF0	etusormi ja peukalo ristissä
+1FAF0 1F3FB	etusormi ja peukalo ristissä: vaalea iho
+1FAF0 1F3FC	etusormi ja peukalo ristissä: keskivaalea iho
+1FAF0 1F3FD	etusormi ja peukalo ristissä: tummanvaalea iho
+1FAF0 1F3FE	etusormi ja peukalo ristissä: keskitumma iho
+1FAF0 1F3FF	etusormi ja peukalo ristissä: tumma iho
+1F91F	rakastan sinua -ele
+1F91F 1F3FB	rakastan sinua -ele: vaalea iho
+1F91F 1F3FC	rakastan sinua -ele: keskivaalea iho
+1F91F 1F3FD	rakastan sinua -ele: tummanvaalea iho
+1F91F 1F3FE	rakastan sinua -ele: keskitumma iho
+1F91F 1F3FF	rakastan sinua -ele: tumma iho
+1F918	sarviele
+1F918 1F3FB	sarviele: vaalea iho
+1F918 1F3FC	sarviele: keskivaalea iho
+1F918 1F3FD	sarviele: tummanvaalea iho
+1F918 1F3FE	sarviele: keskitumma iho
+1F918 1F3FF	sarviele: tumma iho
+1F919	soita minulle
+1F919 1F3FB	soita minulle: vaalea iho
+1F919 1F3FC	soita minulle: keskivaalea iho
+1F919 1F3FD	soita minulle: tummanvaalea iho
+1F919 1F3FE	soita minulle: keskitumma iho
+1F919 1F3FF	soita minulle: tumma iho
+1F448	kämmenselkä ja etusormi vasemmalle
+1F448 1F3FB	kämmenselkä ja etusormi vasemmalle: vaalea iho
+1F448 1F3FC	kämmenselkä ja etusormi vasemmalle: keskivaalea iho
+1F448 1F3FD	kämmenselkä ja etusormi vasemmalle: tummanvaalea iho
+1F448 1F3FE	kämmenselkä ja etusormi vasemmalle: keskitumma iho
+1F448 1F3FF	kämmenselkä ja etusormi vasemmalle: tumma iho
+1F449	kämmenselkä ja etusormi oikealle
+1F449 1F3FB	kämmenselkä ja etusormi oikealle: vaalea iho
+1F449 1F3FC	kämmenselkä ja etusormi oikealle: keskivaalea iho
+1F449 1F3FD	kämmenselkä ja etusormi oikealle: tummanvaalea iho
+1F449 1F3FE	kämmenselkä ja etusormi oikealle: keskitumma iho
+1F449 1F3FF	kämmenselkä ja etusormi oikealle: tumma iho
+1F446	kämmenselkä ja etusormi ylös
+1F446 1F3FB	kämmenselkä ja etusormi ylös: vaalea iho
+1F446 1F3FC	kämmenselkä ja etusormi ylös: keskivaalea iho
+1F446 1F3FD	kämmenselkä ja etusormi ylös: tummanvaalea iho
+1F446 1F3FE	kämmenselkä ja etusormi ylös: keskitumma iho
+1F446 1F3FF	kämmenselkä ja etusormi ylös: tumma iho
+1F595	keskisormi
+1F595 1F3FB	keskisormi: vaalea iho
+1F595 1F3FC	keskisormi: keskivaalea iho
+1F595 1F3FD	keskisormi: tummanvaalea iho
+1F595 1F3FE	keskisormi: keskitumma iho
+1F595 1F3FF	keskisormi: tumma iho
+1F447	kämmenselkä ja etusormi alas
+1F447 1F3FB	kämmenselkä ja etusormi alas: vaalea iho
+1F447 1F3FC	kämmenselkä ja etusormi alas: keskivaalea iho
+1F447 1F3FD	kämmenselkä ja etusormi alas: tummanvaalea iho
+1F447 1F3FE	kämmenselkä ja etusormi alas: keskitumma iho
+1F447 1F3FF	kämmenselkä ja etusormi alas: tumma iho
+261D	ylös osoittava etusormi
+261D 1F3FB	ylös osoittava etusormi: vaalea iho
+261D 1F3FC	ylös osoittava etusormi: keskivaalea iho
+261D 1F3FD	ylös osoittava etusormi: tummanvaalea iho
+261D 1F3FE	ylös osoittava etusormi: keskitumma iho
+261D 1F3FF	ylös osoittava etusormi: tumma iho
+1FAF5	etusormi osoittaa katsojaa
+1FAF5 1F3FB	etusormi osoittaa katsojaa: vaalea iho
+1FAF5 1F3FC	etusormi osoittaa katsojaa: keskivaalea iho
+1FAF5 1F3FD	etusormi osoittaa katsojaa: tummanvaalea iho
+1FAF5 1F3FE	etusormi osoittaa katsojaa: keskitumma iho
+1FAF5 1F3FF	etusormi osoittaa katsojaa: tumma iho
+1F44D	peukalo ylös
+1F44D 1F3FB	peukalo ylös: vaalea iho
+1F44D 1F3FC	peukalo ylös: keskivaalea iho
+1F44D 1F3FD	peukalo ylös: tummanvaalea iho
+1F44D 1F3FE	peukalo ylös: keskitumma iho
+1F44D 1F3FF	peukalo ylös: tumma iho
+1F44E	peukalo alas
+1F44E 1F3FB	peukalo alas: vaalea iho
+1F44E 1F3FC	peukalo alas: keskivaalea iho
+1F44E 1F3FD	peukalo alas: tummanvaalea iho
+1F44E 1F3FE	peukalo alas: keskitumma iho
+1F44E 1F3FF	peukalo alas: tumma iho
+1FAF9	peukalo vasemmalle
+1FAF9 1F3FB	peukalo vasemmalle: vaalea iho
+1FAF9 1F3FC	peukalo vasemmalle: keskivaalea iho
+1FAF9 1F3FD	peukalo vasemmalle: tummanvaalea iho
+1FAF9 1F3FE	peukalo vasemmalle: keskitumma iho
+1FAF9 1F3FF	peukalo vasemmalle: tumma iho
+1FAFA	peukalo oikealle
+1FAFA 1F3FB	peukalo oikealle: vaalea iho
+1FAFA 1F3FC	peukalo oikealle: keskivaalea iho
+1FAFA 1F3FD	peukalo oikealle: tummanvaalea iho
+1FAFA 1F3FE	peukalo oikealle: keskitumma iho
+1FAFA 1F3FF	peukalo oikealle: tumma iho
+270A	nostettu nyrkki
+270A 1F3FB	nostettu nyrkki: vaalea iho
+270A 1F3FC	nostettu nyrkki: keskivaalea iho
+270A 1F3FD	nostettu nyrkki: tummanvaalea iho
+270A 1F3FE	nostettu nyrkki: keskitumma iho
+270A 1F3FF	nostettu nyrkki: tumma iho
+1F44A	kohti tuleva nyrkki
+1F44A 1F3FB	kohti tuleva nyrkki: vaalea iho
+1F44A 1F3FC	kohti tuleva nyrkki: keskivaalea iho
+1F44A 1F3FD	kohti tuleva nyrkki: tummanvaalea iho
+1F44A 1F3FE	kohti tuleva nyrkki: keskitumma iho
+1F44A 1F3FF	kohti tuleva nyrkki: tumma iho
+1F91B	nyrkki vasemmalle
+1F91B 1F3FB	nyrkki vasemmalle: vaalea iho
+1F91B 1F3FC	nyrkki vasemmalle: keskivaalea iho
+1F91B 1F3FD	nyrkki vasemmalle: tummanvaalea iho
+1F91B 1F3FE	nyrkki vasemmalle: keskitumma iho
+1F91B 1F3FF	nyrkki vasemmalle: tumma iho
+1F91C	nyrkki oikealle
+1F91C 1F3FB	nyrkki oikealle: vaalea iho
+1F91C 1F3FC	nyrkki oikealle: keskivaalea iho
+1F91C 1F3FD	nyrkki oikealle: tummanvaalea iho
+1F91C 1F3FE	nyrkki oikealle: keskitumma iho
+1F91C 1F3FF	nyrkki oikealle: tumma iho
+1F44F	käsien taputus
+1F44F 1F3FB	käsien taputus: vaalea iho
+1F44F 1F3FC	käsien taputus: keskivaalea iho
+1F44F 1F3FD	käsien taputus: tummanvaalea iho
+1F44F 1F3FE	käsien taputus: keskitumma iho
+1F44F 1F3FF	käsien taputus: tumma iho
+1F64C	nousevat kädet
+1F64C 1F3FB	nousevat kädet: vaalea iho
+1F64C 1F3FC	nousevat kädet: keskivaalea iho
+1F64C 1F3FD	nousevat kädet: tummanvaalea iho
+1F64C 1F3FE	nousevat kädet: keskitumma iho
+1F64C 1F3FF	nousevat kädet: tumma iho
+1FAF6	sydänkuvio käsillä
+1FAF6 1F3FB	sydänkuvio käsillä: vaalea iho
+1FAF6 1F3FC	sydänkuvio käsillä: keskivaalea iho
+1FAF6 1F3FD	sydänkuvio käsillä: tummanvaalea iho
+1FAF6 1F3FE	sydänkuvio käsillä: keskitumma iho
+1FAF6 1F3FF	sydänkuvio käsillä: tumma iho
+1F450	avoimet kädet
+1F450 1F3FB	avoimet kädet: vaalea iho
+1F450 1F3FC	avoimet kädet: keskivaalea iho
+1F450 1F3FD	avoimet kädet: tummanvaalea iho
+1F450 1F3FE	avoimet kädet: keskitumma iho
+1F450 1F3FF	avoimet kädet: tumma iho
+1F932	kämmenet vierekkäin
+1F932 1F3FB	kämmenet vierekkäin: vaalea iho
+1F932 1F3FC	kämmenet vierekkäin: keskivaalea iho
+1F932 1F3FD	kämmenet vierekkäin: tummanvaalea iho
+1F932 1F3FE	kämmenet vierekkäin: keskitumma iho
+1F932 1F3FF	kämmenet vierekkäin: tumma iho
+1F91D	kädenpuristus
+1F91D 1F3FB	kädenpuristus: vaalea iho
+1F91D 1F3FC	kädenpuristus: keskivaalea iho
+1F91D 1F3FD	kädenpuristus: tummanvaalea iho
+1F91D 1F3FE	kädenpuristus: keskitumma iho
+1F91D 1F3FF	kädenpuristus: tumma iho
+1FAF1 1F3FB 200D 1FAF2 1F3FC	kädenpuristus: vaalea iho, keskivaalea iho
+1FAF1 1F3FB 200D 1FAF2 1F3FD	kädenpuristus: vaalea iho, tummanvaalea iho
+1FAF1 1F3FB 200D 1FAF2 1F3FE	kädenpuristus: vaalea iho, keskitumma iho
+1FAF1 1F3FB 200D 1FAF2 1F3FF	kädenpuristus: vaalea iho, tumma iho
+1FAF1 1F3FC 200D 1FAF2 1F3FB	kädenpuristus: keskivaalea iho, vaalea iho
+1FAF1 1F3FC 200D 1FAF2 1F3FD	kädenpuristus: keskivaalea iho, tummanvaalea iho
+1FAF1 1F3FC 200D 1FAF2 1F3FE	kädenpuristus: keskivaalea iho, keskitumma iho
+1FAF1 1F3FC 200D 1FAF2 1F3FF	kädenpuristus: keskivaalea iho, tumma iho
+1FAF1 1F3FD 200D 1FAF2 1F3FB	kädenpuristus: tummanvaalea iho, vaalea iho
+1FAF1 1F3FD 200D 1FAF2 1F3FC	kädenpuristus: tummanvaalea iho, keskivaalea iho
+1FAF1 1F3FD 200D 1FAF2 1F3FE	kädenpuristus: tummanvaalea iho, keskitumma iho
+1FAF1 1F3FD 200D 1FAF2 1F3FF	kädenpuristus: tummanvaalea iho, tumma iho
+1FAF1 1F3FE 200D 1FAF2 1F3FB	kädenpuristus: keskitumma iho, vaalea iho
+1FAF1 1F3FE 200D 1FAF2 1F3FC	kädenpuristus: keskitumma iho, keskivaalea iho
+1FAF1 1F3FE 200D 1FAF2 1F3FD	kädenpuristus: keskitumma iho, tummanvaalea iho
+1FAF1 1F3FE 200D 1FAF2 1F3FF	kädenpuristus: keskitumma iho, tumma iho
+1FAF1 1F3FF 200D 1FAF2 1F3FB	kädenpuristus: tumma iho, vaalea iho
+1FAF1 1F3FF 200D 1FAF2 1F3FC	kädenpuristus: tumma iho, keskivaalea iho
+1FAF1 1F3FF 200D 1FAF2 1F3FD	kädenpuristus: tumma iho, tummanvaalea iho
+1FAF1 1F3FF 200D 1FAF2 1F3FE	kädenpuristus: tumma iho, keskitumma iho
+1F64F	kämmenet yhdessä
+1F64F 1F3FB	kämmenet yhdessä: vaalea iho
+1F64F 1F3FC	kämmenet yhdessä: keskivaalea iho
+1F64F 1F3FD	kämmenet yhdessä: tummanvaalea iho
+1F64F 1F3FE	kämmenet yhdessä: keskitumma iho
+1F64F 1F3FF	kämmenet yhdessä: tumma iho
+270D	kirjoittava käsi
+270D 1F3FB	kirjoittava käsi: vaalea iho
+270D 1F3FC	kirjoittava käsi: keskivaalea iho
+270D 1F3FD	kirjoittava käsi: tummanvaalea iho
+270D 1F3FE	kirjoittava käsi: keskitumma iho
+270D 1F3FF	kirjoittava käsi: tumma iho
+1F485	kynsilakka
+1F485 1F3FB	kynsilakka: vaalea iho
+1F485 1F3FC	kynsilakka: keskivaalea iho
+1F485 1F3FD	kynsilakka: tummanvaalea iho
+1F485 1F3FE	kynsilakka: keskitumma iho
+1F485 1F3FF	kynsilakka: tumma iho
+1F933	selfie
+1F933 1F3FB	selfie: vaalea iho
+1F933 1F3FC	selfie: keskivaalea iho
+1F933 1F3FD	selfie: tummanvaalea iho
+1F933 1F3FE	selfie: keskitumma iho
+1F933 1F3FF	selfie: tumma iho
+1F4AA	pullistettu hauis
+1F4AA 1F3FB	pullistettu hauis: vaalea iho
+1F4AA 1F3FC	pullistettu hauis: keskivaalea iho
+1F4AA 1F3FD	pullistettu hauis: tummanvaalea iho
+1F4AA 1F3FE	pullistettu hauis: keskitumma iho
+1F4AA 1F3FF	pullistettu hauis: tumma iho
+1F9BE	tekokäsi
+1F9BF	tekojalka
+1F9B5	jalka
+1F9B5 1F3FB	jalka: vaalea iho
+1F9B5 1F3FC	jalka: keskivaalea iho
+1F9B5 1F3FD	jalka: tummanvaalea iho
+1F9B5 1F3FE	jalka: keskitumma iho
+1F9B5 1F3FF	jalka: tumma iho
+1F9B6	jalkaterä
+1F9B6 1F3FB	jalkaterä: vaalea iho
+1F9B6 1F3FC	jalkaterä: keskivaalea iho
+1F9B6 1F3FD	jalkaterä: tummanvaalea iho
+1F9B6 1F3FE	jalkaterä: keskitumma iho
+1F9B6 1F3FF	jalkaterä: tumma iho
+1F442	korva
+1F442 1F3FB	korva: vaalea iho
+1F442 1F3FC	korva: keskivaalea iho
+1F442 1F3FD	korva: tummanvaalea iho
+1F442 1F3FE	korva: keskitumma iho
+1F442 1F3FF	korva: tumma iho
+1F9BB	kuulolaite korvassa
+1F9BB 1F3FB	kuulolaite korvassa: vaalea iho
+1F9BB 1F3FC	kuulolaite korvassa: keskivaalea iho
+1F9BB 1F3FD	kuulolaite korvassa: tummanvaalea iho
+1F9BB 1F3FE	kuulolaite korvassa: keskitumma iho
+1F9BB 1F3FF	kuulolaite korvassa: tumma iho
+1F443	nenä
+1F443 1F3FB	nenä: vaalea iho
+1F443 1F3FC	nenä: keskivaalea iho
+1F443 1F3FD	nenä: tummanvaalea iho
+1F443 1F3FE	nenä: keskitumma iho
+1F443 1F3FF	nenä: tumma iho
+1F9E0	aivot
+1FAC0	sydän
+1FAC1	keuhkot
+1F9B7	hammas
+1F9B4	luu
+1F440	silmät
+1F441	silmä
+1F445	kieli
+1F444	suu
+1FAE6	purra huulta
+1F476	vauva
+1F476 1F3FB	vauva: vaalea iho
+1F476 1F3FC	vauva: keskivaalea iho
+1F476 1F3FD	vauva: tummanvaalea iho
+1F476 1F3FE	vauva: keskitumma iho
+1F476 1F3FF	vauva: tumma iho
+1F9D2	lapsi
+1F9D2 1F3FB	lapsi: vaalea iho
+1F9D2 1F3FC	lapsi: keskivaalea iho
+1F9D2 1F3FD	lapsi: tummanvaalea iho
+1F9D2 1F3FE	lapsi: keskitumma iho
+1F9D2 1F3FF	lapsi: tumma iho
+1F466	poika
+1F466 1F3FB	poika: vaalea iho
+1F466 1F3FC	poika: keskivaalea iho
+1F466 1F3FD	poika: tummanvaalea iho
+1F466 1F3FE	poika: keskitumma iho
+1F466 1F3FF	poika: tumma iho
+1F467	tyttö
+1F467 1F3FB	tyttö: vaalea iho
+1F467 1F3FC	tyttö: keskivaalea iho
+1F467 1F3FD	tyttö: tummanvaalea iho
+1F467 1F3FE	tyttö: keskitumma iho
+1F467 1F3FF	tyttö: tumma iho
+1F9D1	aikuinen
+1F9D1 1F3FB	aikuinen: vaalea iho
+1F9D1 1F3FC	aikuinen: keskivaalea iho
+1F9D1 1F3FD	aikuinen: tummanvaalea iho
+1F9D1 1F3FE	aikuinen: keskitumma iho
+1F9D1 1F3FF	aikuinen: tumma iho
+1F471	vaaleatukkainen henkilö
+1F471 1F3FB	vaaleatukkainen henkilö: vaalea iho
+1F471 1F3FC	vaaleatukkainen henkilö: keskivaalea iho
+1F471 1F3FD	vaaleatukkainen henkilö: tummanvaalea iho
+1F471 1F3FE	vaaleatukkainen henkilö: keskitumma iho
+1F471 1F3FF	vaaleatukkainen henkilö: tumma iho
+1F468	mies
+1F468 1F3FB	mies: vaalea iho
+1F468 1F3FC	mies: keskivaalea iho
+1F468 1F3FD	mies: tummanvaalea iho
+1F468 1F3FE	mies: keskitumma iho
+1F468 1F3FF	mies: tumma iho
+1F9D4	parrakas henkilö
+1F9D4 1F3FB	parrakas henkilö: vaalea iho
+1F9D4 1F3FC	parrakas henkilö: keskivaalea iho
+1F9D4 1F3FD	parrakas henkilö: tummanvaalea iho
+1F9D4 1F3FE	parrakas henkilö: keskitumma iho
+1F9D4 1F3FF	parrakas henkilö: tumma iho
+1F9D4 200D 2642	parrakas mies
+1F9D4 1F3FB 200D 2642	parrakas mies: vaalea iho
+1F9D4 1F3FC 200D 2642	parrakas mies: keskivaalea iho
+1F9D4 1F3FD 200D 2642	parrakas mies: tummanvaalea iho
+1F9D4 1F3FE 200D 2642	parrakas mies: keskitumma iho
+1F9D4 1F3FF 200D 2642	parrakas mies: tumma iho
+1F9D4 200D 2640	parrakas nainen
+1F9D4 1F3FB 200D 2640	parrakas nainen: vaalea iho
+1F9D4 1F3FC 200D 2640	parrakas nainen: keskivaalea iho
+1F9D4 1F3FD 200D 2640	parrakas nainen: tummanvaalea iho
+1F9D4 1F3FE 200D 2640	parrakas nainen: keskitumma iho
+1F9D4 1F3FF 200D 2640	parrakas nainen: tumma iho
+1F468 200D 1F9B0	mies: punatukkainen
+1F468 1F3FB 200D 1F9B0	mies: vaalea iho, punatukkainen
+1F468 1F3FC 200D 1F9B0	mies: keskivaalea iho, punatukkainen
+1F468 1F3FD 200D 1F9B0	mies: tummanvaalea iho, punatukkainen
+1F468 1F3FE 200D 1F9B0	mies: keskitumma iho, punatukkainen
+1F468 1F3FF 200D 1F9B0	mies: tumma iho, punatukkainen
+1F468 200D 1F9B1	mies: kiharatukkainen
+1F468 1F3FB 200D 1F9B1	mies: vaalea iho, kiharatukkainen
+1F468 1F3FC 200D 1F9B1	mies: keskivaalea iho, kiharatukkainen
+1F468 1F3FD 200D 1F9B1	mies: tummanvaalea iho, kiharatukkainen
+1F468 1F3FE 200D 1F9B1	mies: keskitumma iho, kiharatukkainen
+1F468 1F3FF 200D 1F9B1	mies: tumma iho, kiharatukkainen
+1F468 200D 1F9B3	mies: valkotukkainen
+1F468 1F3FB 200D 1F9B3	mies: vaalea iho, valkotukkainen
+1F468 1F3FC 200D 1F9B3	mies: keskivaalea iho, valkotukkainen
+1F468 1F3FD 200D 1F9B3	mies: tummanvaalea iho, valkotukkainen
+1F468 1F3FE 200D 1F9B3	mies: keskitumma iho, valkotukkainen
+1F468 1F3FF 200D 1F9B3	mies: tumma iho, valkotukkainen
+1F468 200D 1F9B2	mies: kalju
+1F468 1F3FB 200D 1F9B2	mies: vaalea iho, kalju
+1F468 1F3FC 200D 1F9B2	mies: keskivaalea iho, kalju
+1F468 1F3FD 200D 1F9B2	mies: tummanvaalea iho, kalju
+1F468 1F3FE 200D 1F9B2	mies: keskitumma iho, kalju
+1F468 1F3FF 200D 1F9B2	mies: tumma iho, kalju
+1F469	nainen
+1F469 1F3FB	nainen: vaalea iho
+1F469 1F3FC	nainen: keskivaalea iho
+1F469 1F3FD	nainen: tummanvaalea iho
+1F469 1F3FE	nainen: keskitumma iho
+1F469 1F3FF	nainen: tumma iho
+1F469 200D 1F9B0	nainen: punatukkainen
+1F469 1F3FB 200D 1F9B0	nainen: vaalea iho, punatukkainen
+1F469 1F3FC 200D 1F9B0	nainen: keskivaalea iho, punatukkainen
+1F469 1F3FD 200D 1F9B0	nainen: tummanvaalea iho, punatukkainen
+1F469 1F3FE 200D 1F9B0	nainen: keskitumma iho, punatukkainen
+1F469 1F3FF 200D 1F9B0	nainen: tumma iho, punatukkainen
+1F9D1 200D 1F9B0	aikuinen: punatukkainen
+1F9D1 1F3FB 200D 1F9B0	aikuinen: vaalea iho, punatukkainen
+1F9D1 1F3FC 200D 1F9B0	aikuinen: keskivaalea iho, punatukkainen
+1F9D1 1F3FD 200D 1F9B0	aikuinen: tummanvaalea iho, punatukkainen
+1F9D1 1F3FE 200D 1F9B0	aikuinen: keskitumma iho, punatukkainen
+1F9D1 1F3FF 200D 1F9B0	aikuinen: tumma iho, punatukkainen
+1F469 200D 1F9B1	nainen: kiharatukkainen
+1F469 1F3FB 200D 1F9B1	nainen: vaalea iho, kiharatukkainen
+1F469 1F3FC 200D 1F9B1	nainen: keskivaalea iho, kiharatukkainen
+1F469 1F3FD 200D 1F9B1	nainen: tummanvaalea iho, kiharatukkainen
+1F469 1F3FE 200D 1F9B1	nainen: keskitumma iho, kiharatukkainen
+1F469 1F3FF 200D 1F9B1	nainen: tumma iho, kiharatukkainen
+1F9D1 200D 1F9B1	aikuinen: kiharatukkainen
+1F9D1 1F3FB 200D 1F9B1	aikuinen: vaalea iho, kiharatukkainen
+1F9D1 1F3FC 200D 1F9B1	aikuinen: keskivaalea iho, kiharatukkainen
+1F9D1 1F3FD 200D 1F9B1	aikuinen: tummanvaalea iho, kiharatukkainen
+1F9D1 1F3FE 200D 1F9B1	aikuinen: keskitumma iho, kiharatukkainen
+1F9D1 1F3FF 200D 1F9B1	aikuinen: tumma iho, kiharatukkainen
+1F469 200D 1F9B3	nainen: valkotukkainen
+1F469 1F3FB 200D 1F9B3	nainen: vaalea iho, valkotukkainen
+1F469 1F3FC 200D 1F9B3	nainen: keskivaalea iho, valkotukkainen
+1F469 1F3FD 200D 1F9B3	nainen: tummanvaalea iho, valkotukkainen
+1F469 1F3FE 200D 1F9B3	nainen: keskitumma iho, valkotukkainen
+1F469 1F3FF 200D 1F9B3	nainen: tumma iho, valkotukkainen
+1F9D1 200D 1F9B3	aikuinen: valkotukkainen
+1F9D1 1F3FB 200D 1F9B3	aikuinen: vaalea iho, valkotukkainen
+1F9D1 1F3FC 200D 1F9B3	aikuinen: keskivaalea iho, valkotukkainen
+1F9D1 1F3FD 200D 1F9B3	aikuinen: tummanvaalea iho, valkotukkainen
+1F9D1 1F3FE 200D 1F9B3	aikuinen: keskitumma iho, valkotukkainen
+1F9D1 1F3FF 200D 1F9B3	aikuinen: tumma iho, valkotukkainen
+1F469 200D 1F9B2	nainen: kalju
+1F469 1F3FB 200D 1F9B2	nainen: vaalea iho, kalju
+1F469 1F3FC 200D 1F9B2	nainen: keskivaalea iho, kalju
+1F469 1F3FD 200D 1F9B2	nainen: tummanvaalea iho, kalju
+1F469 1F3FE 200D 1F9B2	nainen: keskitumma iho, kalju
+1F469 1F3FF 200D 1F9B2	nainen: tumma iho, kalju
+1F9D1 200D 1F9B2	aikuinen: kalju
+1F9D1 1F3FB 200D 1F9B2	aikuinen: vaalea iho, kalju
+1F9D1 1F3FC 200D 1F9B2	aikuinen: keskivaalea iho, kalju
+1F9D1 1F3FD 200D 1F9B2	aikuinen: tummanvaalea iho, kalju
+1F9D1 1F3FE 200D 1F9B2	aikuinen: keskitumma iho, kalju
+1F9D1 1F3FF 200D 1F9B2	aikuinen: tumma iho, kalju
+1F471 200D 2640	vaaleatukkainen nainen
+1F471 1F3FB 200D 2640	vaaleatukkainen nainen: vaalea iho
+1F471 1F3FC 200D 2640	vaaleatukkainen nainen: keskivaalea iho
+1F471 1F3FD 200D 2640	vaaleatukkainen nainen: tummanvaalea iho
+1F471 1F3FE 200D 2640	vaaleatukkainen nainen: keskitumma iho
+1F471 1F3FF 200D 2640	vaaleatukkainen nainen: tumma iho
+1F471 200D 2642	vaaleatukkainen mies
+1F471 1F3FB 200D 2642	vaaleatukkainen mies: vaalea iho
+1F471 1F3FC 200D 2642	vaaleatukkainen mies: keskivaalea iho
+1F471 1F3FD 200D 2642	vaaleatukkainen mies: tummanvaalea iho
+1F471 1F3FE 200D 2642	vaaleatukkainen mies: keskitumma iho
+1F471 1F3FF 200D 2642	vaaleatukkainen mies: tumma iho
+1F9D3	vanhus
+1F9D3 1F3FB	vanhus: vaalea iho
+1F9D3 1F3FC	vanhus: keskivaalea iho
+1F9D3 1F3FD	vanhus: tummanvaalea iho
+1F9D3 1F3FE	vanhus: keskitumma iho
+1F9D3 1F3FF	vanhus: tumma iho
+1F474	vanha mies
+1F474 1F3FB	vanha mies: vaalea iho
+1F474 1F3FC	vanha mies: keskivaalea iho
+1F474 1F3FD	vanha mies: tummanvaalea iho
+1F474 1F3FE	vanha mies: keskitumma iho
+1F474 1F3FF	vanha mies: tumma iho
+1F475	vanha nainen
+1F475 1F3FB	vanha nainen: vaalea iho
+1F475 1F3FC	vanha nainen: keskivaalea iho
+1F475 1F3FD	vanha nainen: tummanvaalea iho
+1F475 1F3FE	vanha nainen: keskitumma iho
+1F475 1F3FF	vanha nainen: tumma iho
+1F64D	surullinen henkilö
+1F64D 1F3FB	surullinen henkilö: vaalea iho
+1F64D 1F3FC	surullinen henkilö: keskivaalea iho
+1F64D 1F3FD	surullinen henkilö: tummanvaalea iho
+1F64D 1F3FE	surullinen henkilö: keskitumma iho
+1F64D 1F3FF	surullinen henkilö: tumma iho
+1F64D 200D 2642	surullinen mies
+1F64D 1F3FB 200D 2642	surullinen mies: vaalea iho
+1F64D 1F3FC 200D 2642	surullinen mies: keskivaalea iho
+1F64D 1F3FD 200D 2642	surullinen mies: tummanvaalea iho
+1F64D 1F3FE 200D 2642	surullinen mies: keskitumma iho
+1F64D 1F3FF 200D 2642	surullinen mies: tumma iho
+1F64D 200D 2640	surullinen nainen
+1F64D 1F3FB 200D 2640	surullinen nainen: vaalea iho
+1F64D 1F3FC 200D 2640	surullinen nainen: keskivaalea iho
+1F64D 1F3FD 200D 2640	surullinen nainen: tummanvaalea iho
+1F64D 1F3FE 200D 2640	surullinen nainen: keskitumma iho
+1F64D 1F3FF 200D 2640	surullinen nainen: tumma iho
+1F64E	mököttävä henkilö
+1F64E 1F3FB	mököttävä henkilö: vaalea iho
+1F64E 1F3FC	mököttävä henkilö: keskivaalea iho
+1F64E 1F3FD	mököttävä henkilö: tummanvaalea iho
+1F64E 1F3FE	mököttävä henkilö: keskitumma iho
+1F64E 1F3FF	mököttävä henkilö: tumma iho
+1F64E 200D 2642	mököttävä mies
+1F64E 1F3FB 200D 2642	mököttävä mies: vaalea iho
+1F64E 1F3FC 200D 2642	mököttävä mies: keskivaalea iho
+1F64E 1F3FD 200D 2642	mököttävä mies: tummanvaalea iho
+1F64E 1F3FE 200D 2642	mököttävä mies: keskitumma iho
+1F64E 1F3FF 200D 2642	mököttävä mies: tumma iho
+1F64E 200D 2640	mököttävä nainen
+1F64E 1F3FB 200D 2640	mököttävä nainen: vaalea iho
+1F64E 1F3FC 200D 2640	mököttävä nainen: keskivaalea iho
+1F64E 1F3FD 200D 2640	mököttävä nainen: tummanvaalea iho
+1F64E 1F3FE 200D 2640	mököttävä nainen: keskitumma iho
+1F64E 1F3FF 200D 2640	mököttävä nainen: tumma iho
+1F645	ei-ele
+1F645 1F3FB	ei-ele: vaalea iho
+1F645 1F3FC	ei-ele: keskivaalea iho
+1F645 1F3FD	ei-ele: tummanvaalea iho
+1F645 1F3FE	ei-ele: keskitumma iho
+1F645 1F3FF	ei-ele: tumma iho
+1F645 200D 2642	ei käy -merkkiä näyttävä mies
+1F645 1F3FB 200D 2642	ei käy -merkkiä näyttävä mies: vaalea iho
+1F645 1F3FC 200D 2642	ei käy -merkkiä näyttävä mies: keskivaalea iho
+1F645 1F3FD 200D 2642	ei käy -merkkiä näyttävä mies: tummanvaalea iho
+1F645 1F3FE 200D 2642	ei käy -merkkiä näyttävä mies: keskitumma iho
+1F645 1F3FF 200D 2642	ei käy -merkkiä näyttävä mies: tumma iho
+1F645 200D 2640	ei käy -merkkiä näyttävä nainen
+1F645 1F3FB 200D 2640	ei käy -merkkiä näyttävä nainen: vaalea iho
+1F645 1F3FC 200D 2640	ei käy -merkkiä näyttävä nainen: keskivaalea iho
+1F645 1F3FD 200D 2640	ei käy -merkkiä näyttävä nainen: tummanvaalea iho
+1F645 1F3FE 200D 2640	ei käy -merkkiä näyttävä nainen: keskitumma iho
+1F645 1F3FF 200D 2640	ei käy -merkkiä näyttävä nainen: tumma iho
+1F646	ok-ele
+1F646 1F3FB	ok-ele: vaalea iho
+1F646 1F3FC	ok-ele: keskivaalea iho
+1F646 1F3FD	ok-ele: tummanvaalea iho
+1F646 1F3FE	ok-ele: keskitumma iho
+1F646 1F3FF	ok-ele: tumma iho
+1F646 200D 2642	ok-merkkiä näyttävä mies
+1F646 1F3FB 200D 2642	ok-merkkiä näyttävä mies: vaalea iho
+1F646 1F3FC 200D 2642	ok-merkkiä näyttävä mies: keskivaalea iho
+1F646 1F3FD 200D 2642	ok-merkkiä näyttävä mies: tummanvaalea iho
+1F646 1F3FE 200D 2642	ok-merkkiä näyttävä mies: keskitumma iho
+1F646 1F3FF 200D 2642	ok-merkkiä näyttävä mies: tumma iho
+1F646 200D 2640	ok-merkkiä näyttävä nainen
+1F646 1F3FB 200D 2640	ok-merkkiä näyttävä nainen: vaalea iho
+1F646 1F3FC 200D 2640	ok-merkkiä näyttävä nainen: keskivaalea iho
+1F646 1F3FD 200D 2640	ok-merkkiä näyttävä nainen: tummanvaalea iho
+1F646 1F3FE 200D 2640	ok-merkkiä näyttävä nainen: keskitumma iho
+1F646 1F3FF 200D 2640	ok-merkkiä näyttävä nainen: tumma iho
+1F481	kämmentä ylöspäin näyttävä henkilö
+1F481 1F3FB	kämmentä ylöspäin näyttävä henkilö: vaalea iho
+1F481 1F3FC	kämmentä ylöspäin näyttävä henkilö: keskivaalea iho
+1F481 1F3FD	kämmentä ylöspäin näyttävä henkilö: tummanvaalea iho
+1F481 1F3FE	kämmentä ylöspäin näyttävä henkilö: keskitumma iho
+1F481 1F3FF	kämmentä ylöspäin näyttävä henkilö: tumma iho
+1F481 200D 2642	kämmentä ylöspäin näyttävä mies
+1F481 1F3FB 200D 2642	kämmentä ylöspäin näyttävä mies: vaalea iho
+1F481 1F3FC 200D 2642	kämmentä ylöspäin näyttävä mies: keskivaalea iho
+1F481 1F3FD 200D 2642	kämmentä ylöspäin näyttävä mies: tummanvaalea iho
+1F481 1F3FE 200D 2642	kämmentä ylöspäin näyttävä mies: keskitumma iho
+1F481 1F3FF 200D 2642	kämmentä ylöspäin näyttävä mies: tumma iho
+1F481 200D 2640	kämmentä ylöspäin näyttävä nainen
+1F481 1F3FB 200D 2640	kämmentä ylöspäin näyttävä nainen: vaalea iho
+1F481 1F3FC 200D 2640	kämmentä ylöspäin näyttävä nainen: keskivaalea iho
+1F481 1F3FD 200D 2640	kämmentä ylöspäin näyttävä nainen: tummanvaalea iho
+1F481 1F3FE 200D 2640	kämmentä ylöspäin näyttävä nainen: keskitumma iho
+1F481 1F3FF 200D 2640	kämmentä ylöspäin näyttävä nainen: tumma iho
+1F64B	iloinen henkilö viittaa
+1F64B 1F3FB	iloinen henkilö viittaa: vaalea iho
+1F64B 1F3FC	iloinen henkilö viittaa: keskivaalea iho
+1F64B 1F3FD	iloinen henkilö viittaa: tummanvaalea iho
+1F64B 1F3FE	iloinen henkilö viittaa: keskitumma iho
+1F64B 1F3FF	iloinen henkilö viittaa: tumma iho
+1F64B 200D 2642	viittaava mies
+1F64B 1F3FB 200D 2642	viittaava mies: vaalea iho
+1F64B 1F3FC 200D 2642	viittaava mies: keskivaalea iho
+1F64B 1F3FD 200D 2642	viittaava mies: tummanvaalea iho
+1F64B 1F3FE 200D 2642	viittaava mies: keskitumma iho
+1F64B 1F3FF 200D 2642	viittaava mies: tumma iho
+1F64B 200D 2640	viittaava nainen
+1F64B 1F3FB 200D 2640	viittaava nainen: vaalea iho
+1F64B 1F3FC 200D 2640	viittaava nainen: keskivaalea iho
+1F64B 1F3FD 200D 2640	viittaava nainen: tummanvaalea iho
+1F64B 1F3FE 200D 2640	viittaava nainen: keskitumma iho
+1F64B 1F3FF 200D 2640	viittaava nainen: tumma iho
+1F9CF	kuuro henkilö
+1F9CF 1F3FB	kuuro henkilö: vaalea iho
+1F9CF 1F3FC	kuuro henkilö: keskivaalea iho
+1F9CF 1F3FD	kuuro henkilö: tummanvaalea iho
+1F9CF 1F3FE	kuuro henkilö: keskitumma iho
+1F9CF 1F3FF	kuuro henkilö: tumma iho
+1F9CF 200D 2642	kuuro mies
+1F9CF 1F3FB 200D 2642	kuuro mies: vaalea iho
+1F9CF 1F3FC 200D 2642	kuuro mies: keskivaalea iho
+1F9CF 1F3FD 200D 2642	kuuro mies: tummanvaalea iho
+1F9CF 1F3FE 200D 2642	kuuro mies: keskitumma iho
+1F9CF 1F3FF 200D 2642	kuuro mies: tumma iho
+1F9CF 200D 2640	kuuro nainen
+1F9CF 1F3FB 200D 2640	kuuro nainen: vaalea iho
+1F9CF 1F3FC 200D 2640	kuuro nainen: keskivaalea iho
+1F9CF 1F3FD 200D 2640	kuuro nainen: tummanvaalea iho
+1F9CF 1F3FE 200D 2640	kuuro nainen: keskitumma iho
+1F9CF 1F3FF 200D 2640	kuuro nainen: tumma iho
+1F647	kumartava henkilö
+1F647 1F3FB	kumartava henkilö: vaalea iho
+1F647 1F3FC	kumartava henkilö: keskivaalea iho
+1F647 1F3FD	kumartava henkilö: tummanvaalea iho
+1F647 1F3FE	kumartava henkilö: keskitumma iho
+1F647 1F3FF	kumartava henkilö: tumma iho
+1F647 200D 2642	syvään kumartava mies
+1F647 1F3FB 200D 2642	syvään kumartava mies: vaalea iho
+1F647 1F3FC 200D 2642	syvään kumartava mies: keskivaalea iho
+1F647 1F3FD 200D 2642	syvään kumartava mies: tummanvaalea iho
+1F647 1F3FE 200D 2642	syvään kumartava mies: keskitumma iho
+1F647 1F3FF 200D 2642	syvään kumartava mies: tumma iho
+1F647 200D 2640	syvään kumartava nainen
+1F647 1F3FB 200D 2640	syvään kumartava nainen: vaalea iho
+1F647 1F3FC 200D 2640	syvään kumartava nainen: keskivaalea iho
+1F647 1F3FD 200D 2640	syvään kumartava nainen: tummanvaalea iho
+1F647 1F3FE 200D 2640	syvään kumartava nainen: keskitumma iho
+1F647 1F3FF 200D 2640	syvään kumartava nainen: tumma iho
+1F926	peittää kasvot kädellä
+1F926 1F3FB	peittää kasvot kädellä: vaalea iho
+1F926 1F3FC	peittää kasvot kädellä: keskivaalea iho
+1F926 1F3FD	peittää kasvot kädellä: tummanvaalea iho
+1F926 1F3FE	peittää kasvot kädellä: keskitumma iho
+1F926 1F3FF	peittää kasvot kädellä: tumma iho
+1F926 200D 2642	kasvonsa kädellä peittävä mies
+1F926 1F3FB 200D 2642	kasvonsa kädellä peittävä mies: vaalea iho
+1F926 1F3FC 200D 2642	kasvonsa kädellä peittävä mies: keskivaalea iho
+1F926 1F3FD 200D 2642	kasvonsa kädellä peittävä mies: tummanvaalea iho
+1F926 1F3FE 200D 2642	kasvonsa kädellä peittävä mies: keskitumma iho
+1F926 1F3FF 200D 2642	kasvonsa kädellä peittävä mies: tumma iho
+1F926 200D 2640	kasvonsa kädellä peittävä nainen
+1F926 1F3FB 200D 2640	kasvonsa kädellä peittävä nainen: vaalea iho
+1F926 1F3FC 200D 2640	kasvonsa kädellä peittävä nainen: keskivaalea iho
+1F926 1F3FD 200D 2640	kasvonsa kädellä peittävä nainen: tummanvaalea iho
+1F926 1F3FE 200D 2640	kasvonsa kädellä peittävä nainen: keskitumma iho
+1F926 1F3FF 200D 2640	kasvonsa kädellä peittävä nainen: tumma iho
+1F937	olkapäitään kohauttava henkilö
+1F937 1F3FB	olkapäitään kohauttava henkilö: vaalea iho
+1F937 1F3FC	olkapäitään kohauttava henkilö: keskivaalea iho
+1F937 1F3FD	olkapäitään kohauttava henkilö: tummanvaalea iho
+1F937 1F3FE	olkapäitään kohauttava henkilö: keskitumma iho
+1F937 1F3FF	olkapäitään kohauttava henkilö: tumma iho
+1F937 200D 2642	olkapäitään kohauttava mies
+1F937 1F3FB 200D 2642	olkapäitään kohauttava mies: vaalea iho
+1F937 1F3FC 200D 2642	olkapäitään kohauttava mies: keskivaalea iho
+1F937 1F3FD 200D 2642	olkapäitään kohauttava mies: tummanvaalea iho
+1F937 1F3FE 200D 2642	olkapäitään kohauttava mies: keskitumma iho
+1F937 1F3FF 200D 2642	olkapäitään kohauttava mies: tumma iho
+1F937 200D 2640	olkapäitään kohauttava nainen
+1F937 1F3FB 200D 2640	olkapäitään kohauttava nainen: vaalea iho
+1F937 1F3FC 200D 2640	olkapäitään kohauttava nainen: keskivaalea iho
+1F937 1F3FD 200D 2640	olkapäitään kohauttava nainen: tummanvaalea iho
+1F937 1F3FE 200D 2640	olkapäitään kohauttava nainen: keskitumma iho
+1F937 1F3FF 200D 2640	olkapäitään kohauttava nainen: tumma iho
+1F9D1 200D 2695	hoitotyöntekijä
+1F9D1 1F3FB 200D 2695	hoitotyöntekijä: vaalea iho
+1F9D1 1F3FC 200D 2695	hoitotyöntekijä: keskivaalea iho
+1F9D1 1F3FD 200D 2695	hoitotyöntekijä: tummanvaalea iho
+1F9D1 1F3FE 200D 2695	hoitotyöntekijä: keskitumma iho
+1F9D1 1F3FF 200D 2695	hoitotyöntekijä: tumma iho
+1F468 200D 2695	mieshoitotyöntekijä
+1F468 1F3FB 200D 2695	mieshoitotyöntekijä: vaalea iho
+1F468 1F3FC 200D 2695	mieshoitotyöntekijä: keskivaalea iho
+1F468 1F3FD 200D 2695	mieshoitotyöntekijä: tummanvaalea iho
+1F468 1F3FE 200D 2695	mieshoitotyöntekijä: keskitumma iho
+1F468 1F3FF 200D 2695	mieshoitotyöntekijä: tumma iho
+1F469 200D 2695	naishoitotyöntekijä
+1F469 1F3FB 200D 2695	naishoitotyöntekijä: vaalea iho
+1F469 1F3FC 200D 2695	naishoitotyöntekijä: keskivaalea iho
+1F469 1F3FD 200D 2695	naishoitotyöntekijä: tummanvaalea iho
+1F469 1F3FE 200D 2695	naishoitotyöntekijä: keskitumma iho
+1F469 1F3FF 200D 2695	naishoitotyöntekijä: tumma iho
+1F9D1 200D 1F393	opiskelija
+1F9D1 1F3FB 200D 1F393	opiskelija: vaalea iho
+1F9D1 1F3FC 200D 1F393	opiskelija: keskivaalea iho
+1F9D1 1F3FD 200D 1F393	opiskelija: tummanvaalea iho
+1F9D1 1F3FE 200D 1F393	opiskelija: keskitumma iho
+1F9D1 1F3FF 200D 1F393	opiskelija: tumma iho
+1F468 200D 1F393	miesopiskelija
+1F468 1F3FB 200D 1F393	miesopiskelija: vaalea iho
+1F468 1F3FC 200D 1F393	miesopiskelija: keskivaalea iho
+1F468 1F3FD 200D 1F393	miesopiskelija: tummanvaalea iho
+1F468 1F3FE 200D 1F393	miesopiskelija: keskitumma iho
+1F468 1F3FF 200D 1F393	miesopiskelija: tumma iho
+1F469 200D 1F393	naisopiskelija
+1F469 1F3FB 200D 1F393	naisopiskelija: vaalea iho
+1F469 1F3FC 200D 1F393	naisopiskelija: keskivaalea iho
+1F469 1F3FD 200D 1F393	naisopiskelija: tummanvaalea iho
+1F469 1F3FE 200D 1F393	naisopiskelija: keskitumma iho
+1F469 1F3FF 200D 1F393	naisopiskelija: tumma iho
+1F9D1 200D 1F3EB	opettaja
+1F9D1 1F3FB 200D 1F3EB	opettaja: vaalea iho
+1F9D1 1F3FC 200D 1F3EB	opettaja: keskivaalea iho
+1F9D1 1F3FD 200D 1F3EB	opettaja: tummanvaalea iho
+1F9D1 1F3FE 200D 1F3EB	opettaja: keskitumma iho
+1F9D1 1F3FF 200D 1F3EB	opettaja: tumma iho
+1F468 200D 1F3EB	miesopettaja
+1F468 1F3FB 200D 1F3EB	miesopettaja: vaalea iho
+1F468 1F3FC 200D 1F3EB	miesopettaja: keskivaalea iho
+1F468 1F3FD 200D 1F3EB	miesopettaja: tummanvaalea iho
+1F468 1F3FE 200D 1F3EB	miesopettaja: keskitumma iho
+1F468 1F3FF 200D 1F3EB	miesopettaja: tumma iho
+1F469 200D 1F3EB	naisopettaja
+1F469 1F3FB 200D 1F3EB	naisopettaja: vaalea iho
+1F469 1F3FC 200D 1F3EB	naisopettaja: keskivaalea iho
+1F469 1F3FD 200D 1F3EB	naisopettaja: tummanvaalea iho
+1F469 1F3FE 200D 1F3EB	naisopettaja: keskitumma iho
+1F469 1F3FF 200D 1F3EB	naisopettaja: tumma iho
+1F9D1 200D 2696	tuomari
+1F9D1 1F3FB 200D 2696	tuomari: vaalea iho
+1F9D1 1F3FC 200D 2696	tuomari: keskivaalea iho
+1F9D1 1F3FD 200D 2696	tuomari: tummanvaalea iho
+1F9D1 1F3FE 200D 2696	tuomari: keskitumma iho
+1F9D1 1F3FF 200D 2696	tuomari: tumma iho
+1F468 200D 2696	miestuomari
+1F468 1F3FB 200D 2696	miestuomari: vaalea iho
+1F468 1F3FC 200D 2696	miestuomari: keskivaalea iho
+1F468 1F3FD 200D 2696	miestuomari: tummanvaalea iho
+1F468 1F3FE 200D 2696	miestuomari: keskitumma iho
+1F468 1F3FF 200D 2696	miestuomari: tumma iho
+1F469 200D 2696	naistuomari
+1F469 1F3FB 200D 2696	naistuomari: vaalea iho
+1F469 1F3FC 200D 2696	naistuomari: keskivaalea iho
+1F469 1F3FD 200D 2696	naistuomari: tummanvaalea iho
+1F469 1F3FE 200D 2696	naistuomari: keskitumma iho
+1F469 1F3FF 200D 2696	naistuomari: tumma iho
+1F9D1 200D 1F33E	maanviljelijä
+1F9D1 1F3FB 200D 1F33E	maanviljelijä: vaalea iho
+1F9D1 1F3FC 200D 1F33E	maanviljelijä: keskivaalea iho
+1F9D1 1F3FD 200D 1F33E	maanviljelijä: tummanvaalea iho
+1F9D1 1F3FE 200D 1F33E	maanviljelijä: keskitumma iho
+1F9D1 1F3FF 200D 1F33E	maanviljelijä: tumma iho
+1F468 200D 1F33E	miesmaanviljelijä
+1F468 1F3FB 200D 1F33E	miesmaanviljelijä: vaalea iho
+1F468 1F3FC 200D 1F33E	miesmaanviljelijä: keskivaalea iho
+1F468 1F3FD 200D 1F33E	miesmaanviljelijä: tummanvaalea iho
+1F468 1F3FE 200D 1F33E	miesmaanviljelijä: keskitumma iho
+1F468 1F3FF 200D 1F33E	miesmaanviljelijä: tumma iho
+1F469 200D 1F33E	naismaanviljelijä
+1F469 1F3FB 200D 1F33E	naismaanviljelijä: vaalea iho
+1F469 1F3FC 200D 1F33E	naismaanviljelijä: keskivaalea iho
+1F469 1F3FD 200D 1F33E	naismaanviljelijä: tummanvaalea iho
+1F469 1F3FE 200D 1F33E	naismaanviljelijä: keskitumma iho
+1F469 1F3FF 200D 1F33E	naismaanviljelijä: tumma iho
+1F9D1 200D 1F373	kokki
+1F9D1 1F3FB 200D 1F373	kokki: vaalea iho
+1F9D1 1F3FC 200D 1F373	kokki: keskivaalea iho
+1F9D1 1F3FD 200D 1F373	kokki: tummanvaalea iho
+1F9D1 1F3FE 200D 1F373	kokki: keskitumma iho
+1F9D1 1F3FF 200D 1F373	kokki: tumma iho
+1F468 200D 1F373	mieskokki
+1F468 1F3FB 200D 1F373	mieskokki: vaalea iho
+1F468 1F3FC 200D 1F373	mieskokki: keskivaalea iho
+1F468 1F3FD 200D 1F373	mieskokki: tummanvaalea iho
+1F468 1F3FE 200D 1F373	mieskokki: keskitumma iho
+1F468 1F3FF 200D 1F373	mieskokki: tumma iho
+1F469 200D 1F373	naiskokki
+1F469 1F3FB 200D 1F373	naiskokki: vaalea iho
+1F469 1F3FC 200D 1F373	naiskokki: keskivaalea iho
+1F469 1F3FD 200D 1F373	naiskokki: tummanvaalea iho
+1F469 1F3FE 200D 1F373	naiskokki: keskitumma iho
+1F469 1F3FF 200D 1F373	naiskokki: tumma iho
+1F9D1 200D 1F527	mekaanikko
+1F9D1 1F3FB 200D 1F527	mekaanikko: vaalea iho
+1F9D1 1F3FC 200D 1F527	mekaanikko: keskivaalea iho
+1F9D1 1F3FD 200D 1F527	mekaanikko: tummanvaalea iho
+1F9D1 1F3FE 200D 1F527	mekaanikko: keskitumma iho
+1F9D1 1F3FF 200D 1F527	mekaanikko: tumma iho
+1F468 200D 1F527	miesmekaanikko
+1F468 1F3FB 200D 1F527	miesmekaanikko: vaalea iho
+1F468 1F3FC 200D 1F527	miesmekaanikko: keskivaalea iho
+1F468 1F3FD 200D 1F527	miesmekaanikko: tummanvaalea iho
+1F468 1F3FE 200D 1F527	miesmekaanikko: keskitumma iho
+1F468 1F3FF 200D 1F527	miesmekaanikko: tumma iho
+1F469 200D 1F527	naismekaanikko
+1F469 1F3FB 200D 1F527	naismekaanikko: vaalea iho
+1F469 1F3FC 200D 1F527	naismekaanikko: keskivaalea iho
+1F469 1F3FD 200D 1F527	naismekaanikko: tummanvaalea iho
+1F469 1F3FE 200D 1F527	naismekaanikko: keskitumma iho
+1F469 1F3FF 200D 1F527	naismekaanikko: tumma iho
+1F9D1 200D 1F3ED	tehdastyöntekijä
+1F9D1 1F3FB 200D 1F3ED	tehdastyöntekijä: vaalea iho
+1F9D1 1F3FC 200D 1F3ED	tehdastyöntekijä: keskivaalea iho
+1F9D1 1F3FD 200D 1F3ED	tehdastyöntekijä: tummanvaalea iho
+1F9D1 1F3FE 200D 1F3ED	tehdastyöntekijä: keskitumma iho
+1F9D1 1F3FF 200D 1F3ED	tehdastyöntekijä: tumma iho
+1F468 200D 1F3ED	miestehdastyöntekijä
+1F468 1F3FB 200D 1F3ED	miestehdastyöntekijä: vaalea iho
+1F468 1F3FC 200D 1F3ED	miestehdastyöntekijä: keskivaalea iho
+1F468 1F3FD 200D 1F3ED	miestehdastyöntekijä: tummanvaalea iho
+1F468 1F3FE 200D 1F3ED	miestehdastyöntekijä: keskitumma iho
+1F468 1F3FF 200D 1F3ED	miestehdastyöntekijä: tumma iho
+1F469 200D 1F3ED	naistehdastyöntekijä
+1F469 1F3FB 200D 1F3ED	naistehdastyöntekijä: vaalea iho
+1F469 1F3FC 200D 1F3ED	naistehdastyöntekijä: keskivaalea iho
+1F469 1F3FD 200D 1F3ED	naistehdastyöntekijä: tummanvaalea iho
+1F469 1F3FE 200D 1F3ED	naistehdastyöntekijä: keskitumma iho
+1F469 1F3FF 200D 1F3ED	naistehdastyöntekijä: tumma iho
+1F9D1 200D 1F4BC	toimistotyöntekijä
+1F9D1 1F3FB 200D 1F4BC	toimistotyöntekijä: vaalea iho
+1F9D1 1F3FC 200D 1F4BC	toimistotyöntekijä: keskivaalea iho
+1F9D1 1F3FD 200D 1F4BC	toimistotyöntekijä: tummanvaalea iho
+1F9D1 1F3FE 200D 1F4BC	toimistotyöntekijä: keskitumma iho
+1F9D1 1F3FF 200D 1F4BC	toimistotyöntekijä: tumma iho
+1F468 200D 1F4BC	miestoimistotyöntekijä
+1F468 1F3FB 200D 1F4BC	miestoimistotyöntekijä: vaalea iho
+1F468 1F3FC 200D 1F4BC	miestoimistotyöntekijä: keskivaalea iho
+1F468 1F3FD 200D 1F4BC	miestoimistotyöntekijä: tummanvaalea iho
+1F468 1F3FE 200D 1F4BC	miestoimistotyöntekijä: keskitumma iho
+1F468 1F3FF 200D 1F4BC	miestoimistotyöntekijä: tumma iho
+1F469 200D 1F4BC	naistoimistotyöntekijä
+1F469 1F3FB 200D 1F4BC	naistoimistotyöntekijä: vaalea iho
+1F469 1F3FC 200D 1F4BC	naistoimistotyöntekijä: keskivaalea iho
+1F469 1F3FD 200D 1F4BC	naistoimistotyöntekijä: tummanvaalea iho
+1F469 1F3FE 200D 1F4BC	naistoimistotyöntekijä: keskitumma iho
+1F469 1F3FF 200D 1F4BC	naistoimistotyöntekijä: tumma iho
+1F9D1 200D 1F52C	tutkija
+1F9D1 1F3FB 200D 1F52C	tutkija: vaalea iho
+1F9D1 1F3FC 200D 1F52C	tutkija: keskivaalea iho
+1F9D1 1F3FD 200D 1F52C	tutkija: tummanvaalea iho
+1F9D1 1F3FE 200D 1F52C	tutkija: keskitumma iho
+1F9D1 1F3FF 200D 1F52C	tutkija: tumma iho
+1F468 200D 1F52C	miestutkija
+1F468 1F3FB 200D 1F52C	miestutkija: vaalea iho
+1F468 1F3FC 200D 1F52C	miestutkija: keskivaalea iho
+1F468 1F3FD 200D 1F52C	miestutkija: tummanvaalea iho
+1F468 1F3FE 200D 1F52C	miestutkija: keskitumma iho
+1F468 1F3FF 200D 1F52C	miestutkija: tumma iho
+1F469 200D 1F52C	naistutkija
+1F469 1F3FB 200D 1F52C	naistutkija: vaalea iho
+1F469 1F3FC 200D 1F52C	naistutkija: keskivaalea iho
+1F469 1F3FD 200D 1F52C	naistutkija: tummanvaalea iho
+1F469 1F3FE 200D 1F52C	naistutkija: keskitumma iho
+1F469 1F3FF 200D 1F52C	naistutkija: tumma iho
+1F9D1 200D 1F4BB	IT-työntekijä
+1F9D1 1F3FB 200D 1F4BB	IT-työntekijä: vaalea iho
+1F9D1 1F3FC 200D 1F4BB	IT-työntekijä: keskivaalea iho
+1F9D1 1F3FD 200D 1F4BB	IT-työntekijä: tummanvaalea iho
+1F9D1 1F3FE 200D 1F4BB	IT-työntekijä: keskitumma iho
+1F9D1 1F3FF 200D 1F4BB	IT-työntekijä: tumma iho
+1F468 200D 1F4BB	IT-mies
+1F468 1F3FB 200D 1F4BB	IT-mies: vaalea iho
+1F468 1F3FC 200D 1F4BB	IT-mies: keskivaalea iho
+1F468 1F3FD 200D 1F4BB	IT-mies: tummanvaalea iho
+1F468 1F3FE 200D 1F4BB	IT-mies: keskitumma iho
+1F468 1F3FF 200D 1F4BB	IT-mies: tumma iho
+1F469 200D 1F4BB	IT-nainen
+1F469 1F3FB 200D 1F4BB	IT-nainen: vaalea iho
+1F469 1F3FC 200D 1F4BB	IT-nainen: keskivaalea iho
+1F469 1F3FD 200D 1F4BB	IT-nainen: tummanvaalea iho
+1F469 1F3FE 200D 1F4BB	IT-nainen: keskitumma iho
+1F469 1F3FF 200D 1F4BB	IT-nainen: tumma iho
+1F9D1 200D 1F3A4	laulaja
+1F9D1 1F3FB 200D 1F3A4	laulaja: vaalea iho
+1F9D1 1F3FC 200D 1F3A4	laulaja: keskivaalea iho
+1F9D1 1F3FD 200D 1F3A4	laulaja: tummanvaalea iho
+1F9D1 1F3FE 200D 1F3A4	laulaja: keskitumma iho
+1F9D1 1F3FF 200D 1F3A4	laulaja: tumma iho
+1F468 200D 1F3A4	mieslaulaja
+1F468 1F3FB 200D 1F3A4	mieslaulaja: vaalea iho
+1F468 1F3FC 200D 1F3A4	mieslaulaja: keskivaalea iho
+1F468 1F3FD 200D 1F3A4	mieslaulaja: tummanvaalea iho
+1F468 1F3FE 200D 1F3A4	mieslaulaja: keskitumma iho
+1F468 1F3FF 200D 1F3A4	mieslaulaja: tumma iho
+1F469 200D 1F3A4	naislaulaja
+1F469 1F3FB 200D 1F3A4	naislaulaja: vaalea iho
+1F469 1F3FC 200D 1F3A4	naislaulaja: keskivaalea iho
+1F469 1F3FD 200D 1F3A4	naislaulaja: tummanvaalea iho
+1F469 1F3FE 200D 1F3A4	naislaulaja: keskitumma iho
+1F469 1F3FF 200D 1F3A4	naislaulaja: tumma iho
+1F9D1 200D 1F3A8	artisti
+1F9D1 1F3FB 200D 1F3A8	artisti: vaalea iho
+1F9D1 1F3FC 200D 1F3A8	artisti: keskivaalea iho
+1F9D1 1F3FD 200D 1F3A8	artisti: tummanvaalea iho
+1F9D1 1F3FE 200D 1F3A8	artisti: keskitumma iho
+1F9D1 1F3FF 200D 1F3A8	artisti: tumma iho
+1F468 200D 1F3A8	miestaiteilija
+1F468 1F3FB 200D 1F3A8	miestaiteilija: vaalea iho
+1F468 1F3FC 200D 1F3A8	miestaiteilija: keskivaalea iho
+1F468 1F3FD 200D 1F3A8	miestaiteilija: tummanvaalea iho
+1F468 1F3FE 200D 1F3A8	miestaiteilija: keskitumma iho
+1F468 1F3FF 200D 1F3A8	miestaiteilija: tumma iho
+1F469 200D 1F3A8	naistaiteilija
+1F469 1F3FB 200D 1F3A8	naistaiteilija: vaalea iho
+1F469 1F3FC 200D 1F3A8	naistaiteilija: keskivaalea iho
+1F469 1F3FD 200D 1F3A8	naistaiteilija: tummanvaalea iho
+1F469 1F3FE 200D 1F3A8	naistaiteilija: keskitumma iho
+1F469 1F3FF 200D 1F3A8	naistaiteilija: tumma iho
+1F9D1 200D 2708	pilotti
+1F9D1 1F3FB 200D 2708	pilotti: vaalea iho
+1F9D1 1F3FC 200D 2708	pilotti: keskivaalea iho
+1F9D1 1F3FD 200D 2708	pilotti: tummanvaalea iho
+1F9D1 1F3FE 200D 2708	pilotti: keskitumma iho
+1F9D1 1F3FF 200D 2708	pilotti: tumma iho
+1F468 200D 2708	miespilotti
+1F468 1F3FB 200D 2708	miespilotti: vaalea iho
+1F468 1F3FC 200D 2708	miespilotti: keskivaalea iho
+1F468 1F3FD 200D 2708	miespilotti: tummanvaalea iho
+1F468 1F3FE 200D 2708	miespilotti: keskitumma iho
+1F468 1F3FF 200D 2708	miespilotti: tumma iho
+1F469 200D 2708	naispilotti
+1F469 1F3FB 200D 2708	naispilotti: vaalea iho
+1F469 1F3FC 200D 2708	naispilotti: keskivaalea iho
+1F469 1F3FD 200D 2708	naispilotti: tummanvaalea iho
+1F469 1F3FE 200D 2708	naispilotti: keskitumma iho
+1F469 1F3FF 200D 2708	naispilotti: tumma iho
+1F9D1 200D 1F680	astronautti
+1F9D1 1F3FB 200D 1F680	astronautti: vaalea iho
+1F9D1 1F3FC 200D 1F680	astronautti: keskivaalea iho
+1F9D1 1F3FD 200D 1F680	astronautti: tummanvaalea iho
+1F9D1 1F3FE 200D 1F680	astronautti: keskitumma iho
+1F9D1 1F3FF 200D 1F680	astronautti: tumma iho
+1F468 200D 1F680	miesastronautti
+1F468 1F3FB 200D 1F680	miesastronautti: vaalea iho
+1F468 1F3FC 200D 1F680	miesastronautti: keskivaalea iho
+1F468 1F3FD 200D 1F680	miesastronautti: tummanvaalea iho
+1F468 1F3FE 200D 1F680	miesastronautti: keskitumma iho
+1F468 1F3FF 200D 1F680	miesastronautti: tumma iho
+1F469 200D 1F680	naisastronautti
+1F469 1F3FB 200D 1F680	naisastronautti: vaalea iho
+1F469 1F3FC 200D 1F680	naisastronautti: keskivaalea iho
+1F469 1F3FD 200D 1F680	naisastronautti: tummanvaalea iho
+1F469 1F3FE 200D 1F680	naisastronautti: keskitumma iho
+1F469 1F3FF 200D 1F680	naisastronautti: tumma iho
+1F9D1 200D 1F692	pelastaja
+1F9D1 1F3FB 200D 1F692	pelastaja: vaalea iho
+1F9D1 1F3FC 200D 1F692	pelastaja: keskivaalea iho
+1F9D1 1F3FD 200D 1F692	pelastaja: tummanvaalea iho
+1F9D1 1F3FE 200D 1F692	pelastaja: keskitumma iho
+1F9D1 1F3FF 200D 1F692	pelastaja: tumma iho
+1F468 200D 1F692	palomies
+1F468 1F3FB 200D 1F692	palomies: vaalea iho
+1F468 1F3FC 200D 1F692	palomies: keskivaalea iho
+1F468 1F3FD 200D 1F692	palomies: tummanvaalea iho
+1F468 1F3FE 200D 1F692	palomies: keskitumma iho
+1F468 1F3FF 200D 1F692	palomies: tumma iho
+1F469 200D 1F692	palonainen
+1F469 1F3FB 200D 1F692	palonainen: vaalea iho
+1F469 1F3FC 200D 1F692	palonainen: keskivaalea iho
+1F469 1F3FD 200D 1F692	palonainen: tummanvaalea iho
+1F469 1F3FE 200D 1F692	palonainen: keskitumma iho
+1F469 1F3FF 200D 1F692	palonainen: tumma iho
+1F46E	poliisi
+1F46E 1F3FB	poliisi: vaalea iho
+1F46E 1F3FC	poliisi: keskivaalea iho
+1F46E 1F3FD	poliisi: tummanvaalea iho
+1F46E 1F3FE	poliisi: keskitumma iho
+1F46E 1F3FF	poliisi: tumma iho
+1F46E 200D 2642	miespoliisi
+1F46E 1F3FB 200D 2642	miespoliisi: vaalea iho
+1F46E 1F3FC 200D 2642	miespoliisi: keskivaalea iho
+1F46E 1F3FD 200D 2642	miespoliisi: tummanvaalea iho
+1F46E 1F3FE 200D 2642	miespoliisi: keskitumma iho
+1F46E 1F3FF 200D 2642	miespoliisi: tumma iho
+1F46E 200D 2640	naispoliisi
+1F46E 1F3FB 200D 2640	naispoliisi: vaalea iho
+1F46E 1F3FC 200D 2640	naispoliisi: keskivaalea iho
+1F46E 1F3FD 200D 2640	naispoliisi: tummanvaalea iho
+1F46E 1F3FE 200D 2640	naispoliisi: keskitumma iho
+1F46E 1F3FF 200D 2640	naispoliisi: tumma iho
+1F575	etsivä
+1F575 1F3FB	etsivä: vaalea iho
+1F575 1F3FC	etsivä: keskivaalea iho
+1F575 1F3FD	etsivä: tummanvaalea iho
+1F575 1F3FE	etsivä: keskitumma iho
+1F575 1F3FF	etsivä: tumma iho
+1F575 200D 2642	miesetsivä
+1F575 1F3FB 200D 2642	miesetsivä: vaalea iho
+1F575 1F3FC 200D 2642	miesetsivä: keskivaalea iho
+1F575 1F3FD 200D 2642	miesetsivä: tummanvaalea iho
+1F575 1F3FE 200D 2642	miesetsivä: keskitumma iho
+1F575 1F3FF 200D 2642	miesetsivä: tumma iho
+1F575 200D 2640	naisetsivä
+1F575 1F3FB 200D 2640	naisetsivä: vaalea iho
+1F575 1F3FC 200D 2640	naisetsivä: keskivaalea iho
+1F575 1F3FD 200D 2640	naisetsivä: tummanvaalea iho
+1F575 1F3FE 200D 2640	naisetsivä: keskitumma iho
+1F575 1F3FF 200D 2640	naisetsivä: tumma iho
+1F482	vartija
+1F482 1F3FB	vartija: vaalea iho
+1F482 1F3FC	vartija: keskivaalea iho
+1F482 1F3FD	vartija: tummanvaalea iho
+1F482 1F3FE	vartija: keskitumma iho
+1F482 1F3FF	vartija: tumma iho
+1F482 200D 2642	miesvartija
+1F482 1F3FB 200D 2642	miesvartija: vaalea iho
+1F482 1F3FC 200D 2642	miesvartija: keskivaalea iho
+1F482 1F3FD 200D 2642	miesvartija: tummanvaalea iho
+1F482 1F3FE 200D 2642	miesvartija: keskitumma iho
+1F482 1F3FF 200D 2642	miesvartija: tumma iho
+1F482 200D 2640	naisvartija
+1F482 1F3FB 200D 2640	naisvartija: vaalea iho
+1F482 1F3FC 200D 2640	naisvartija: keskivaalea iho
+1F482 1F3FD 200D 2640	naisvartija: tummanvaalea iho
+1F482 1F3FE 200D 2640	naisvartija: keskitumma iho
+1F482 1F3FF 200D 2640	naisvartija: tumma iho
+1F977	ninja
+1F977 1F3FB	ninja: vaalea iho
+1F977 1F3FC	ninja: keskivaalea iho
+1F977 1F3FD	ninja: tummanvaalea iho
+1F977 1F3FE	ninja: keskitumma iho
+1F977 1F3FF	ninja: tumma iho
+1F477	rakennustyöläinen
+1F477 1F3FB	rakennustyöläinen: vaalea iho
+1F477 1F3FC	rakennustyöläinen: keskivaalea iho
+1F477 1F3FD	rakennustyöläinen: tummanvaalea iho
+1F477 1F3FE	rakennustyöläinen: keskitumma iho
+1F477 1F3FF	rakennustyöläinen: tumma iho
+1F477 200D 2642	rakennusmies
+1F477 1F3FB 200D 2642	rakennusmies: vaalea iho
+1F477 1F3FC 200D 2642	rakennusmies: keskivaalea iho
+1F477 1F3FD 200D 2642	rakennusmies: tummanvaalea iho
+1F477 1F3FE 200D 2642	rakennusmies: keskitumma iho
+1F477 1F3FF 200D 2642	rakennusmies: tumma iho
+1F477 200D 2640	rakennusnainen
+1F477 1F3FB 200D 2640	rakennusnainen: vaalea iho
+1F477 1F3FC 200D 2640	rakennusnainen: keskivaalea iho
+1F477 1F3FD 200D 2640	rakennusnainen: tummanvaalea iho
+1F477 1F3FE 200D 2640	rakennusnainen: keskitumma iho
+1F477 1F3FF 200D 2640	rakennusnainen: tumma iho
+1FAC5	kruunua kantava henkilö
+1FAC5 1F3FB	kruunua kantava henkilö: vaalea iho
+1FAC5 1F3FC	kruunua kantava henkilö: keskivaalea iho
+1FAC5 1F3FD	kruunua kantava henkilö: tummanvaalea iho
+1FAC5 1F3FE	kruunua kantava henkilö: keskitumma iho
+1FAC5 1F3FF	kruunua kantava henkilö: tumma iho
+1F934	prinssi
+1F934 1F3FB	prinssi: vaalea iho
+1F934 1F3FC	prinssi: keskivaalea iho
+1F934 1F3FD	prinssi: tummanvaalea iho
+1F934 1F3FE	prinssi: keskitumma iho
+1F934 1F3FF	prinssi: tumma iho
+1F478	prinsessa
+1F478 1F3FB	prinsessa: vaalea iho
+1F478 1F3FC	prinsessa: keskivaalea iho
+1F478 1F3FD	prinsessa: tummanvaalea iho
+1F478 1F3FE	prinsessa: keskitumma iho
+1F478 1F3FF	prinsessa: tumma iho
+1F473	turbaanipäinen henkilö
+1F473 1F3FB	turbaanipäinen henkilö: vaalea iho
+1F473 1F3FC	turbaanipäinen henkilö: keskivaalea iho
+1F473 1F3FD	turbaanipäinen henkilö: tummanvaalea iho
+1F473 1F3FE	turbaanipäinen henkilö: keskitumma iho
+1F473 1F3FF	turbaanipäinen henkilö: tumma iho
+1F473 200D 2642	turbaanipäinen mies
+1F473 1F3FB 200D 2642	turbaanipäinen mies: vaalea iho
+1F473 1F3FC 200D 2642	turbaanipäinen mies: keskivaalea iho
+1F473 1F3FD 200D 2642	turbaanipäinen mies: tummanvaalea iho
+1F473 1F3FE 200D 2642	turbaanipäinen mies: keskitumma iho
+1F473 1F3FF 200D 2642	turbaanipäinen mies: tumma iho
+1F473 200D 2640	turbaanipäinen nainen
+1F473 1F3FB 200D 2640	turbaanipäinen nainen: vaalea iho
+1F473 1F3FC 200D 2640	turbaanipäinen nainen: keskivaalea iho
+1F473 1F3FD 200D 2640	turbaanipäinen nainen: tummanvaalea iho
+1F473 1F3FE 200D 2640	turbaanipäinen nainen: keskitumma iho
+1F473 1F3FF 200D 2640	turbaanipäinen nainen: tumma iho
+1F472	mies ja kiinalainen hattu
+1F472 1F3FB	mies ja kiinalainen hattu: vaalea iho
+1F472 1F3FC	mies ja kiinalainen hattu: keskivaalea iho
+1F472 1F3FD	mies ja kiinalainen hattu: tummanvaalea iho
+1F472 1F3FE	mies ja kiinalainen hattu: keskitumma iho
+1F472 1F3FF	mies ja kiinalainen hattu: tumma iho
+1F9D5	huivipäinen nainen
+1F9D5 1F3FB	huivipäinen nainen: vaalea iho
+1F9D5 1F3FC	huivipäinen nainen: keskivaalea iho
+1F9D5 1F3FD	huivipäinen nainen: tummanvaalea iho
+1F9D5 1F3FE	huivipäinen nainen: keskitumma iho
+1F9D5 1F3FF	huivipäinen nainen: tumma iho
+1F935	henkilö smokissa
+1F935 1F3FB	henkilö smokissa: vaalea iho
+1F935 1F3FC	henkilö smokissa: keskivaalea iho
+1F935 1F3FD	henkilö smokissa: tummanvaalea iho
+1F935 1F3FE	henkilö smokissa: keskitumma iho
+1F935 1F3FF	henkilö smokissa: tumma iho
+1F935 200D 2642	mies smokissa
+1F935 1F3FB 200D 2642	mies smokissa: vaalea iho
+1F935 1F3FC 200D 2642	mies smokissa: keskivaalea iho
+1F935 1F3FD 200D 2642	mies smokissa: tummanvaalea iho
+1F935 1F3FE 200D 2642	mies smokissa: keskitumma iho
+1F935 1F3FF 200D 2642	mies smokissa: tumma iho
+1F935 200D 2640	nainen smokissa
+1F935 1F3FB 200D 2640	nainen smokissa: vaalea iho
+1F935 1F3FC 200D 2640	nainen smokissa: keskivaalea iho
+1F935 1F3FD 200D 2640	nainen smokissa: tummanvaalea iho
+1F935 1F3FE 200D 2640	nainen smokissa: keskitumma iho
+1F935 1F3FF 200D 2640	nainen smokissa: tumma iho
+1F470	huntupäinen henkilö
+1F470 1F3FB	huntupäinen henkilö: vaalea iho
+1F470 1F3FC	huntupäinen henkilö: keskivaalea iho
+1F470 1F3FD	huntupäinen henkilö: tummanvaalea iho
+1F470 1F3FE	huntupäinen henkilö: keskitumma iho
+1F470 1F3FF	huntupäinen henkilö: tumma iho
+1F470 200D 2642	huntupäinen mies
+1F470 1F3FB 200D 2642	huntupäinen mies: vaalea iho
+1F470 1F3FC 200D 2642	huntupäinen mies: keskivaalea iho
+1F470 1F3FD 200D 2642	huntupäinen mies: tummanvaalea iho
+1F470 1F3FE 200D 2642	huntupäinen mies: keskitumma iho
+1F470 1F3FF 200D 2642	huntupäinen mies: tumma iho
+1F470 200D 2640	huntupäinen nainen
+1F470 1F3FB 200D 2640	huntupäinen nainen: vaalea iho
+1F470 1F3FC 200D 2640	huntupäinen nainen: keskivaalea iho
+1F470 1F3FD 200D 2640	huntupäinen nainen: tummanvaalea iho
+1F470 1F3FE 200D 2640	huntupäinen nainen: keskitumma iho
+1F470 1F3FF 200D 2640	huntupäinen nainen: tumma iho
+1F930	raskaana oleva nainen
+1F930 1F3FB	raskaana oleva nainen: vaalea iho
+1F930 1F3FC	raskaana oleva nainen: keskivaalea iho
+1F930 1F3FD	raskaana oleva nainen: tummanvaalea iho
+1F930 1F3FE	raskaana oleva nainen: keskitumma iho
+1F930 1F3FF	raskaana oleva nainen: tumma iho
+1FAC3	raskaana oleva mies
+1FAC3 1F3FB	raskaana oleva mies: vaalea iho
+1FAC3 1F3FC	raskaana oleva mies: keskivaalea iho
+1FAC3 1F3FD	raskaana oleva mies: tummanvaalea iho
+1FAC3 1F3FE	raskaana oleva mies: keskitumma iho
+1FAC3 1F3FF	raskaana oleva mies: tumma iho
+1FAC4	raskaana oleva henkilö
+1FAC4 1F3FB	raskaana oleva henkilö: vaalea iho
+1FAC4 1F3FC	raskaana oleva henkilö: keskivaalea iho
+1FAC4 1F3FD	raskaana oleva henkilö: tummanvaalea iho
+1FAC4 1F3FE	raskaana oleva henkilö: keskitumma iho
+1FAC4 1F3FF	raskaana oleva henkilö: tumma iho
+1F931	imetys
+1F931 1F3FB	imetys: vaalea iho
+1F931 1F3FC	imetys: keskivaalea iho
+1F931 1F3FD	imetys: tummanvaalea iho
+1F931 1F3FE	imetys: keskitumma iho
+1F931 1F3FF	imetys: tumma iho
+1F469 200D 1F37C	vauvaa syöttävä nainen
+1F469 1F3FB 200D 1F37C	vauvaa syöttävä nainen: vaalea iho
+1F469 1F3FC 200D 1F37C	vauvaa syöttävä nainen: keskivaalea iho
+1F469 1F3FD 200D 1F37C	vauvaa syöttävä nainen: tummanvaalea iho
+1F469 1F3FE 200D 1F37C	vauvaa syöttävä nainen: keskitumma iho
+1F469 1F3FF 200D 1F37C	vauvaa syöttävä nainen: tumma iho
+1F468 200D 1F37C	vauvaa syöttävä mies
+1F468 1F3FB 200D 1F37C	vauvaa syöttävä mies: vaalea iho
+1F468 1F3FC 200D 1F37C	vauvaa syöttävä mies: keskivaalea iho
+1F468 1F3FD 200D 1F37C	vauvaa syöttävä mies: tummanvaalea iho
+1F468 1F3FE 200D 1F37C	vauvaa syöttävä mies: keskitumma iho
+1F468 1F3FF 200D 1F37C	vauvaa syöttävä mies: tumma iho
+1F9D1 200D 1F37C	vauvaa syöttävä henkilö
+1F9D1 1F3FB 200D 1F37C	vauvaa syöttävä henkilö: vaalea iho
+1F9D1 1F3FC 200D 1F37C	vauvaa syöttävä henkilö: keskivaalea iho
+1F9D1 1F3FD 200D 1F37C	vauvaa syöttävä henkilö: tummanvaalea iho
+1F9D1 1F3FE 200D 1F37C	vauvaa syöttävä henkilö: keskitumma iho
+1F9D1 1F3FF 200D 1F37C	vauvaa syöttävä henkilö: tumma iho
+1F47C	vauvaenkeli
+1F47C 1F3FB	vauvaenkeli: vaalea iho
+1F47C 1F3FC	vauvaenkeli: keskivaalea iho
+1F47C 1F3FD	vauvaenkeli: tummanvaalea iho
+1F47C 1F3FE	vauvaenkeli: keskitumma iho
+1F47C 1F3FF	vauvaenkeli: tumma iho
+1F385	joulupukki
+1F385 1F3FB	joulupukki: vaalea iho
+1F385 1F3FC	joulupukki: keskivaalea iho
+1F385 1F3FD	joulupukki: tummanvaalea iho
+1F385 1F3FE	joulupukki: keskitumma iho
+1F385 1F3FF	joulupukki: tumma iho
+1F936	joulupukin muori
+1F936 1F3FB	joulupukin muori: vaalea iho
+1F936 1F3FC	joulupukin muori: keskivaalea iho
+1F936 1F3FD	joulupukin muori: tummanvaalea iho
+1F936 1F3FE	joulupukin muori: keskitumma iho
+1F936 1F3FF	joulupukin muori: tumma iho
+1F9D1 200D 1F384	tonttu
+1F9D1 1F3FB 200D 1F384	tonttu: vaalea iho
+1F9D1 1F3FC 200D 1F384	tonttu: keskivaalea iho
+1F9D1 1F3FD 200D 1F384	tonttu: tummanvaalea iho
+1F9D1 1F3FE 200D 1F384	tonttu: keskitumma iho
+1F9D1 1F3FF 200D 1F384	tonttu: tumma iho
+1F9B8	supersankari
+1F9B8 1F3FB	supersankari: vaalea iho
+1F9B8 1F3FC	supersankari: keskivaalea iho
+1F9B8 1F3FD	supersankari: tummanvaalea iho
+1F9B8 1F3FE	supersankari: keskitumma iho
+1F9B8 1F3FF	supersankari: tumma iho
+1F9B8 200D 2642	miessupersankari
+1F9B8 1F3FB 200D 2642	miessupersankari: vaalea iho
+1F9B8 1F3FC 200D 2642	miessupersankari: keskivaalea iho
+1F9B8 1F3FD 200D 2642	miessupersankari: tummanvaalea iho
+1F9B8 1F3FE 200D 2642	miessupersankari: keskitumma iho
+1F9B8 1F3FF 200D 2642	miessupersankari: tumma iho
+1F9B8 200D 2640	naissupersankari
+1F9B8 1F3FB 200D 2640	naissupersankari: vaalea iho
+1F9B8 1F3FC 200D 2640	naissupersankari: keskivaalea iho
+1F9B8 1F3FD 200D 2640	naissupersankari: tummanvaalea iho
+1F9B8 1F3FE 200D 2640	naissupersankari: keskitumma iho
+1F9B8 1F3FF 200D 2640	naissupersankari: tumma iho
+1F9B9	superpahis
+1F9B9 1F3FB	superpahis: vaalea iho
+1F9B9 1F3FC	superpahis: keskivaalea iho
+1F9B9 1F3FD	superpahis: tummanvaalea iho
+1F9B9 1F3FE	superpahis: keskitumma iho
+1F9B9 1F3FF	superpahis: tumma iho
+1F9B9 200D 2642	miessuperpahis
+1F9B9 1F3FB 200D 2642	miessuperpahis: vaalea iho
+1F9B9 1F3FC 200D 2642	miessuperpahis: keskivaalea iho
+1F9B9 1F3FD 200D 2642	miessuperpahis: tummanvaalea iho
+1F9B9 1F3FE 200D 2642	miessuperpahis: keskitumma iho
+1F9B9 1F3FF 200D 2642	miessuperpahis: tumma iho
+1F9B9 200D 2640	naissuperpahis
+1F9B9 1F3FB 200D 2640	naissuperpahis: vaalea iho
+1F9B9 1F3FC 200D 2640	naissuperpahis: keskivaalea iho
+1F9B9 1F3FD 200D 2640	naissuperpahis: tummanvaalea iho
+1F9B9 1F3FE 200D 2640	naissuperpahis: keskitumma iho
+1F9B9 1F3FF 200D 2640	naissuperpahis: tumma iho
+1F9D9	velho
+1F9D9 1F3FB	velho: vaalea iho
+1F9D9 1F3FC	velho: keskivaalea iho
+1F9D9 1F3FD	velho: tummanvaalea iho
+1F9D9 1F3FE	velho: keskitumma iho
+1F9D9 1F3FF	velho: tumma iho
+1F9D9 200D 2642	miesvelho
+1F9D9 1F3FB 200D 2642	miesvelho: vaalea iho
+1F9D9 1F3FC 200D 2642	miesvelho: keskivaalea iho
+1F9D9 1F3FD 200D 2642	miesvelho: tummanvaalea iho
+1F9D9 1F3FE 200D 2642	miesvelho: keskitumma iho
+1F9D9 1F3FF 200D 2642	miesvelho: tumma iho
+1F9D9 200D 2640	naisvelho
+1F9D9 1F3FB 200D 2640	naisvelho: vaalea iho
+1F9D9 1F3FC 200D 2640	naisvelho: keskivaalea iho
+1F9D9 1F3FD 200D 2640	naisvelho: tummanvaalea iho
+1F9D9 1F3FE 200D 2640	naisvelho: keskitumma iho
+1F9D9 1F3FF 200D 2640	naisvelho: tumma iho
+1F9DA	keiju
+1F9DA 1F3FB	keiju: vaalea iho
+1F9DA 1F3FC	keiju: keskivaalea iho
+1F9DA 1F3FD	keiju: tummanvaalea iho
+1F9DA 1F3FE	keiju: keskitumma iho
+1F9DA 1F3FF	keiju: tumma iho
+1F9DA 200D 2642	mieskeiju
+1F9DA 1F3FB 200D 2642	mieskeiju: vaalea iho
+1F9DA 1F3FC 200D 2642	mieskeiju: keskivaalea iho
+1F9DA 1F3FD 200D 2642	mieskeiju: tummanvaalea iho
+1F9DA 1F3FE 200D 2642	mieskeiju: keskitumma iho
+1F9DA 1F3FF 200D 2642	mieskeiju: tumma iho
+1F9DA 200D 2640	naiskeiju
+1F9DA 1F3FB 200D 2640	naiskeiju: vaalea iho
+1F9DA 1F3FC 200D 2640	naiskeiju: keskivaalea iho
+1F9DA 1F3FD 200D 2640	naiskeiju: tummanvaalea iho
+1F9DA 1F3FE 200D 2640	naiskeiju: keskitumma iho
+1F9DA 1F3FF 200D 2640	naiskeiju: tumma iho
+1F9DB	vampyyri
+1F9DB 1F3FB	vampyyri: vaalea iho
+1F9DB 1F3FC	vampyyri: keskivaalea iho
+1F9DB 1F3FD	vampyyri: tummanvaalea iho
+1F9DB 1F3FE	vampyyri: keskitumma iho
+1F9DB 1F3FF	vampyyri: tumma iho
+1F9DB 200D 2642	miesvampyyri
+1F9DB 1F3FB 200D 2642	miesvampyyri: vaalea iho
+1F9DB 1F3FC 200D 2642	miesvampyyri: keskivaalea iho
+1F9DB 1F3FD 200D 2642	miesvampyyri: tummanvaalea iho
+1F9DB 1F3FE 200D 2642	miesvampyyri: keskitumma iho
+1F9DB 1F3FF 200D 2642	miesvampyyri: tumma iho
+1F9DB 200D 2640	naisvampyyri
+1F9DB 1F3FB 200D 2640	naisvampyyri: vaalea iho
+1F9DB 1F3FC 200D 2640	naisvampyyri: keskivaalea iho
+1F9DB 1F3FD 200D 2640	naisvampyyri: tummanvaalea iho
+1F9DB 1F3FE 200D 2640	naisvampyyri: keskitumma iho
+1F9DB 1F3FF 200D 2640	naisvampyyri: tumma iho
+1F9DC	merenväki
+1F9DC 1F3FB	merenväki: vaalea iho
+1F9DC 1F3FC	merenväki: keskivaalea iho
+1F9DC 1F3FD	merenväki: tummanvaalea iho
+1F9DC 1F3FE	merenväki: keskitumma iho
+1F9DC 1F3FF	merenväki: tumma iho
+1F9DC 200D 2642	merenmies
+1F9DC 1F3FB 200D 2642	merenmies: vaalea iho
+1F9DC 1F3FC 200D 2642	merenmies: keskivaalea iho
+1F9DC 1F3FD 200D 2642	merenmies: tummanvaalea iho
+1F9DC 1F3FE 200D 2642	merenmies: keskitumma iho
+1F9DC 1F3FF 200D 2642	merenmies: tumma iho
+1F9DC 200D 2640	merenneito
+1F9DC 1F3FB 200D 2640	merenneito: vaalea iho
+1F9DC 1F3FC 200D 2640	merenneito: keskivaalea iho
+1F9DC 1F3FD 200D 2640	merenneito: tummanvaalea iho
+1F9DC 1F3FE 200D 2640	merenneito: keskitumma iho
+1F9DC 1F3FF 200D 2640	merenneito: tumma iho
+1F9DD	haltia
+1F9DD 1F3FB	haltia: vaalea iho
+1F9DD 1F3FC	haltia: keskivaalea iho
+1F9DD 1F3FD	haltia: tummanvaalea iho
+1F9DD 1F3FE	haltia: keskitumma iho
+1F9DD 1F3FF	haltia: tumma iho
+1F9DD 200D 2642	mieshaltia
+1F9DD 1F3FB 200D 2642	mieshaltia: vaalea iho
+1F9DD 1F3FC 200D 2642	mieshaltia: keskivaalea iho
+1F9DD 1F3FD 200D 2642	mieshaltia: tummanvaalea iho
+1F9DD 1F3FE 200D 2642	mieshaltia: keskitumma iho
+1F9DD 1F3FF 200D 2642	mieshaltia: tumma iho
+1F9DD 200D 2640	haltiatar
+1F9DD 1F3FB 200D 2640	haltiatar: vaalea iho
+1F9DD 1F3FC 200D 2640	haltiatar: keskivaalea iho
+1F9DD 1F3FD 200D 2640	haltiatar: tummanvaalea iho
+1F9DD 1F3FE 200D 2640	haltiatar: keskitumma iho
+1F9DD 1F3FF 200D 2640	haltiatar: tumma iho
+1F9DE	henki
+1F9DE 200D 2642	mieshenki
+1F9DE 200D 2640	naishenki
+1F9DF	zombi
+1F9DF 200D 2642	mieszombi
+1F9DF 200D 2640	naiszombi
+1F9CC	trolli
+1FAC8	karvainen otus
+1F486	hieronta
+1F486 1F3FB	hieronta: vaalea iho
+1F486 1F3FC	hieronta: keskivaalea iho
+1F486 1F3FD	hieronta: tummanvaalea iho
+1F486 1F3FE	hieronta: keskitumma iho
+1F486 1F3FF	hieronta: tumma iho
+1F486 200D 2642	hieronnassa oleva mies
+1F486 1F3FB 200D 2642	hieronnassa oleva mies: vaalea iho
+1F486 1F3FC 200D 2642	hieronnassa oleva mies: keskivaalea iho
+1F486 1F3FD 200D 2642	hieronnassa oleva mies: tummanvaalea iho
+1F486 1F3FE 200D 2642	hieronnassa oleva mies: keskitumma iho
+1F486 1F3FF 200D 2642	hieronnassa oleva mies: tumma iho
+1F486 200D 2640	hieronnassa oleva nainen
+1F486 1F3FB 200D 2640	hieronnassa oleva nainen: vaalea iho
+1F486 1F3FC 200D 2640	hieronnassa oleva nainen: keskivaalea iho
+1F486 1F3FD 200D 2640	hieronnassa oleva nainen: tummanvaalea iho
+1F486 1F3FE 200D 2640	hieronnassa oleva nainen: keskitumma iho
+1F486 1F3FF 200D 2640	hieronnassa oleva nainen: tumma iho
+1F487	hiustenleikkaus
+1F487 1F3FB	hiustenleikkaus: vaalea iho
+1F487 1F3FC	hiustenleikkaus: keskivaalea iho
+1F487 1F3FD	hiustenleikkaus: tummanvaalea iho
+1F487 1F3FE	hiustenleikkaus: keskitumma iho
+1F487 1F3FF	hiustenleikkaus: tumma iho
+1F487 200D 2642	parturissa oleva mies
+1F487 1F3FB 200D 2642	parturissa oleva mies: vaalea iho
+1F487 1F3FC 200D 2642	parturissa oleva mies: keskivaalea iho
+1F487 1F3FD 200D 2642	parturissa oleva mies: tummanvaalea iho
+1F487 1F3FE 200D 2642	parturissa oleva mies: keskitumma iho
+1F487 1F3FF 200D 2642	parturissa oleva mies: tumma iho
+1F487 200D 2640	kampaajalla oleva nainen
+1F487 1F3FB 200D 2640	kampaajalla oleva nainen: vaalea iho
+1F487 1F3FC 200D 2640	kampaajalla oleva nainen: keskivaalea iho
+1F487 1F3FD 200D 2640	kampaajalla oleva nainen: tummanvaalea iho
+1F487 1F3FE 200D 2640	kampaajalla oleva nainen: keskitumma iho
+1F487 1F3FF 200D 2640	kampaajalla oleva nainen: tumma iho
+1F6B6	jalankulkija
+1F6B6 1F3FB	jalankulkija: vaalea iho
+1F6B6 1F3FC	jalankulkija: keskivaalea iho
+1F6B6 1F3FD	jalankulkija: tummanvaalea iho
+1F6B6 1F3FE	jalankulkija: keskitumma iho
+1F6B6 1F3FF	jalankulkija: tumma iho
+1F6B6 200D 2642	kävelevä mies
+1F6B6 1F3FB 200D 2642	kävelevä mies: vaalea iho
+1F6B6 1F3FC 200D 2642	kävelevä mies: keskivaalea iho
+1F6B6 1F3FD 200D 2642	kävelevä mies: tummanvaalea iho
+1F6B6 1F3FE 200D 2642	kävelevä mies: keskitumma iho
+1F6B6 1F3FF 200D 2642	kävelevä mies: tumma iho
+1F6B6 200D 2640	kävelevä nainen
+1F6B6 1F3FB 200D 2640	kävelevä nainen: vaalea iho
+1F6B6 1F3FC 200D 2640	kävelevä nainen: keskivaalea iho
+1F6B6 1F3FD 200D 2640	kävelevä nainen: tummanvaalea iho
+1F6B6 1F3FE 200D 2640	kävelevä nainen: keskitumma iho
+1F6B6 1F3FF 200D 2640	kävelevä nainen: tumma iho
+1F6B6 200D 27A1	jalankulkija: kohti oikeaa
+1F6B6 1F3FB 200D 27A1	jalankulkija: vaalea iho, kohti oikeaa
+1F6B6 1F3FC 200D 27A1	jalankulkija: keskivaalea iho, kohti oikeaa
+1F6B6 1F3FD 200D 27A1	jalankulkija: tummanvaalea iho, kohti oikeaa
+1F6B6 1F3FE 200D 27A1	jalankulkija: keskitumma iho, kohti oikeaa
+1F6B6 1F3FF 200D 27A1	jalankulkija: tumma iho, kohti oikeaa
+1F6B6 200D 2640 200D 27A1	kävelevä nainen: kohti oikeaa
+1F6B6 1F3FB 200D 2640 200D 27A1	kävelevä nainen: vaalea iho, kohti oikeaa
+1F6B6 1F3FC 200D 2640 200D 27A1	kävelevä nainen: keskivaalea iho, kohti oikeaa
+1F6B6 1F3FD 200D 2640 200D 27A1	kävelevä nainen: tummanvaalea iho, kohti oikeaa
+1F6B6 1F3FE 200D 2640 200D 27A1	kävelevä nainen: keskitumma iho, kohti oikeaa
+1F6B6 1F3FF 200D 2640 200D 27A1	kävelevä nainen: tumma iho, kohti oikeaa
+1F6B6 200D 2642 200D 27A1	kävelevä mies: kohti oikeaa
+1F6B6 1F3FB 200D 2642 200D 27A1	kävelevä mies: vaalea iho, kohti oikeaa
+1F6B6 1F3FC 200D 2642 200D 27A1	kävelevä mies: keskivaalea iho, kohti oikeaa
+1F6B6 1F3FD 200D 2642 200D 27A1	kävelevä mies: tummanvaalea iho, kohti oikeaa
+1F6B6 1F3FE 200D 2642 200D 27A1	kävelevä mies: keskitumma iho, kohti oikeaa
+1F6B6 1F3FF 200D 2642 200D 27A1	kävelevä mies: tumma iho, kohti oikeaa
+1F9CD	seisova henkilö
+1F9CD 1F3FB	seisova henkilö: vaalea iho
+1F9CD 1F3FC	seisova henkilö: keskivaalea iho
+1F9CD 1F3FD	seisova henkilö: tummanvaalea iho
+1F9CD 1F3FE	seisova henkilö: keskitumma iho
+1F9CD 1F3FF	seisova henkilö: tumma iho
+1F9CD 200D 2642	seisova mies
+1F9CD 1F3FB 200D 2642	seisova mies: vaalea iho
+1F9CD 1F3FC 200D 2642	seisova mies: keskivaalea iho
+1F9CD 1F3FD 200D 2642	seisova mies: tummanvaalea iho
+1F9CD 1F3FE 200D 2642	seisova mies: keskitumma iho
+1F9CD 1F3FF 200D 2642	seisova mies: tumma iho
+1F9CD 200D 2640	seisova nainen
+1F9CD 1F3FB 200D 2640	seisova nainen: vaalea iho
+1F9CD 1F3FC 200D 2640	seisova nainen: keskivaalea iho
+1F9CD 1F3FD 200D 2640	seisova nainen: tummanvaalea iho
+1F9CD 1F3FE 200D 2640	seisova nainen: keskitumma iho
+1F9CD 1F3FF 200D 2640	seisova nainen: tumma iho
+1F9CE	polvistuva ihminen
+1F9CE 1F3FB	polvistuva ihminen: vaalea iho
+1F9CE 1F3FC	polvistuva ihminen: keskivaalea iho
+1F9CE 1F3FD	polvistuva ihminen: tummanvaalea iho
+1F9CE 1F3FE	polvistuva ihminen: keskitumma iho
+1F9CE 1F3FF	polvistuva ihminen: tumma iho
+1F9CE 200D 2642	polvistuva mies
+1F9CE 1F3FB 200D 2642	polvistuva mies: vaalea iho
+1F9CE 1F3FC 200D 2642	polvistuva mies: keskivaalea iho
+1F9CE 1F3FD 200D 2642	polvistuva mies: tummanvaalea iho
+1F9CE 1F3FE 200D 2642	polvistuva mies: keskitumma iho
+1F9CE 1F3FF 200D 2642	polvistuva mies: tumma iho
+1F9CE 200D 2640	polvistuva nainen
+1F9CE 1F3FB 200D 2640	polvistuva nainen: vaalea iho
+1F9CE 1F3FC 200D 2640	polvistuva nainen: keskivaalea iho
+1F9CE 1F3FD 200D 2640	polvistuva nainen: tummanvaalea iho
+1F9CE 1F3FE 200D 2640	polvistuva nainen: keskitumma iho
+1F9CE 1F3FF 200D 2640	polvistuva nainen: tumma iho
+1F9CE 200D 27A1	polvistuva ihminen: kohti oikeaa
+1F9CE 1F3FB 200D 27A1	polvistuva ihminen: vaalea iho, kohti oikeaa
+1F9CE 1F3FC 200D 27A1	polvistuva ihminen: keskivaalea iho, kohti oikeaa
+1F9CE 1F3FD 200D 27A1	polvistuva ihminen: tummanvaalea iho, kohti oikeaa
+1F9CE 1F3FE 200D 27A1	polvistuva ihminen: keskitumma iho, kohti oikeaa
+1F9CE 1F3FF 200D 27A1	polvistuva ihminen: tumma iho, kohti oikeaa
+1F9CE 200D 2640 200D 27A1	polvistuva nainen: kohti oikeaa
+1F9CE 1F3FB 200D 2640 200D 27A1	polvistuva nainen: vaalea iho, kohti oikeaa
+1F9CE 1F3FC 200D 2640 200D 27A1	polvistuva nainen: keskivaalea iho, kohti oikeaa
+1F9CE 1F3FD 200D 2640 200D 27A1	polvistuva nainen: tummanvaalea iho, kohti oikeaa
+1F9CE 1F3FE 200D 2640 200D 27A1	polvistuva nainen: keskitumma iho, kohti oikeaa
+1F9CE 1F3FF 200D 2640 200D 27A1	polvistuva nainen: tumma iho, kohti oikeaa
+1F9CE 200D 2642 200D 27A1	polvistuva mies: kohti oikeaa
+1F9CE 1F3FB 200D 2642 200D 27A1	polvistuva mies: vaalea iho, kohti oikeaa
+1F9CE 1F3FC 200D 2642 200D 27A1	polvistuva mies: keskivaalea iho, kohti oikeaa
+1F9CE 1F3FD 200D 2642 200D 27A1	polvistuva mies: tummanvaalea iho, kohti oikeaa
+1F9CE 1F3FE 200D 2642 200D 27A1	polvistuva mies: keskitumma iho, kohti oikeaa
+1F9CE 1F3FF 200D 2642 200D 27A1	polvistuva mies: tumma iho, kohti oikeaa
+1F9D1 200D 1F9AF	henkilö ja valkoinen keppi
+1F9D1 1F3FB 200D 1F9AF	henkilö ja valkoinen keppi: vaalea iho
+1F9D1 1F3FC 200D 1F9AF	henkilö ja valkoinen keppi: keskivaalea iho
+1F9D1 1F3FD 200D 1F9AF	henkilö ja valkoinen keppi: tummanvaalea iho
+1F9D1 1F3FE 200D 1F9AF	henkilö ja valkoinen keppi: keskitumma iho
+1F9D1 1F3FF 200D 1F9AF	henkilö ja valkoinen keppi: tumma iho
+1F9D1 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: kohti oikeaa
+1F9D1 1F3FB 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: vaalea iho, kohti oikeaa
+1F9D1 1F3FC 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: keskivaalea iho, kohti oikeaa
+1F9D1 1F3FD 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: tummanvaalea iho, kohti oikeaa
+1F9D1 1F3FE 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: keskitumma iho, kohti oikeaa
+1F9D1 1F3FF 200D 1F9AF 200D 27A1	henkilö ja valkoinen keppi: tumma iho, kohti oikeaa
+1F468 200D 1F9AF	mies ja valkoinen keppi
+1F468 1F3FB 200D 1F9AF	mies ja valkoinen keppi: vaalea iho
+1F468 1F3FC 200D 1F9AF	mies ja valkoinen keppi: keskivaalea iho
+1F468 1F3FD 200D 1F9AF	mies ja valkoinen keppi: tummanvaalea iho
+1F468 1F3FE 200D 1F9AF	mies ja valkoinen keppi: keskitumma iho
+1F468 1F3FF 200D 1F9AF	mies ja valkoinen keppi: tumma iho
+1F468 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: kohti oikeaa
+1F468 1F3FB 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: vaalea iho, kohti oikeaa
+1F468 1F3FC 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: keskivaalea iho, kohti oikeaa
+1F468 1F3FD 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: tummanvaalea iho, kohti oikeaa
+1F468 1F3FE 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: keskitumma iho, kohti oikeaa
+1F468 1F3FF 200D 1F9AF 200D 27A1	mies ja valkoinen keppi: tumma iho, kohti oikeaa
+1F469 200D 1F9AF	nainen ja valkoinen keppi
+1F469 1F3FB 200D 1F9AF	nainen ja valkoinen keppi: vaalea iho
+1F469 1F3FC 200D 1F9AF	nainen ja valkoinen keppi: keskivaalea iho
+1F469 1F3FD 200D 1F9AF	nainen ja valkoinen keppi: tummanvaalea iho
+1F469 1F3FE 200D 1F9AF	nainen ja valkoinen keppi: keskitumma iho
+1F469 1F3FF 200D 1F9AF	nainen ja valkoinen keppi: tumma iho
+1F469 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: kohti oikeaa
+1F469 1F3FB 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: vaalea iho, kohti oikeaa
+1F469 1F3FC 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: keskivaalea iho, kohti oikeaa
+1F469 1F3FD 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: tummanvaalea iho, kohti oikeaa
+1F469 1F3FE 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: keskitumma iho, kohti oikeaa
+1F469 1F3FF 200D 1F9AF 200D 27A1	nainen ja valkoinen keppi: tumma iho, kohti oikeaa
+1F9D1 200D 1F9BC	henkilö moottoroidussa pyörätuolissa
+1F9D1 1F3FB 200D 1F9BC	henkilö moottoroidussa pyörätuolissa: vaalea iho
+1F9D1 1F3FC 200D 1F9BC	henkilö moottoroidussa pyörätuolissa: keskivaalea iho
+1F9D1 1F3FD 200D 1F9BC	henkilö moottoroidussa pyörätuolissa: tummanvaalea iho
+1F9D1 1F3FE 200D 1F9BC	henkilö moottoroidussa pyörätuolissa: keskitumma iho
+1F9D1 1F3FF 200D 1F9BC	henkilö moottoroidussa pyörätuolissa: tumma iho
+1F9D1 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: kohti oikeaa
+1F9D1 1F3FB 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: vaalea iho, kohti oikeaa
+1F9D1 1F3FC 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F9D1 1F3FD 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F9D1 1F3FE 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: keskitumma iho, kohti oikeaa
+1F9D1 1F3FF 200D 1F9BC 200D 27A1	henkilö moottoroidussa pyörätuolissa: tumma iho, kohti oikeaa
+1F468 200D 1F9BC	mies moottoroidussa pyörätuolissa
+1F468 1F3FB 200D 1F9BC	mies moottoroidussa pyörätuolissa: vaalea iho
+1F468 1F3FC 200D 1F9BC	mies moottoroidussa pyörätuolissa: keskivaalea iho
+1F468 1F3FD 200D 1F9BC	mies moottoroidussa pyörätuolissa: tummanvaalea iho
+1F468 1F3FE 200D 1F9BC	mies moottoroidussa pyörätuolissa: keskitumma iho
+1F468 1F3FF 200D 1F9BC	mies moottoroidussa pyörätuolissa: tumma iho
+1F468 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: kohti oikeaa
+1F468 1F3FB 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: vaalea iho, kohti oikeaa
+1F468 1F3FC 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F468 1F3FD 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F468 1F3FE 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: keskitumma iho, kohti oikeaa
+1F468 1F3FF 200D 1F9BC 200D 27A1	mies moottoroidussa pyörätuolissa: tumma iho, kohti oikeaa
+1F469 200D 1F9BC	nainen moottoroidussa pyörätuolissa
+1F469 1F3FB 200D 1F9BC	nainen moottoroidussa pyörätuolissa: vaalea iho
+1F469 1F3FC 200D 1F9BC	nainen moottoroidussa pyörätuolissa: keskivaalea iho
+1F469 1F3FD 200D 1F9BC	nainen moottoroidussa pyörätuolissa: tummanvaalea iho
+1F469 1F3FE 200D 1F9BC	nainen moottoroidussa pyörätuolissa: keskitumma iho
+1F469 1F3FF 200D 1F9BC	nainen moottoroidussa pyörätuolissa: tumma iho
+1F469 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: kohti oikeaa
+1F469 1F3FB 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: vaalea iho, kohti oikeaa
+1F469 1F3FC 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F469 1F3FD 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F469 1F3FE 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: keskitumma iho, kohti oikeaa
+1F469 1F3FF 200D 1F9BC 200D 27A1	nainen moottoroidussa pyörätuolissa: tumma iho, kohti oikeaa
+1F9D1 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa
+1F9D1 1F3FB 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa: vaalea iho
+1F9D1 1F3FC 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa: keskivaalea iho
+1F9D1 1F3FD 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa: tummanvaalea iho
+1F9D1 1F3FE 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa: keskitumma iho
+1F9D1 1F3FF 200D 1F9BD	henkilö käsikäyttöisessä pyörätuolissa: tumma iho
+1F9D1 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: kohti oikeaa
+1F9D1 1F3FB 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: vaalea iho, kohti oikeaa
+1F9D1 1F3FC 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F9D1 1F3FD 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F9D1 1F3FE 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: keskitumma iho, kohti oikeaa
+1F9D1 1F3FF 200D 1F9BD 200D 27A1	henkilö käsikäyttöisessä pyörätuolissa: tumma iho, kohti oikeaa
+1F468 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa
+1F468 1F3FB 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa: vaalea iho
+1F468 1F3FC 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa: keskivaalea iho
+1F468 1F3FD 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa: tummanvaalea iho
+1F468 1F3FE 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa: keskitumma iho
+1F468 1F3FF 200D 1F9BD	mies käsikäyttöisessä pyörätuolissa: tumma iho
+1F468 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: kohti oikeaa
+1F468 1F3FB 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: vaalea iho, kohti oikeaa
+1F468 1F3FC 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F468 1F3FD 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F468 1F3FE 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: keskitumma iho, kohti oikeaa
+1F468 1F3FF 200D 1F9BD 200D 27A1	mies käsikäyttöisessä pyörätuolissa: tumma iho, kohti oikeaa
+1F469 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa
+1F469 1F3FB 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa: vaalea iho
+1F469 1F3FC 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa: keskivaalea iho
+1F469 1F3FD 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa: tummanvaalea iho
+1F469 1F3FE 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa: keskitumma iho
+1F469 1F3FF 200D 1F9BD	nainen käsikäyttöisessä pyörätuolissa: tumma iho
+1F469 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: kohti oikeaa
+1F469 1F3FB 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: vaalea iho, kohti oikeaa
+1F469 1F3FC 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: keskivaalea iho, kohti oikeaa
+1F469 1F3FD 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: tummanvaalea iho, kohti oikeaa
+1F469 1F3FE 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: keskitumma iho, kohti oikeaa
+1F469 1F3FF 200D 1F9BD 200D 27A1	nainen käsikäyttöisessä pyörätuolissa: tumma iho, kohti oikeaa
+1F3C3	juoksija
+1F3C3 1F3FB	juoksija: vaalea iho
+1F3C3 1F3FC	juoksija: keskivaalea iho
+1F3C3 1F3FD	juoksija: tummanvaalea iho
+1F3C3 1F3FE	juoksija: keskitumma iho
+1F3C3 1F3FF	juoksija: tumma iho
+1F3C3 200D 2642	juokseva mies
+1F3C3 1F3FB 200D 2642	juokseva mies: vaalea iho
+1F3C3 1F3FC 200D 2642	juokseva mies: keskivaalea iho
+1F3C3 1F3FD 200D 2642	juokseva mies: tummanvaalea iho
+1F3C3 1F3FE 200D 2642	juokseva mies: keskitumma iho
+1F3C3 1F3FF 200D 2642	juokseva mies: tumma iho
+1F3C3 200D 2640	juokseva nainen
+1F3C3 1F3FB 200D 2640	juokseva nainen: vaalea iho
+1F3C3 1F3FC 200D 2640	juokseva nainen: keskivaalea iho
+1F3C3 1F3FD 200D 2640	juokseva nainen: tummanvaalea iho
+1F3C3 1F3FE 200D 2640	juokseva nainen: keskitumma iho
+1F3C3 1F3FF 200D 2640	juokseva nainen: tumma iho
+1F3C3 200D 27A1	juoksija: kohti oikeaa
+1F3C3 1F3FB 200D 27A1	juoksija: vaalea iho, kohti oikeaa
+1F3C3 1F3FC 200D 27A1	juoksija: keskivaalea iho, kohti oikeaa
+1F3C3 1F3FD 200D 27A1	juoksija: tummanvaalea iho, kohti oikeaa
+1F3C3 1F3FE 200D 27A1	juoksija: keskitumma iho, kohti oikeaa
+1F3C3 1F3FF 200D 27A1	juoksija: tumma iho, kohti oikeaa
+1F3C3 200D 2640 200D 27A1	juokseva nainen: kohti oikeaa
+1F3C3 1F3FB 200D 2640 200D 27A1	juokseva nainen: vaalea iho, kohti oikeaa
+1F3C3 1F3FC 200D 2640 200D 27A1	juokseva nainen: keskivaalea iho, kohti oikeaa
+1F3C3 1F3FD 200D 2640 200D 27A1	juokseva nainen: tummanvaalea iho, kohti oikeaa
+1F3C3 1F3FE 200D 2640 200D 27A1	juokseva nainen: keskitumma iho, kohti oikeaa
+1F3C3 1F3FF 200D 2640 200D 27A1	juokseva nainen: tumma iho, kohti oikeaa
+1F3C3 200D 2642 200D 27A1	juokseva mies: kohti oikeaa
+1F3C3 1F3FB 200D 2642 200D 27A1	juokseva mies: vaalea iho, kohti oikeaa
+1F3C3 1F3FC 200D 2642 200D 27A1	juokseva mies: keskivaalea iho, kohti oikeaa
+1F3C3 1F3FD 200D 2642 200D 27A1	juokseva mies: tummanvaalea iho, kohti oikeaa
+1F3C3 1F3FE 200D 2642 200D 27A1	juokseva mies: keskitumma iho, kohti oikeaa
+1F3C3 1F3FF 200D 2642 200D 27A1	juokseva mies: tumma iho, kohti oikeaa
+1F9D1 200D 1FA70	balettitanssija
+1F9D1 1F3FB 200D 1FA70	balettitanssija: vaalea iho
+1F9D1 1F3FC 200D 1FA70	balettitanssija: keskivaalea iho
+1F9D1 1F3FD 200D 1FA70	balettitanssija: tummanvaalea iho
+1F9D1 1F3FE 200D 1FA70	balettitanssija: keskitumma iho
+1F9D1 1F3FF 200D 1FA70	balettitanssija: tumma iho
+1F483	tanssiva nainen
+1F483 1F3FB	tanssiva nainen: vaalea iho
+1F483 1F3FC	tanssiva nainen: keskivaalea iho
+1F483 1F3FD	tanssiva nainen: tummanvaalea iho
+1F483 1F3FE	tanssiva nainen: keskitumma iho
+1F483 1F3FF	tanssiva nainen: tumma iho
+1F57A	tanssiva mies
+1F57A 1F3FB	tanssiva mies: vaalea iho
+1F57A 1F3FC	tanssiva mies: keskivaalea iho
+1F57A 1F3FD	tanssiva mies: tummanvaalea iho
+1F57A 1F3FE	tanssiva mies: keskitumma iho
+1F57A 1F3FF	tanssiva mies: tumma iho
+1F574	levitoiva mies puvussa
+1F574 1F3FB	levitoiva mies puvussa: vaalea iho
+1F574 1F3FC	levitoiva mies puvussa: keskivaalea iho
+1F574 1F3FD	levitoiva mies puvussa: tummanvaalea iho
+1F574 1F3FE	levitoiva mies puvussa: keskitumma iho
+1F574 1F3FF	levitoiva mies puvussa: tumma iho
+1F46F	puputytöt
+1F46F 1F3FB	puputytöt: vaalea iho
+1F46F 1F3FC	puputytöt: keskivaalea iho
+1F46F 1F3FD	puputytöt: tummanvaalea iho
+1F46F 1F3FE	puputytöt: keskitumma iho
+1F46F 1F3FF	puputytöt: tumma iho
+1F46F 200D 2642	tanssivat pupupojat
+1F46F 1F3FB 200D 2642	tanssivat pupupojat: vaalea iho
+1F46F 1F3FC 200D 2642	tanssivat pupupojat: keskivaalea iho
+1F46F 1F3FD 200D 2642	tanssivat pupupojat: tummanvaalea iho
+1F46F 1F3FE 200D 2642	tanssivat pupupojat: keskitumma iho
+1F46F 1F3FF 200D 2642	tanssivat pupupojat: tumma iho
+1F46F 200D 2640	tanssivat puputytöt
+1F46F 1F3FB 200D 2640	tanssivat puputytöt: vaalea iho
+1F46F 1F3FC 200D 2640	tanssivat puputytöt: keskivaalea iho
+1F46F 1F3FD 200D 2640	tanssivat puputytöt: tummanvaalea iho
+1F46F 1F3FE 200D 2640	tanssivat puputytöt: keskitumma iho
+1F46F 1F3FF 200D 2640	tanssivat puputytöt: tumma iho
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FC	puputytöt: vaalea iho, keskivaalea iho
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FD	puputytöt: vaalea iho, tummanvaalea iho
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FE	puputytöt: vaalea iho, keskitumma iho
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FF	puputytöt: vaalea iho, tumma iho
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FB	puputytöt: keskivaalea iho, vaalea iho
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FD	puputytöt: keskivaalea iho, tummanvaalea iho
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FE	puputytöt: keskivaalea iho, keskitumma iho
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FF	puputytöt: keskivaalea iho, tumma iho
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FB	puputytöt: tummanvaalea iho, vaalea iho
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FC	puputytöt: tummanvaalea iho, keskivaalea iho
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FE	puputytöt: tummanvaalea iho, keskitumma iho
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FF	puputytöt: tummanvaalea iho, tumma iho
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FB	puputytöt: keskitumma iho, vaalea iho
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FC	puputytöt: keskitumma iho, keskivaalea iho
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FD	puputytöt: keskitumma iho, tummanvaalea iho
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FF	puputytöt: keskitumma iho, tumma iho
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FB	puputytöt: tumma iho, vaalea iho
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FC	puputytöt: tumma iho, keskivaalea iho
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FD	puputytöt: tumma iho, tummanvaalea iho
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FE	puputytöt: tumma iho, keskitumma iho
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FC	tanssivat pupupojat: vaalea iho, keskivaalea iho
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FD	tanssivat pupupojat: vaalea iho, tummanvaalea iho
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FE	tanssivat pupupojat: vaalea iho, keskitumma iho
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FF	tanssivat pupupojat: vaalea iho, tumma iho
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FB	tanssivat pupupojat: keskivaalea iho, vaalea iho
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FD	tanssivat pupupojat: keskivaalea iho, tummanvaalea iho
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FE	tanssivat pupupojat: keskivaalea iho, keskitumma iho
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FF	tanssivat pupupojat: keskivaalea iho, tumma iho
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FB	tanssivat pupupojat: tummanvaalea iho, vaalea iho
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FC	tanssivat pupupojat: tummanvaalea iho, keskivaalea iho
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FE	tanssivat pupupojat: tummanvaalea iho, keskitumma iho
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FF	tanssivat pupupojat: tummanvaalea iho, tumma iho
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FB	tanssivat pupupojat: keskitumma iho, vaalea iho
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FC	tanssivat pupupojat: keskitumma iho, keskivaalea iho
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FD	tanssivat pupupojat: keskitumma iho, tummanvaalea iho
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FF	tanssivat pupupojat: keskitumma iho, tumma iho
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FB	tanssivat pupupojat: tumma iho, vaalea iho
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FC	tanssivat pupupojat: tumma iho, keskivaalea iho
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FD	tanssivat pupupojat: tumma iho, tummanvaalea iho
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FE	tanssivat pupupojat: tumma iho, keskitumma iho
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FC	tanssivat puputytöt: vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FD	tanssivat puputytöt: vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FE	tanssivat puputytöt: vaalea iho, keskitumma iho
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FF	tanssivat puputytöt: vaalea iho, tumma iho
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FB	tanssivat puputytöt: keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FD	tanssivat puputytöt: keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FE	tanssivat puputytöt: keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FF	tanssivat puputytöt: keskivaalea iho, tumma iho
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FB	tanssivat puputytöt: tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FC	tanssivat puputytöt: tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FE	tanssivat puputytöt: tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FF	tanssivat puputytöt: tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FB	tanssivat puputytöt: keskitumma iho, vaalea iho
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FC	tanssivat puputytöt: keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FD	tanssivat puputytöt: keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FF	tanssivat puputytöt: keskitumma iho, tumma iho
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FB	tanssivat puputytöt: tumma iho, vaalea iho
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FC	tanssivat puputytöt: tumma iho, keskivaalea iho
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FD	tanssivat puputytöt: tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FE	tanssivat puputytöt: tumma iho, keskitumma iho
+1F9D6	henkilö saunassa
+1F9D6 1F3FB	henkilö saunassa: vaalea iho
+1F9D6 1F3FC	henkilö saunassa: keskivaalea iho
+1F9D6 1F3FD	henkilö saunassa: tummanvaalea iho
+1F9D6 1F3FE	henkilö saunassa: keskitumma iho
+1F9D6 1F3FF	henkilö saunassa: tumma iho
+1F9D6 200D 2642	mies saunassa
+1F9D6 1F3FB 200D 2642	mies saunassa: vaalea iho
+1F9D6 1F3FC 200D 2642	mies saunassa: keskivaalea iho
+1F9D6 1F3FD 200D 2642	mies saunassa: tummanvaalea iho
+1F9D6 1F3FE 200D 2642	mies saunassa: keskitumma iho
+1F9D6 1F3FF 200D 2642	mies saunassa: tumma iho
+1F9D6 200D 2640	nainen saunassa
+1F9D6 1F3FB 200D 2640	nainen saunassa: vaalea iho
+1F9D6 1F3FC 200D 2640	nainen saunassa: keskivaalea iho
+1F9D6 1F3FD 200D 2640	nainen saunassa: tummanvaalea iho
+1F9D6 1F3FE 200D 2640	nainen saunassa: keskitumma iho
+1F9D6 1F3FF 200D 2640	nainen saunassa: tumma iho
+1F9D7	kiipeilijä
+1F9D7 1F3FB	kiipeilijä: vaalea iho
+1F9D7 1F3FC	kiipeilijä: keskivaalea iho
+1F9D7 1F3FD	kiipeilijä: tummanvaalea iho
+1F9D7 1F3FE	kiipeilijä: keskitumma iho
+1F9D7 1F3FF	kiipeilijä: tumma iho
+1F9D7 200D 2642	mieskiipeilijä
+1F9D7 1F3FB 200D 2642	mieskiipeilijä: vaalea iho
+1F9D7 1F3FC 200D 2642	mieskiipeilijä: keskivaalea iho
+1F9D7 1F3FD 200D 2642	mieskiipeilijä: tummanvaalea iho
+1F9D7 1F3FE 200D 2642	mieskiipeilijä: keskitumma iho
+1F9D7 1F3FF 200D 2642	mieskiipeilijä: tumma iho
+1F9D7 200D 2640	naiskiipeilijä
+1F9D7 1F3FB 200D 2640	naiskiipeilijä: vaalea iho
+1F9D7 1F3FC 200D 2640	naiskiipeilijä: keskivaalea iho
+1F9D7 1F3FD 200D 2640	naiskiipeilijä: tummanvaalea iho
+1F9D7 1F3FE 200D 2640	naiskiipeilijä: keskitumma iho
+1F9D7 1F3FF 200D 2640	naiskiipeilijä: tumma iho
+1F93A	miekkailija
+1F3C7	ratsastus
+1F3C7 1F3FB	ratsastus: vaalea iho
+1F3C7 1F3FC	ratsastus: keskivaalea iho
+1F3C7 1F3FD	ratsastus: tummanvaalea iho
+1F3C7 1F3FE	ratsastus: keskitumma iho
+1F3C7 1F3FF	ratsastus: tumma iho
+26F7	hiihtäjä
+1F3C2	lumilautailija
+1F3C2 1F3FB	lumilautailija: vaalea iho
+1F3C2 1F3FC	lumilautailija: keskivaalea iho
+1F3C2 1F3FD	lumilautailija: tummanvaalea iho
+1F3C2 1F3FE	lumilautailija: keskitumma iho
+1F3C2 1F3FF	lumilautailija: tumma iho
+1F3CC	golfaaja
+1F3CC 1F3FB	golfaaja: vaalea iho
+1F3CC 1F3FC	golfaaja: keskivaalea iho
+1F3CC 1F3FD	golfaaja: tummanvaalea iho
+1F3CC 1F3FE	golfaaja: keskitumma iho
+1F3CC 1F3FF	golfaaja: tumma iho
+1F3CC 200D 2642	golfaajamies
+1F3CC 1F3FB 200D 2642	golfaajamies: vaalea iho
+1F3CC 1F3FC 200D 2642	golfaajamies: keskivaalea iho
+1F3CC 1F3FD 200D 2642	golfaajamies: tummanvaalea iho
+1F3CC 1F3FE 200D 2642	golfaajamies: keskitumma iho
+1F3CC 1F3FF 200D 2642	golfaajamies: tumma iho
+1F3CC 200D 2640	golfaajanainen
+1F3CC 1F3FB 200D 2640	golfaajanainen: vaalea iho
+1F3CC 1F3FC 200D 2640	golfaajanainen: keskivaalea iho
+1F3CC 1F3FD 200D 2640	golfaajanainen: tummanvaalea iho
+1F3CC 1F3FE 200D 2640	golfaajanainen: keskitumma iho
+1F3CC 1F3FF 200D 2640	golfaajanainen: tumma iho
+1F3C4	surffaaja
+1F3C4 1F3FB	surffaaja: vaalea iho
+1F3C4 1F3FC	surffaaja: keskivaalea iho
+1F3C4 1F3FD	surffaaja: tummanvaalea iho
+1F3C4 1F3FE	surffaaja: keskitumma iho
+1F3C4 1F3FF	surffaaja: tumma iho
+1F3C4 200D 2642	surffaajamies
+1F3C4 1F3FB 200D 2642	surffaajamies: vaalea iho
+1F3C4 1F3FC 200D 2642	surffaajamies: keskivaalea iho
+1F3C4 1F3FD 200D 2642	surffaajamies: tummanvaalea iho
+1F3C4 1F3FE 200D 2642	surffaajamies: keskitumma iho
+1F3C4 1F3FF 200D 2642	surffaajamies: tumma iho
+1F3C4 200D 2640	surffaajanainen
+1F3C4 1F3FB 200D 2640	surffaajanainen: vaalea iho
+1F3C4 1F3FC 200D 2640	surffaajanainen: keskivaalea iho
+1F3C4 1F3FD 200D 2640	surffaajanainen: tummanvaalea iho
+1F3C4 1F3FE 200D 2640	surffaajanainen: keskitumma iho
+1F3C4 1F3FF 200D 2640	surffaajanainen: tumma iho
+1F6A3	soutaja
+1F6A3 1F3FB	soutaja: vaalea iho
+1F6A3 1F3FC	soutaja: keskivaalea iho
+1F6A3 1F3FD	soutaja: tummanvaalea iho
+1F6A3 1F3FE	soutaja: keskitumma iho
+1F6A3 1F3FF	soutaja: tumma iho
+1F6A3 200D 2642	soutava mies
+1F6A3 1F3FB 200D 2642	soutava mies: vaalea iho
+1F6A3 1F3FC 200D 2642	soutava mies: keskivaalea iho
+1F6A3 1F3FD 200D 2642	soutava mies: tummanvaalea iho
+1F6A3 1F3FE 200D 2642	soutava mies: keskitumma iho
+1F6A3 1F3FF 200D 2642	soutava mies: tumma iho
+1F6A3 200D 2640	soutava nainen
+1F6A3 1F3FB 200D 2640	soutava nainen: vaalea iho
+1F6A3 1F3FC 200D 2640	soutava nainen: keskivaalea iho
+1F6A3 1F3FD 200D 2640	soutava nainen: tummanvaalea iho
+1F6A3 1F3FE 200D 2640	soutava nainen: keskitumma iho
+1F6A3 1F3FF 200D 2640	soutava nainen: tumma iho
+1F3CA	uimari
+1F3CA 1F3FB	uimari: vaalea iho
+1F3CA 1F3FC	uimari: keskivaalea iho
+1F3CA 1F3FD	uimari: tummanvaalea iho
+1F3CA 1F3FE	uimari: keskitumma iho
+1F3CA 1F3FF	uimari: tumma iho
+1F3CA 200D 2642	uiva mies
+1F3CA 1F3FB 200D 2642	uiva mies: vaalea iho
+1F3CA 1F3FC 200D 2642	uiva mies: keskivaalea iho
+1F3CA 1F3FD 200D 2642	uiva mies: tummanvaalea iho
+1F3CA 1F3FE 200D 2642	uiva mies: keskitumma iho
+1F3CA 1F3FF 200D 2642	uiva mies: tumma iho
+1F3CA 200D 2640	uiva nainen
+1F3CA 1F3FB 200D 2640	uiva nainen: vaalea iho
+1F3CA 1F3FC 200D 2640	uiva nainen: keskivaalea iho
+1F3CA 1F3FD 200D 2640	uiva nainen: tummanvaalea iho
+1F3CA 1F3FE 200D 2640	uiva nainen: keskitumma iho
+1F3CA 1F3FF 200D 2640	uiva nainen: tumma iho
+26F9	pallottelija
+26F9 1F3FB	pallottelija: vaalea iho
+26F9 1F3FC	pallottelija: keskivaalea iho
+26F9 1F3FD	pallottelija: tummanvaalea iho
+26F9 1F3FE	pallottelija: keskitumma iho
+26F9 1F3FF	pallottelija: tumma iho
+26F9 200D 2642	pallotteleva mies
+26F9 1F3FB 200D 2642	pallotteleva mies: vaalea iho
+26F9 1F3FC 200D 2642	pallotteleva mies: keskivaalea iho
+26F9 1F3FD 200D 2642	pallotteleva mies: tummanvaalea iho
+26F9 1F3FE 200D 2642	pallotteleva mies: keskitumma iho
+26F9 1F3FF 200D 2642	pallotteleva mies: tumma iho
+26F9 200D 2640	pallotteleva nainen
+26F9 1F3FB 200D 2640	pallotteleva nainen: vaalea iho
+26F9 1F3FC 200D 2640	pallotteleva nainen: keskivaalea iho
+26F9 1F3FD 200D 2640	pallotteleva nainen: tummanvaalea iho
+26F9 1F3FE 200D 2640	pallotteleva nainen: keskitumma iho
+26F9 1F3FF 200D 2640	pallotteleva nainen: tumma iho
+1F3CB	painonnostaja
+1F3CB 1F3FB	painonnostaja: vaalea iho
+1F3CB 1F3FC	painonnostaja: keskivaalea iho
+1F3CB 1F3FD	painonnostaja: tummanvaalea iho
+1F3CB 1F3FE	painonnostaja: keskitumma iho
+1F3CB 1F3FF	painonnostaja: tumma iho
+1F3CB 200D 2642	painonnostajamies
+1F3CB 1F3FB 200D 2642	painonnostajamies: vaalea iho
+1F3CB 1F3FC 200D 2642	painonnostajamies: keskivaalea iho
+1F3CB 1F3FD 200D 2642	painonnostajamies: tummanvaalea iho
+1F3CB 1F3FE 200D 2642	painonnostajamies: keskitumma iho
+1F3CB 1F3FF 200D 2642	painonnostajamies: tumma iho
+1F3CB 200D 2640	painonnostajanainen
+1F3CB 1F3FB 200D 2640	painonnostajanainen: vaalea iho
+1F3CB 1F3FC 200D 2640	painonnostajanainen: keskivaalea iho
+1F3CB 1F3FD 200D 2640	painonnostajanainen: tummanvaalea iho
+1F3CB 1F3FE 200D 2640	painonnostajanainen: keskitumma iho
+1F3CB 1F3FF 200D 2640	painonnostajanainen: tumma iho
+1F6B4	pyöräilijä
+1F6B4 1F3FB	pyöräilijä: vaalea iho
+1F6B4 1F3FC	pyöräilijä: keskivaalea iho
+1F6B4 1F3FD	pyöräilijä: tummanvaalea iho
+1F6B4 1F3FE	pyöräilijä: keskitumma iho
+1F6B4 1F3FF	pyöräilijä: tumma iho
+1F6B4 200D 2642	pyöräilevä mies
+1F6B4 1F3FB 200D 2642	pyöräilevä mies: vaalea iho
+1F6B4 1F3FC 200D 2642	pyöräilevä mies: keskivaalea iho
+1F6B4 1F3FD 200D 2642	pyöräilevä mies: tummanvaalea iho
+1F6B4 1F3FE 200D 2642	pyöräilevä mies: keskitumma iho
+1F6B4 1F3FF 200D 2642	pyöräilevä mies: tumma iho
+1F6B4 200D 2640	pyöräileva nainen
+1F6B4 1F3FB 200D 2640	pyöräileva nainen: vaalea iho
+1F6B4 1F3FC 200D 2640	pyöräileva nainen: keskivaalea iho
+1F6B4 1F3FD 200D 2640	pyöräileva nainen: tummanvaalea iho
+1F6B4 1F3FE 200D 2640	pyöräileva nainen: keskitumma iho
+1F6B4 1F3FF 200D 2640	pyöräileva nainen: tumma iho
+1F6B5	maastopyöräilijä
+1F6B5 1F3FB	maastopyöräilijä: vaalea iho
+1F6B5 1F3FC	maastopyöräilijä: keskivaalea iho
+1F6B5 1F3FD	maastopyöräilijä: tummanvaalea iho
+1F6B5 1F3FE	maastopyöräilijä: keskitumma iho
+1F6B5 1F3FF	maastopyöräilijä: tumma iho
+1F6B5 200D 2642	maastopyöräilevä mies
+1F6B5 1F3FB 200D 2642	maastopyöräilevä mies: vaalea iho
+1F6B5 1F3FC 200D 2642	maastopyöräilevä mies: keskivaalea iho
+1F6B5 1F3FD 200D 2642	maastopyöräilevä mies: tummanvaalea iho
+1F6B5 1F3FE 200D 2642	maastopyöräilevä mies: keskitumma iho
+1F6B5 1F3FF 200D 2642	maastopyöräilevä mies: tumma iho
+1F6B5 200D 2640	maastopyöräilevä nainen
+1F6B5 1F3FB 200D 2640	maastopyöräilevä nainen: vaalea iho
+1F6B5 1F3FC 200D 2640	maastopyöräilevä nainen: keskivaalea iho
+1F6B5 1F3FD 200D 2640	maastopyöräilevä nainen: tummanvaalea iho
+1F6B5 1F3FE 200D 2640	maastopyöräilevä nainen: keskitumma iho
+1F6B5 1F3FF 200D 2640	maastopyöräilevä nainen: tumma iho
+1F938	kärrynpyörä
+1F938 1F3FB	kärrynpyörä: vaalea iho
+1F938 1F3FC	kärrynpyörä: keskivaalea iho
+1F938 1F3FD	kärrynpyörä: tummanvaalea iho
+1F938 1F3FE	kärrynpyörä: keskitumma iho
+1F938 1F3FF	kärrynpyörä: tumma iho
+1F938 200D 2642	kärrynpyörää tekevä mies
+1F938 1F3FB 200D 2642	kärrynpyörää tekevä mies: vaalea iho
+1F938 1F3FC 200D 2642	kärrynpyörää tekevä mies: keskivaalea iho
+1F938 1F3FD 200D 2642	kärrynpyörää tekevä mies: tummanvaalea iho
+1F938 1F3FE 200D 2642	kärrynpyörää tekevä mies: keskitumma iho
+1F938 1F3FF 200D 2642	kärrynpyörää tekevä mies: tumma iho
+1F938 200D 2640	kärrynpyörää tekevä nainen
+1F938 1F3FB 200D 2640	kärrynpyörää tekevä nainen: vaalea iho
+1F938 1F3FC 200D 2640	kärrynpyörää tekevä nainen: keskivaalea iho
+1F938 1F3FD 200D 2640	kärrynpyörää tekevä nainen: tummanvaalea iho
+1F938 1F3FE 200D 2640	kärrynpyörää tekevä nainen: keskitumma iho
+1F938 1F3FF 200D 2640	kärrynpyörää tekevä nainen: tumma iho
+1F93C	painijat
+1F93C 1F3FB	painijat: vaalea iho
+1F93C 1F3FC	painijat: keskivaalea iho
+1F93C 1F3FD	painijat: tummanvaalea iho
+1F93C 1F3FE	painijat: keskitumma iho
+1F93C 1F3FF	painijat: tumma iho
+1F93C 200D 2642	painivat miehet
+1F93C 1F3FB 200D 2642	painivat miehet: vaalea iho
+1F93C 1F3FC 200D 2642	painivat miehet: keskivaalea iho
+1F93C 1F3FD 200D 2642	painivat miehet: tummanvaalea iho
+1F93C 1F3FE 200D 2642	painivat miehet: keskitumma iho
+1F93C 1F3FF 200D 2642	painivat miehet: tumma iho
+1F93C 200D 2640	painivat naiset
+1F93C 1F3FB 200D 2640	painivat naiset: vaalea iho
+1F93C 1F3FC 200D 2640	painivat naiset: keskivaalea iho
+1F93C 1F3FD 200D 2640	painivat naiset: tummanvaalea iho
+1F93C 1F3FE 200D 2640	painivat naiset: keskitumma iho
+1F93C 1F3FF 200D 2640	painivat naiset: tumma iho
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FC	painijat: vaalea iho, keskivaalea iho
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FD	painijat: vaalea iho, tummanvaalea iho
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FE	painijat: vaalea iho, keskitumma iho
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FF	painijat: vaalea iho, tumma iho
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FB	painijat: keskivaalea iho, vaalea iho
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FD	painijat: keskivaalea iho, tummanvaalea iho
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FE	painijat: keskivaalea iho, keskitumma iho
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FF	painijat: keskivaalea iho, tumma iho
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FB	painijat: tummanvaalea iho, vaalea iho
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FC	painijat: tummanvaalea iho, keskivaalea iho
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FE	painijat: tummanvaalea iho, keskitumma iho
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FF	painijat: tummanvaalea iho, tumma iho
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FB	painijat: keskitumma iho, vaalea iho
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FC	painijat: keskitumma iho, keskivaalea iho
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FD	painijat: keskitumma iho, tummanvaalea iho
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FF	painijat: keskitumma iho, tumma iho
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FB	painijat: tumma iho, vaalea iho
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FC	painijat: tumma iho, keskivaalea iho
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FD	painijat: tumma iho, tummanvaalea iho
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FE	painijat: tumma iho, keskitumma iho
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FC	painivat miehet: vaalea iho, keskivaalea iho
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FD	painivat miehet: vaalea iho, tummanvaalea iho
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FE	painivat miehet: vaalea iho, keskitumma iho
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FF	painivat miehet: vaalea iho, tumma iho
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FB	painivat miehet: keskivaalea iho, vaalea iho
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FD	painivat miehet: keskivaalea iho, tummanvaalea iho
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FE	painivat miehet: keskivaalea iho, keskitumma iho
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FF	painivat miehet: keskivaalea iho, tumma iho
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FB	painivat miehet: tummanvaalea iho, vaalea iho
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FC	painivat miehet: tummanvaalea iho, keskivaalea iho
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FE	painivat miehet: tummanvaalea iho, keskitumma iho
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FF	painivat miehet: tummanvaalea iho, tumma iho
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FB	painivat miehet: keskitumma iho, vaalea iho
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FC	painivat miehet: keskitumma iho, keskivaalea iho
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FD	painivat miehet: keskitumma iho, tummanvaalea iho
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FF	painivat miehet: keskitumma iho, tumma iho
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FB	painivat miehet: tumma iho, vaalea iho
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FC	painivat miehet: tumma iho, keskivaalea iho
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FD	painivat miehet: tumma iho, tummanvaalea iho
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FE	painivat miehet: tumma iho, keskitumma iho
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FC	painivat naiset: vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FD	painivat naiset: vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FE	painivat naiset: vaalea iho, keskitumma iho
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FF	painivat naiset: vaalea iho, tumma iho
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FB	painivat naiset: keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FD	painivat naiset: keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FE	painivat naiset: keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FF	painivat naiset: keskivaalea iho, tumma iho
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FB	painivat naiset: tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FC	painivat naiset: tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FE	painivat naiset: tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FF	painivat naiset: tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FB	painivat naiset: keskitumma iho, vaalea iho
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FC	painivat naiset: keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FD	painivat naiset: keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FF	painivat naiset: keskitumma iho, tumma iho
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FB	painivat naiset: tumma iho, vaalea iho
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FC	painivat naiset: tumma iho, keskivaalea iho
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FD	painivat naiset: tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FE	painivat naiset: tumma iho, keskitumma iho
+1F93D	vesipalloilija
+1F93D 1F3FB	vesipalloilija: vaalea iho
+1F93D 1F3FC	vesipalloilija: keskivaalea iho
+1F93D 1F3FD	vesipalloilija: tummanvaalea iho
+1F93D 1F3FE	vesipalloilija: keskitumma iho
+1F93D 1F3FF	vesipalloilija: tumma iho
+1F93D 200D 2642	vesipalloa pelaava mies
+1F93D 1F3FB 200D 2642	vesipalloa pelaava mies: vaalea iho
+1F93D 1F3FC 200D 2642	vesipalloa pelaava mies: keskivaalea iho
+1F93D 1F3FD 200D 2642	vesipalloa pelaava mies: tummanvaalea iho
+1F93D 1F3FE 200D 2642	vesipalloa pelaava mies: keskitumma iho
+1F93D 1F3FF 200D 2642	vesipalloa pelaava mies: tumma iho
+1F93D 200D 2640	vesipalloa pelaava nainen
+1F93D 1F3FB 200D 2640	vesipalloa pelaava nainen: vaalea iho
+1F93D 1F3FC 200D 2640	vesipalloa pelaava nainen: keskivaalea iho
+1F93D 1F3FD 200D 2640	vesipalloa pelaava nainen: tummanvaalea iho
+1F93D 1F3FE 200D 2640	vesipalloa pelaava nainen: keskitumma iho
+1F93D 1F3FF 200D 2640	vesipalloa pelaava nainen: tumma iho
+1F93E	käsipalloilija
+1F93E 1F3FB	käsipalloilija: vaalea iho
+1F93E 1F3FC	käsipalloilija: keskivaalea iho
+1F93E 1F3FD	käsipalloilija: tummanvaalea iho
+1F93E 1F3FE	käsipalloilija: keskitumma iho
+1F93E 1F3FF	käsipalloilija: tumma iho
+1F93E 200D 2642	käsipalloa pelaava mies
+1F93E 1F3FB 200D 2642	käsipalloa pelaava mies: vaalea iho
+1F93E 1F3FC 200D 2642	käsipalloa pelaava mies: keskivaalea iho
+1F93E 1F3FD 200D 2642	käsipalloa pelaava mies: tummanvaalea iho
+1F93E 1F3FE 200D 2642	käsipalloa pelaava mies: keskitumma iho
+1F93E 1F3FF 200D 2642	käsipalloa pelaava mies: tumma iho
+1F93E 200D 2640	käsipalloa pelaava nainen
+1F93E 1F3FB 200D 2640	käsipalloa pelaava nainen: vaalea iho
+1F93E 1F3FC 200D 2640	käsipalloa pelaava nainen: keskivaalea iho
+1F93E 1F3FD 200D 2640	käsipalloa pelaava nainen: tummanvaalea iho
+1F93E 1F3FE 200D 2640	käsipalloa pelaava nainen: keskitumma iho
+1F93E 1F3FF 200D 2640	käsipalloa pelaava nainen: tumma iho
+1F939	jongleeraaja
+1F939 1F3FB	jongleeraaja: vaalea iho
+1F939 1F3FC	jongleeraaja: keskivaalea iho
+1F939 1F3FD	jongleeraaja: tummanvaalea iho
+1F939 1F3FE	jongleeraaja: keskitumma iho
+1F939 1F3FF	jongleeraaja: tumma iho
+1F939 200D 2642	jongleeraava mies
+1F939 1F3FB 200D 2642	jongleeraava mies: vaalea iho
+1F939 1F3FC 200D 2642	jongleeraava mies: keskivaalea iho
+1F939 1F3FD 200D 2642	jongleeraava mies: tummanvaalea iho
+1F939 1F3FE 200D 2642	jongleeraava mies: keskitumma iho
+1F939 1F3FF 200D 2642	jongleeraava mies: tumma iho
+1F939 200D 2640	jongleeraava nainen
+1F939 1F3FB 200D 2640	jongleeraava nainen: vaalea iho
+1F939 1F3FC 200D 2640	jongleeraava nainen: keskivaalea iho
+1F939 1F3FD 200D 2640	jongleeraava nainen: tummanvaalea iho
+1F939 1F3FE 200D 2640	jongleeraava nainen: keskitumma iho
+1F939 1F3FF 200D 2640	jongleeraava nainen: tumma iho
+1F9D8	henkilö lootusasennossa
+1F9D8 1F3FB	henkilö lootusasennossa: vaalea iho
+1F9D8 1F3FC	henkilö lootusasennossa: keskivaalea iho
+1F9D8 1F3FD	henkilö lootusasennossa: tummanvaalea iho
+1F9D8 1F3FE	henkilö lootusasennossa: keskitumma iho
+1F9D8 1F3FF	henkilö lootusasennossa: tumma iho
+1F9D8 200D 2642	mies lootusasennossa
+1F9D8 1F3FB 200D 2642	mies lootusasennossa: vaalea iho
+1F9D8 1F3FC 200D 2642	mies lootusasennossa: keskivaalea iho
+1F9D8 1F3FD 200D 2642	mies lootusasennossa: tummanvaalea iho
+1F9D8 1F3FE 200D 2642	mies lootusasennossa: keskitumma iho
+1F9D8 1F3FF 200D 2642	mies lootusasennossa: tumma iho
+1F9D8 200D 2640	nainen lootusasennossa
+1F9D8 1F3FB 200D 2640	nainen lootusasennossa: vaalea iho
+1F9D8 1F3FC 200D 2640	nainen lootusasennossa: keskivaalea iho
+1F9D8 1F3FD 200D 2640	nainen lootusasennossa: tummanvaalea iho
+1F9D8 1F3FE 200D 2640	nainen lootusasennossa: keskitumma iho
+1F9D8 1F3FF 200D 2640	nainen lootusasennossa: tumma iho
+1F6C0	kylpijä
+1F6C0 1F3FB	kylpijä: vaalea iho
+1F6C0 1F3FC	kylpijä: keskivaalea iho
+1F6C0 1F3FD	kylpijä: tummanvaalea iho
+1F6C0 1F3FE	kylpijä: keskitumma iho
+1F6C0 1F3FF	kylpijä: tumma iho
+1F6CC	nukkuja
+1F6CC 1F3FB	nukkuja: vaalea iho
+1F6CC 1F3FC	nukkuja: keskivaalea iho
+1F6CC 1F3FD	nukkuja: tummanvaalea iho
+1F6CC 1F3FE	nukkuja: keskitumma iho
+1F6CC 1F3FF	nukkuja: tumma iho
+1F9D1 200D 1F91D 200D 1F9D1	ihmiset käsi kädessä
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FB	ihmiset käsi kädessä: vaalea iho
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FC	ihmiset käsi kädessä: vaalea iho, keskivaalea iho
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FD	ihmiset käsi kädessä: vaalea iho, tummanvaalea iho
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FE	ihmiset käsi kädessä: vaalea iho, keskitumma iho
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FF	ihmiset käsi kädessä: vaalea iho, tumma iho
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FB	ihmiset käsi kädessä: keskivaalea iho, vaalea iho
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FC	ihmiset käsi kädessä: keskivaalea iho
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FD	ihmiset käsi kädessä: keskivaalea iho, tummanvaalea iho
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FE	ihmiset käsi kädessä: keskivaalea iho, keskitumma iho
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FF	ihmiset käsi kädessä: keskivaalea iho, tumma iho
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FB	ihmiset käsi kädessä: tummanvaalea iho, vaalea iho
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FC	ihmiset käsi kädessä: tummanvaalea iho, keskivaalea iho
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FD	ihmiset käsi kädessä: tummanvaalea iho
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FE	ihmiset käsi kädessä: tummanvaalea iho, keskitumma iho
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FF	ihmiset käsi kädessä: tummanvaalea iho, tumma iho
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FB	ihmiset käsi kädessä: keskitumma iho, vaalea iho
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FC	ihmiset käsi kädessä: keskitumma iho, keskivaalea iho
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FD	ihmiset käsi kädessä: keskitumma iho, tummanvaalea iho
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FE	ihmiset käsi kädessä: keskitumma iho
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FF	ihmiset käsi kädessä: keskitumma iho, tumma iho
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FB	ihmiset käsi kädessä: tumma iho, vaalea iho
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FC	ihmiset käsi kädessä: tumma iho, keskivaalea iho
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FD	ihmiset käsi kädessä: tumma iho, tummanvaalea iho
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FE	ihmiset käsi kädessä: tumma iho, keskitumma iho
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FF	ihmiset käsi kädessä: tumma iho
+1F46D	kaksi naista käsi kädessä
+1F46D 1F3FB	kaksi naista käsi kädessä: vaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FC	kaksi naista käsi kädessä: vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FD	kaksi naista käsi kädessä: vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FE	kaksi naista käsi kädessä: vaalea iho, keskitumma iho
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FF	kaksi naista käsi kädessä: vaalea iho, tumma iho
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FB	kaksi naista käsi kädessä: keskivaalea iho, vaalea iho
+1F46D 1F3FC	kaksi naista käsi kädessä: keskivaalea iho
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FD	kaksi naista käsi kädessä: keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FE	kaksi naista käsi kädessä: keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FF	kaksi naista käsi kädessä: keskivaalea iho, tumma iho
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FB	kaksi naista käsi kädessä: tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FC	kaksi naista käsi kädessä: tummanvaalea iho, keskivaalea iho
+1F46D 1F3FD	kaksi naista käsi kädessä: tummanvaalea iho
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FE	kaksi naista käsi kädessä: tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FF	kaksi naista käsi kädessä: tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FB	kaksi naista käsi kädessä: keskitumma iho, vaalea iho
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FC	kaksi naista käsi kädessä: keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FD	kaksi naista käsi kädessä: keskitumma iho, tummanvaalea iho
+1F46D 1F3FE	kaksi naista käsi kädessä: keskitumma iho
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FF	kaksi naista käsi kädessä: keskitumma iho, tumma iho
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FB	kaksi naista käsi kädessä: tumma iho, vaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FC	kaksi naista käsi kädessä: tumma iho, keskivaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FD	kaksi naista käsi kädessä: tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FE	kaksi naista käsi kädessä: tumma iho, keskitumma iho
+1F46D 1F3FF	kaksi naista käsi kädessä: tumma iho
+1F46B	mies ja nainen käsi kädessä
+1F46B 1F3FB	mies ja nainen käsi kädessä: vaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FC	mies ja nainen käsi kädessä: vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FD	mies ja nainen käsi kädessä: vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FE	mies ja nainen käsi kädessä: vaalea iho, keskitumma iho
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FF	mies ja nainen käsi kädessä: vaalea iho, tumma iho
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FB	mies ja nainen käsi kädessä: keskivaalea iho, vaalea iho
+1F46B 1F3FC	mies ja nainen käsi kädessä: keskivaalea iho
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FD	mies ja nainen käsi kädessä: keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FE	mies ja nainen käsi kädessä: keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FF	mies ja nainen käsi kädessä: keskivaalea iho, tumma iho
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FB	mies ja nainen käsi kädessä: tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FC	mies ja nainen käsi kädessä: tummanvaalea iho, keskivaalea iho
+1F46B 1F3FD	mies ja nainen käsi kädessä: tummanvaalea iho
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FE	mies ja nainen käsi kädessä: tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FF	mies ja nainen käsi kädessä: tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FB	mies ja nainen käsi kädessä: keskitumma iho, vaalea iho
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FC	mies ja nainen käsi kädessä: keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FD	mies ja nainen käsi kädessä: keskitumma iho, tummanvaalea iho
+1F46B 1F3FE	mies ja nainen käsi kädessä: keskitumma iho
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FF	mies ja nainen käsi kädessä: keskitumma iho, tumma iho
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FB	mies ja nainen käsi kädessä: tumma iho, vaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FC	mies ja nainen käsi kädessä: tumma iho, keskivaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FD	mies ja nainen käsi kädessä: tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FE	mies ja nainen käsi kädessä: tumma iho, keskitumma iho
+1F46B 1F3FF	mies ja nainen käsi kädessä: tumma iho
+1F46C	kaksi miestä käsi kädessä
+1F46C 1F3FB	kaksi miestä käsi kädessä: vaalea iho
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FC	kaksi miestä käsi kädessä: vaalea iho, keskivaalea iho
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FD	kaksi miestä käsi kädessä: vaalea iho, tummanvaalea iho
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FE	kaksi miestä käsi kädessä: vaalea iho, keskitumma iho
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FF	kaksi miestä käsi kädessä: vaalea iho, tumma iho
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FB	kaksi miestä käsi kädessä: keskivaalea iho, vaalea iho
+1F46C 1F3FC	kaksi miestä käsi kädessä: keskivaalea iho
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FD	kaksi miestä käsi kädessä: keskivaalea iho, tummanvaalea iho
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FE	kaksi miestä käsi kädessä: keskivaalea iho, keskitumma iho
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FF	kaksi miestä käsi kädessä: keskivaalea iho, tumma iho
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FB	kaksi miestä käsi kädessä: tummanvaalea iho, vaalea iho
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FC	kaksi miestä käsi kädessä: tummanvaalea iho, keskivaalea iho
+1F46C 1F3FD	kaksi miestä käsi kädessä: tummanvaalea iho
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FE	kaksi miestä käsi kädessä: tummanvaalea iho, keskitumma iho
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FF	kaksi miestä käsi kädessä: tummanvaalea iho, tumma iho
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FB	kaksi miestä käsi kädessä: keskitumma iho, vaalea iho
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FC	kaksi miestä käsi kädessä: keskitumma iho, keskivaalea iho
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FD	kaksi miestä käsi kädessä: keskitumma iho, tummanvaalea iho
+1F46C 1F3FE	kaksi miestä käsi kädessä: keskitumma iho
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FF	kaksi miestä käsi kädessä: keskitumma iho, tumma iho
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FB	kaksi miestä käsi kädessä: tumma iho, vaalea iho
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FC	kaksi miestä käsi kädessä: tumma iho, keskivaalea iho
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FD	kaksi miestä käsi kädessä: tumma iho, tummanvaalea iho
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FE	kaksi miestä käsi kädessä: tumma iho, keskitumma iho
+1F46C 1F3FF	kaksi miestä käsi kädessä: tumma iho
+1F48F	pusu
+1F48F 1F3FB	pusu: vaalea iho
+1F48F 1F3FC	pusu: keskivaalea iho
+1F48F 1F3FD	pusu: tummanvaalea iho
+1F48F 1F3FE	pusu: keskitumma iho
+1F48F 1F3FF	pusu: tumma iho
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pusu: aikuinen, aikuinen, vaalea iho, keskivaalea iho
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pusu: aikuinen, aikuinen, vaalea iho, tummanvaalea iho
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pusu: aikuinen, aikuinen, vaalea iho, keskitumma iho
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pusu: aikuinen, aikuinen, vaalea iho, tumma iho
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pusu: aikuinen, aikuinen, keskivaalea iho, vaalea iho
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pusu: aikuinen, aikuinen, keskivaalea iho, tummanvaalea iho
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pusu: aikuinen, aikuinen, keskivaalea iho, keskitumma iho
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pusu: aikuinen, aikuinen, keskivaalea iho, tumma iho
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pusu: aikuinen, aikuinen, tummanvaalea iho, vaalea iho
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pusu: aikuinen, aikuinen, tummanvaalea iho, keskivaalea iho
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pusu: aikuinen, aikuinen, tummanvaalea iho, keskitumma iho
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pusu: aikuinen, aikuinen, tummanvaalea iho, tumma iho
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pusu: aikuinen, aikuinen, keskitumma iho, vaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pusu: aikuinen, aikuinen, keskitumma iho, keskivaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pusu: aikuinen, aikuinen, keskitumma iho, tummanvaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	pusu: aikuinen, aikuinen, keskitumma iho, tumma iho
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	pusu: aikuinen, aikuinen, tumma iho, vaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	pusu: aikuinen, aikuinen, tumma iho, keskivaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	pusu: aikuinen, aikuinen, tumma iho, tummanvaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	pusu: aikuinen, aikuinen, tumma iho, keskitumma iho
+1F469 200D 2764 200D 1F48B 200D 1F468	pusu: nainen, mies
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: nainen, mies, vaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: nainen, mies, vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: nainen, mies, vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: nainen, mies, vaalea iho, keskitumma iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: nainen, mies, vaalea iho, tumma iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: nainen, mies, keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: nainen, mies, keskivaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: nainen, mies, keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: nainen, mies, keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: nainen, mies, keskivaalea iho, tumma iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: nainen, mies, tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: nainen, mies, tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: nainen, mies, tummanvaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: nainen, mies, tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: nainen, mies, tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: nainen, mies, keskitumma iho, vaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: nainen, mies, keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: nainen, mies, keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: nainen, mies, keskitumma iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: nainen, mies, keskitumma iho, tumma iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: nainen, mies, tumma iho, vaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: nainen, mies, tumma iho, keskivaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: nainen, mies, tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: nainen, mies, tumma iho, keskitumma iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: nainen, mies, tumma iho
+1F468 200D 2764 200D 1F48B 200D 1F468	pusu: mies, mies
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: mies, mies, vaalea iho
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: mies, mies, vaalea iho, keskivaalea iho
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: mies, mies, vaalea iho, tummanvaalea iho
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: mies, mies, vaalea iho, keskitumma iho
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: mies, mies, vaalea iho, tumma iho
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: mies, mies, keskivaalea iho, vaalea iho
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: mies, mies, keskivaalea iho
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: mies, mies, keskivaalea iho, tummanvaalea iho
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: mies, mies, keskivaalea iho, keskitumma iho
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: mies, mies, keskivaalea iho, tumma iho
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: mies, mies, tummanvaalea iho, vaalea iho
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: mies, mies, tummanvaalea iho, keskivaalea iho
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: mies, mies, tummanvaalea iho
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: mies, mies, tummanvaalea iho, keskitumma iho
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: mies, mies, tummanvaalea iho, tumma iho
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: mies, mies, keskitumma iho, vaalea iho
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: mies, mies, keskitumma iho, keskivaalea iho
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: mies, mies, keskitumma iho, tummanvaalea iho
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: mies, mies, keskitumma iho
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: mies, mies, keskitumma iho, tumma iho
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	pusu: mies, mies, tumma iho, vaalea iho
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	pusu: mies, mies, tumma iho, keskivaalea iho
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	pusu: mies, mies, tumma iho, tummanvaalea iho
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	pusu: mies, mies, tumma iho, keskitumma iho
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	pusu: mies, mies, tumma iho
+1F469 200D 2764 200D 1F48B 200D 1F469	pusu: nainen, nainen
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FB	pusu: nainen, nainen, vaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FC	pusu: nainen, nainen, vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FD	pusu: nainen, nainen, vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FE	pusu: nainen, nainen, vaalea iho, keskitumma iho
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FF	pusu: nainen, nainen, vaalea iho, tumma iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FB	pusu: nainen, nainen, keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FC	pusu: nainen, nainen, keskivaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FD	pusu: nainen, nainen, keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FE	pusu: nainen, nainen, keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FF	pusu: nainen, nainen, keskivaalea iho, tumma iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FB	pusu: nainen, nainen, tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FC	pusu: nainen, nainen, tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FD	pusu: nainen, nainen, tummanvaalea iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FE	pusu: nainen, nainen, tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FF	pusu: nainen, nainen, tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FB	pusu: nainen, nainen, keskitumma iho, vaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FC	pusu: nainen, nainen, keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FD	pusu: nainen, nainen, keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FE	pusu: nainen, nainen, keskitumma iho
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FF	pusu: nainen, nainen, keskitumma iho, tumma iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FB	pusu: nainen, nainen, tumma iho, vaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FC	pusu: nainen, nainen, tumma iho, keskivaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FD	pusu: nainen, nainen, tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FE	pusu: nainen, nainen, tumma iho, keskitumma iho
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FF	pusu: nainen, nainen, tumma iho
+1F491	pariskunta ja sydän
+1F491 1F3FB	pariskunta ja sydän: vaalea iho
+1F491 1F3FC	pariskunta ja sydän: keskivaalea iho
+1F491 1F3FD	pariskunta ja sydän: tummanvaalea iho
+1F491 1F3FE	pariskunta ja sydän: keskitumma iho
+1F491 1F3FF	pariskunta ja sydän: tumma iho
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FC	pariskunta ja sydän: aikuinen, aikuinen, vaalea iho, keskivaalea iho
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FD	pariskunta ja sydän: aikuinen, aikuinen, vaalea iho, tummanvaalea iho
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FE	pariskunta ja sydän: aikuinen, aikuinen, vaalea iho, keskitumma iho
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FF	pariskunta ja sydän: aikuinen, aikuinen, vaalea iho, tumma iho
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FB	pariskunta ja sydän: aikuinen, aikuinen, keskivaalea iho, vaalea iho
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FD	pariskunta ja sydän: aikuinen, aikuinen, keskivaalea iho, tummanvaalea iho
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FE	pariskunta ja sydän: aikuinen, aikuinen, keskivaalea iho, keskitumma iho
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FF	pariskunta ja sydän: aikuinen, aikuinen, keskivaalea iho, tumma iho
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FB	pariskunta ja sydän: aikuinen, aikuinen, tummanvaalea iho, vaalea iho
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FC	pariskunta ja sydän: aikuinen, aikuinen, tummanvaalea iho, keskivaalea iho
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FE	pariskunta ja sydän: aikuinen, aikuinen, tummanvaalea iho, keskitumma iho
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FF	pariskunta ja sydän: aikuinen, aikuinen, tummanvaalea iho, tumma iho
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FB	pariskunta ja sydän: aikuinen, aikuinen, keskitumma iho, vaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FC	pariskunta ja sydän: aikuinen, aikuinen, keskitumma iho, keskivaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FD	pariskunta ja sydän: aikuinen, aikuinen, keskitumma iho, tummanvaalea iho
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FF	pariskunta ja sydän: aikuinen, aikuinen, keskitumma iho, tumma iho
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FB	pariskunta ja sydän: aikuinen, aikuinen, tumma iho, vaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FC	pariskunta ja sydän: aikuinen, aikuinen, tumma iho, keskivaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FD	pariskunta ja sydän: aikuinen, aikuinen, tumma iho, tummanvaalea iho
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FE	pariskunta ja sydän: aikuinen, aikuinen, tumma iho, keskitumma iho
+1F469 200D 2764 200D 1F468	pariskunta ja sydän: nainen, mies
+1F469 1F3FB 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: nainen, mies, vaalea iho
+1F469 1F3FB 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: nainen, mies, vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: nainen, mies, vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: nainen, mies, vaalea iho, keskitumma iho
+1F469 1F3FB 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: nainen, mies, vaalea iho, tumma iho
+1F469 1F3FC 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: nainen, mies, keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: nainen, mies, keskivaalea iho
+1F469 1F3FC 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: nainen, mies, keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: nainen, mies, keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: nainen, mies, keskivaalea iho, tumma iho
+1F469 1F3FD 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: nainen, mies, tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: nainen, mies, tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: nainen, mies, tummanvaalea iho
+1F469 1F3FD 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: nainen, mies, tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: nainen, mies, tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: nainen, mies, keskitumma iho, vaalea iho
+1F469 1F3FE 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: nainen, mies, keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: nainen, mies, keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: nainen, mies, keskitumma iho
+1F469 1F3FE 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: nainen, mies, keskitumma iho, tumma iho
+1F469 1F3FF 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: nainen, mies, tumma iho, vaalea iho
+1F469 1F3FF 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: nainen, mies, tumma iho, keskivaalea iho
+1F469 1F3FF 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: nainen, mies, tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: nainen, mies, tumma iho, keskitumma iho
+1F469 1F3FF 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: nainen, mies, tumma iho
+1F468 200D 2764 200D 1F468	pariskunta ja sydän: mies, mies
+1F468 1F3FB 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: mies, mies, vaalea iho
+1F468 1F3FB 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: mies, mies, vaalea iho, keskivaalea iho
+1F468 1F3FB 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: mies, mies, vaalea iho, tummanvaalea iho
+1F468 1F3FB 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: mies, mies, vaalea iho, keskitumma iho
+1F468 1F3FB 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: mies, mies, vaalea iho, tumma iho
+1F468 1F3FC 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: mies, mies, keskivaalea iho, vaalea iho
+1F468 1F3FC 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: mies, mies, keskivaalea iho
+1F468 1F3FC 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: mies, mies, keskivaalea iho, tummanvaalea iho
+1F468 1F3FC 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: mies, mies, keskivaalea iho, keskitumma iho
+1F468 1F3FC 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: mies, mies, keskivaalea iho, tumma iho
+1F468 1F3FD 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: mies, mies, tummanvaalea iho, vaalea iho
+1F468 1F3FD 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: mies, mies, tummanvaalea iho, keskivaalea iho
+1F468 1F3FD 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: mies, mies, tummanvaalea iho
+1F468 1F3FD 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: mies, mies, tummanvaalea iho, keskitumma iho
+1F468 1F3FD 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: mies, mies, tummanvaalea iho, tumma iho
+1F468 1F3FE 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: mies, mies, keskitumma iho, vaalea iho
+1F468 1F3FE 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: mies, mies, keskitumma iho, keskivaalea iho
+1F468 1F3FE 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: mies, mies, keskitumma iho, tummanvaalea iho
+1F468 1F3FE 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: mies, mies, keskitumma iho
+1F468 1F3FE 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: mies, mies, keskitumma iho, tumma iho
+1F468 1F3FF 200D 2764 200D 1F468 1F3FB	pariskunta ja sydän: mies, mies, tumma iho, vaalea iho
+1F468 1F3FF 200D 2764 200D 1F468 1F3FC	pariskunta ja sydän: mies, mies, tumma iho, keskivaalea iho
+1F468 1F3FF 200D 2764 200D 1F468 1F3FD	pariskunta ja sydän: mies, mies, tumma iho, tummanvaalea iho
+1F468 1F3FF 200D 2764 200D 1F468 1F3FE	pariskunta ja sydän: mies, mies, tumma iho, keskitumma iho
+1F468 1F3FF 200D 2764 200D 1F468 1F3FF	pariskunta ja sydän: mies, mies, tumma iho
+1F469 200D 2764 200D 1F469	pariskunta ja sydän: nainen, nainen
+1F469 1F3FB 200D 2764 200D 1F469 1F3FB	pariskunta ja sydän: nainen, nainen, vaalea iho
+1F469 1F3FB 200D 2764 200D 1F469 1F3FC	pariskunta ja sydän: nainen, nainen, vaalea iho, keskivaalea iho
+1F469 1F3FB 200D 2764 200D 1F469 1F3FD	pariskunta ja sydän: nainen, nainen, vaalea iho, tummanvaalea iho
+1F469 1F3FB 200D 2764 200D 1F469 1F3FE	pariskunta ja sydän: nainen, nainen, vaalea iho, keskitumma iho
+1F469 1F3FB 200D 2764 200D 1F469 1F3FF	pariskunta ja sydän: nainen, nainen, vaalea iho, tumma iho
+1F469 1F3FC 200D 2764 200D 1F469 1F3FB	pariskunta ja sydän: nainen, nainen, keskivaalea iho, vaalea iho
+1F469 1F3FC 200D 2764 200D 1F469 1F3FC	pariskunta ja sydän: nainen, nainen, keskivaalea iho
+1F469 1F3FC 200D 2764 200D 1F469 1F3FD	pariskunta ja sydän: nainen, nainen, keskivaalea iho, tummanvaalea iho
+1F469 1F3FC 200D 2764 200D 1F469 1F3FE	pariskunta ja sydän: nainen, nainen, keskivaalea iho, keskitumma iho
+1F469 1F3FC 200D 2764 200D 1F469 1F3FF	pariskunta ja sydän: nainen, nainen, keskivaalea iho, tumma iho
+1F469 1F3FD 200D 2764 200D 1F469 1F3FB	pariskunta ja sydän: nainen, nainen, tummanvaalea iho, vaalea iho
+1F469 1F3FD 200D 2764 200D 1F469 1F3FC	pariskunta ja sydän: nainen, nainen, tummanvaalea iho, keskivaalea iho
+1F469 1F3FD 200D 2764 200D 1F469 1F3FD	pariskunta ja sydän: nainen, nainen, tummanvaalea iho
+1F469 1F3FD 200D 2764 200D 1F469 1F3FE	pariskunta ja sydän: nainen, nainen, tummanvaalea iho, keskitumma iho
+1F469 1F3FD 200D 2764 200D 1F469 1F3FF	pariskunta ja sydän: nainen, nainen, tummanvaalea iho, tumma iho
+1F469 1F3FE 200D 2764 200D 1F469 1F3FB	pariskunta ja sydän: nainen, nainen, keskitumma iho, vaalea iho
+1F469 1F3FE 200D 2764 200D 1F469 1F3FC	pariskunta ja sydän: nainen, nainen, keskitumma iho, keskivaalea iho
+1F469 1F3FE 200D 2764 200D 1F469 1F3FD	pariskunta ja sydän: nainen, nainen, keskitumma iho, tummanvaalea iho
+1F469 1F3FE 200D 2764 200D 1F469 1F3FE	pariskunta ja sydän: nainen, nainen, keskitumma iho
+1F469 1F3FE 200D 2764 200D 1F469 1F3FF	pariskunta ja sydän: nainen, nainen, keskitumma iho, tumma iho
+1F469 1F3FF 200D 2764 200D 1F469 1F3FB	pariskunta ja sydän: nainen, nainen, tumma iho, vaalea iho
+1F469 1F3FF 200D 2764 200D 1F469 1F3FC	pariskunta ja sydän: nainen, nainen, tumma iho, keskivaalea iho
+1F469 1F3FF 200D 2764 200D 1F469 1F3FD	pariskunta ja sydän: nainen, nainen, tumma iho, tummanvaalea iho
+1F469 1F3FF 200D 2764 200D 1F469 1F3FE	pariskunta ja sydän: nainen, nainen, tumma iho, keskitumma iho
+1F469 1F3FF 200D 2764 200D 1F469 1F3FF	pariskunta ja sydän: nainen, nainen, tumma iho
+1F468 200D 1F469 200D 1F466	perhe: mies, nainen, poika
+1F468 200D 1F469 200D 1F467	perhe: mies, nainen, tyttö
+1F468 200D 1F469 200D 1F467 200D 1F466	perhe: mies, nainen, tyttö, poika
+1F468 200D 1F469 200D 1F466 200D 1F466	perhe: mies, nainen, poika, poika
+1F468 200D 1F469 200D 1F467 200D 1F467	perhe: mies, nainen, tyttö, tyttö
+1F468 200D 1F468 200D 1F466	perhe: mies, mies, poika
+1F468 200D 1F468 200D 1F467	perhe: mies, mies, tyttö
+1F468 200D 1F468 200D 1F467 200D 1F466	perhe: mies, mies, tyttö, poika
+1F468 200D 1F468 200D 1F466 200D 1F466	perhe: mies, mies, poika, poika
+1F468 200D 1F468 200D 1F467 200D 1F467	perhe: mies, mies, tyttö, tyttö
+1F469 200D 1F469 200D 1F466	perhe: nainen, nainen, poika
+1F469 200D 1F469 200D 1F467	perhe: nainen, nainen, tyttö
+1F469 200D 1F469 200D 1F467 200D 1F466	perhe: nainen, nainen, tyttö, poika
+1F469 200D 1F469 200D 1F466 200D 1F466	perhe: nainen, nainen, poika, poika
+1F469 200D 1F469 200D 1F467 200D 1F467	perhe: nainen, nainen, tyttö, tyttö
+1F468 200D 1F466	perhe: mies, poika
+1F468 200D 1F466 200D 1F466	perhe: mies, poika, poika
+1F468 200D 1F467	perhe: mies, tyttö
+1F468 200D 1F467 200D 1F466	perhe: mies, tyttö, poika
+1F468 200D 1F467 200D 1F467	perhe: mies, tyttö, tyttö
+1F469 200D 1F466	perhe: nainen, poika
+1F469 200D 1F466 200D 1F466	perhe: nainen, poika, poika
+1F469 200D 1F467	perhe: nainen, tyttö
+1F469 200D 1F467 200D 1F466	perhe: nainen, tyttö, poika
+1F469 200D 1F467 200D 1F467	perhe: nainen, tyttö, tyttö
+1F5E3	puhuva pää
+1F464	rintasiluetti
+1F465	kaksi rintasiluettia
+1FAC2	halaus
+1F46A	perhe
+1F9D1 200D 1F9D1 200D 1F9D2	perhe: aikuinen, aikuinen, lapsi
+1F9D1 200D 1F9D1 200D 1F9D2 200D 1F9D2	perhe: aikuinen, aikuinen, lapsi, lapsi
+1F9D1 200D 1F9D2	perhe: aikuinen, lapsi
+1F9D1 200D 1F9D2 200D 1F9D2	perhe: aikuinen, lapsi, lapsi
+1F463	jalanjäljet
+1FAC6	sormenjälki
+1F3FB	vaalea iho
+1F3FC	keskivaalea iho
+1F3FD	tummanvaalea iho
+1F3FE	keskitumma iho
+1F3FF	tumma iho
+1F9B0	punatukkainen
+1F9B1	kiharatukkainen
+1F9B3	valkotukkainen
+1F9B2	kalju
+1F435	apinan naama
+1F412	apina
+1F98D	gorilla
+1F9A7	oranki
+1F436	koiran naama
+1F415	koira
+1F9AE	opaskoira
+1F415 200D 1F9BA	palveluskoira
+1F429	villakoira
+1F43A	susi
+1F98A	kettu
+1F99D	pesukarhu
+1F431	kissan naama
+1F408	kissa
+1F408 200D 2B1B	musta kissa
+1F981	leijona
+1F42F	tiikerin naama
+1F405	tiikeri
+1F406	leopardi
+1F434	hevosen naama
+1FACE	hirvi
+1FACF	aasi
+1F40E	hevonen
+1F984	yksisarvinen
+1F993	seepra
+1F98C	peura
+1F9AC	biisoni
+1F42E	lehmän naama
+1F402	härkä
+1F403	vesipuhveli
+1F404	lehmä
+1F437	sian naama
+1F416	sika
+1F417	villisika
+1F43D	sian kärsä
+1F40F	pässi
+1F411	lammas
+1F410	vuohi
+1F42A	kameli
+1F42B	kaksikyttyräinen kameli
+1F999	laama
+1F992	kirahvi
+1F418	elefantti
+1F9A3	mammutti
+1F98F	sarvikuono
+1F99B	virtahepo
+1F42D	hiiren naama
+1F401	hiiri
+1F400	rotta
+1F439	hamsteri
+1F430	jäniksen naama
+1F407	kani
+1F43F	maaorava
+1F9AB	majava
+1F994	siili
+1F987	lepakko
+1F43B	karhu
+1F43B 200D 2744	jääkarhu
+1F428	koala
+1F43C	panda
+1F9A5	laiskiainen
+1F9A6	saukko
+1F9A8	haisunäätä
+1F998	kenguru
+1F9A1	mäyrä
+1F43E	tassunjäljet
+1F983	kalkkuna
+1F414	kana
+1F413	kukko
+1F423	kuoriutuva tipu
+1F424	tipu
+1F425	tipu edestäpäin
+1F426	lintu
+1F427	pingviini
+1F54A	kyyhky
+1F985	kotka
+1F986	sorsa
+1F9A2	joutsen
+1F989	pöllö
+1F9A4	dodo
+1FAB6	höyhen
+1F9A9	flamingo
+1F99A	riikinkukko
+1F99C	papukaija
+1FABD	siipi
+1F426 200D 2B1B	mustarastas
+1FABF	hanhi
+1F426 200D 1F525	feeniks
+1F438	sammakko
+1F40A	krokotiili
+1F422	kilpikonna
+1F98E	lisko
+1F40D	käärme
+1F432	lohikäärmeen naama
+1F409	lohikäärme
+1F995	sauropodi
+1F996	tyrannosaurus rex
+1F433	suihkuttava valas
+1F40B	valas
+1F42C	delfiini
+1FACD	miekkavalas
+1F9AD	hylje
+1F41F	kala
+1F420	trooppinen kala
+1F421	pallokala
+1F988	hai
+1F419	mustekala
+1F41A	kotilo
+1FAB8	koralli
+1FABC	meduusa
+1F980	rapu
+1F99E	hummeri
+1F990	katkarapu
+1F991	kalmari
+1F9AA	osteri
+1F40C	etana
+1F98B	perhonen
+1FACC	monarkkiperhonen
+1F41B	ötökkä
+1F41C	muurahainen
+1F41D	mehiläinen
+1FAB2	kuoriainen
+1F41E	leppäkerttu
+1F997	sirkka
+1FAB3	torakka
+1F577	hämähäkki
+1F578	hämähäkin seitti
+1F982	skorpioni
+1F99F	hyttynen
+1FAB0	kärpänen
+1FAB1	mato
+1F9A0	mikrobi
+1F490	kukkakimppu
+1F338	kirsikankukka
+1F4AE	valkoinen kukka
+1FAB7	lootus
+1F3F5	ruusuke
+1F339	ruusu
+1F940	nuutunut kukka
+1F33A	kiinanruusu
+1F33B	auringonkukka
+1F33C	kukinta
+1F337	tulppaani
+1FABB	hyasintti
+1F331	taimi
+1FAB4	ruukkukasvi
+1F332	ikivihreä
+1F333	lehtipuu
+1F334	palmu
+1F335	kaktus
+1F33E	riisikasvi
+1F33F	yrtti
+2618	kolmiapila
+1F340	neliapila
+1F341	vaahteranlehti
+1F342	pudonnut lehti
+1F343	lehti tuulessa
+1FAB9	tyhjä pesä
+1FABA	munia pesässä
+1F344	sieni
+1FABE	lehdetön puu
+1F347	viinirypäleet
+1F348	meloni
+1F349	vesimeloni
+1F34A	mandariini
+1F34B	sitruuna
+1F34B 200D 1F7E9	limetti
+1F34C	banaani
+1F34D	ananas
+1F96D	mango
+1F34E	punainen omena
+1F34F	vihreä omena
+1F350	päärynä
+1F351	persikka
+1F352	kirsikat
+1F353	mansikka
+1FAD0	mustikat
+1F95D	kiivi
+1F345	tomaatti
+1FAD2	oliivi
+1F965	kookospähkinä
+1F951	avokado
+1F346	munakoiso
+1F954	peruna
+1F955	porkkana
+1F33D	maissintähkä
+1F336	jalapeno
+1FAD1	paprika
+1F952	kurkku
+1FADD	suolakurkku
+1F96C	lehtivihannes
+1F966	parsakaali
+1F9C4	valkosipuli
+1F9C5	sipuli
+1F95C	maapähkinä
+1FAD8	pavut
+1F330	kastanja
+1FADA	inkivääri
+1FADB	herneenpalko
+1F344 200D 1F7EB	ruskea herkkusieni
+1FADC	juures
+1F35E	leipä
+1F950	voisarvi
+1F956	patonki
+1FAD3	rieska
+1F968	rinkilä
+1F96F	vesirinkeli
+1F95E	letut
+1F9C7	vohveli
+1F9C0	juustopala
+1F356	lihaa luineen
+1F357	kanankoipi
+1F969	lihanpala
+1F953	pekoni
+1F354	hampurilainen
+1F35F	ranskalaiset
+1F355	pizza
+1F32D	hodari
+1F96A	voileipä
+1F32E	taco
+1F32F	burrito
+1FAD4	tamal
+1F959	täytetty pita
+1F9C6	falafel
+1F95A	kananmuna
+1F373	kokkaus
+1F958	paellapannu
+1F372	ruokakulho
+1FAD5	fondue
+1F963	kulho ja lusikka
+1F957	vihreä salaatti
+1F37F	popcorn
+1F9C8	voi
+1F9C2	suola
+1F96B	säilyketölkki
+1F371	bento-rasia
+1F358	riisikakku
+1F359	riisipallo
+1F35A	keitetty riisi
+1F35B	curry-riisi
+1F35C	höyryävä kulho
+1F35D	spagetti
+1F360	paahdettu bataatti
+1F362	oden
+1F363	sushi
+1F364	paistettu katkarapu
+1F365	kalakakku
+1F96E	kuukakku
+1F361	dango
+1F95F	taikinanyytti
+1F960	onnenkeksi
+1F961	ateriarasia
+1F366	pehmis
+1F367	jäähilejälkiruoka
+1F368	jäätelö
+1F369	donitsi
+1F36A	keksi
+1F382	syntymäpäiväkakku
+1F370	kakkupala
+1F9C1	vuokaleivos
+1F967	piirakka
+1F36B	suklaapatukka
+1F36C	karkki
+1F36D	tikkari
+1F36E	vanukas
+1F36F	hunaja
+1F37C	tuttipullo
+1F95B	maitolasi
+2615	kuuma juoma
+1FAD6	teepannu
+1F375	korvaton teekuppi
+1F376	sake
+1F37E	pullo ja korkin poksautus
+1F377	viinilasi
+1F378	cocktaillasi
+1F379	trooppinen drinkki
+1F37A	oluttuoppi
+1F37B	kilisevät oluttuopit
+1F942	kilisevät lasit
+1F943	juomalasi
+1FAD7	nesteen kaataminen
+1F964	lasi ja pilli
+1F9CB	kuplatee
+1F9C3	juomatetra
+1F9C9	mate
+1F9CA	jääkuutio
+1F962	syömäpuikot
+1F37D	haarukka, veitsi ja lautanen
+1F374	haarukka ja veitsi
+1F944	lusikka
+1F52A	keittiöveitsi
+1FAD9	purkki
+1F3FA	amfora
+1F30D	maapallo jossa näkyy Eurooppa ja Afrikka
+1F30E	maapallo jossa näkyy Amerikka
+1F30F	maapallo jossa näkyy Aasia ja Australia
+1F310	maapallo jossa näkyy pituuspiirit
+1F5FA	maailmankartta
+1F5FE	Japanin kartta
+1F9ED	kompassi
+1F3D4	lumihuippuinen vuori
+26F0	vuori
+1F6D8	maanvyörymä
+1F30B	tulivuori
+1F5FB	Fuji-vuori
+1F3D5	telttailu
+1F3D6	ranta ja aurinkovarjo
+1F3DC	autiomaa
+1F3DD	autiosaari
+1F3DE	kansallispuisto
+1F3DF	stadion
+1F3DB	klassinen rakennus
+1F3D7	rakennustyömaa
+1F9F1	tiili
+1FAA8	kivi
+1FAB5	halko
+1F6D6	maja
+1F3D8	taloryhmä
+1F3DA	autiotalo
+1F3E0	talo
+1F3E1	talo ja puutarha
+1F3E2	toimistorakennus
+1F3E3	japanilainen postitoimisto
+1F3E4	postitoimisto
+1F3E5	sairaala
+1F3E6	pankki
+1F3E8	hotelli
+1F3E9	tuntihotelli
+1F3EA	lähikauppa
+1F3EB	koulu
+1F3EC	tavaratalo
+1F3ED	tehdas
+1F3EF	japanilainen linna
+1F3F0	linna
+1F492	häät
+1F5FC	Tokyo Tower
+1F5FD	Vapaudenpatsas
+26EA	kirkko
+1F54C	moskeija
+1F6D5	hindutemppeli
+1F54D	synagoga
+26E9	shinto-temppeli
+1F54B	Kaaba
+26F2	suihkulähde
+26FA	teltta
+1F301	sumuinen
+1F303	tähtitaivas
+1F3D9	kaupunkimaisema
+1F304	auringonnousu vuorten takaa
+1F305	auringonnousu
+1F306	kaupunkimaisema illanhämärässä
+1F307	auringonlasku
+1F309	silta yöllä
+2668	kuumat lähteet
+1F3A0	karusellihevonen
+1F6DD	liukumäki
+1F3A1	maailmanpyörä
+1F3A2	vuoristorata
+1F488	punasiniraitainen pylväs
+1F3AA	sirkusteltta
+1F682	veturi
+1F683	junavaunu
+1F684	pikajuna
+1F685	luotipikajuna
+1F686	juna
+1F687	metro
+1F688	kevytraidejuna
+1F689	asema
+1F68A	raitioliikenne
+1F69D	monorail
+1F69E	rinnerata
+1F68B	raitiovaunu
+1F68C	bussi
+1F68D	saapuva bussi
+1F68E	johdinbussi
+1F690	minibussi
+1F691	ambulanssi
+1F692	paloauto
+1F693	poliisiauto
+1F694	saapuva poliisiauto
+1F695	taksi
+1F696	saapuva taksi
+1F697	auto
+1F698	saapuva auto
+1F699	katumaasturi
+1F6FB	lava-auto
+1F69A	kuljetusauto
+1F69B	rekka-auto
+1F69C	traktori
+1F3CE	kilpa-auto
+1F3CD	moottoripyörä
+1F6F5	skootteri
+1F9BD	käsikäyttöinen pyörätuoli
+1F9BC	moottoroitu pyörätuoli
+1F6FA	autorikša
+1F6B2	polkupyörä
+1F6F4	potkulauta
+1F6F9	rullalauta
+1F6FC	rullaluistin
+1F68F	bussipysäkki
+1F6E3	moottoritie
+1F6E4	junaraide
+1F6E2	öljytynnyri
+26FD	bensapumppu
+1F6DE	rengas
+1F6A8	poliisiauton valo
+1F6A5	vaakasuuntaiset liikennevalot
+1F6A6	pystysuuntaiset liikennevalot
+1F6D1	pysähtymismerkki
+1F6A7	rakennustyömaan merkki
+1F6D9	majakka
+2693	ankkuri
+1F6DF	pelastusrengas
+26F5	purjevene
+1F6F6	kanootti
+1F6A4	pikavene
+1F6F3	matkustajalaiva
+26F4	lautta
+1F6E5	moottorivene
+1F6A2	laiva
+2708	lentokone
+1F6E9	pienkone
+1F6EB	lähtevä lentokone
+1F6EC	saapuva lentokone
+1FA82	laskuvarjo
+1F4BA	istuin
+1F681	helikopteri
+1F69F	riippurata
+1F6A0	gondolihissi
+1F6A1	köysirata
+1F6F0	satelliitti
+1F680	raketti
+1F6F8	lentävä lautanen
+1F6CE	soittokello
+1F9F3	matkatavara
+231B	tiimalasi
+23F3	valuva tiimalasi
+231A	kello
+23F0	herätyskello
+23F1	sekuntikello
+23F2	ajastin
+1F570	pöytäkello
+1F55B	kello kaksitoista
+1F567	puoli yksi
+1F550	kello yksi
+1F55C	puoli kaksi
+1F551	kello kaksi
+1F55D	puoli kolme
+1F552	kello kolme
+1F55E	puoli neljä
+1F553	kello neljä
+1F55F	puoli viisi
+1F554	kello viisi
+1F560	puoli kuusi
+1F555	kello kuusi
+1F561	puoli seitsemän
+1F556	kello seitsemän
+1F562	puoli kahdeksan
+1F557	kello kahdeksan
+1F563	puoli yhdeksän
+1F558	kello yhdeksän
+1F564	puoli kymmenen
+1F559	kello kymmenen
+1F565	puoli yksitoista
+1F55A	kello yksitoista
+1F566	puoli kaksitoista
+1F311	uusikuu
+1F312	kasvava kuunsirppi
+1F313	ensimmäinen neljänneskuu
+1F314	kasvava puolikuu
+1F315	täysikuu
+1F316	vähenevä puolikuu
+1F317	viimeinen neljänneskuu
+1F318	vähenevä kuunsirppi
+1F319	kuunsirppi
+1F31A	uudenkuun kasvot
+1F31B	kasvava puolikuu kasvoilla
+1F31C	vähenevä puolikuu kasvoilla
+1F321	lämpömittari
+2600	aurinko
+1F31D	täysikuu kasvoilla
+1F31E	aurinko kasvoilla
+1FA90	rengasplaneetta
+2B50	valkoinen tähti
+1F31F	loistava tähti
+1F320	tähdenlento
+1F30C	linnunrata
+2601	pilvi
+26C5	aurinko pilvessä
+26C8	ukkospilvi ja sade
+1F324	aurinko ja pieni pilvi
+1F325	aurinko ja suuri pilvi
+1F326	aurinko sadepilvessä
+1F327	sadepilvi
+1F328	lumisadepilvi
+1F329	ukkospilvi
+1F32A	hurrikaani
+1F32B	sumu
+1F32C	puhuri
+1F300	pyörremyrsky
+1F308	sateenkaari
+1F302	suljettu sateenvarjo
+2602	sateenvarjo
+2614	sateenvarjo ja pisarat
+26F1	aurinkovarjo
+26A1	korkeajännite
+2744	lumihiutale
+2603	lumiukko
+26C4	lumiukko ilman lunta
+2604	komeetta
+1FA8B	meteori
+1F525	tuli
+1F4A7	pisara
+1F30A	aalto
+1F383	kurpitsalyhty
+1F384	joulukuusi
+1F386	ilotulitus
+1F387	tähtisadetikku
+1F9E8	sähikäinen
+2728	säihke
+1F388	ilmapallo
+1F389	paukkuserpentiini
+1F38A	konfettipallo
+1F38B	tanabatapuu
+1F38D	puukoriste
+1F38E	japanilaiset nuket
+1F38F	karppiviiri
+1F390	tuulikello
+1F391	kuuseremonia
+1F9E7	punainen kirjekuori
+1F380	rusetti
+1F381	lahjapaketti
+1F397	tietoisuusnauha
+1F39F	pääsylippu
+1F3AB	lippu
+1F396	kunniamerkki
+1F3C6	pokaali
+1F3C5	urheilumitali
+1F947	kultamitali
+1F948	hopeamitali
+1F949	pronssimitali
+26BD	jalkapallo
+26BE	pesäpallo
+1F94E	softball
+1F3C0	koripallo
+1F3D0	lentopallo
+1F3C8	amerikkalainen jalkapallo
+1F3C9	rugby-pallo
+1F3BE	tennis
+1F94F	liitokiekko
+1F3B3	keilailu
+1F3CF	kriketti
+1F3D1	maahockey
+1F3D2	jääkiekko ja maila
+1F94D	lacrosse
+1F3D3	pingis
+1F3F8	sulkapallo
+1F94A	nyrkkeilyhanska
+1F94B	kamppailulajiasu
+1F945	maaliverkko
+26F3	lippu reiän päällä
+26F8	luistin
+1F3A3	onkivapa
+1F93F	sukellusmaski
+1F3BD	juoksupaita
+1F3BF	sukset
+1F6F7	kelkka
+1F94C	curling-kivi
+1F3AF	napakymppi
+1FA80	jojo
+1FA81	leija
+1F52B	vesipyssy
+1F3B1	biljardi
+1F52E	kristallipallo
+1FA84	taikasauva
+1F3AE	videopeli
+1F579	joystick
+1F3B0	pelikone
+1F3B2	noppa
+1F9E9	palapeli
+1F9F8	nalle
+1FA85	piñata
+1FAA9	peilipallo
+1FA86	maatuskanuket
+2660	pata
+2665	hertta
+2666	ruutu
+2663	risti
+265F	šakkipelin sotilas
+1F0CF	jokeri
+1F004	mahjong
+1F3B4	kukkapelikortit
+1F3AD	näyttämötaiteet
+1F5BC	kuva kehyksissä
+1F3A8	taiteilijan paletti
+1F9F5	lankarulla
+1FAA1	ompeluneula
+1F9F6	lankakerä
+1FAA2	solmu
+1F453	silmälasit
+1F576	aurinkolasit
+1F97D	suojalasit
+1F97C	laboratoriotakki
+1F9BA	turvaliivi
+1F454	solmio
+1F455	t-paita
+1F456	farkut
+1F9E3	huivi
+1F9E4	hansikkaat
+1F9E5	takki
+1F9E6	sukat
+1F457	mekko
+1F458	kimono
+1F97B	sari
+1FA71	uimapuku
+1FA72	uimahousut
+1FA73	uimashortsit
+1F459	bikinit
+1F45A	naistenvaatteet
+1FAAD	taittuva käsiviuhka
+1F45B	rahakukkaro
+1F45C	käsilaukku
+1F45D	kirjekuorilaukku
+1F6CD	ostoskassit
+1F392	koulureppu
+1FA74	varvassandaali
+1F45E	miehen kenkä
+1F45F	juoksukenkä
+1F97E	vaelluskenkä
+1F97F	balleriina
+1F460	korkokenkä
+1F461	naisen sandaali
+1FA70	balettitossut
+1F462	naisen saapas
+1FAAE	selvityskampa
+1F451	kruunu
+1F452	naisen hattu
+1F3A9	silinteri
+1F393	valmistujaislakki
+1F9E2	lippalakki
+1FA96	sotilaskypärä
+26D1	kypärä, jossa valkoinen risti
+1F4FF	rukoushelmet
+1F484	huulipuna
+1F48D	sormus
+1F48E	jalokivi
+1F507	mykistetty kaiutin
+1F508	hiljainen kaiutin
+1F509	kaiutin normaalilla äänenvoimakkuudella
+1F50A	äänekäs kaiutin
+1F4E2	kovaääninen
+1F4E3	megafoni
+1F4EF	postitorvi
+1F514	kirkonkello
+1F515	mykistetty kello
+1F3BC	nuottiviivasto
+1F3B5	nuotti
+1F3B6	nuotteja
+1F399	studiomikrofoni
+1F39A	liukusäädin
+1F39B	säätimet
+1F3A4	mikrofoni
+1F3A7	kuuloke
+1F4FB	radio
+1F3B7	saksofoni
+1F3BA	trumpetti
+1FA8A	pasuuna
+1FA97	harmonikka
+1F3B8	kitara
+1F3B9	koskettimet
+1F3BB	viulu
+1FA95	banjo
+1F941	rumpu
+1FA98	congarumpu
+1FA87	marakassit
+1FA88	huilu
+1FA89	harppu
+1F4F1	kännykkä
+1F4F2	kännykkä ja nuoli
+260E	puhelin
+1F4DE	luuri
+1F4DF	hakulaite
+1F4E0	faksi
+1F50B	akku
+1FAAB	akku vähissä
+1F50C	pistoke
+1F4BB	kannettava tietokone
+1F5A5	pöytäkone
+1F5A8	tulostin
+2328	näppäimistö
+1F5B1	tietokoneen hiiri
+1F5B2	ohjauspallo
+1F4BD	minidisk
+1F4BE	disketti
+1F4BF	CD
+1F4C0	DVD
+1F9EE	helmitaulu
+1F3A5	elokuvakamera
+1F39E	filminauha
+1F4FD	elokuvaprojektori
+1F3AC	klaffitaulu
+1F4FA	televisio
+1F4F7	kamera
+1F4F8	kamera ja salama
+1F4F9	videokamera
+1F4FC	videokasetti
+1F50D	suurennuslasi vasemmalle
+1F50E	suurennuslasi oikealle
+1F56F	kynttilä
+1F4A1	hehkulamppu
+1F526	taskulamppu
+1F3EE	punainen paperilyhty
+1FA94	savilamppu
+1F4D4	koristeellinen muistikirja
+1F4D5	suljettu kirja
+1F4D6	avoin kirja
+1F4D7	vihreä kirja
+1F4D8	sininen kirja
+1F4D9	oranssi kirja
+1F4DA	kirjoja
+1F4D3	muistikirja
+1F4D2	tilikirja
+1F4C3	käännetty sivu
+1F4DC	kirjakäärö
+1F4C4	sivu
+1F4F0	sanomalehti
+1F5DE	sanomalehti rullalla
+1F4D1	kirjanmerkkivälilehdet
+1F516	kirjanmerkki
+1F3F7	lappu
+1FA99	kolikko
+1F4B0	rahasäkki
+1FA8E	aarrearkku
+1F4B4	yen-seteli
+1F4B5	dollariseteli
+1F4B6	euroseteli
+1F4B7	puntaseteli
+1F4B8	rahalla on siivet
+1F4B3	luottokortti
+1F9FE	kuitti
+1F4B9	yen ja nouseva käyrä
+2709	kirjekuori
+1F4E7	sähköposti
+1F4E8	saapuva kirjekuori
+1F4E9	kirjekuori ja nuoli
+1F4E4	lähtevät
+1F4E5	saapuvat
+1F4E6	paketti
+1F4EB	suljettu postilaatikko, lippu ylhäällä
+1F4EA	suljettu postilaatikko, lippu alhaalla
+1F4EC	avoin postilaatikko, lippu ylhäällä
+1F4ED	avoin postilaatikko, lippu alhaalla
+1F4EE	postilaatikko
+1F5F3	ääniuurna
+270F	lyijykynä
+2712	musta kynänkärki
+1F58B	täytekynä
+1F58A	kuulakärkikynä
+1F58C	sivellin
+1F58D	väriliitu
+1F4DD	muistio
+1FA8C	pyyhekumi
+1F4BC	salkku
+1F4C1	tiedostokansio
+1F4C2	avoin tiedostokansio
+1F5C2	kortiston välilehdet
+1F4C5	kalenteri
+1F4C6	päiväkalenteri
+1F5D2	kierrelehtiö
+1F5D3	kierrekalenteri
+1F4C7	kortisto
+1F4C8	nouseva käyrä
+1F4C9	laskeva käyrä
+1F4CA	pylväskaavio
+1F4CB	leikepöytä
+1F4CC	nuppineula
+1F4CD	pyöreä nasta
+1F4CE	paperiliitin
+1F587	klemmarit yhdessä
+1F4CF	viivoitin
+1F4D0	kolmioviivain
+2702	sakset
+1F5C3	arkistolaatikko
+1F5C4	arkistokaappi
+1F5D1	roskakori
+1F512	lukko
+1F513	lukko auki
+1F50F	lukko ja kynä
+1F510	avain ja lukko kiinni
+1F511	avain
+1F5DD	vanha avain
+1FA8D	haavi
+1F528	vasara
+1FA93	kirves
+26CF	hakku
+2692	hakku ja vasara
+1F6E0	jakoavain ja vasara
+1F5E1	tikari
+2694	miekat ristissä
+1F4A3	pommi
+1FA83	bumerangi
+1F3F9	jousi ja nuoli
+1F6E1	kilpi
+1FA9A	käsisaha
+1F527	jakoavain
+1FA9B	ruuvimeisseli
+1F529	ruuvi ja mutteri
+2699	hammasratas
+1F5DC	ruuvipuristin
+2696	vaaka
+1F9AF	valkoinen keppi
+1F517	lenkki
+26D3 200D 1F4A5	katkennut ketju
+26D3	ketjut
+1FA9D	koukku
+1F9F0	työkalulaatikko
+1F9F2	magneetti
+1FA9C	tikkaat
+1FA8F	lapio
+2697	tislauskolvi
+1F9EA	koeputki
+1F9EB	petrimalja
+1F9EC	dna
+1F52C	mikroskooppi
+1F52D	kaukoputki
+1F4E1	lautasantenni
+1F489	ruisku
+1FA78	veripisara
+1F48A	pilleri
+1FA79	laastari
+1FA7C	kainalosauva
+1FA7A	stetoskooppi
+1FA7B	röntgen
+1F6AA	ovi
+1F6D7	hissi
+1FA9E	peili
+1FA9F	ikkuna
+1F6CF	sänky
+1F6CB	sohva ja lamppu
+1FA91	tuoli
+1F6BD	vessanpönttö
+1FAA0	viemäripumppu
+1F6BF	suihku
+1F6C1	kylpyamme
+1FAA4	hiirenloukku
+1FA92	partaveitsi
+1F9F4	hoitoainepullo
+1F9F7	hakaneula
+1F9F9	luuta
+1F9FA	kori
+1F9FB	paperirulla
+1FAA3	ämpäri
+1F9FC	saippua
+1FAE7	kuplat
+1FAA5	hammasharja
+1F9FD	pesusieni
+1F9EF	sammutin
+1F6D2	ostoskärryt
+1F6AC	savuke
+26B0	arkku
+1FAA6	hautakivi
+26B1	tuhkauurna
+1F9FF	nazar-amuletti
+1FAAC	hamsa
+1F5FF	moai
+1FAA7	kyltti
+1FAAA	henkilökortti
+1F3E7	pankkiautomaatti
+1F6AE	roskat-merkki
+1F6B0	juomakelpoista vettä
+267F	pyörätuoli
+1F6B9	miesten wc
+1F6BA	naisten wc
+1F6BB	wc
+1F6BC	vauva-merkki
+1F6BE	vessa
+1F6C2	passintarkastus
+1F6C3	tulli
+1F6C4	matkatavarat
+1F6C5	säilytyslokero
+26A0	varoitus
+1F6B8	lapsia liikenteessä
+26D4	kielletty ajosuunta
+1F6AB	pääsy kielletty
+1F6B3	polkupyörällä ajo kielletty
+1F6AD	tupakointi kielletty
+1F6AF	roskaaminen kielletty
+1F6B1	vesi ei juomakelpoista
+1F6B7	jalankulku kielletty
+1F4F5	ei matkapuhelimia
+1F51E	kielletty alaikäisiltä
+2622	säteilyvaara
+2623	biologinen vaara
+2B06 FE0F	nuoli ylös
+2197 FE0F	nuoli yläoikealle
+27A1 FE0F	nuoli oikealle
+2198 FE0F	nuoli alaoikealle
+2B07 FE0F	nuoli alas
+2199 FE0F	nuoli alavasemmalle
+2B05 FE0F	nuoli vasemmalle
+2196 FE0F	nuoli ylävasemmalle
+2195 FE0F	nuoli ylös ja alas
+2194 FE0F	nuoli oikealle ja vasemmalle
+21A9 FE0F	vasemmalle kääntyvä nuoli
+21AA FE0F	oikealle kääntyvä nuoli
+2934 FE0F	ylös kääntyvä nuoli
+2935 FE0F	alas kääntyvä nuoli
+1F503	pystynuolet myötäpäivään
+1F504	nuolet vastapäivään
+1F519	BACK-nuoli
+1F51A	END-nuoli
+1F51B	ON!-nuoli
+1F51C	SOON-nuoli
+1F51D	TOP-nuoli
+1F6D0	pyhä rakennus
+269B	atomi
+1F549	om-tavu
+2721	Daavidin tähti
+2638	dharma-pyörä
+262F	jin ja jang
+271D	latinalainen risti
+2626	ortodoksiristi
+262A	kuunsirppi ja tähti
+262E	rauhansymboli
+1F54E	menora
+1F52F	kuusisakarainen tähti pisteellä
+1FAAF	khanda
+2648	oinas-merkki
+2649	härkä-merkki
+264A	kaksonen-merkki
+264B	rapu-merkki
+264C	leijona-merkki
+264D	neitsyt-merkki
+264E	vaaka-merkki
+264F	skorpioni-merkki
+2650	jousimies-merkki
+2651	kauris-merkki
+2652	vesimies-merkki
+2653	kalat-merkki
+26CE	käärmeenkantaja
+1F500	sekoitus
+1F501	toista uudelleen
+1F502	toista kerran
+25B6 FE0F	toista
+23E9	kelaa eteenpäin
+23ED	seuraava kappale
+23EF	toista/pysäytä
+25C0 FE0F	kelaa hitaasti taakse
+23EA	kelaa taaksepäin
+23EE	edellinen kappale
+1F53C	ylös
+23EB	nopeasti ylös
+1F53D	alas
+23EC	nopeasti alas
+23F8	pysäytä
+23F9	lopeta
+23FA	tallenna
+23CF	poista
+1F3A6	videokuva
+1F505	himmennä
+1F506	kirkasta
+1F4F6	kuuluvuuspalkit
+1F6DC	langaton
+1F4F3	värinätila
+1F4F4	matkapuhelin suljettava
+2640	Venus-symboli
+2642	Mars-symboli
+26A7	transsymboli
+2716	kertomerkki
+2795	plusmerkki
+2796	miinusmerkki
+2797	jakomerkki
+1F7F0	paksu yhtäsuuruusmerkki
+267E	äärettömyys
+203C FE0F	kaksoishuutomerkki
+2049 FE0F	huuto-kysymysmerkki
+2753	kysymysmerkki
+2754	valkoinen kysymysmerkki
+2755	valkoinen huutomerkki
+2757	huutomerkki
+3030 FE0F	aaltoviiva
+1F4B1	valuutanvaihto
+1F4B2	paksu dollarimerkki
+2695	lääketieteen symboli
+267B	kierrätyssymboli
+269C	Ranskan lilja
+1F531	kolmikärki
+1F4DB	nimikyltti
+1F530	japanilainen symboli aloittelijalle
+2B55	suuri ympyrä
+2705	valkoinen valintamerkki
+2611	punainen valintamerkki
+2714	paksu valintamerkki
+274C	punainen rastimerkki
+274E	rastimerkki
+27B0	silmukka
+27BF	kaksoissilmukka
+303D FE0F	osanvaihtomerkki
+2733	kahdeksanpiikkinen tähtimerkki
+2734	kahdeksankärkinen tähti
+2747	kipinä
+00A9 FE0F	tekijänoikeusmerkki
+00AE FE0F	rekisteröity-merkki
+2122 FE0F	tavaramerkki
+1FADF	roiske
+0023 20E3	näppäin: #
+002A 20E3	näppäin: *
+0030 20E3	näppäin: 0
+0031 20E3	näppäin: 1
+0032 20E3	näppäin: 2
+0033 20E3	näppäin: 3
+0034 20E3	näppäin: 4
+0035 20E3	näppäin: 5
+0036 20E3	näppäin: 6
+0037 20E3	näppäin: 7
+0038 20E3	näppäin: 8
+0039 20E3	näppäin: 9
+1F51F	näppäin: 10
+1F520	syötä isoja kirjaimia
+1F521	syötä pieniä kirjaimia
+1F522	syötä numeroja
+1F523	syötä merkkejä
+1F524	syötä kirjaimia
+1F170	A-veriryhmä
+1F18E	AB-veriryhmä
+1F171	B-veriryhmä
+1F191	pyyhi-näppäin
+1F192	COOL
+1F193	FREE
+2139	info
+1F194	ID
+24C2	m ympyrässä
+1F195	NEW
+1F196	NG
+1F17E	O-veriryhmä
+1F197	OK
+1F17F	P
+1F198	SOS
+1F199	UP!
+1F19A	VS
+1F201	täällä-kirjainmerkki
+1F202	palvelumaksu-kirjainmerkki
+1F237	kuukausittainen määrä -kirjainmerkki
+1F236	maksullinen-kirjainmerkki
+1F22F	varattu-kirjainmerkki
+1F250	hyvä ostos -kirjainmerkki
+1F239	alennus-kirjoitusmerkki
+1F21A	maksuton-kirjainmerkki
+1F232	kielletty-kirjoitusmerkki
+1F251	hyväksyttävä-kirjoitusmerkki
+1F238	hakemus-kirjoitusmerkki
+1F234	hyväksytty arvosana -kirjoitusmerkki
+1F233	tyhjä-kirjoitusmerkki
+3297	onnittelut-kirjoitusmerkki
+3299	salainen-kirjoitusmerkki
+1F23A	avoinna-kirjoitusmerkki
+1F235	täynnä-kirjoitusmerkki
+1F534	punainen ympyrä
+1F7E0	oranssi ympyrä
+1F7E1	keltainen ympyrä
+1F7E2	vihreä ympyrä
+1F535	sininen ympyrä
+1F7E3	violetti ympyrä
+1F7E4	ruskea ympyrä
+26AB	musta ympyrä
+26AA	valkoinen ympyrä
+1F7E5	punainen neliö
+1F7E7	oranssi neliö
+1F7E8	keltainen neliö
+1F7E9	vihreä neliö
+1F7E6	sininen neliö
+1F7EA	violetti neliö
+1F7EB	ruskea neliö
+2B1B	iso musta neliö
+2B1C	iso valkoinen neliö
+25FC FE0F	keskikokoinen musta neliö
+25FB FE0F	keskikokoinen valkoinen neliö
+25FE	pienehkö musta neliö
+25FD	pienehkö valkoinen neliö
+25AA FE0F	pieni musta neliö
+25AB FE0F	pieni valkoinen neliö
+1F536	iso oranssi vinoneliö
+1F537	iso sininen vinoneliö
+1F538	pieni oranssi vinoneliö
+1F539	pieni sininen vinoneliö
+1F53A	punainen kolmio kärki ylös
+1F53B	punainen kolmio kärki alas
+1F4A0	vinoneliö/kukka
+1F518	valintanappi
+1F533	valkoinen neliöruutu
+1F532	musta neliöruutu
+1F3C1	ruutulippu
+1F6A9	kolmiolippu
+1F38C	liput ristissä
+1F3F4	musta lippu
+1F3F3	valkoinen lippu
+1F3F3 200D 1F308	sateenkaarilippu
+1F3F3 200D 26A7	translippu
+1F3F4 200D 2620	merirosvolippu
+1F1E6 1F1E8	lippu: Ascension-saari
+1F1E6 1F1E9	lippu: Andorra
+1F1E6 1F1EA	lippu: Arabiemiirikunnat
+1F1E6 1F1EB	lippu: Afganistan
+1F1E6 1F1EC	lippu: Antigua ja Barbuda
+1F1E6 1F1EE	lippu: Anguilla
+1F1E6 1F1F1	lippu: Albania
+1F1E6 1F1F2	lippu: Armenia
+1F1E6 1F1F4	lippu: Angola
+1F1E6 1F1F6	lippu: Antarktis
+1F1E6 1F1F7	lippu: Argentiina
+1F1E6 1F1F8	lippu: Amerikan Samoa
+1F1E6 1F1F9	lippu: Itävalta
+1F1E6 1F1FA	lippu: Australia
+1F1E6 1F1FC	lippu: Aruba
+1F1E6 1F1FD	lippu: Ahvenanmaa
+1F1E6 1F1FF	lippu: Azerbaidžan
+1F1E7 1F1E6	lippu: Bosnia ja Hertsegovina
+1F1E7 1F1E7	lippu: Barbados
+1F1E7 1F1E9	lippu: Bangladesh
+1F1E7 1F1EA	lippu: Belgia
+1F1E7 1F1EB	lippu: Burkina Faso
+1F1E7 1F1EC	lippu: Bulgaria
+1F1E7 1F1ED	lippu: Bahrain
+1F1E7 1F1EE	lippu: Burundi
+1F1E7 1F1EF	lippu: Benin
+1F1E7 1F1F1	lippu: Saint-Barthélemy
+1F1E7 1F1F2	lippu: Bermuda
+1F1E7 1F1F3	lippu: Brunei
+1F1E7 1F1F4	lippu: Bolivia
+1F1E7 1F1F6	lippu: Karibian Alankomaat
+1F1E7 1F1F7	lippu: Brasilia
+1F1E7 1F1F8	lippu: Bahama
+1F1E7 1F1F9	lippu: Bhutan
+1F1E7 1F1FB	lippu: Bouvet’nsaari
+1F1E7 1F1FC	lippu: Botswana
+1F1E7 1F1FE	lippu: Valko-Venäjä
+1F1E7 1F1FF	lippu: Belize
+1F1E8 1F1E6	lippu: Kanada
+1F1E8 1F1E8	lippu: Kookossaaret (Keelingsaaret)
+1F1E8 1F1E9	lippu: Kongon demokraattinen tasavalta
+1F1E8 1F1EB	lippu: Keski-Afrikan tasavalta
+1F1E8 1F1EC	lippu: Kongon tasavalta
+1F1E8 1F1ED	lippu: Sveitsi
+1F1E8 1F1EE	lippu: Norsunluurannikko
+1F1E8 1F1F0	lippu: Cookinsaaret
+1F1E8 1F1F1	lippu: Chile
+1F1E8 1F1F2	lippu: Kamerun
+1F1E8 1F1F3	lippu: Kiina
+1F1E8 1F1F4	lippu: Kolumbia
+1F1E8 1F1F5	lippu: Clippertoninsaari
+1F1E8 1F1F6	lippu: Sark
+1F1E8 1F1F7	lippu: Costa Rica
+1F1E8 1F1FA	lippu: Kuuba
+1F1E8 1F1FB	lippu: Kap Verde
+1F1E8 1F1FC	lippu: Curaçao
+1F1E8 1F1FD	lippu: Joulusaari
+1F1E8 1F1FE	lippu: Kypros
+1F1E8 1F1FF	lippu: Tšekki
+1F1E9 1F1EA	lippu: Saksa
+1F1E9 1F1EC	lippu: Diego Garcia
+1F1E9 1F1EF	lippu: Djibouti
+1F1E9 1F1F0	lippu: Tanska
+1F1E9 1F1F2	lippu: Dominica
+1F1E9 1F1F4	lippu: Dominikaaninen tasavalta
+1F1E9 1F1FF	lippu: Algeria
+1F1EA 1F1E6	lippu: Ceuta ja Melilla
+1F1EA 1F1E8	lippu: Ecuador
+1F1EA 1F1EA	lippu: Viro
+1F1EA 1F1EC	lippu: Egypti
+1F1EA 1F1ED	lippu: Länsi-Sahara
+1F1EA 1F1F7	lippu: Eritrea
+1F1EA 1F1F8	lippu: Espanja
+1F1EA 1F1F9	lippu: Etiopia
+1F1EA 1F1FA	lippu: Euroopan unioni
+1F1EB 1F1EE	lippu: Suomi
+1F1EB 1F1EF	lippu: Fidži
+1F1EB 1F1F0	lippu: Falklandinsaaret
+1F1EB 1F1F2	lippu: Mikronesia
+1F1EB 1F1F4	lippu: Färsaaret
+1F1EB 1F1F7	lippu: Ranska
+1F1EC 1F1E6	lippu: Gabon
+1F1EC 1F1E7	lippu: Iso-Britannia
+1F1EC 1F1E9	lippu: Grenada
+1F1EC 1F1EA	lippu: Georgia
+1F1EC 1F1EB	lippu: Ranskan Guayana
+1F1EC 1F1EC	lippu: Guernsey
+1F1EC 1F1ED	lippu: Ghana
+1F1EC 1F1EE	lippu: Gibraltar
+1F1EC 1F1F1	lippu: Grönlanti
+1F1EC 1F1F2	lippu: Gambia
+1F1EC 1F1F3	lippu: Guinea
+1F1EC 1F1F5	lippu: Guadeloupe
+1F1EC 1F1F6	lippu: Päiväntasaajan Guinea
+1F1EC 1F1F7	lippu: Kreikka
+1F1EC 1F1F8	lippu: Etelä-Georgia ja Eteläiset Sandwichinsaaret
+1F1EC 1F1F9	lippu: Guatemala
+1F1EC 1F1FA	lippu: Guam
+1F1EC 1F1FC	lippu: Guinea-Bissau
+1F1EC 1F1FE	lippu: Guyana
+1F1ED 1F1F0	lippu: Hongkong – Kiinan erityishallintoalue
+1F1ED 1F1F2	lippu: Heard ja McDonaldinsaaret
+1F1ED 1F1F3	lippu: Honduras
+1F1ED 1F1F7	lippu: Kroatia
+1F1ED 1F1F9	lippu: Haiti
+1F1ED 1F1FA	lippu: Unkari
+1F1EE 1F1E8	lippu: Kanariansaaret
+1F1EE 1F1E9	lippu: Indonesia
+1F1EE 1F1EA	lippu: Irlanti
+1F1EE 1F1F1	lippu: Israel
+1F1EE 1F1F2	lippu: Mansaari
+1F1EE 1F1F3	lippu: Intia
+1F1EE 1F1F4	lippu: Brittiläinen Intian valtameren alue
+1F1EE 1F1F6	lippu: Irak
+1F1EE 1F1F7	lippu: Iran
+1F1EE 1F1F8	lippu: Islanti
+1F1EE 1F1F9	lippu: Italia
+1F1EF 1F1EA	lippu: Jersey
+1F1EF 1F1F2	lippu: Jamaika
+1F1EF 1F1F4	lippu: Jordania
+1F1EF 1F1F5	lippu: Japani
+1F1F0 1F1EA	lippu: Kenia
+1F1F0 1F1EC	lippu: Kirgisia
+1F1F0 1F1ED	lippu: Kambodža
+1F1F0 1F1EE	lippu: Kiribati
+1F1F0 1F1F2	lippu: Komorit
+1F1F0 1F1F3	lippu: Saint Kitts ja Nevis
+1F1F0 1F1F5	lippu: Pohjois-Korea
+1F1F0 1F1F7	lippu: Etelä-Korea
+1F1F0 1F1FC	lippu: Kuwait
+1F1F0 1F1FE	lippu: Caymansaaret
+1F1F0 1F1FF	lippu: Kazakstan
+1F1F1 1F1E6	lippu: Laos
+1F1F1 1F1E7	lippu: Libanon
+1F1F1 1F1E8	lippu: Saint Lucia
+1F1F1 1F1EE	lippu: Liechtenstein
+1F1F1 1F1F0	lippu: Sri Lanka
+1F1F1 1F1F7	lippu: Liberia
+1F1F1 1F1F8	lippu: Lesotho
+1F1F1 1F1F9	lippu: Liettua
+1F1F1 1F1FA	lippu: Luxemburg
+1F1F1 1F1FB	lippu: Latvia
+1F1F1 1F1FE	lippu: Libya
+1F1F2 1F1E6	lippu: Marokko
+1F1F2 1F1E8	lippu: Monaco
+1F1F2 1F1E9	lippu: Moldova
+1F1F2 1F1EA	lippu: Montenegro
+1F1F2 1F1EB	lippu: Saint-Martin
+1F1F2 1F1EC	lippu: Madagaskar
+1F1F2 1F1ED	lippu: Marshallinsaaret
+1F1F2 1F1F0	lippu: Pohjois-Makedonia
+1F1F2 1F1F1	lippu: Mali
+1F1F2 1F1F2	lippu: Myanmar (Burma)
+1F1F2 1F1F3	lippu: Mongolia
+1F1F2 1F1F4	lippu: Macao – Kiinan erityishallintoalue
+1F1F2 1F1F5	lippu: Pohjois-Mariaanit
+1F1F2 1F1F6	lippu: Martinique
+1F1F2 1F1F7	lippu: Mauritania
+1F1F2 1F1F8	lippu: Montserrat
+1F1F2 1F1F9	lippu: Malta
+1F1F2 1F1FA	lippu: Mauritius
+1F1F2 1F1FB	lippu: Malediivit
+1F1F2 1F1FC	lippu: Malawi
+1F1F2 1F1FD	lippu: Meksiko
+1F1F2 1F1FE	lippu: Malesia
+1F1F2 1F1FF	lippu: Mosambik
+1F1F3 1F1E6	lippu: Namibia
+1F1F3 1F1E8	lippu: Uusi-Kaledonia
+1F1F3 1F1EA	lippu: Niger
+1F1F3 1F1EB	lippu: Norfolkinsaari
+1F1F3 1F1EC	lippu: Nigeria
+1F1F3 1F1EE	lippu: Nicaragua
+1F1F3 1F1F1	lippu: Alankomaat
+1F1F3 1F1F4	lippu: Norja
+1F1F3 1F1F5	lippu: Nepal
+1F1F3 1F1F7	lippu: Nauru
+1F1F3 1F1FA	lippu: Niue
+1F1F3 1F1FF	lippu: Uusi-Seelanti
+1F1F4 1F1F2	lippu: Oman
+1F1F5 1F1E6	lippu: Panama
+1F1F5 1F1EA	lippu: Peru
+1F1F5 1F1EB	lippu: Ranskan Polynesia
+1F1F5 1F1EC	lippu: Papua-Uusi-Guinea
+1F1F5 1F1ED	lippu: Filippiinit
+1F1F5 1F1F0	lippu: Pakistan
+1F1F5 1F1F1	lippu: Puola
+1F1F5 1F1F2	lippu: Saint-Pierre ja Miquelon
+1F1F5 1F1F3	lippu: Pitcairn
+1F1F5 1F1F7	lippu: Puerto Rico
+1F1F5 1F1F8	lippu: Palestiinalaisalue
+1F1F5 1F1F9	lippu: Portugali
+1F1F5 1F1FC	lippu: Palau
+1F1F5 1F1FE	lippu: Paraguay
+1F1F6 1F1E6	lippu: Qatar
+1F1F7 1F1EA	lippu: Réunion
+1F1F7 1F1F4	lippu: Romania
+1F1F7 1F1F8	lippu: Serbia
+1F1F7 1F1FA	lippu: Venäjä
+1F1F7 1F1FC	lippu: Ruanda
+1F1F8 1F1E6	lippu: Saudi-Arabia
+1F1F8 1F1E7	lippu: Salomonsaaret
+1F1F8 1F1E8	lippu: Seychellit
+1F1F8 1F1E9	lippu: Sudan
+1F1F8 1F1EA	lippu: Ruotsi
+1F1F8 1F1EC	lippu: Singapore
+1F1F8 1F1ED	lippu: Saint Helena, Ascension ja Tristan da Cunha
+1F1F8 1F1EE	lippu: Slovenia
+1F1F8 1F1EF	lippu: Huippuvuoret ja Jan Mayen
+1F1F8 1F1F0	lippu: Slovakia
+1F1F8 1F1F1	lippu: Sierra Leone
+1F1F8 1F1F2	lippu: San Marino
+1F1F8 1F1F3	lippu: Senegal
+1F1F8 1F1F4	lippu: Somalia
+1F1F8 1F1F7	lippu: Suriname
+1F1F8 1F1F8	lippu: Etelä-Sudan
+1F1F8 1F1F9	lippu: São Tomé ja Príncipe
+1F1F8 1F1FB	lippu: El Salvador
+1F1F8 1F1FD	lippu: Sint Maarten
+1F1F8 1F1FE	lippu: Syyria
+1F1F8 1F1FF	lippu: Eswatini
+1F1F9 1F1E6	lippu: Tristan da Cunha
+1F1F9 1F1E8	lippu: Turks- ja Caicossaaret
+1F1F9 1F1E9	lippu: Tšad
+1F1F9 1F1EB	lippu: Ranskan eteläiset ja antarktiset alueet
+1F1F9 1F1EC	lippu: Togo
+1F1F9 1F1ED	lippu: Thaimaa
+1F1F9 1F1EF	lippu: Tadžikistan
+1F1F9 1F1F0	lippu: Tokelau
+1F1F9 1F1F1	lippu: Itä-Timor
+1F1F9 1F1F2	lippu: Turkmenistan
+1F1F9 1F1F3	lippu: Tunisia
+1F1F9 1F1F4	lippu: Tonga
+1F1F9 1F1F7	lippu: Turkki
+1F1F9 1F1F9	lippu: Trinidad ja Tobago
+1F1F9 1F1FB	lippu: Tuvalu
+1F1F9 1F1FC	lippu: Taiwan
+1F1F9 1F1FF	lippu: Tansania
+1F1FA 1F1E6	lippu: Ukraina
+1F1FA 1F1EC	lippu: Uganda
+1F1FA 1F1F2	lippu: Yhdysvaltain erillissaaret
+1F1FA 1F1F3	lippu: Yhdistyneet kansakunnat
+1F1FA 1F1F8	lippu: Yhdysvallat
+1F1FA 1F1FE	lippu: Uruguay
+1F1FA 1F1FF	lippu: Uzbekistan
+1F1FB 1F1E6	lippu: Vatikaani
+1F1FB 1F1E8	lippu: Saint Vincent ja Grenadiinit
+1F1FB 1F1EA	lippu: Venezuela
+1F1FB 1F1EC	lippu: Brittiläiset Neitsytsaaret
+1F1FB 1F1EE	lippu: Yhdysvaltain Neitsytsaaret
+1F1FB 1F1F3	lippu: Vietnam
+1F1FB 1F1FA	lippu: Vanuatu
+1F1FC 1F1EB	lippu: Wallis ja Futuna
+1F1FC 1F1F8	lippu: Samoa
+1F1FD 1F1F0	lippu: Kosovo
+1F1FE 1F1EA	lippu: Jemen
+1F1FE 1F1F9	lippu: Mayotte
+1F1FF 1F1E6	lippu: Etelä-Afrikka
+1F1FF 1F1F2	lippu: Sambia
+1F1FF 1F1FC	lippu: Zimbabwe
+1F3F4 E0067 E0062 E0065 E006E E0067 E007F	lippu: Englanti
+1F3F4 E0067 E0062 E0073 E0063 E0074 E007F	lippu: Skotlanti
+1F3F4 E0067 E0062 E0077 E006C E0073 E007F	lippu: Wales

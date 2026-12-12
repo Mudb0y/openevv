@@ -1,0 +1,3976 @@
+# What the Android voice calls each emoji in por-BRA: code points, a tab, a name.
+# Written by tools/android/emoji.py out of Unicode CLDR 49 and Emoji 18.0.
+# Copyright (c) 1991-2026 Unicode, Inc. SPDX-License-Identifier: Unicode-3.0
+# The licence is in LICENSE beside this file.
+1F600	rosto risonho
+1F603	rosto risonho com olhos bem abertos
+1F604	rosto risonho com olhos sorridentes
+1F601	rosto contente com olhos sorridentes
+1F606	rosto risonho com olhos semicerrados
+1F605	rosto risonho com gota de suor
+1F923	rolando no chão de rir
+1F602	rosto chorando de rir
+1F642	rosto levemente sorridente
+1F643	rosto de cabeça para baixo
+1FAE0	rosto derretendo
+1FAEB	rosto rachando
+1F609	rosto com olho piscando
+1F60A	rosto sorridente com olhos sorridentes
+1F607	rosto sorridente com auréola
+1F970	rosto sorridente com 3 corações
+1F60D	rosto sorridente com olhos de coração
+1F929	rosto com olhar maravilhado
+1F618	rosto mandando um beijo
+1F617	rosto beijando
+263A	rosto sorridente
+1F61A	rosto beijando com olhos fechados
+1F619	rosto beijando com olhos sorridentes
+1F972	rosto sorridente com lágrima
+1F60B	rosto saboreando comida
+1F61B	rosto mostrando a língua
+1F61C	rosto piscando e com língua para fora
+1F92A	rosto bizarro
+1F61D	rosto com olhos semicerrados e língua para fora
+1F911	rosto com cifrões
+1F917	rosto abraçando
+1F92D	rosto com a mão sobre a boca
+1FAE2	rosto com olhos abertos e mão sobre a boca
+1FAE3	rosto com olho espiando
+1F92B	rosto fazendo sinal de silêncio
+1F914	rosto pensativo
+1FAE1	rosto saudando
+1F910	rosto com boca de zíper
+1F928	rosto com sobrancelha levantada
+1F610	rosto neutro
+1F611	rosto inexpressivo
+1F636	rosto sem boca
+1FAE5	rosto com linha pontilhada
+1F636 200D 1F32B	rosto nas nuvens
+1F60F	rosto com sorriso maroto
+1F612	rosto aborrecido
+1F644	rosto com olhos revirados
+1F62C	rosto expressando desagrado
+1F62E 200D 1F4A8	rosto exalando
+1F925	rosto de mentiroso
+1FAE8	rosto tremendo
+1F642 200D 2194	cabeça virando de um lado para o outro
+1F642 200D 2195	cabeça balançando na vertical
+1F60C	rosto aliviado
+1F614	rosto deprimido
+1F62A	rosto sonolento
+1F924	rosto babando
+1F634	rosto dormindo
+1FAE9	rosto com olheiras
+1F637	rosto com máscara médica
+1F912	rosto com termômetro
+1F915	rosto com atadura na cabeça
+1F922	rosto nauseado
+1F92E	rosto vomitando
+1F927	rosto espirrando
+1F975	rosto fervendo de calor
+1F976	rosto gelado
+1F974	rosto embriagado
+1F635	rosto atordoado
+1F635 200D 1F4AB	rosto com olhos em espiral
+1F92F	cabeça explodindo
+1F920	rosto com chapéu de caubói
+1F973	rosto festivo
+1F978	rosto disfarçado
+1F60E	rosto sorridente com óculos escuros
+1F913	rosto de nerd
+1F9D0	rosto com monóculo
+1F615	rosto confuso
+1FAE4	rosto com boca diagonal
+1F61F	rosto preocupado
+1F641	rosto meio triste
+2639	rosto descontente
+1F62E	rosto com boca aberta
+1F62F	rosto surpreso
+1F632	rosto espantado
+1F633	rosto ruborizado
+1FAEA	rosto distorcido
+1F97A	rosto implorando
+1F979	rosto segurando as lágrimas
+1F626	rosto franzido com boca aberta
+1F627	rosto angustiado
+1F628	rosto amedrontado
+1F630	rosto ansioso com gota de suor
+1F625	rosto triste, mas aliviado
+1F622	rosto chorando
+1F62D	rosto chorando aos berros
+1F631	rosto gritando de medo
+1F616	rosto perplexo
+1F623	rosto perseverante
+1F61E	rosto desapontado
+1F613	rosto cabisbaixo com gota de suor
+1F629	rosto desolado
+1F62B	rosto cansado
+1F971	rosto bocejando
+1F624	rosto soltando vapor pelo nariz
+1F621	rosto furioso
+1F620	rosto zangado
+1F92C	rosto com símbolos na boca
+1F608	rosto sorridente com chifres
+1F47F	rosto zangado com chifres
+1F480	caveira
+2620	caveira e ossos cruzados
+1F4A9	cocô
+1F921	rosto de palhaço
+1F479	ogro
+1F47A	duende japonês
+1F47B	fantasma
+1F47D	alienígena
+1F47E	monstro alienígena
+1F916	rosto de robô
+1F63A	rosto de gato sorrindo
+1F638	rosto de gato sorrindo com olhos sorridentes
+1F639	rosto de gato com lágrimas de alegria
+1F63B	rosto de gato sorridente com olhos de coração
+1F63C	rosto de gato com sorriso irônico
+1F63D	rosto de gato mandando um beijo
+1F640	rosto de gato desolado
+1F63F	rosto de gato chorando
+1F63E	rosto de gato mal-humorado
+1F648	macaco que não vê nada
+1F649	macaco que não ouve nada
+1F64A	macaco que não fala nada
+1F48C	carta de amor
+1F498	coração com flecha
+1F49D	coração com fita
+1F496	coração brilhante
+1F497	coração crescendo
+1F493	coração pulsante
+1F49E	corações girando
+1F495	dois corações
+1F49F	coração decorativo
+2763	exclamação de coração
+1F494	coração partido
+2764 200D 1F525	coração em chamas
+2764 200D 1FA79	coração remendado
+2764	coração vermelho
+1FA77	coração rosa
+1F9E1	coração laranja
+1F49B	coração amarelo
+1F49A	coração verde
+1F499	coração azul
+1FA75	coração azul-claro
+1F49C	coração roxo
+1F90E	coração marrom
+1F5A4	coração preto
+1FA76	coração cinza
+1F90D	coração branco
+1F48B	marca de beijo
+1F4AF	cem pontos
+1F4A2	símbolo de raiva
+1FAEF	nuvem de briga
+1F4A5	colisão
+1F4AB	zonzo
+1F4A6	pingos de suor
+1F4A8	rapidez
+1F573	buraco
+1F4AC	balão de diálogo
+1F441 200D 1F5E8	olho no balão de diálogo
+1F5E8	balão de diálogo à esquerda
+1F5EF	balão de raiva à direita
+1F4AD	balão de pensamento
+1F4A4	zzz
+1F44B	mão acenando
+1F44B 1F3FB	mão acenando: pele clara
+1F44B 1F3FC	mão acenando: pele morena clara
+1F44B 1F3FD	mão acenando: pele morena
+1F44B 1F3FE	mão acenando: pele morena escura
+1F44B 1F3FF	mão acenando: pele escura
+1F91A	dorso da mão levantado
+1F91A 1F3FB	dorso da mão levantado: pele clara
+1F91A 1F3FC	dorso da mão levantado: pele morena clara
+1F91A 1F3FD	dorso da mão levantado: pele morena
+1F91A 1F3FE	dorso da mão levantado: pele morena escura
+1F91A 1F3FF	dorso da mão levantado: pele escura
+1F590	mão aberta com os dedos separados
+1F590 1F3FB	mão aberta com os dedos separados: pele clara
+1F590 1F3FC	mão aberta com os dedos separados: pele morena clara
+1F590 1F3FD	mão aberta com os dedos separados: pele morena
+1F590 1F3FE	mão aberta com os dedos separados: pele morena escura
+1F590 1F3FF	mão aberta com os dedos separados: pele escura
+270B	mão levantada
+270B 1F3FB	mão levantada: pele clara
+270B 1F3FC	mão levantada: pele morena clara
+270B 1F3FD	mão levantada: pele morena
+270B 1F3FE	mão levantada: pele morena escura
+270B 1F3FF	mão levantada: pele escura
+1F596	saudação vulcana
+1F596 1F3FB	saudação vulcana: pele clara
+1F596 1F3FC	saudação vulcana: pele morena clara
+1F596 1F3FD	saudação vulcana: pele morena
+1F596 1F3FE	saudação vulcana: pele morena escura
+1F596 1F3FF	saudação vulcana: pele escura
+1FAF1	mão para a direita
+1FAF1 1F3FB	mão para a direita: pele clara
+1FAF1 1F3FC	mão para a direita: pele morena clara
+1FAF1 1F3FD	mão para a direita: pele morena
+1FAF1 1F3FE	mão para a direita: pele morena escura
+1FAF1 1F3FF	mão para a direita: pele escura
+1FAF2	mão para a esquerda
+1FAF2 1F3FB	mão para a esquerda: pele clara
+1FAF2 1F3FC	mão para a esquerda: pele morena clara
+1FAF2 1F3FD	mão para a esquerda: pele morena
+1FAF2 1F3FE	mão para a esquerda: pele morena escura
+1FAF2 1F3FF	mão para a esquerda: pele escura
+1FAF3	mão com a palma para baixo
+1FAF3 1F3FB	mão com a palma para baixo: pele clara
+1FAF3 1F3FC	mão com a palma para baixo: pele morena clara
+1FAF3 1F3FD	mão com a palma para baixo: pele morena
+1FAF3 1F3FE	mão com a palma para baixo: pele morena escura
+1FAF3 1F3FF	mão com a palma para baixo: pele escura
+1FAF4	mão com a palma para cima
+1FAF4 1F3FB	mão com a palma para cima: pele clara
+1FAF4 1F3FC	mão com a palma para cima: pele morena clara
+1FAF4 1F3FD	mão com a palma para cima: pele morena
+1FAF4 1F3FE	mão com a palma para cima: pele morena escura
+1FAF4 1F3FF	mão com a palma para cima: pele escura
+1FAF7	mão empurrando para a esquerda
+1FAF7 1F3FB	mão empurrando para a esquerda: pele clara
+1FAF7 1F3FC	mão empurrando para a esquerda: pele morena clara
+1FAF7 1F3FD	mão empurrando para a esquerda: pele morena
+1FAF7 1F3FE	mão empurrando para a esquerda: pele morena escura
+1FAF7 1F3FF	mão empurrando para a esquerda: pele escura
+1FAF8	mão empurrando para a direita
+1FAF8 1F3FB	mão empurrando para a direita: pele clara
+1FAF8 1F3FC	mão empurrando para a direita: pele morena clara
+1FAF8 1F3FD	mão empurrando para a direita: pele morena
+1FAF8 1F3FE	mão empurrando para a direita: pele morena escura
+1FAF8 1F3FF	mão empurrando para a direita: pele escura
+1F44C	sinal de ok
+1F44C 1F3FB	sinal de ok: pele clara
+1F44C 1F3FC	sinal de ok: pele morena clara
+1F44C 1F3FD	sinal de ok: pele morena
+1F44C 1F3FE	sinal de ok: pele morena escura
+1F44C 1F3FF	sinal de ok: pele escura
+1F90C	dedos comprimidos
+1F90C 1F3FB	dedos comprimidos: pele clara
+1F90C 1F3FC	dedos comprimidos: pele morena clara
+1F90C 1F3FD	dedos comprimidos: pele morena
+1F90C 1F3FE	dedos comprimidos: pele morena escura
+1F90C 1F3FF	dedos comprimidos: pele escura
+1F90F	mão beliscando
+1F90F 1F3FB	mão beliscando: pele clara
+1F90F 1F3FC	mão beliscando: pele morena clara
+1F90F 1F3FD	mão beliscando: pele morena
+1F90F 1F3FE	mão beliscando: pele morena escura
+1F90F 1F3FF	mão beliscando: pele escura
+270C	mão em V de vitória
+270C 1F3FB	mão em V de vitória: pele clara
+270C 1F3FC	mão em V de vitória: pele morena clara
+270C 1F3FD	mão em V de vitória: pele morena
+270C 1F3FE	mão em V de vitória: pele morena escura
+270C 1F3FF	mão em V de vitória: pele escura
+1F91E	dedos cruzados
+1F91E 1F3FB	dedos cruzados: pele clara
+1F91E 1F3FC	dedos cruzados: pele morena clara
+1F91E 1F3FD	dedos cruzados: pele morena
+1F91E 1F3FE	dedos cruzados: pele morena escura
+1F91E 1F3FF	dedos cruzados: pele escura
+1FAF0	mão com dedo indicador e polegar cruzados
+1FAF0 1F3FB	mão com dedo indicador e polegar cruzados: pele clara
+1FAF0 1F3FC	mão com dedo indicador e polegar cruzados: pele morena clara
+1FAF0 1F3FD	mão com dedo indicador e polegar cruzados: pele morena
+1FAF0 1F3FE	mão com dedo indicador e polegar cruzados: pele morena escura
+1FAF0 1F3FF	mão com dedo indicador e polegar cruzados: pele escura
+1F91F	gesto de "te amo"
+1F91F 1F3FB	gesto de "te amo": pele clara
+1F91F 1F3FC	gesto de "te amo": pele morena clara
+1F91F 1F3FD	gesto de "te amo": pele morena
+1F91F 1F3FE	gesto de "te amo": pele morena escura
+1F91F 1F3FF	gesto de "te amo": pele escura
+1F918	saudação do rock
+1F918 1F3FB	saudação do rock: pele clara
+1F918 1F3FC	saudação do rock: pele morena clara
+1F918 1F3FD	saudação do rock: pele morena
+1F918 1F3FE	saudação do rock: pele morena escura
+1F918 1F3FF	saudação do rock: pele escura
+1F919	sinal "me liga"
+1F919 1F3FB	sinal "me liga": pele clara
+1F919 1F3FC	sinal "me liga": pele morena clara
+1F919 1F3FD	sinal "me liga": pele morena
+1F919 1F3FE	sinal "me liga": pele morena escura
+1F919 1F3FF	sinal "me liga": pele escura
+1F448	dorso da mão com indicador apontando para a esquerda
+1F448 1F3FB	dorso da mão com indicador apontando para a esquerda: pele clara
+1F448 1F3FC	dorso da mão com indicador apontando para a esquerda: pele morena clara
+1F448 1F3FD	dorso da mão com indicador apontando para a esquerda: pele morena
+1F448 1F3FE	dorso da mão com indicador apontando para a esquerda: pele morena escura
+1F448 1F3FF	dorso da mão com indicador apontando para a esquerda: pele escura
+1F449	dorso da mão com indicador apontando para a direita
+1F449 1F3FB	dorso da mão com indicador apontando para a direita: pele clara
+1F449 1F3FC	dorso da mão com indicador apontando para a direita: pele morena clara
+1F449 1F3FD	dorso da mão com indicador apontando para a direita: pele morena
+1F449 1F3FE	dorso da mão com indicador apontando para a direita: pele morena escura
+1F449 1F3FF	dorso da mão com indicador apontando para a direita: pele escura
+1F446	dorso da mão com indicador apontando para cima
+1F446 1F3FB	dorso da mão com indicador apontando para cima: pele clara
+1F446 1F3FC	dorso da mão com indicador apontando para cima: pele morena clara
+1F446 1F3FD	dorso da mão com indicador apontando para cima: pele morena
+1F446 1F3FE	dorso da mão com indicador apontando para cima: pele morena escura
+1F446 1F3FF	dorso da mão com indicador apontando para cima: pele escura
+1F595	dedo do meio
+1F595 1F3FB	dedo do meio: pele clara
+1F595 1F3FC	dedo do meio: pele morena clara
+1F595 1F3FD	dedo do meio: pele morena
+1F595 1F3FE	dedo do meio: pele morena escura
+1F595 1F3FF	dedo do meio: pele escura
+1F447	dorso da mão com indicador apontando para baixo
+1F447 1F3FB	dorso da mão com indicador apontando para baixo: pele clara
+1F447 1F3FC	dorso da mão com indicador apontando para baixo: pele morena clara
+1F447 1F3FD	dorso da mão com indicador apontando para baixo: pele morena
+1F447 1F3FE	dorso da mão com indicador apontando para baixo: pele morena escura
+1F447 1F3FF	dorso da mão com indicador apontando para baixo: pele escura
+261D	indicador apontando para cima
+261D 1F3FB	indicador apontando para cima: pele clara
+261D 1F3FC	indicador apontando para cima: pele morena clara
+261D 1F3FD	indicador apontando para cima: pele morena
+261D 1F3FE	indicador apontando para cima: pele morena escura
+261D 1F3FF	indicador apontando para cima: pele escura
+1FAF5	indicador apontando para o visualizador
+1FAF5 1F3FB	indicador apontando para o visualizador: pele clara
+1FAF5 1F3FC	indicador apontando para o visualizador: pele morena clara
+1FAF5 1F3FD	indicador apontando para o visualizador: pele morena
+1FAF5 1F3FE	indicador apontando para o visualizador: pele morena escura
+1FAF5 1F3FF	indicador apontando para o visualizador: pele escura
+1F44D	polegar para cima
+1F44D 1F3FB	polegar para cima: pele clara
+1F44D 1F3FC	polegar para cima: pele morena clara
+1F44D 1F3FD	polegar para cima: pele morena
+1F44D 1F3FE	polegar para cima: pele morena escura
+1F44D 1F3FF	polegar para cima: pele escura
+1F44E	polegar para baixo
+1F44E 1F3FB	polegar para baixo: pele clara
+1F44E 1F3FC	polegar para baixo: pele morena clara
+1F44E 1F3FD	polegar para baixo: pele morena
+1F44E 1F3FE	polegar para baixo: pele morena escura
+1F44E 1F3FF	polegar para baixo: pele escura
+1FAF9	sinal de polegar para a esquerda
+1FAF9 1F3FB	sinal de polegar para a esquerda: pele clara
+1FAF9 1F3FC	sinal de polegar para a esquerda: pele morena clara
+1FAF9 1F3FD	sinal de polegar para a esquerda: pele morena
+1FAF9 1F3FE	sinal de polegar para a esquerda: pele morena escura
+1FAF9 1F3FF	sinal de polegar para a esquerda: pele escura
+1FAFA	sinal de polegar para a direita
+1FAFA 1F3FB	sinal de polegar para a direita: pele clara
+1FAFA 1F3FC	sinal de polegar para a direita: pele morena clara
+1FAFA 1F3FD	sinal de polegar para a direita: pele morena
+1FAFA 1F3FE	sinal de polegar para a direita: pele morena escura
+1FAFA 1F3FF	sinal de polegar para a direita: pele escura
+270A	punho levantado
+270A 1F3FB	punho levantado: pele clara
+270A 1F3FC	punho levantado: pele morena clara
+270A 1F3FD	punho levantado: pele morena
+270A 1F3FE	punho levantado: pele morena escura
+270A 1F3FF	punho levantado: pele escura
+1F44A	soco
+1F44A 1F3FB	soco: pele clara
+1F44A 1F3FC	soco: pele morena clara
+1F44A 1F3FD	soco: pele morena
+1F44A 1F3FE	soco: pele morena escura
+1F44A 1F3FF	soco: pele escura
+1F91B	punho esquerdo
+1F91B 1F3FB	punho esquerdo: pele clara
+1F91B 1F3FC	punho esquerdo: pele morena clara
+1F91B 1F3FD	punho esquerdo: pele morena
+1F91B 1F3FE	punho esquerdo: pele morena escura
+1F91B 1F3FF	punho esquerdo: pele escura
+1F91C	punho direito
+1F91C 1F3FB	punho direito: pele clara
+1F91C 1F3FC	punho direito: pele morena clara
+1F91C 1F3FD	punho direito: pele morena
+1F91C 1F3FE	punho direito: pele morena escura
+1F91C 1F3FF	punho direito: pele escura
+1F44F	mãos aplaudindo
+1F44F 1F3FB	mãos aplaudindo: pele clara
+1F44F 1F3FC	mãos aplaudindo: pele morena clara
+1F44F 1F3FD	mãos aplaudindo: pele morena
+1F44F 1F3FE	mãos aplaudindo: pele morena escura
+1F44F 1F3FF	mãos aplaudindo: pele escura
+1F64C	mãos para cima
+1F64C 1F3FB	mãos para cima: pele clara
+1F64C 1F3FC	mãos para cima: pele morena clara
+1F64C 1F3FD	mãos para cima: pele morena
+1F64C 1F3FE	mãos para cima: pele morena escura
+1F64C 1F3FF	mãos para cima: pele escura
+1FAF6	mãos de coração
+1FAF6 1F3FB	mãos de coração: pele clara
+1FAF6 1F3FC	mãos de coração: pele morena clara
+1FAF6 1F3FD	mãos de coração: pele morena
+1FAF6 1F3FE	mãos de coração: pele morena escura
+1FAF6 1F3FF	mãos de coração: pele escura
+1F450	mãos abertas
+1F450 1F3FB	mãos abertas: pele clara
+1F450 1F3FC	mãos abertas: pele morena clara
+1F450 1F3FD	mãos abertas: pele morena
+1F450 1F3FE	mãos abertas: pele morena escura
+1F450 1F3FF	mãos abertas: pele escura
+1F932	palmas unidas para cima
+1F932 1F3FB	palmas unidas para cima: pele clara
+1F932 1F3FC	palmas unidas para cima: pele morena clara
+1F932 1F3FD	palmas unidas para cima: pele morena
+1F932 1F3FE	palmas unidas para cima: pele morena escura
+1F932 1F3FF	palmas unidas para cima: pele escura
+1F91D	aperto de mãos
+1F91D 1F3FB	aperto de mãos: pele clara
+1F91D 1F3FC	aperto de mãos: pele morena clara
+1F91D 1F3FD	aperto de mãos: pele morena
+1F91D 1F3FE	aperto de mãos: pele morena escura
+1F91D 1F3FF	aperto de mãos: pele escura
+1FAF1 1F3FB 200D 1FAF2 1F3FC	aperto de mãos: pele clara e pele morena clara
+1FAF1 1F3FB 200D 1FAF2 1F3FD	aperto de mãos: pele clara e pele morena
+1FAF1 1F3FB 200D 1FAF2 1F3FE	aperto de mãos: pele clara e pele morena escura
+1FAF1 1F3FB 200D 1FAF2 1F3FF	aperto de mãos: pele clara e pele escura
+1FAF1 1F3FC 200D 1FAF2 1F3FB	aperto de mãos: pele morena clara e pele clara
+1FAF1 1F3FC 200D 1FAF2 1F3FD	aperto de mãos: pele morena clara e pele morena
+1FAF1 1F3FC 200D 1FAF2 1F3FE	aperto de mãos: pele morena clara e pele morena escura
+1FAF1 1F3FC 200D 1FAF2 1F3FF	aperto de mãos: pele morena clara e pele escura
+1FAF1 1F3FD 200D 1FAF2 1F3FB	aperto de mãos: pele morena e pele clara
+1FAF1 1F3FD 200D 1FAF2 1F3FC	aperto de mãos: pele morena e pele morena clara
+1FAF1 1F3FD 200D 1FAF2 1F3FE	aperto de mãos: pele morena e pele morena escura
+1FAF1 1F3FD 200D 1FAF2 1F3FF	aperto de mãos: pele morena e pele escura
+1FAF1 1F3FE 200D 1FAF2 1F3FB	aperto de mãos: pele morena escura e pele clara
+1FAF1 1F3FE 200D 1FAF2 1F3FC	aperto de mãos: pele morena escura e pele morena clara
+1FAF1 1F3FE 200D 1FAF2 1F3FD	aperto de mãos: pele morena escura e pele morena
+1FAF1 1F3FE 200D 1FAF2 1F3FF	aperto de mãos: pele morena escura e pele escura
+1FAF1 1F3FF 200D 1FAF2 1F3FB	aperto de mãos: pele escura e pele clara
+1FAF1 1F3FF 200D 1FAF2 1F3FC	aperto de mãos: pele escura e pele morena clara
+1FAF1 1F3FF 200D 1FAF2 1F3FD	aperto de mãos: pele escura e pele morena
+1FAF1 1F3FF 200D 1FAF2 1F3FE	aperto de mãos: pele escura e pele morena escura
+1F64F	mãos juntas
+1F64F 1F3FB	mãos juntas: pele clara
+1F64F 1F3FC	mãos juntas: pele morena clara
+1F64F 1F3FD	mãos juntas: pele morena
+1F64F 1F3FE	mãos juntas: pele morena escura
+1F64F 1F3FF	mãos juntas: pele escura
+270D	escrevendo à mão
+270D 1F3FB	escrevendo à mão: pele clara
+270D 1F3FC	escrevendo à mão: pele morena clara
+270D 1F3FD	escrevendo à mão: pele morena
+270D 1F3FE	escrevendo à mão: pele morena escura
+270D 1F3FF	escrevendo à mão: pele escura
+1F485	esmalte de unha
+1F485 1F3FB	esmalte de unha: pele clara
+1F485 1F3FC	esmalte de unha: pele morena clara
+1F485 1F3FD	esmalte de unha: pele morena
+1F485 1F3FE	esmalte de unha: pele morena escura
+1F485 1F3FF	esmalte de unha: pele escura
+1F933	selfie
+1F933 1F3FB	selfie: pele clara
+1F933 1F3FC	selfie: pele morena clara
+1F933 1F3FD	selfie: pele morena
+1F933 1F3FE	selfie: pele morena escura
+1F933 1F3FF	selfie: pele escura
+1F4AA	bíceps
+1F4AA 1F3FB	bíceps: pele clara
+1F4AA 1F3FC	bíceps: pele morena clara
+1F4AA 1F3FD	bíceps: pele morena
+1F4AA 1F3FE	bíceps: pele morena escura
+1F4AA 1F3FF	bíceps: pele escura
+1F9BE	braço mecânico
+1F9BF	perna mecânica
+1F9B5	perna
+1F9B5 1F3FB	perna: pele clara
+1F9B5 1F3FC	perna: pele morena clara
+1F9B5 1F3FD	perna: pele morena
+1F9B5 1F3FE	perna: pele morena escura
+1F9B5 1F3FF	perna: pele escura
+1F9B6	pé
+1F9B6 1F3FB	pé: pele clara
+1F9B6 1F3FC	pé: pele morena clara
+1F9B6 1F3FD	pé: pele morena
+1F9B6 1F3FE	pé: pele morena escura
+1F9B6 1F3FF	pé: pele escura
+1F442	orelha
+1F442 1F3FB	orelha: pele clara
+1F442 1F3FC	orelha: pele morena clara
+1F442 1F3FD	orelha: pele morena
+1F442 1F3FE	orelha: pele morena escura
+1F442 1F3FF	orelha: pele escura
+1F9BB	ouvido com aparelho auditivo
+1F9BB 1F3FB	ouvido com aparelho auditivo: pele clara
+1F9BB 1F3FC	ouvido com aparelho auditivo: pele morena clara
+1F9BB 1F3FD	ouvido com aparelho auditivo: pele morena
+1F9BB 1F3FE	ouvido com aparelho auditivo: pele morena escura
+1F9BB 1F3FF	ouvido com aparelho auditivo: pele escura
+1F443	nariz
+1F443 1F3FB	nariz: pele clara
+1F443 1F3FC	nariz: pele morena clara
+1F443 1F3FD	nariz: pele morena
+1F443 1F3FE	nariz: pele morena escura
+1F443 1F3FF	nariz: pele escura
+1F9E0	cérebro
+1FAC0	coração humano
+1FAC1	pulmões
+1F9B7	dente
+1F9B4	osso
+1F440	olhos
+1F441	olho
+1F445	língua
+1F444	boca
+1FAE6	mordendo o lábio
+1F476	bebê
+1F476 1F3FB	bebê: pele clara
+1F476 1F3FC	bebê: pele morena clara
+1F476 1F3FD	bebê: pele morena
+1F476 1F3FE	bebê: pele morena escura
+1F476 1F3FF	bebê: pele escura
+1F9D2	criança
+1F9D2 1F3FB	criança: pele clara
+1F9D2 1F3FC	criança: pele morena clara
+1F9D2 1F3FD	criança: pele morena
+1F9D2 1F3FE	criança: pele morena escura
+1F9D2 1F3FF	criança: pele escura
+1F466	menino
+1F466 1F3FB	menino: pele clara
+1F466 1F3FC	menino: pele morena clara
+1F466 1F3FD	menino: pele morena
+1F466 1F3FE	menino: pele morena escura
+1F466 1F3FF	menino: pele escura
+1F467	menina
+1F467 1F3FB	menina: pele clara
+1F467 1F3FC	menina: pele morena clara
+1F467 1F3FD	menina: pele morena
+1F467 1F3FE	menina: pele morena escura
+1F467 1F3FF	menina: pele escura
+1F9D1	pessoa
+1F9D1 1F3FB	pessoa: pele clara
+1F9D1 1F3FC	pessoa: pele morena clara
+1F9D1 1F3FD	pessoa: pele morena
+1F9D1 1F3FE	pessoa: pele morena escura
+1F9D1 1F3FF	pessoa: pele escura
+1F471	pessoa: cabelo louro
+1F471 1F3FB	pessoa: pele clara e cabelo louro
+1F471 1F3FC	pessoa: pele morena clara e cabelo louro
+1F471 1F3FD	pessoa: pele morena e cabelo louro
+1F471 1F3FE	pessoa: pele morena escura e cabelo louro
+1F471 1F3FF	pessoa: pele escura e cabelo louro
+1F468	homem
+1F468 1F3FB	homem: pele clara
+1F468 1F3FC	homem: pele morena clara
+1F468 1F3FD	homem: pele morena
+1F468 1F3FE	homem: pele morena escura
+1F468 1F3FF	homem: pele escura
+1F9D4	homem: barba
+1F9D4 1F3FB	homem: pele clara e barba
+1F9D4 1F3FC	homem: pele morena clara e barba
+1F9D4 1F3FD	homem: pele morena e barba
+1F9D4 1F3FE	homem: pele morena escura e barba
+1F9D4 1F3FF	homem: pele escura e barba
+1F9D4 200D 2642	homem: barbudo
+1F9D4 1F3FB 200D 2642	homem: pele clara e barbudo
+1F9D4 1F3FC 200D 2642	homem: pele morena clara e barbudo
+1F9D4 1F3FD 200D 2642	homem: pele morena e barbudo
+1F9D4 1F3FE 200D 2642	homem: pele morena escura e barbudo
+1F9D4 1F3FF 200D 2642	homem: pele escura e barbudo
+1F9D4 200D 2640	mulher: barba
+1F9D4 1F3FB 200D 2640	mulher: pele clara e barba
+1F9D4 1F3FC 200D 2640	mulher: pele morena clara e barba
+1F9D4 1F3FD 200D 2640	mulher: pele morena e barba
+1F9D4 1F3FE 200D 2640	mulher: pele morena escura e barba
+1F9D4 1F3FF 200D 2640	mulher: pele escura e barba
+1F468 200D 1F9B0	homem: cabelo vermelho
+1F468 1F3FB 200D 1F9B0	homem: pele clara e cabelo vermelho
+1F468 1F3FC 200D 1F9B0	homem: pele morena clara e cabelo vermelho
+1F468 1F3FD 200D 1F9B0	homem: pele morena e cabelo vermelho
+1F468 1F3FE 200D 1F9B0	homem: pele morena escura e cabelo vermelho
+1F468 1F3FF 200D 1F9B0	homem: pele escura e cabelo vermelho
+1F468 200D 1F9B1	homem: cabelo cacheado
+1F468 1F3FB 200D 1F9B1	homem: pele clara e cabelo cacheado
+1F468 1F3FC 200D 1F9B1	homem: pele morena clara e cabelo cacheado
+1F468 1F3FD 200D 1F9B1	homem: pele morena e cabelo cacheado
+1F468 1F3FE 200D 1F9B1	homem: pele morena escura e cabelo cacheado
+1F468 1F3FF 200D 1F9B1	homem: pele escura e cabelo cacheado
+1F468 200D 1F9B3	homem: cabelo branco
+1F468 1F3FB 200D 1F9B3	homem: pele clara e cabelo branco
+1F468 1F3FC 200D 1F9B3	homem: pele morena clara e cabelo branco
+1F468 1F3FD 200D 1F9B3	homem: pele morena e cabelo branco
+1F468 1F3FE 200D 1F9B3	homem: pele morena escura e cabelo branco
+1F468 1F3FF 200D 1F9B3	homem: pele escura e cabelo branco
+1F468 200D 1F9B2	homem: careca
+1F468 1F3FB 200D 1F9B2	homem: pele clara e careca
+1F468 1F3FC 200D 1F9B2	homem: pele morena clara e careca
+1F468 1F3FD 200D 1F9B2	homem: pele morena e careca
+1F468 1F3FE 200D 1F9B2	homem: pele morena escura e careca
+1F468 1F3FF 200D 1F9B2	homem: pele escura e careca
+1F469	mulher
+1F469 1F3FB	mulher: pele clara
+1F469 1F3FC	mulher: pele morena clara
+1F469 1F3FD	mulher: pele morena
+1F469 1F3FE	mulher: pele morena escura
+1F469 1F3FF	mulher: pele escura
+1F469 200D 1F9B0	mulher: cabelo vermelho
+1F469 1F3FB 200D 1F9B0	mulher: pele clara e cabelo vermelho
+1F469 1F3FC 200D 1F9B0	mulher: pele morena clara e cabelo vermelho
+1F469 1F3FD 200D 1F9B0	mulher: pele morena e cabelo vermelho
+1F469 1F3FE 200D 1F9B0	mulher: pele morena escura e cabelo vermelho
+1F469 1F3FF 200D 1F9B0	mulher: pele escura e cabelo vermelho
+1F9D1 200D 1F9B0	pessoa: cabelo vermelho
+1F9D1 1F3FB 200D 1F9B0	pessoa: pele clara e cabelo vermelho
+1F9D1 1F3FC 200D 1F9B0	pessoa: pele morena clara e cabelo vermelho
+1F9D1 1F3FD 200D 1F9B0	pessoa: pele morena e cabelo vermelho
+1F9D1 1F3FE 200D 1F9B0	pessoa: pele morena escura e cabelo vermelho
+1F9D1 1F3FF 200D 1F9B0	pessoa: pele escura e cabelo vermelho
+1F469 200D 1F9B1	mulher: cabelo cacheado
+1F469 1F3FB 200D 1F9B1	mulher: pele clara e cabelo cacheado
+1F469 1F3FC 200D 1F9B1	mulher: pele morena clara e cabelo cacheado
+1F469 1F3FD 200D 1F9B1	mulher: pele morena e cabelo cacheado
+1F469 1F3FE 200D 1F9B1	mulher: pele morena escura e cabelo cacheado
+1F469 1F3FF 200D 1F9B1	mulher: pele escura e cabelo cacheado
+1F9D1 200D 1F9B1	pessoa: cabelo cacheado
+1F9D1 1F3FB 200D 1F9B1	pessoa: pele clara e cabelo cacheado
+1F9D1 1F3FC 200D 1F9B1	pessoa: pele morena clara e cabelo cacheado
+1F9D1 1F3FD 200D 1F9B1	pessoa: pele morena e cabelo cacheado
+1F9D1 1F3FE 200D 1F9B1	pessoa: pele morena escura e cabelo cacheado
+1F9D1 1F3FF 200D 1F9B1	pessoa: pele escura e cabelo cacheado
+1F469 200D 1F9B3	mulher: cabelo branco
+1F469 1F3FB 200D 1F9B3	mulher: pele clara e cabelo branco
+1F469 1F3FC 200D 1F9B3	mulher: pele morena clara e cabelo branco
+1F469 1F3FD 200D 1F9B3	mulher: pele morena e cabelo branco
+1F469 1F3FE 200D 1F9B3	mulher: pele morena escura e cabelo branco
+1F469 1F3FF 200D 1F9B3	mulher: pele escura e cabelo branco
+1F9D1 200D 1F9B3	pessoa: cabelo branco
+1F9D1 1F3FB 200D 1F9B3	pessoa: pele clara e cabelo branco
+1F9D1 1F3FC 200D 1F9B3	pessoa: pele morena clara e cabelo branco
+1F9D1 1F3FD 200D 1F9B3	pessoa: pele morena e cabelo branco
+1F9D1 1F3FE 200D 1F9B3	pessoa: pele morena escura e cabelo branco
+1F9D1 1F3FF 200D 1F9B3	pessoa: pele escura e cabelo branco
+1F469 200D 1F9B2	mulher: careca
+1F469 1F3FB 200D 1F9B2	mulher: pele clara e careca
+1F469 1F3FC 200D 1F9B2	mulher: pele morena clara e careca
+1F469 1F3FD 200D 1F9B2	mulher: pele morena e careca
+1F469 1F3FE 200D 1F9B2	mulher: pele morena escura e careca
+1F469 1F3FF 200D 1F9B2	mulher: pele escura e careca
+1F9D1 200D 1F9B2	pessoa: careca
+1F9D1 1F3FB 200D 1F9B2	pessoa: pele clara e careca
+1F9D1 1F3FC 200D 1F9B2	pessoa: pele morena clara e careca
+1F9D1 1F3FD 200D 1F9B2	pessoa: pele morena e careca
+1F9D1 1F3FE 200D 1F9B2	pessoa: pele morena escura e careca
+1F9D1 1F3FF 200D 1F9B2	pessoa: pele escura e careca
+1F471 200D 2640	mulher: cabelo loiro
+1F471 1F3FB 200D 2640	mulher: pele clara e cabelo loiro
+1F471 1F3FC 200D 2640	mulher: pele morena clara e cabelo loiro
+1F471 1F3FD 200D 2640	mulher: pele morena e cabelo loiro
+1F471 1F3FE 200D 2640	mulher: pele morena escura e cabelo loiro
+1F471 1F3FF 200D 2640	mulher: pele escura e cabelo loiro
+1F471 200D 2642	homem: cabelo loiro
+1F471 1F3FB 200D 2642	homem: pele clara e cabelo loiro
+1F471 1F3FC 200D 2642	homem: pele morena clara e cabelo loiro
+1F471 1F3FD 200D 2642	homem: pele morena e cabelo loiro
+1F471 1F3FE 200D 2642	homem: pele morena escura e cabelo loiro
+1F471 1F3FF 200D 2642	homem: pele escura e cabelo loiro
+1F9D3	idoso
+1F9D3 1F3FB	idoso: pele clara
+1F9D3 1F3FC	idoso: pele morena clara
+1F9D3 1F3FD	idoso: pele morena
+1F9D3 1F3FE	idoso: pele morena escura
+1F9D3 1F3FF	idoso: pele escura
+1F474	homem idoso
+1F474 1F3FB	homem idoso: pele clara
+1F474 1F3FC	homem idoso: pele morena clara
+1F474 1F3FD	homem idoso: pele morena
+1F474 1F3FE	homem idoso: pele morena escura
+1F474 1F3FF	homem idoso: pele escura
+1F475	idosa
+1F475 1F3FB	idosa: pele clara
+1F475 1F3FC	idosa: pele morena clara
+1F475 1F3FD	idosa: pele morena
+1F475 1F3FE	idosa: pele morena escura
+1F475 1F3FF	idosa: pele escura
+1F64D	franzindo a sobrancelha
+1F64D 1F3FB	franzindo a sobrancelha: pele clara
+1F64D 1F3FC	franzindo a sobrancelha: pele morena clara
+1F64D 1F3FD	franzindo a sobrancelha: pele morena
+1F64D 1F3FE	franzindo a sobrancelha: pele morena escura
+1F64D 1F3FF	franzindo a sobrancelha: pele escura
+1F64D 200D 2642	homem franzindo a sobrancelha
+1F64D 1F3FB 200D 2642	homem franzindo a sobrancelha: pele clara
+1F64D 1F3FC 200D 2642	homem franzindo a sobrancelha: pele morena clara
+1F64D 1F3FD 200D 2642	homem franzindo a sobrancelha: pele morena
+1F64D 1F3FE 200D 2642	homem franzindo a sobrancelha: pele morena escura
+1F64D 1F3FF 200D 2642	homem franzindo a sobrancelha: pele escura
+1F64D 200D 2640	mulher franzindo a sobrancelha
+1F64D 1F3FB 200D 2640	mulher franzindo a sobrancelha: pele clara
+1F64D 1F3FC 200D 2640	mulher franzindo a sobrancelha: pele morena clara
+1F64D 1F3FD 200D 2640	mulher franzindo a sobrancelha: pele morena
+1F64D 1F3FE 200D 2640	mulher franzindo a sobrancelha: pele morena escura
+1F64D 1F3FF 200D 2640	mulher franzindo a sobrancelha: pele escura
+1F64E	pessoa fazendo bico
+1F64E 1F3FB	pessoa fazendo bico: pele clara
+1F64E 1F3FC	pessoa fazendo bico: pele morena clara
+1F64E 1F3FD	pessoa fazendo bico: pele morena
+1F64E 1F3FE	pessoa fazendo bico: pele morena escura
+1F64E 1F3FF	pessoa fazendo bico: pele escura
+1F64E 200D 2642	homem fazendo bico
+1F64E 1F3FB 200D 2642	homem fazendo bico: pele clara
+1F64E 1F3FC 200D 2642	homem fazendo bico: pele morena clara
+1F64E 1F3FD 200D 2642	homem fazendo bico: pele morena
+1F64E 1F3FE 200D 2642	homem fazendo bico: pele morena escura
+1F64E 1F3FF 200D 2642	homem fazendo bico: pele escura
+1F64E 200D 2640	mulher fazendo bico
+1F64E 1F3FB 200D 2640	mulher fazendo bico: pele clara
+1F64E 1F3FC 200D 2640	mulher fazendo bico: pele morena clara
+1F64E 1F3FD 200D 2640	mulher fazendo bico: pele morena
+1F64E 1F3FE 200D 2640	mulher fazendo bico: pele morena escura
+1F64E 1F3FF 200D 2640	mulher fazendo bico: pele escura
+1F645	pessoa fazendo gesto de “não”
+1F645 1F3FB	pessoa fazendo gesto de “não”: pele clara
+1F645 1F3FC	pessoa fazendo gesto de “não”: pele morena clara
+1F645 1F3FD	pessoa fazendo gesto de “não”: pele morena
+1F645 1F3FE	pessoa fazendo gesto de “não”: pele morena escura
+1F645 1F3FF	pessoa fazendo gesto de “não”: pele escura
+1F645 200D 2642	homem fazendo gesto de “não”
+1F645 1F3FB 200D 2642	homem fazendo gesto de “não”: pele clara
+1F645 1F3FC 200D 2642	homem fazendo gesto de “não”: pele morena clara
+1F645 1F3FD 200D 2642	homem fazendo gesto de “não”: pele morena
+1F645 1F3FE 200D 2642	homem fazendo gesto de “não”: pele morena escura
+1F645 1F3FF 200D 2642	homem fazendo gesto de “não”: pele escura
+1F645 200D 2640	mulher fazendo gesto de “não”
+1F645 1F3FB 200D 2640	mulher fazendo gesto de “não”: pele clara
+1F645 1F3FC 200D 2640	mulher fazendo gesto de “não”: pele morena clara
+1F645 1F3FD 200D 2640	mulher fazendo gesto de “não”: pele morena
+1F645 1F3FE 200D 2640	mulher fazendo gesto de “não”: pele morena escura
+1F645 1F3FF 200D 2640	mulher fazendo gesto de “não”: pele escura
+1F646	pessoa fazendo gesto de “OK”
+1F646 1F3FB	pessoa fazendo gesto de “OK”: pele clara
+1F646 1F3FC	pessoa fazendo gesto de “OK”: pele morena clara
+1F646 1F3FD	pessoa fazendo gesto de “OK”: pele morena
+1F646 1F3FE	pessoa fazendo gesto de “OK”: pele morena escura
+1F646 1F3FF	pessoa fazendo gesto de “OK”: pele escura
+1F646 200D 2642	homem fazendo gesto de “OK”
+1F646 1F3FB 200D 2642	homem fazendo gesto de “OK”: pele clara
+1F646 1F3FC 200D 2642	homem fazendo gesto de “OK”: pele morena clara
+1F646 1F3FD 200D 2642	homem fazendo gesto de “OK”: pele morena
+1F646 1F3FE 200D 2642	homem fazendo gesto de “OK”: pele morena escura
+1F646 1F3FF 200D 2642	homem fazendo gesto de “OK”: pele escura
+1F646 200D 2640	mulher fazendo gesto de “OK”
+1F646 1F3FB 200D 2640	mulher fazendo gesto de “OK”: pele clara
+1F646 1F3FC 200D 2640	mulher fazendo gesto de “OK”: pele morena clara
+1F646 1F3FD 200D 2640	mulher fazendo gesto de “OK”: pele morena
+1F646 1F3FE 200D 2640	mulher fazendo gesto de “OK”: pele morena escura
+1F646 1F3FF 200D 2640	mulher fazendo gesto de “OK”: pele escura
+1F481	pessoa com a palma virada para cima
+1F481 1F3FB	pessoa com a palma virada para cima: pele clara
+1F481 1F3FC	pessoa com a palma virada para cima: pele morena clara
+1F481 1F3FD	pessoa com a palma virada para cima: pele morena
+1F481 1F3FE	pessoa com a palma virada para cima: pele morena escura
+1F481 1F3FF	pessoa com a palma virada para cima: pele escura
+1F481 200D 2642	homem com a palma virada para cima
+1F481 1F3FB 200D 2642	homem com a palma virada para cima: pele clara
+1F481 1F3FC 200D 2642	homem com a palma virada para cima: pele morena clara
+1F481 1F3FD 200D 2642	homem com a palma virada para cima: pele morena
+1F481 1F3FE 200D 2642	homem com a palma virada para cima: pele morena escura
+1F481 1F3FF 200D 2642	homem com a palma virada para cima: pele escura
+1F481 200D 2640	mulher com a palma virada para cima
+1F481 1F3FB 200D 2640	mulher com a palma virada para cima: pele clara
+1F481 1F3FC 200D 2640	mulher com a palma virada para cima: pele morena clara
+1F481 1F3FD 200D 2640	mulher com a palma virada para cima: pele morena
+1F481 1F3FE 200D 2640	mulher com a palma virada para cima: pele morena escura
+1F481 1F3FF 200D 2640	mulher com a palma virada para cima: pele escura
+1F64B	pessoa levantando a mão
+1F64B 1F3FB	pessoa levantando a mão: pele clara
+1F64B 1F3FC	pessoa levantando a mão: pele morena clara
+1F64B 1F3FD	pessoa levantando a mão: pele morena
+1F64B 1F3FE	pessoa levantando a mão: pele morena escura
+1F64B 1F3FF	pessoa levantando a mão: pele escura
+1F64B 200D 2642	homem levantando a mão
+1F64B 1F3FB 200D 2642	homem levantando a mão: pele clara
+1F64B 1F3FC 200D 2642	homem levantando a mão: pele morena clara
+1F64B 1F3FD 200D 2642	homem levantando a mão: pele morena
+1F64B 1F3FE 200D 2642	homem levantando a mão: pele morena escura
+1F64B 1F3FF 200D 2642	homem levantando a mão: pele escura
+1F64B 200D 2640	mulher levantando a mão
+1F64B 1F3FB 200D 2640	mulher levantando a mão: pele clara
+1F64B 1F3FC 200D 2640	mulher levantando a mão: pele morena clara
+1F64B 1F3FD 200D 2640	mulher levantando a mão: pele morena
+1F64B 1F3FE 200D 2640	mulher levantando a mão: pele morena escura
+1F64B 1F3FF 200D 2640	mulher levantando a mão: pele escura
+1F9CF	pessoa surda
+1F9CF 1F3FB	pessoa surda: pele clara
+1F9CF 1F3FC	pessoa surda: pele morena clara
+1F9CF 1F3FD	pessoa surda: pele morena
+1F9CF 1F3FE	pessoa surda: pele morena escura
+1F9CF 1F3FF	pessoa surda: pele escura
+1F9CF 200D 2642	homem surdo
+1F9CF 1F3FB 200D 2642	homem surdo: pele clara
+1F9CF 1F3FC 200D 2642	homem surdo: pele morena clara
+1F9CF 1F3FD 200D 2642	homem surdo: pele morena
+1F9CF 1F3FE 200D 2642	homem surdo: pele morena escura
+1F9CF 1F3FF 200D 2642	homem surdo: pele escura
+1F9CF 200D 2640	mulher surda
+1F9CF 1F3FB 200D 2640	mulher surda: pele clara
+1F9CF 1F3FC 200D 2640	mulher surda: pele morena clara
+1F9CF 1F3FD 200D 2640	mulher surda: pele morena
+1F9CF 1F3FE 200D 2640	mulher surda: pele morena escura
+1F9CF 1F3FF 200D 2640	mulher surda: pele escura
+1F647	pessoa fazendo reverência
+1F647 1F3FB	pessoa fazendo reverência: pele clara
+1F647 1F3FC	pessoa fazendo reverência: pele morena clara
+1F647 1F3FD	pessoa fazendo reverência: pele morena
+1F647 1F3FE	pessoa fazendo reverência: pele morena escura
+1F647 1F3FF	pessoa fazendo reverência: pele escura
+1F647 200D 2642	homem fazendo reverência
+1F647 1F3FB 200D 2642	homem fazendo reverência: pele clara
+1F647 1F3FC 200D 2642	homem fazendo reverência: pele morena clara
+1F647 1F3FD 200D 2642	homem fazendo reverência: pele morena
+1F647 1F3FE 200D 2642	homem fazendo reverência: pele morena escura
+1F647 1F3FF 200D 2642	homem fazendo reverência: pele escura
+1F647 200D 2640	mulher fazendo reverência
+1F647 1F3FB 200D 2640	mulher fazendo reverência: pele clara
+1F647 1F3FC 200D 2640	mulher fazendo reverência: pele morena clara
+1F647 1F3FD 200D 2640	mulher fazendo reverência: pele morena
+1F647 1F3FE 200D 2640	mulher fazendo reverência: pele morena escura
+1F647 1F3FF 200D 2640	mulher fazendo reverência: pele escura
+1F926	pessoa decepcionada
+1F926 1F3FB	pessoa decepcionada: pele clara
+1F926 1F3FC	pessoa decepcionada: pele morena clara
+1F926 1F3FD	pessoa decepcionada: pele morena
+1F926 1F3FE	pessoa decepcionada: pele morena escura
+1F926 1F3FF	pessoa decepcionada: pele escura
+1F926 200D 2642	homem decepcionado
+1F926 1F3FB 200D 2642	homem decepcionado: pele clara
+1F926 1F3FC 200D 2642	homem decepcionado: pele morena clara
+1F926 1F3FD 200D 2642	homem decepcionado: pele morena
+1F926 1F3FE 200D 2642	homem decepcionado: pele morena escura
+1F926 1F3FF 200D 2642	homem decepcionado: pele escura
+1F926 200D 2640	mulher decepcionada
+1F926 1F3FB 200D 2640	mulher decepcionada: pele clara
+1F926 1F3FC 200D 2640	mulher decepcionada: pele morena clara
+1F926 1F3FD 200D 2640	mulher decepcionada: pele morena
+1F926 1F3FE 200D 2640	mulher decepcionada: pele morena escura
+1F926 1F3FF 200D 2640	mulher decepcionada: pele escura
+1F937	pessoa dando de ombros
+1F937 1F3FB	pessoa dando de ombros: pele clara
+1F937 1F3FC	pessoa dando de ombros: pele morena clara
+1F937 1F3FD	pessoa dando de ombros: pele morena
+1F937 1F3FE	pessoa dando de ombros: pele morena escura
+1F937 1F3FF	pessoa dando de ombros: pele escura
+1F937 200D 2642	homem dando de ombros
+1F937 1F3FB 200D 2642	homem dando de ombros: pele clara
+1F937 1F3FC 200D 2642	homem dando de ombros: pele morena clara
+1F937 1F3FD 200D 2642	homem dando de ombros: pele morena
+1F937 1F3FE 200D 2642	homem dando de ombros: pele morena escura
+1F937 1F3FF 200D 2642	homem dando de ombros: pele escura
+1F937 200D 2640	mulher dando de ombros
+1F937 1F3FB 200D 2640	mulher dando de ombros: pele clara
+1F937 1F3FC 200D 2640	mulher dando de ombros: pele morena clara
+1F937 1F3FD 200D 2640	mulher dando de ombros: pele morena
+1F937 1F3FE 200D 2640	mulher dando de ombros: pele morena escura
+1F937 1F3FF 200D 2640	mulher dando de ombros: pele escura
+1F9D1 200D 2695	profissional de saúde
+1F9D1 1F3FB 200D 2695	profissional de saúde: pele clara
+1F9D1 1F3FC 200D 2695	profissional de saúde: pele morena clara
+1F9D1 1F3FD 200D 2695	profissional de saúde: pele morena
+1F9D1 1F3FE 200D 2695	profissional de saúde: pele morena escura
+1F9D1 1F3FF 200D 2695	profissional de saúde: pele escura
+1F468 200D 2695	homem profissional da saúde
+1F468 1F3FB 200D 2695	homem profissional da saúde: pele clara
+1F468 1F3FC 200D 2695	homem profissional da saúde: pele morena clara
+1F468 1F3FD 200D 2695	homem profissional da saúde: pele morena
+1F468 1F3FE 200D 2695	homem profissional da saúde: pele morena escura
+1F468 1F3FF 200D 2695	homem profissional da saúde: pele escura
+1F469 200D 2695	mulher profissional da saúde
+1F469 1F3FB 200D 2695	mulher profissional da saúde: pele clara
+1F469 1F3FC 200D 2695	mulher profissional da saúde: pele morena clara
+1F469 1F3FD 200D 2695	mulher profissional da saúde: pele morena
+1F469 1F3FE 200D 2695	mulher profissional da saúde: pele morena escura
+1F469 1F3FF 200D 2695	mulher profissional da saúde: pele escura
+1F9D1 200D 1F393	aluno
+1F9D1 1F3FB 200D 1F393	aluno: pele clara
+1F9D1 1F3FC 200D 1F393	aluno: pele morena clara
+1F9D1 1F3FD 200D 1F393	aluno: pele morena
+1F9D1 1F3FE 200D 1F393	aluno: pele morena escura
+1F9D1 1F3FF 200D 1F393	aluno: pele escura
+1F468 200D 1F393	estudante
+1F468 1F3FB 200D 1F393	estudante: pele clara
+1F468 1F3FC 200D 1F393	estudante: pele morena clara
+1F468 1F3FD 200D 1F393	estudante: pele morena
+1F468 1F3FE 200D 1F393	estudante: pele morena escura
+1F468 1F3FF 200D 1F393	estudante: pele escura
+1F469 200D 1F393	aluna
+1F469 1F3FB 200D 1F393	aluna: pele clara
+1F469 1F3FC 200D 1F393	aluna: pele morena clara
+1F469 1F3FD 200D 1F393	aluna: pele morena
+1F469 1F3FE 200D 1F393	aluna: pele morena escura
+1F469 1F3FF 200D 1F393	aluna: pele escura
+1F9D1 200D 1F3EB	professora na escola
+1F9D1 1F3FB 200D 1F3EB	professora na escola: pele clara
+1F9D1 1F3FC 200D 1F3EB	professora na escola: pele morena clara
+1F9D1 1F3FD 200D 1F3EB	professora na escola: pele morena
+1F9D1 1F3FE 200D 1F3EB	professora na escola: pele morena escura
+1F9D1 1F3FF 200D 1F3EB	professora na escola: pele escura
+1F468 200D 1F3EB	professor
+1F468 1F3FB 200D 1F3EB	professor: pele clara
+1F468 1F3FC 200D 1F3EB	professor: pele morena clara
+1F468 1F3FD 200D 1F3EB	professor: pele morena
+1F468 1F3FE 200D 1F3EB	professor: pele morena escura
+1F468 1F3FF 200D 1F3EB	professor: pele escura
+1F469 200D 1F3EB	professora
+1F469 1F3FB 200D 1F3EB	professora: pele clara
+1F469 1F3FC 200D 1F3EB	professora: pele morena clara
+1F469 1F3FD 200D 1F3EB	professora: pele morena
+1F469 1F3FE 200D 1F3EB	professora: pele morena escura
+1F469 1F3FF 200D 1F3EB	professora: pele escura
+1F9D1 200D 2696	juiz no tribunal
+1F9D1 1F3FB 200D 2696	juiz no tribunal: pele clara
+1F9D1 1F3FC 200D 2696	juiz no tribunal: pele morena clara
+1F9D1 1F3FD 200D 2696	juiz no tribunal: pele morena
+1F9D1 1F3FE 200D 2696	juiz no tribunal: pele morena escura
+1F9D1 1F3FF 200D 2696	juiz no tribunal: pele escura
+1F468 200D 2696	juiz
+1F468 1F3FB 200D 2696	juiz: pele clara
+1F468 1F3FC 200D 2696	juiz: pele morena clara
+1F468 1F3FD 200D 2696	juiz: pele morena
+1F468 1F3FE 200D 2696	juiz: pele morena escura
+1F468 1F3FF 200D 2696	juiz: pele escura
+1F469 200D 2696	juíza
+1F469 1F3FB 200D 2696	juíza: pele clara
+1F469 1F3FC 200D 2696	juíza: pele morena clara
+1F469 1F3FD 200D 2696	juíza: pele morena
+1F469 1F3FE 200D 2696	juíza: pele morena escura
+1F469 1F3FF 200D 2696	juíza: pele escura
+1F9D1 200D 1F33E	agricultor
+1F9D1 1F3FB 200D 1F33E	agricultor: pele clara
+1F9D1 1F3FC 200D 1F33E	agricultor: pele morena clara
+1F9D1 1F3FD 200D 1F33E	agricultor: pele morena
+1F9D1 1F3FE 200D 1F33E	agricultor: pele morena escura
+1F9D1 1F3FF 200D 1F33E	agricultor: pele escura
+1F468 200D 1F33E	fazendeiro
+1F468 1F3FB 200D 1F33E	fazendeiro: pele clara
+1F468 1F3FC 200D 1F33E	fazendeiro: pele morena clara
+1F468 1F3FD 200D 1F33E	fazendeiro: pele morena
+1F468 1F3FE 200D 1F33E	fazendeiro: pele morena escura
+1F468 1F3FF 200D 1F33E	fazendeiro: pele escura
+1F469 200D 1F33E	fazendeira
+1F469 1F3FB 200D 1F33E	fazendeira: pele clara
+1F469 1F3FC 200D 1F33E	fazendeira: pele morena clara
+1F469 1F3FD 200D 1F33E	fazendeira: pele morena
+1F469 1F3FE 200D 1F33E	fazendeira: pele morena escura
+1F469 1F3FF 200D 1F33E	fazendeira: pele escura
+1F9D1 200D 1F373	chef de cozinha
+1F9D1 1F3FB 200D 1F373	chef de cozinha: pele clara
+1F9D1 1F3FC 200D 1F373	chef de cozinha: pele morena clara
+1F9D1 1F3FD 200D 1F373	chef de cozinha: pele morena
+1F9D1 1F3FE 200D 1F373	chef de cozinha: pele morena escura
+1F9D1 1F3FF 200D 1F373	chef de cozinha: pele escura
+1F468 200D 1F373	cozinheiro
+1F468 1F3FB 200D 1F373	cozinheiro: pele clara
+1F468 1F3FC 200D 1F373	cozinheiro: pele morena clara
+1F468 1F3FD 200D 1F373	cozinheiro: pele morena
+1F468 1F3FE 200D 1F373	cozinheiro: pele morena escura
+1F468 1F3FF 200D 1F373	cozinheiro: pele escura
+1F469 200D 1F373	cozinheira
+1F469 1F3FB 200D 1F373	cozinheira: pele clara
+1F469 1F3FC 200D 1F373	cozinheira: pele morena clara
+1F469 1F3FD 200D 1F373	cozinheira: pele morena
+1F469 1F3FE 200D 1F373	cozinheira: pele morena escura
+1F469 1F3FF 200D 1F373	cozinheira: pele escura
+1F9D1 200D 1F527	mecânico trabalhando
+1F9D1 1F3FB 200D 1F527	mecânico trabalhando: pele clara
+1F9D1 1F3FC 200D 1F527	mecânico trabalhando: pele morena clara
+1F9D1 1F3FD 200D 1F527	mecânico trabalhando: pele morena
+1F9D1 1F3FE 200D 1F527	mecânico trabalhando: pele morena escura
+1F9D1 1F3FF 200D 1F527	mecânico trabalhando: pele escura
+1F468 200D 1F527	mecânico
+1F468 1F3FB 200D 1F527	mecânico: pele clara
+1F468 1F3FC 200D 1F527	mecânico: pele morena clara
+1F468 1F3FD 200D 1F527	mecânico: pele morena
+1F468 1F3FE 200D 1F527	mecânico: pele morena escura
+1F468 1F3FF 200D 1F527	mecânico: pele escura
+1F469 200D 1F527	mecânica
+1F469 1F3FB 200D 1F527	mecânica: pele clara
+1F469 1F3FC 200D 1F527	mecânica: pele morena clara
+1F469 1F3FD 200D 1F527	mecânica: pele morena
+1F469 1F3FE 200D 1F527	mecânica: pele morena escura
+1F469 1F3FF 200D 1F527	mecânica: pele escura
+1F9D1 200D 1F3ED	funcionário de fábrica
+1F9D1 1F3FB 200D 1F3ED	funcionário de fábrica: pele clara
+1F9D1 1F3FC 200D 1F3ED	funcionário de fábrica: pele morena clara
+1F9D1 1F3FD 200D 1F3ED	funcionário de fábrica: pele morena
+1F9D1 1F3FE 200D 1F3ED	funcionário de fábrica: pele morena escura
+1F9D1 1F3FF 200D 1F3ED	funcionário de fábrica: pele escura
+1F468 200D 1F3ED	operário
+1F468 1F3FB 200D 1F3ED	operário: pele clara
+1F468 1F3FC 200D 1F3ED	operário: pele morena clara
+1F468 1F3FD 200D 1F3ED	operário: pele morena
+1F468 1F3FE 200D 1F3ED	operário: pele morena escura
+1F468 1F3FF 200D 1F3ED	operário: pele escura
+1F469 200D 1F3ED	operária
+1F469 1F3FB 200D 1F3ED	operária: pele clara
+1F469 1F3FC 200D 1F3ED	operária: pele morena clara
+1F469 1F3FD 200D 1F3ED	operária: pele morena
+1F469 1F3FE 200D 1F3ED	operária: pele morena escura
+1F469 1F3FF 200D 1F3ED	operária: pele escura
+1F9D1 200D 1F4BC	trabalhador de escritório
+1F9D1 1F3FB 200D 1F4BC	trabalhador de escritório: pele clara
+1F9D1 1F3FC 200D 1F4BC	trabalhador de escritório: pele morena clara
+1F9D1 1F3FD 200D 1F4BC	trabalhador de escritório: pele morena
+1F9D1 1F3FE 200D 1F4BC	trabalhador de escritório: pele morena escura
+1F9D1 1F3FF 200D 1F4BC	trabalhador de escritório: pele escura
+1F468 200D 1F4BC	funcionário de escritório
+1F468 1F3FB 200D 1F4BC	funcionário de escritório: pele clara
+1F468 1F3FC 200D 1F4BC	funcionário de escritório: pele morena clara
+1F468 1F3FD 200D 1F4BC	funcionário de escritório: pele morena
+1F468 1F3FE 200D 1F4BC	funcionário de escritório: pele morena escura
+1F468 1F3FF 200D 1F4BC	funcionário de escritório: pele escura
+1F469 200D 1F4BC	funcionária de escritório
+1F469 1F3FB 200D 1F4BC	funcionária de escritório: pele clara
+1F469 1F3FC 200D 1F4BC	funcionária de escritório: pele morena clara
+1F469 1F3FD 200D 1F4BC	funcionária de escritório: pele morena
+1F469 1F3FE 200D 1F4BC	funcionária de escritório: pele morena escura
+1F469 1F3FF 200D 1F4BC	funcionária de escritório: pele escura
+1F9D1 200D 1F52C	cientista
+1F9D1 1F3FB 200D 1F52C	cientista: pele clara
+1F9D1 1F3FC 200D 1F52C	cientista: pele morena clara
+1F9D1 1F3FD 200D 1F52C	cientista: pele morena
+1F9D1 1F3FE 200D 1F52C	cientista: pele morena escura
+1F9D1 1F3FF 200D 1F52C	cientista: pele escura
+1F468 200D 1F52C	cientista homem
+1F468 1F3FB 200D 1F52C	cientista homem: pele clara
+1F468 1F3FC 200D 1F52C	cientista homem: pele morena clara
+1F468 1F3FD 200D 1F52C	cientista homem: pele morena
+1F468 1F3FE 200D 1F52C	cientista homem: pele morena escura
+1F468 1F3FF 200D 1F52C	cientista homem: pele escura
+1F469 200D 1F52C	cientista mulher
+1F469 1F3FB 200D 1F52C	cientista mulher: pele clara
+1F469 1F3FC 200D 1F52C	cientista mulher: pele morena clara
+1F469 1F3FD 200D 1F52C	cientista mulher: pele morena
+1F469 1F3FE 200D 1F52C	cientista mulher: pele morena escura
+1F469 1F3FF 200D 1F52C	cientista mulher: pele escura
+1F9D1 200D 1F4BB	programador
+1F9D1 1F3FB 200D 1F4BB	programador: pele clara
+1F9D1 1F3FC 200D 1F4BB	programador: pele morena clara
+1F9D1 1F3FD 200D 1F4BB	programador: pele morena
+1F9D1 1F3FE 200D 1F4BB	programador: pele morena escura
+1F9D1 1F3FF 200D 1F4BB	programador: pele escura
+1F468 200D 1F4BB	tecnólogo
+1F468 1F3FB 200D 1F4BB	tecnólogo: pele clara
+1F468 1F3FC 200D 1F4BB	tecnólogo: pele morena clara
+1F468 1F3FD 200D 1F4BB	tecnólogo: pele morena
+1F468 1F3FE 200D 1F4BB	tecnólogo: pele morena escura
+1F468 1F3FF 200D 1F4BB	tecnólogo: pele escura
+1F469 200D 1F4BB	tecnóloga
+1F469 1F3FB 200D 1F4BB	tecnóloga: pele clara
+1F469 1F3FC 200D 1F4BB	tecnóloga: pele morena clara
+1F469 1F3FD 200D 1F4BB	tecnóloga: pele morena
+1F469 1F3FE 200D 1F4BB	tecnóloga: pele morena escura
+1F469 1F3FF 200D 1F4BB	tecnóloga: pele escura
+1F9D1 200D 1F3A4	cantor
+1F9D1 1F3FB 200D 1F3A4	cantor: pele clara
+1F9D1 1F3FC 200D 1F3A4	cantor: pele morena clara
+1F9D1 1F3FD 200D 1F3A4	cantor: pele morena
+1F9D1 1F3FE 200D 1F3A4	cantor: pele morena escura
+1F9D1 1F3FF 200D 1F3A4	cantor: pele escura
+1F468 200D 1F3A4	cantor homem
+1F468 1F3FB 200D 1F3A4	cantor homem: pele clara
+1F468 1F3FC 200D 1F3A4	cantor homem: pele morena clara
+1F468 1F3FD 200D 1F3A4	cantor homem: pele morena
+1F468 1F3FE 200D 1F3A4	cantor homem: pele morena escura
+1F468 1F3FF 200D 1F3A4	cantor homem: pele escura
+1F469 200D 1F3A4	cantora
+1F469 1F3FB 200D 1F3A4	cantora: pele clara
+1F469 1F3FC 200D 1F3A4	cantora: pele morena clara
+1F469 1F3FD 200D 1F3A4	cantora: pele morena
+1F469 1F3FE 200D 1F3A4	cantora: pele morena escura
+1F469 1F3FF 200D 1F3A4	cantora: pele escura
+1F9D1 200D 1F3A8	artista
+1F9D1 1F3FB 200D 1F3A8	artista: pele clara
+1F9D1 1F3FC 200D 1F3A8	artista: pele morena clara
+1F9D1 1F3FD 200D 1F3A8	artista: pele morena
+1F9D1 1F3FE 200D 1F3A8	artista: pele morena escura
+1F9D1 1F3FF 200D 1F3A8	artista: pele escura
+1F468 200D 1F3A8	artista plástico
+1F468 1F3FB 200D 1F3A8	artista plástico: pele clara
+1F468 1F3FC 200D 1F3A8	artista plástico: pele morena clara
+1F468 1F3FD 200D 1F3A8	artista plástico: pele morena
+1F468 1F3FE 200D 1F3A8	artista plástico: pele morena escura
+1F468 1F3FF 200D 1F3A8	artista plástico: pele escura
+1F469 200D 1F3A8	artista plástica
+1F469 1F3FB 200D 1F3A8	artista plástica: pele clara
+1F469 1F3FC 200D 1F3A8	artista plástica: pele morena clara
+1F469 1F3FD 200D 1F3A8	artista plástica: pele morena
+1F469 1F3FE 200D 1F3A8	artista plástica: pele morena escura
+1F469 1F3FF 200D 1F3A8	artista plástica: pele escura
+1F9D1 200D 2708	piloto
+1F9D1 1F3FB 200D 2708	piloto: pele clara
+1F9D1 1F3FC 200D 2708	piloto: pele morena clara
+1F9D1 1F3FD 200D 2708	piloto: pele morena
+1F9D1 1F3FE 200D 2708	piloto: pele morena escura
+1F9D1 1F3FF 200D 2708	piloto: pele escura
+1F468 200D 2708	piloto de avião homem
+1F468 1F3FB 200D 2708	piloto de avião homem: pele clara
+1F468 1F3FC 200D 2708	piloto de avião homem: pele morena clara
+1F468 1F3FD 200D 2708	piloto de avião homem: pele morena
+1F468 1F3FE 200D 2708	piloto de avião homem: pele morena escura
+1F468 1F3FF 200D 2708	piloto de avião homem: pele escura
+1F469 200D 2708	piloto de avião mulher
+1F469 1F3FB 200D 2708	piloto de avião mulher: pele clara
+1F469 1F3FC 200D 2708	piloto de avião mulher: pele morena clara
+1F469 1F3FD 200D 2708	piloto de avião mulher: pele morena
+1F469 1F3FE 200D 2708	piloto de avião mulher: pele morena escura
+1F469 1F3FF 200D 2708	piloto de avião mulher: pele escura
+1F9D1 200D 1F680	astronauta
+1F9D1 1F3FB 200D 1F680	astronauta: pele clara
+1F9D1 1F3FC 200D 1F680	astronauta: pele morena clara
+1F9D1 1F3FD 200D 1F680	astronauta: pele morena
+1F9D1 1F3FE 200D 1F680	astronauta: pele morena escura
+1F9D1 1F3FF 200D 1F680	astronauta: pele escura
+1F468 200D 1F680	astronauta homem
+1F468 1F3FB 200D 1F680	astronauta homem: pele clara
+1F468 1F3FC 200D 1F680	astronauta homem: pele morena clara
+1F468 1F3FD 200D 1F680	astronauta homem: pele morena
+1F468 1F3FE 200D 1F680	astronauta homem: pele morena escura
+1F468 1F3FF 200D 1F680	astronauta homem: pele escura
+1F469 200D 1F680	astronauta mulher
+1F469 1F3FB 200D 1F680	astronauta mulher: pele clara
+1F469 1F3FC 200D 1F680	astronauta mulher: pele morena clara
+1F469 1F3FD 200D 1F680	astronauta mulher: pele morena
+1F469 1F3FE 200D 1F680	astronauta mulher: pele morena escura
+1F469 1F3FF 200D 1F680	astronauta mulher: pele escura
+1F9D1 200D 1F692	bombeiro
+1F9D1 1F3FB 200D 1F692	bombeiro: pele clara
+1F9D1 1F3FC 200D 1F692	bombeiro: pele morena clara
+1F9D1 1F3FD 200D 1F692	bombeiro: pele morena
+1F9D1 1F3FE 200D 1F692	bombeiro: pele morena escura
+1F9D1 1F3FF 200D 1F692	bombeiro: pele escura
+1F468 200D 1F692	bombeiro homem
+1F468 1F3FB 200D 1F692	bombeiro homem: pele clara
+1F468 1F3FC 200D 1F692	bombeiro homem: pele morena clara
+1F468 1F3FD 200D 1F692	bombeiro homem: pele morena
+1F468 1F3FE 200D 1F692	bombeiro homem: pele morena escura
+1F468 1F3FF 200D 1F692	bombeiro homem: pele escura
+1F469 200D 1F692	bombeira
+1F469 1F3FB 200D 1F692	bombeira: pele clara
+1F469 1F3FC 200D 1F692	bombeira: pele morena clara
+1F469 1F3FD 200D 1F692	bombeira: pele morena
+1F469 1F3FE 200D 1F692	bombeira: pele morena escura
+1F469 1F3FF 200D 1F692	bombeira: pele escura
+1F46E	policial
+1F46E 1F3FB	policial: pele clara
+1F46E 1F3FC	policial: pele morena clara
+1F46E 1F3FD	policial: pele morena
+1F46E 1F3FE	policial: pele morena escura
+1F46E 1F3FF	policial: pele escura
+1F46E 200D 2642	policial homem
+1F46E 1F3FB 200D 2642	policial homem: pele clara
+1F46E 1F3FC 200D 2642	policial homem: pele morena clara
+1F46E 1F3FD 200D 2642	policial homem: pele morena
+1F46E 1F3FE 200D 2642	policial homem: pele morena escura
+1F46E 1F3FF 200D 2642	policial homem: pele escura
+1F46E 200D 2640	policial mulher
+1F46E 1F3FB 200D 2640	policial mulher: pele clara
+1F46E 1F3FC 200D 2640	policial mulher: pele morena clara
+1F46E 1F3FD 200D 2640	policial mulher: pele morena
+1F46E 1F3FE 200D 2640	policial mulher: pele morena escura
+1F46E 1F3FF 200D 2640	policial mulher: pele escura
+1F575	detetive
+1F575 1F3FB	detetive: pele clara
+1F575 1F3FC	detetive: pele morena clara
+1F575 1F3FD	detetive: pele morena
+1F575 1F3FE	detetive: pele morena escura
+1F575 1F3FF	detetive: pele escura
+1F575 200D 2642	detetive homem
+1F575 1F3FB 200D 2642	detetive homem: pele clara
+1F575 1F3FC 200D 2642	detetive homem: pele morena clara
+1F575 1F3FD 200D 2642	detetive homem: pele morena
+1F575 1F3FE 200D 2642	detetive homem: pele morena escura
+1F575 1F3FF 200D 2642	detetive homem: pele escura
+1F575 200D 2640	detetive mulher
+1F575 1F3FB 200D 2640	detetive mulher: pele clara
+1F575 1F3FC 200D 2640	detetive mulher: pele morena clara
+1F575 1F3FD 200D 2640	detetive mulher: pele morena
+1F575 1F3FE 200D 2640	detetive mulher: pele morena escura
+1F575 1F3FF 200D 2640	detetive mulher: pele escura
+1F482	guarda
+1F482 1F3FB	guarda: pele clara
+1F482 1F3FC	guarda: pele morena clara
+1F482 1F3FD	guarda: pele morena
+1F482 1F3FE	guarda: pele morena escura
+1F482 1F3FF	guarda: pele escura
+1F482 200D 2642	guarda homem
+1F482 1F3FB 200D 2642	guarda homem: pele clara
+1F482 1F3FC 200D 2642	guarda homem: pele morena clara
+1F482 1F3FD 200D 2642	guarda homem: pele morena
+1F482 1F3FE 200D 2642	guarda homem: pele morena escura
+1F482 1F3FF 200D 2642	guarda homem: pele escura
+1F482 200D 2640	guarda mulher
+1F482 1F3FB 200D 2640	guarda mulher: pele clara
+1F482 1F3FC 200D 2640	guarda mulher: pele morena clara
+1F482 1F3FD 200D 2640	guarda mulher: pele morena
+1F482 1F3FE 200D 2640	guarda mulher: pele morena escura
+1F482 1F3FF 200D 2640	guarda mulher: pele escura
+1F977	ninja
+1F977 1F3FB	ninja: pele clara
+1F977 1F3FC	ninja: pele morena clara
+1F977 1F3FD	ninja: pele morena
+1F977 1F3FE	ninja: pele morena escura
+1F977 1F3FF	ninja: pele escura
+1F477	trabalhador de construção civil
+1F477 1F3FB	trabalhador de construção civil: pele clara
+1F477 1F3FC	trabalhador de construção civil: pele morena clara
+1F477 1F3FD	trabalhador de construção civil: pele morena
+1F477 1F3FE	trabalhador de construção civil: pele morena escura
+1F477 1F3FF	trabalhador de construção civil: pele escura
+1F477 200D 2642	pedreiro
+1F477 1F3FB 200D 2642	pedreiro: pele clara
+1F477 1F3FC 200D 2642	pedreiro: pele morena clara
+1F477 1F3FD 200D 2642	pedreiro: pele morena
+1F477 1F3FE 200D 2642	pedreiro: pele morena escura
+1F477 1F3FF 200D 2642	pedreiro: pele escura
+1F477 200D 2640	pedreira
+1F477 1F3FB 200D 2640	pedreira: pele clara
+1F477 1F3FC 200D 2640	pedreira: pele morena clara
+1F477 1F3FD 200D 2640	pedreira: pele morena
+1F477 1F3FE 200D 2640	pedreira: pele morena escura
+1F477 1F3FF 200D 2640	pedreira: pele escura
+1FAC5	pessoa com coroa
+1FAC5 1F3FB	pessoa com coroa: pele clara
+1FAC5 1F3FC	pessoa com coroa: pele morena clara
+1FAC5 1F3FD	pessoa com coroa: pele morena
+1FAC5 1F3FE	pessoa com coroa: pele morena escura
+1FAC5 1F3FF	pessoa com coroa: pele escura
+1F934	príncipe
+1F934 1F3FB	príncipe: pele clara
+1F934 1F3FC	príncipe: pele morena clara
+1F934 1F3FD	príncipe: pele morena
+1F934 1F3FE	príncipe: pele morena escura
+1F934 1F3FF	príncipe: pele escura
+1F478	princesa
+1F478 1F3FB	princesa: pele clara
+1F478 1F3FC	princesa: pele morena clara
+1F478 1F3FD	princesa: pele morena
+1F478 1F3FE	princesa: pele morena escura
+1F478 1F3FF	princesa: pele escura
+1F473	pessoa com turbante
+1F473 1F3FB	pessoa com turbante: pele clara
+1F473 1F3FC	pessoa com turbante: pele morena clara
+1F473 1F3FD	pessoa com turbante: pele morena
+1F473 1F3FE	pessoa com turbante: pele morena escura
+1F473 1F3FF	pessoa com turbante: pele escura
+1F473 200D 2642	homem com turbante
+1F473 1F3FB 200D 2642	homem com turbante: pele clara
+1F473 1F3FC 200D 2642	homem com turbante: pele morena clara
+1F473 1F3FD 200D 2642	homem com turbante: pele morena
+1F473 1F3FE 200D 2642	homem com turbante: pele morena escura
+1F473 1F3FF 200D 2642	homem com turbante: pele escura
+1F473 200D 2640	mulher com turbante
+1F473 1F3FB 200D 2640	mulher com turbante: pele clara
+1F473 1F3FC 200D 2640	mulher com turbante: pele morena clara
+1F473 1F3FD 200D 2640	mulher com turbante: pele morena
+1F473 1F3FE 200D 2640	mulher com turbante: pele morena escura
+1F473 1F3FF 200D 2640	mulher com turbante: pele escura
+1F472	homem de boné
+1F472 1F3FB	homem de boné: pele clara
+1F472 1F3FC	homem de boné: pele morena clara
+1F472 1F3FD	homem de boné: pele morena
+1F472 1F3FE	homem de boné: pele morena escura
+1F472 1F3FF	homem de boné: pele escura
+1F9D5	mulher com véu
+1F9D5 1F3FB	mulher com véu: pele clara
+1F9D5 1F3FC	mulher com véu: pele morena clara
+1F9D5 1F3FD	mulher com véu: pele morena
+1F9D5 1F3FE	mulher com véu: pele morena escura
+1F9D5 1F3FF	mulher com véu: pele escura
+1F935	pessoa de smoking
+1F935 1F3FB	pessoa de smoking: pele clara
+1F935 1F3FC	pessoa de smoking: pele morena clara
+1F935 1F3FD	pessoa de smoking: pele morena
+1F935 1F3FE	pessoa de smoking: pele morena escura
+1F935 1F3FF	pessoa de smoking: pele escura
+1F935 200D 2642	homem de smoking
+1F935 1F3FB 200D 2642	homem de smoking: pele clara
+1F935 1F3FC 200D 2642	homem de smoking: pele morena clara
+1F935 1F3FD 200D 2642	homem de smoking: pele morena
+1F935 1F3FE 200D 2642	homem de smoking: pele morena escura
+1F935 1F3FF 200D 2642	homem de smoking: pele escura
+1F935 200D 2640	mulher de smoking
+1F935 1F3FB 200D 2640	mulher de smoking: pele clara
+1F935 1F3FC 200D 2640	mulher de smoking: pele morena clara
+1F935 1F3FD 200D 2640	mulher de smoking: pele morena
+1F935 1F3FE 200D 2640	mulher de smoking: pele morena escura
+1F935 1F3FF 200D 2640	mulher de smoking: pele escura
+1F470	pessoa com véu
+1F470 1F3FB	pessoa com véu: pele clara
+1F470 1F3FC	pessoa com véu: pele morena clara
+1F470 1F3FD	pessoa com véu: pele morena
+1F470 1F3FE	pessoa com véu: pele morena escura
+1F470 1F3FF	pessoa com véu: pele escura
+1F470 200D 2642	noivo com véu
+1F470 1F3FB 200D 2642	noivo com véu: pele clara
+1F470 1F3FC 200D 2642	noivo com véu: pele morena clara
+1F470 1F3FD 200D 2642	noivo com véu: pele morena
+1F470 1F3FE 200D 2642	noivo com véu: pele morena escura
+1F470 1F3FF 200D 2642	noivo com véu: pele escura
+1F470 200D 2640	noiva com véu
+1F470 1F3FB 200D 2640	noiva com véu: pele clara
+1F470 1F3FC 200D 2640	noiva com véu: pele morena clara
+1F470 1F3FD 200D 2640	noiva com véu: pele morena
+1F470 1F3FE 200D 2640	noiva com véu: pele morena escura
+1F470 1F3FF 200D 2640	noiva com véu: pele escura
+1F930	grávida
+1F930 1F3FB	grávida: pele clara
+1F930 1F3FC	grávida: pele morena clara
+1F930 1F3FD	grávida: pele morena
+1F930 1F3FE	grávida: pele morena escura
+1F930 1F3FF	grávida: pele escura
+1FAC3	homem grávido
+1FAC3 1F3FB	homem grávido: pele clara
+1FAC3 1F3FC	homem grávido: pele morena clara
+1FAC3 1F3FD	homem grávido: pele morena
+1FAC3 1F3FE	homem grávido: pele morena escura
+1FAC3 1F3FF	homem grávido: pele escura
+1FAC4	pessoa grávida
+1FAC4 1F3FB	pessoa grávida: pele clara
+1FAC4 1F3FC	pessoa grávida: pele morena clara
+1FAC4 1F3FD	pessoa grávida: pele morena
+1FAC4 1F3FE	pessoa grávida: pele morena escura
+1FAC4 1F3FF	pessoa grávida: pele escura
+1F931	amamentando
+1F931 1F3FB	amamentando: pele clara
+1F931 1F3FC	amamentando: pele morena clara
+1F931 1F3FD	amamentando: pele morena
+1F931 1F3FE	amamentando: pele morena escura
+1F931 1F3FF	amamentando: pele escura
+1F469 200D 1F37C	mulher alimentando bebê
+1F469 1F3FB 200D 1F37C	mulher alimentando bebê: pele clara
+1F469 1F3FC 200D 1F37C	mulher alimentando bebê: pele morena clara
+1F469 1F3FD 200D 1F37C	mulher alimentando bebê: pele morena
+1F469 1F3FE 200D 1F37C	mulher alimentando bebê: pele morena escura
+1F469 1F3FF 200D 1F37C	mulher alimentando bebê: pele escura
+1F468 200D 1F37C	homem alimentando bebê
+1F468 1F3FB 200D 1F37C	homem alimentando bebê: pele clara
+1F468 1F3FC 200D 1F37C	homem alimentando bebê: pele morena clara
+1F468 1F3FD 200D 1F37C	homem alimentando bebê: pele morena
+1F468 1F3FE 200D 1F37C	homem alimentando bebê: pele morena escura
+1F468 1F3FF 200D 1F37C	homem alimentando bebê: pele escura
+1F9D1 200D 1F37C	pessoa alimentando bebê
+1F9D1 1F3FB 200D 1F37C	pessoa alimentando bebê: pele clara
+1F9D1 1F3FC 200D 1F37C	pessoa alimentando bebê: pele morena clara
+1F9D1 1F3FD 200D 1F37C	pessoa alimentando bebê: pele morena
+1F9D1 1F3FE 200D 1F37C	pessoa alimentando bebê: pele morena escura
+1F9D1 1F3FF 200D 1F37C	pessoa alimentando bebê: pele escura
+1F47C	bebê anjo
+1F47C 1F3FB	bebê anjo: pele clara
+1F47C 1F3FC	bebê anjo: pele morena clara
+1F47C 1F3FD	bebê anjo: pele morena
+1F47C 1F3FE	bebê anjo: pele morena escura
+1F47C 1F3FF	bebê anjo: pele escura
+1F385	Papai Noel
+1F385 1F3FB	Papai Noel: pele clara
+1F385 1F3FC	Papai Noel: pele morena clara
+1F385 1F3FD	Papai Noel: pele morena
+1F385 1F3FE	Papai Noel: pele morena escura
+1F385 1F3FF	Papai Noel: pele escura
+1F936	Mamãe Noel
+1F936 1F3FB	Mamãe Noel: pele clara
+1F936 1F3FC	Mamãe Noel: pele morena clara
+1F936 1F3FD	Mamãe Noel: pele morena
+1F936 1F3FE	Mamãe Noel: pele morena escura
+1F936 1F3FF	Mamãe Noel: pele escura
+1F9D1 200D 1F384	noel
+1F9D1 1F3FB 200D 1F384	noel: pele clara
+1F9D1 1F3FC 200D 1F384	noel: pele morena clara
+1F9D1 1F3FD 200D 1F384	noel: pele morena
+1F9D1 1F3FE 200D 1F384	noel: pele morena escura
+1F9D1 1F3FF 200D 1F384	noel: pele escura
+1F9B8	super-herói
+1F9B8 1F3FB	super-herói: pele clara
+1F9B8 1F3FC	super-herói: pele morena clara
+1F9B8 1F3FD	super-herói: pele morena
+1F9B8 1F3FE	super-herói: pele morena escura
+1F9B8 1F3FF	super-herói: pele escura
+1F9B8 200D 2642	homem super-herói
+1F9B8 1F3FB 200D 2642	homem super-herói: pele clara
+1F9B8 1F3FC 200D 2642	homem super-herói: pele morena clara
+1F9B8 1F3FD 200D 2642	homem super-herói: pele morena
+1F9B8 1F3FE 200D 2642	homem super-herói: pele morena escura
+1F9B8 1F3FF 200D 2642	homem super-herói: pele escura
+1F9B8 200D 2640	super-heroína
+1F9B8 1F3FB 200D 2640	super-heroína: pele clara
+1F9B8 1F3FC 200D 2640	super-heroína: pele morena clara
+1F9B8 1F3FD 200D 2640	super-heroína: pele morena
+1F9B8 1F3FE 200D 2640	super-heroína: pele morena escura
+1F9B8 1F3FF 200D 2640	super-heroína: pele escura
+1F9B9	supervilão
+1F9B9 1F3FB	supervilão: pele clara
+1F9B9 1F3FC	supervilão: pele morena clara
+1F9B9 1F3FD	supervilão: pele morena
+1F9B9 1F3FE	supervilão: pele morena escura
+1F9B9 1F3FF	supervilão: pele escura
+1F9B9 200D 2642	homem supervilão
+1F9B9 1F3FB 200D 2642	homem supervilão: pele clara
+1F9B9 1F3FC 200D 2642	homem supervilão: pele morena clara
+1F9B9 1F3FD 200D 2642	homem supervilão: pele morena
+1F9B9 1F3FE 200D 2642	homem supervilão: pele morena escura
+1F9B9 1F3FF 200D 2642	homem supervilão: pele escura
+1F9B9 200D 2640	supervilã
+1F9B9 1F3FB 200D 2640	supervilã: pele clara
+1F9B9 1F3FC 200D 2640	supervilã: pele morena clara
+1F9B9 1F3FD 200D 2640	supervilã: pele morena
+1F9B9 1F3FE 200D 2640	supervilã: pele morena escura
+1F9B9 1F3FF 200D 2640	supervilã: pele escura
+1F9D9	mago
+1F9D9 1F3FB	mago: pele clara
+1F9D9 1F3FC	mago: pele morena clara
+1F9D9 1F3FD	mago: pele morena
+1F9D9 1F3FE	mago: pele morena escura
+1F9D9 1F3FF	mago: pele escura
+1F9D9 200D 2642	homem mago
+1F9D9 1F3FB 200D 2642	homem mago: pele clara
+1F9D9 1F3FC 200D 2642	homem mago: pele morena clara
+1F9D9 1F3FD 200D 2642	homem mago: pele morena
+1F9D9 1F3FE 200D 2642	homem mago: pele morena escura
+1F9D9 1F3FF 200D 2642	homem mago: pele escura
+1F9D9 200D 2640	maga
+1F9D9 1F3FB 200D 2640	maga: pele clara
+1F9D9 1F3FC 200D 2640	maga: pele morena clara
+1F9D9 1F3FD 200D 2640	maga: pele morena
+1F9D9 1F3FE 200D 2640	maga: pele morena escura
+1F9D9 1F3FF 200D 2640	maga: pele escura
+1F9DA	fada
+1F9DA 1F3FB	fada: pele clara
+1F9DA 1F3FC	fada: pele morena clara
+1F9DA 1F3FD	fada: pele morena
+1F9DA 1F3FE	fada: pele morena escura
+1F9DA 1F3FF	fada: pele escura
+1F9DA 200D 2642	homem fada
+1F9DA 1F3FB 200D 2642	homem fada: pele clara
+1F9DA 1F3FC 200D 2642	homem fada: pele morena clara
+1F9DA 1F3FD 200D 2642	homem fada: pele morena
+1F9DA 1F3FE 200D 2642	homem fada: pele morena escura
+1F9DA 1F3FF 200D 2642	homem fada: pele escura
+1F9DA 200D 2640	mulher fada
+1F9DA 1F3FB 200D 2640	mulher fada: pele clara
+1F9DA 1F3FC 200D 2640	mulher fada: pele morena clara
+1F9DA 1F3FD 200D 2640	mulher fada: pele morena
+1F9DA 1F3FE 200D 2640	mulher fada: pele morena escura
+1F9DA 1F3FF 200D 2640	mulher fada: pele escura
+1F9DB	vampiro
+1F9DB 1F3FB	vampiro: pele clara
+1F9DB 1F3FC	vampiro: pele morena clara
+1F9DB 1F3FD	vampiro: pele morena
+1F9DB 1F3FE	vampiro: pele morena escura
+1F9DB 1F3FF	vampiro: pele escura
+1F9DB 200D 2642	homem vampiro
+1F9DB 1F3FB 200D 2642	homem vampiro: pele clara
+1F9DB 1F3FC 200D 2642	homem vampiro: pele morena clara
+1F9DB 1F3FD 200D 2642	homem vampiro: pele morena
+1F9DB 1F3FE 200D 2642	homem vampiro: pele morena escura
+1F9DB 1F3FF 200D 2642	homem vampiro: pele escura
+1F9DB 200D 2640	mulher vampira
+1F9DB 1F3FB 200D 2640	mulher vampira: pele clara
+1F9DB 1F3FC 200D 2640	mulher vampira: pele morena clara
+1F9DB 1F3FD 200D 2640	mulher vampira: pele morena
+1F9DB 1F3FE 200D 2640	mulher vampira: pele morena escura
+1F9DB 1F3FF 200D 2640	mulher vampira: pele escura
+1F9DC	pessoa sereia
+1F9DC 1F3FB	pessoa sereia: pele clara
+1F9DC 1F3FC	pessoa sereia: pele morena clara
+1F9DC 1F3FD	pessoa sereia: pele morena
+1F9DC 1F3FE	pessoa sereia: pele morena escura
+1F9DC 1F3FF	pessoa sereia: pele escura
+1F9DC 200D 2642	sereio
+1F9DC 1F3FB 200D 2642	sereio: pele clara
+1F9DC 1F3FC 200D 2642	sereio: pele morena clara
+1F9DC 1F3FD 200D 2642	sereio: pele morena
+1F9DC 1F3FE 200D 2642	sereio: pele morena escura
+1F9DC 1F3FF 200D 2642	sereio: pele escura
+1F9DC 200D 2640	sereia
+1F9DC 1F3FB 200D 2640	sereia: pele clara
+1F9DC 1F3FC 200D 2640	sereia: pele morena clara
+1F9DC 1F3FD 200D 2640	sereia: pele morena
+1F9DC 1F3FE 200D 2640	sereia: pele morena escura
+1F9DC 1F3FF 200D 2640	sereia: pele escura
+1F9DD	elfo
+1F9DD 1F3FB	elfo: pele clara
+1F9DD 1F3FC	elfo: pele morena clara
+1F9DD 1F3FD	elfo: pele morena
+1F9DD 1F3FE	elfo: pele morena escura
+1F9DD 1F3FF	elfo: pele escura
+1F9DD 200D 2642	elfo homem
+1F9DD 1F3FB 200D 2642	elfo homem: pele clara
+1F9DD 1F3FC 200D 2642	elfo homem: pele morena clara
+1F9DD 1F3FD 200D 2642	elfo homem: pele morena
+1F9DD 1F3FE 200D 2642	elfo homem: pele morena escura
+1F9DD 1F3FF 200D 2642	elfo homem: pele escura
+1F9DD 200D 2640	elfa
+1F9DD 1F3FB 200D 2640	elfa: pele clara
+1F9DD 1F3FC 200D 2640	elfa: pele morena clara
+1F9DD 1F3FD 200D 2640	elfa: pele morena
+1F9DD 1F3FE 200D 2640	elfa: pele morena escura
+1F9DD 1F3FF 200D 2640	elfa: pele escura
+1F9DE	gênio
+1F9DE 200D 2642	homem gênio
+1F9DE 200D 2640	mulher gênio
+1F9DF	zumbi
+1F9DF 200D 2642	homem zumbi
+1F9DF 200D 2640	mulher zumbi
+1F9CC	troll
+1FAC8	criatura peluda
+1F486	pessoa recebendo massagem facial
+1F486 1F3FB	pessoa recebendo massagem facial: pele clara
+1F486 1F3FC	pessoa recebendo massagem facial: pele morena clara
+1F486 1F3FD	pessoa recebendo massagem facial: pele morena
+1F486 1F3FE	pessoa recebendo massagem facial: pele morena escura
+1F486 1F3FF	pessoa recebendo massagem facial: pele escura
+1F486 200D 2642	homem recebendo massagem facial
+1F486 1F3FB 200D 2642	homem recebendo massagem facial: pele clara
+1F486 1F3FC 200D 2642	homem recebendo massagem facial: pele morena clara
+1F486 1F3FD 200D 2642	homem recebendo massagem facial: pele morena
+1F486 1F3FE 200D 2642	homem recebendo massagem facial: pele morena escura
+1F486 1F3FF 200D 2642	homem recebendo massagem facial: pele escura
+1F486 200D 2640	mulher recebendo massagem facial
+1F486 1F3FB 200D 2640	mulher recebendo massagem facial: pele clara
+1F486 1F3FC 200D 2640	mulher recebendo massagem facial: pele morena clara
+1F486 1F3FD 200D 2640	mulher recebendo massagem facial: pele morena
+1F486 1F3FE 200D 2640	mulher recebendo massagem facial: pele morena escura
+1F486 1F3FF 200D 2640	mulher recebendo massagem facial: pele escura
+1F487	pessoa cortando o cabelo
+1F487 1F3FB	pessoa cortando o cabelo: pele clara
+1F487 1F3FC	pessoa cortando o cabelo: pele morena clara
+1F487 1F3FD	pessoa cortando o cabelo: pele morena
+1F487 1F3FE	pessoa cortando o cabelo: pele morena escura
+1F487 1F3FF	pessoa cortando o cabelo: pele escura
+1F487 200D 2642	homem cortando o cabelo
+1F487 1F3FB 200D 2642	homem cortando o cabelo: pele clara
+1F487 1F3FC 200D 2642	homem cortando o cabelo: pele morena clara
+1F487 1F3FD 200D 2642	homem cortando o cabelo: pele morena
+1F487 1F3FE 200D 2642	homem cortando o cabelo: pele morena escura
+1F487 1F3FF 200D 2642	homem cortando o cabelo: pele escura
+1F487 200D 2640	mulher cortando o cabelo
+1F487 1F3FB 200D 2640	mulher cortando o cabelo: pele clara
+1F487 1F3FC 200D 2640	mulher cortando o cabelo: pele morena clara
+1F487 1F3FD 200D 2640	mulher cortando o cabelo: pele morena
+1F487 1F3FE 200D 2640	mulher cortando o cabelo: pele morena escura
+1F487 1F3FF 200D 2640	mulher cortando o cabelo: pele escura
+1F6B6	pessoa andando
+1F6B6 1F3FB	pessoa andando: pele clara
+1F6B6 1F3FC	pessoa andando: pele morena clara
+1F6B6 1F3FD	pessoa andando: pele morena
+1F6B6 1F3FE	pessoa andando: pele morena escura
+1F6B6 1F3FF	pessoa andando: pele escura
+1F6B6 200D 2642	homem andando
+1F6B6 1F3FB 200D 2642	homem andando: pele clara
+1F6B6 1F3FC 200D 2642	homem andando: pele morena clara
+1F6B6 1F3FD 200D 2642	homem andando: pele morena
+1F6B6 1F3FE 200D 2642	homem andando: pele morena escura
+1F6B6 1F3FF 200D 2642	homem andando: pele escura
+1F6B6 200D 2640	mulher andando
+1F6B6 1F3FB 200D 2640	mulher andando: pele clara
+1F6B6 1F3FC 200D 2640	mulher andando: pele morena clara
+1F6B6 1F3FD 200D 2640	mulher andando: pele morena
+1F6B6 1F3FE 200D 2640	mulher andando: pele morena escura
+1F6B6 1F3FF 200D 2640	mulher andando: pele escura
+1F6B6 200D 27A1	pessoa andando: de frente para a direita
+1F6B6 1F3FB 200D 27A1	pessoa andando: pele clara e de frente para a direita
+1F6B6 1F3FC 200D 27A1	pessoa andando: pele morena clara e de frente para a direita
+1F6B6 1F3FD 200D 27A1	pessoa andando: pele morena e de frente para a direita
+1F6B6 1F3FE 200D 27A1	pessoa andando: pele morena escura e de frente para a direita
+1F6B6 1F3FF 200D 27A1	pessoa andando: pele escura e de frente para a direita
+1F6B6 200D 2640 200D 27A1	mulher andando: de frente para a direita
+1F6B6 1F3FB 200D 2640 200D 27A1	mulher andando: pele clara e de frente para a direita
+1F6B6 1F3FC 200D 2640 200D 27A1	mulher andando: pele morena clara e de frente para a direita
+1F6B6 1F3FD 200D 2640 200D 27A1	mulher andando: pele morena e de frente para a direita
+1F6B6 1F3FE 200D 2640 200D 27A1	mulher andando: pele morena escura e de frente para a direita
+1F6B6 1F3FF 200D 2640 200D 27A1	mulher andando: pele escura e de frente para a direita
+1F6B6 200D 2642 200D 27A1	homem andando: de frente para a direita
+1F6B6 1F3FB 200D 2642 200D 27A1	homem andando: pele clara e de frente para a direita
+1F6B6 1F3FC 200D 2642 200D 27A1	homem andando: pele morena clara e de frente para a direita
+1F6B6 1F3FD 200D 2642 200D 27A1	homem andando: pele morena e de frente para a direita
+1F6B6 1F3FE 200D 2642 200D 27A1	homem andando: pele morena escura e de frente para a direita
+1F6B6 1F3FF 200D 2642 200D 27A1	homem andando: pele escura e de frente para a direita
+1F9CD	pessoa em pé
+1F9CD 1F3FB	pessoa em pé: pele clara
+1F9CD 1F3FC	pessoa em pé: pele morena clara
+1F9CD 1F3FD	pessoa em pé: pele morena
+1F9CD 1F3FE	pessoa em pé: pele morena escura
+1F9CD 1F3FF	pessoa em pé: pele escura
+1F9CD 200D 2642	homem em pé
+1F9CD 1F3FB 200D 2642	homem em pé: pele clara
+1F9CD 1F3FC 200D 2642	homem em pé: pele morena clara
+1F9CD 1F3FD 200D 2642	homem em pé: pele morena
+1F9CD 1F3FE 200D 2642	homem em pé: pele morena escura
+1F9CD 1F3FF 200D 2642	homem em pé: pele escura
+1F9CD 200D 2640	mulher em pé
+1F9CD 1F3FB 200D 2640	mulher em pé: pele clara
+1F9CD 1F3FC 200D 2640	mulher em pé: pele morena clara
+1F9CD 1F3FD 200D 2640	mulher em pé: pele morena
+1F9CD 1F3FE 200D 2640	mulher em pé: pele morena escura
+1F9CD 1F3FF 200D 2640	mulher em pé: pele escura
+1F9CE	pessoa ajoelhando
+1F9CE 1F3FB	pessoa ajoelhando: pele clara
+1F9CE 1F3FC	pessoa ajoelhando: pele morena clara
+1F9CE 1F3FD	pessoa ajoelhando: pele morena
+1F9CE 1F3FE	pessoa ajoelhando: pele morena escura
+1F9CE 1F3FF	pessoa ajoelhando: pele escura
+1F9CE 200D 2642	homem ajoelhando
+1F9CE 1F3FB 200D 2642	homem ajoelhando: pele clara
+1F9CE 1F3FC 200D 2642	homem ajoelhando: pele morena clara
+1F9CE 1F3FD 200D 2642	homem ajoelhando: pele morena
+1F9CE 1F3FE 200D 2642	homem ajoelhando: pele morena escura
+1F9CE 1F3FF 200D 2642	homem ajoelhando: pele escura
+1F9CE 200D 2640	mulher ajoelhando
+1F9CE 1F3FB 200D 2640	mulher ajoelhando: pele clara
+1F9CE 1F3FC 200D 2640	mulher ajoelhando: pele morena clara
+1F9CE 1F3FD 200D 2640	mulher ajoelhando: pele morena
+1F9CE 1F3FE 200D 2640	mulher ajoelhando: pele morena escura
+1F9CE 1F3FF 200D 2640	mulher ajoelhando: pele escura
+1F9CE 200D 27A1	pessoa ajoelhando: de frente para a direita
+1F9CE 1F3FB 200D 27A1	pessoa ajoelhando: pele clara e de frente para a direita
+1F9CE 1F3FC 200D 27A1	pessoa ajoelhando: pele morena clara e de frente para a direita
+1F9CE 1F3FD 200D 27A1	pessoa ajoelhando: pele morena e de frente para a direita
+1F9CE 1F3FE 200D 27A1	pessoa ajoelhando: pele morena escura e de frente para a direita
+1F9CE 1F3FF 200D 27A1	pessoa ajoelhando: pele escura e de frente para a direita
+1F9CE 200D 2640 200D 27A1	mulher ajoelhando: de frente para a direita
+1F9CE 1F3FB 200D 2640 200D 27A1	mulher ajoelhando: pele clara e de frente para a direita
+1F9CE 1F3FC 200D 2640 200D 27A1	mulher ajoelhando: pele morena clara e de frente para a direita
+1F9CE 1F3FD 200D 2640 200D 27A1	mulher ajoelhando: pele morena e de frente para a direita
+1F9CE 1F3FE 200D 2640 200D 27A1	mulher ajoelhando: pele morena escura e de frente para a direita
+1F9CE 1F3FF 200D 2640 200D 27A1	mulher ajoelhando: pele escura e de frente para a direita
+1F9CE 200D 2642 200D 27A1	homem ajoelhando: de frente para a direita
+1F9CE 1F3FB 200D 2642 200D 27A1	homem ajoelhando: pele clara e de frente para a direita
+1F9CE 1F3FC 200D 2642 200D 27A1	homem ajoelhando: pele morena clara e de frente para a direita
+1F9CE 1F3FD 200D 2642 200D 27A1	homem ajoelhando: pele morena e de frente para a direita
+1F9CE 1F3FE 200D 2642 200D 27A1	homem ajoelhando: pele morena escura e de frente para a direita
+1F9CE 1F3FF 200D 2642 200D 27A1	homem ajoelhando: pele escura e de frente para a direita
+1F9D1 200D 1F9AF	pessoa com bengala para cego
+1F9D1 1F3FB 200D 1F9AF	pessoa com bengala para cego: pele clara
+1F9D1 1F3FC 200D 1F9AF	pessoa com bengala para cego: pele morena clara
+1F9D1 1F3FD 200D 1F9AF	pessoa com bengala para cego: pele morena
+1F9D1 1F3FE 200D 1F9AF	pessoa com bengala para cego: pele morena escura
+1F9D1 1F3FF 200D 1F9AF	pessoa com bengala para cego: pele escura
+1F9D1 200D 1F9AF 200D 27A1	pessoa com bengala para cego: de frente para a direita
+1F9D1 1F3FB 200D 1F9AF 200D 27A1	pessoa com bengala para cego: pele clara e de frente para a direita
+1F9D1 1F3FC 200D 1F9AF 200D 27A1	pessoa com bengala para cego: pele morena clara e de frente para a direita
+1F9D1 1F3FD 200D 1F9AF 200D 27A1	pessoa com bengala para cego: pele morena e de frente para a direita
+1F9D1 1F3FE 200D 1F9AF 200D 27A1	pessoa com bengala para cego: pele morena escura e de frente para a direita
+1F9D1 1F3FF 200D 1F9AF 200D 27A1	pessoa com bengala para cego: pele escura e de frente para a direita
+1F468 200D 1F9AF	homem com bengala para cego
+1F468 1F3FB 200D 1F9AF	homem com bengala para cego: pele clara
+1F468 1F3FC 200D 1F9AF	homem com bengala para cego: pele morena clara
+1F468 1F3FD 200D 1F9AF	homem com bengala para cego: pele morena
+1F468 1F3FE 200D 1F9AF	homem com bengala para cego: pele morena escura
+1F468 1F3FF 200D 1F9AF	homem com bengala para cego: pele escura
+1F468 200D 1F9AF 200D 27A1	homem com bengala para cego: de frente para a direita
+1F468 1F3FB 200D 1F9AF 200D 27A1	homem com bengala para cego: pele clara e de frente para a direita
+1F468 1F3FC 200D 1F9AF 200D 27A1	homem com bengala para cego: pele morena clara e de frente para a direita
+1F468 1F3FD 200D 1F9AF 200D 27A1	homem com bengala para cego: pele morena e de frente para a direita
+1F468 1F3FE 200D 1F9AF 200D 27A1	homem com bengala para cego: pele morena escura e de frente para a direita
+1F468 1F3FF 200D 1F9AF 200D 27A1	homem com bengala para cego: pele escura e de frente para a direita
+1F469 200D 1F9AF	mulher com bengala para cego
+1F469 1F3FB 200D 1F9AF	mulher com bengala para cego: pele clara
+1F469 1F3FC 200D 1F9AF	mulher com bengala para cego: pele morena clara
+1F469 1F3FD 200D 1F9AF	mulher com bengala para cego: pele morena
+1F469 1F3FE 200D 1F9AF	mulher com bengala para cego: pele morena escura
+1F469 1F3FF 200D 1F9AF	mulher com bengala para cego: pele escura
+1F469 200D 1F9AF 200D 27A1	mulher com bengala para cego: de frente para a direita
+1F469 1F3FB 200D 1F9AF 200D 27A1	mulher com bengala para cego: pele clara e de frente para a direita
+1F469 1F3FC 200D 1F9AF 200D 27A1	mulher com bengala para cego: pele morena clara e de frente para a direita
+1F469 1F3FD 200D 1F9AF 200D 27A1	mulher com bengala para cego: pele morena e de frente para a direita
+1F469 1F3FE 200D 1F9AF 200D 27A1	mulher com bengala para cego: pele morena escura e de frente para a direita
+1F469 1F3FF 200D 1F9AF 200D 27A1	mulher com bengala para cego: pele escura e de frente para a direita
+1F9D1 200D 1F9BC	pessoa em cadeira de rodas motorizada
+1F9D1 1F3FB 200D 1F9BC	pessoa em cadeira de rodas motorizada: pele clara
+1F9D1 1F3FC 200D 1F9BC	pessoa em cadeira de rodas motorizada: pele morena clara
+1F9D1 1F3FD 200D 1F9BC	pessoa em cadeira de rodas motorizada: pele morena
+1F9D1 1F3FE 200D 1F9BC	pessoa em cadeira de rodas motorizada: pele morena escura
+1F9D1 1F3FF 200D 1F9BC	pessoa em cadeira de rodas motorizada: pele escura
+1F9D1 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: de frente para a direita
+1F9D1 1F3FB 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: pele clara e de frente para a direita
+1F9D1 1F3FC 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: pele morena clara e de frente para a direita
+1F9D1 1F3FD 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: pele morena e de frente para a direita
+1F9D1 1F3FE 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: pele morena escura e de frente para a direita
+1F9D1 1F3FF 200D 1F9BC 200D 27A1	pessoa em cadeira de rodas motorizada: pele escura e de frente para a direita
+1F468 200D 1F9BC	homem em cadeira de rodas motorizada
+1F468 1F3FB 200D 1F9BC	homem em cadeira de rodas motorizada: pele clara
+1F468 1F3FC 200D 1F9BC	homem em cadeira de rodas motorizada: pele morena clara
+1F468 1F3FD 200D 1F9BC	homem em cadeira de rodas motorizada: pele morena
+1F468 1F3FE 200D 1F9BC	homem em cadeira de rodas motorizada: pele morena escura
+1F468 1F3FF 200D 1F9BC	homem em cadeira de rodas motorizada: pele escura
+1F468 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: de frente para a direita
+1F468 1F3FB 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: pele clara e de frente para a direita
+1F468 1F3FC 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: pele morena clara e de frente para a direita
+1F468 1F3FD 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: pele morena e de frente para a direita
+1F468 1F3FE 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: pele morena escura e de frente para a direita
+1F468 1F3FF 200D 1F9BC 200D 27A1	homem em cadeira de rodas motorizada: pele escura e de frente para a direita
+1F469 200D 1F9BC	mulher em cadeira de rodas motorizada
+1F469 1F3FB 200D 1F9BC	mulher em cadeira de rodas motorizada: pele clara
+1F469 1F3FC 200D 1F9BC	mulher em cadeira de rodas motorizada: pele morena clara
+1F469 1F3FD 200D 1F9BC	mulher em cadeira de rodas motorizada: pele morena
+1F469 1F3FE 200D 1F9BC	mulher em cadeira de rodas motorizada: pele morena escura
+1F469 1F3FF 200D 1F9BC	mulher em cadeira de rodas motorizada: pele escura
+1F469 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: de frente para a direita
+1F469 1F3FB 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: pele clara e de frente para a direita
+1F469 1F3FC 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: pele morena clara e de frente para a direita
+1F469 1F3FD 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: pele morena e de frente para a direita
+1F469 1F3FE 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: pele morena escura e de frente para a direita
+1F469 1F3FF 200D 1F9BC 200D 27A1	mulher em cadeira de rodas motorizada: pele escura e de frente para a direita
+1F9D1 200D 1F9BD	pessoa em cadeira de rodas manual
+1F9D1 1F3FB 200D 1F9BD	pessoa em cadeira de rodas manual: pele clara
+1F9D1 1F3FC 200D 1F9BD	pessoa em cadeira de rodas manual: pele morena clara
+1F9D1 1F3FD 200D 1F9BD	pessoa em cadeira de rodas manual: pele morena
+1F9D1 1F3FE 200D 1F9BD	pessoa em cadeira de rodas manual: pele morena escura
+1F9D1 1F3FF 200D 1F9BD	pessoa em cadeira de rodas manual: pele escura
+1F9D1 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: de frente para a direita
+1F9D1 1F3FB 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: pele clara e de frente para a direita
+1F9D1 1F3FC 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: pele morena clara e de frente para a direita
+1F9D1 1F3FD 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: pele morena e de frente para a direita
+1F9D1 1F3FE 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: pele morena escura e de frente para a direita
+1F9D1 1F3FF 200D 1F9BD 200D 27A1	pessoa em cadeira de rodas manual: pele escura e de frente para a direita
+1F468 200D 1F9BD	homem em cadeira de rodas manual
+1F468 1F3FB 200D 1F9BD	homem em cadeira de rodas manual: pele clara
+1F468 1F3FC 200D 1F9BD	homem em cadeira de rodas manual: pele morena clara
+1F468 1F3FD 200D 1F9BD	homem em cadeira de rodas manual: pele morena
+1F468 1F3FE 200D 1F9BD	homem em cadeira de rodas manual: pele morena escura
+1F468 1F3FF 200D 1F9BD	homem em cadeira de rodas manual: pele escura
+1F468 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: de frente para a direita
+1F468 1F3FB 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: pele clara e de frente para a direita
+1F468 1F3FC 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: pele morena clara e de frente para a direita
+1F468 1F3FD 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: pele morena e de frente para a direita
+1F468 1F3FE 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: pele morena escura e de frente para a direita
+1F468 1F3FF 200D 1F9BD 200D 27A1	homem em cadeira de rodas manual: pele escura e de frente para a direita
+1F469 200D 1F9BD	mulher em cadeira de rodas manual
+1F469 1F3FB 200D 1F9BD	mulher em cadeira de rodas manual: pele clara
+1F469 1F3FC 200D 1F9BD	mulher em cadeira de rodas manual: pele morena clara
+1F469 1F3FD 200D 1F9BD	mulher em cadeira de rodas manual: pele morena
+1F469 1F3FE 200D 1F9BD	mulher em cadeira de rodas manual: pele morena escura
+1F469 1F3FF 200D 1F9BD	mulher em cadeira de rodas manual: pele escura
+1F469 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: de frente para a direita
+1F469 1F3FB 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: pele clara e de frente para a direita
+1F469 1F3FC 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: pele morena clara e de frente para a direita
+1F469 1F3FD 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: pele morena e de frente para a direita
+1F469 1F3FE 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: pele morena escura e de frente para a direita
+1F469 1F3FF 200D 1F9BD 200D 27A1	mulher em cadeira de rodas manual: pele escura e de frente para a direita
+1F3C3	pessoa correndo
+1F3C3 1F3FB	pessoa correndo: pele clara
+1F3C3 1F3FC	pessoa correndo: pele morena clara
+1F3C3 1F3FD	pessoa correndo: pele morena
+1F3C3 1F3FE	pessoa correndo: pele morena escura
+1F3C3 1F3FF	pessoa correndo: pele escura
+1F3C3 200D 2642	homem correndo
+1F3C3 1F3FB 200D 2642	homem correndo: pele clara
+1F3C3 1F3FC 200D 2642	homem correndo: pele morena clara
+1F3C3 1F3FD 200D 2642	homem correndo: pele morena
+1F3C3 1F3FE 200D 2642	homem correndo: pele morena escura
+1F3C3 1F3FF 200D 2642	homem correndo: pele escura
+1F3C3 200D 2640	mulher correndo
+1F3C3 1F3FB 200D 2640	mulher correndo: pele clara
+1F3C3 1F3FC 200D 2640	mulher correndo: pele morena clara
+1F3C3 1F3FD 200D 2640	mulher correndo: pele morena
+1F3C3 1F3FE 200D 2640	mulher correndo: pele morena escura
+1F3C3 1F3FF 200D 2640	mulher correndo: pele escura
+1F3C3 200D 27A1	pessoa correndo: de frente para a direita
+1F3C3 1F3FB 200D 27A1	pessoa correndo: pele clara e de frente para a direita
+1F3C3 1F3FC 200D 27A1	pessoa correndo: pele morena clara e de frente para a direita
+1F3C3 1F3FD 200D 27A1	pessoa correndo: pele morena e de frente para a direita
+1F3C3 1F3FE 200D 27A1	pessoa correndo: pele morena escura e de frente para a direita
+1F3C3 1F3FF 200D 27A1	pessoa correndo: pele escura e de frente para a direita
+1F3C3 200D 2640 200D 27A1	mulher correndo: de frente para a direita
+1F3C3 1F3FB 200D 2640 200D 27A1	mulher correndo: pele clara e de frente para a direita
+1F3C3 1F3FC 200D 2640 200D 27A1	mulher correndo: pele morena clara e de frente para a direita
+1F3C3 1F3FD 200D 2640 200D 27A1	mulher correndo: pele morena e de frente para a direita
+1F3C3 1F3FE 200D 2640 200D 27A1	mulher correndo: pele morena escura e de frente para a direita
+1F3C3 1F3FF 200D 2640 200D 27A1	mulher correndo: pele escura e de frente para a direita
+1F3C3 200D 2642 200D 27A1	homem correndo: de frente para a direita
+1F3C3 1F3FB 200D 2642 200D 27A1	homem correndo: pele clara e de frente para a direita
+1F3C3 1F3FC 200D 2642 200D 27A1	homem correndo: pele morena clara e de frente para a direita
+1F3C3 1F3FD 200D 2642 200D 27A1	homem correndo: pele morena e de frente para a direita
+1F3C3 1F3FE 200D 2642 200D 27A1	homem correndo: pele morena escura e de frente para a direita
+1F3C3 1F3FF 200D 2642 200D 27A1	homem correndo: pele escura e de frente para a direita
+1F9D1 200D 1FA70	bailarina
+1F9D1 1F3FB 200D 1FA70	bailarina: pele clara
+1F9D1 1F3FC 200D 1FA70	bailarina: pele morena clara
+1F9D1 1F3FD 200D 1FA70	bailarina: pele morena
+1F9D1 1F3FE 200D 1FA70	bailarina: pele morena escura
+1F9D1 1F3FF 200D 1FA70	bailarina: pele escura
+1F483	mulher dançando
+1F483 1F3FB	mulher dançando: pele clara
+1F483 1F3FC	mulher dançando: pele morena clara
+1F483 1F3FD	mulher dançando: pele morena
+1F483 1F3FE	mulher dançando: pele morena escura
+1F483 1F3FF	mulher dançando: pele escura
+1F57A	homem dançando
+1F57A 1F3FB	homem dançando: pele clara
+1F57A 1F3FC	homem dançando: pele morena clara
+1F57A 1F3FD	homem dançando: pele morena
+1F57A 1F3FE	homem dançando: pele morena escura
+1F57A 1F3FF	homem dançando: pele escura
+1F574	homem de terno levitando
+1F574 1F3FB	homem de terno levitando: pele clara
+1F574 1F3FC	homem de terno levitando: pele morena clara
+1F574 1F3FD	homem de terno levitando: pele morena
+1F574 1F3FE	homem de terno levitando: pele morena escura
+1F574 1F3FF	homem de terno levitando: pele escura
+1F46F	pessoas com orelhas de coelho
+1F46F 1F3FB	pessoas com orelhas de coelho: pele clara
+1F46F 1F3FC	pessoas com orelhas de coelho: pele morena clara
+1F46F 1F3FD	pessoas com orelhas de coelho: pele morena
+1F46F 1F3FE	pessoas com orelhas de coelho: pele morena escura
+1F46F 1F3FF	pessoas com orelhas de coelho: pele escura
+1F46F 200D 2642	homens com orelhas de coelho
+1F46F 1F3FB 200D 2642	homens com orelhas de coelho: pele clara
+1F46F 1F3FC 200D 2642	homens com orelhas de coelho: pele morena clara
+1F46F 1F3FD 200D 2642	homens com orelhas de coelho: pele morena
+1F46F 1F3FE 200D 2642	homens com orelhas de coelho: pele morena escura
+1F46F 1F3FF 200D 2642	homens com orelhas de coelho: pele escura
+1F46F 200D 2640	mulheres com orelhas de coelho
+1F46F 1F3FB 200D 2640	mulheres com orelhas de coelho: pele clara
+1F46F 1F3FC 200D 2640	mulheres com orelhas de coelho: pele morena clara
+1F46F 1F3FD 200D 2640	mulheres com orelhas de coelho: pele morena
+1F46F 1F3FE 200D 2640	mulheres com orelhas de coelho: pele morena escura
+1F46F 1F3FF 200D 2640	mulheres com orelhas de coelho: pele escura
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FC	pessoas com orelhas de coelho: pele clara e pele morena clara
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FD	pessoas com orelhas de coelho: pele clara e pele morena
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FE	pessoas com orelhas de coelho: pele clara e pele morena escura
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FF	pessoas com orelhas de coelho: pele clara e pele escura
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FB	pessoas com orelhas de coelho: pele morena clara e pele clara
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FD	pessoas com orelhas de coelho: pele morena clara e pele morena
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FE	pessoas com orelhas de coelho: pele morena clara e pele morena escura
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FF	pessoas com orelhas de coelho: pele morena clara e pele escura
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FB	pessoas com orelhas de coelho: pele morena e pele clara
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FC	pessoas com orelhas de coelho: pele morena e pele morena clara
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FE	pessoas com orelhas de coelho: pele morena e pele morena escura
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FF	pessoas com orelhas de coelho: pele morena e pele escura
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FB	pessoas com orelhas de coelho: pele morena escura e pele clara
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FC	pessoas com orelhas de coelho: pele morena escura e pele morena clara
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FD	pessoas com orelhas de coelho: pele morena escura e pele morena
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FF	pessoas com orelhas de coelho: pele morena escura e pele escura
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FB	pessoas com orelhas de coelho: pele escura e pele clara
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FC	pessoas com orelhas de coelho: pele escura e pele morena clara
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FD	pessoas com orelhas de coelho: pele escura e pele morena
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FE	pessoas com orelhas de coelho: pele escura e pele morena escura
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FC	homens com orelhas de coelho: pele clara e pele morena clara
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FD	homens com orelhas de coelho: pele clara e pele morena
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FE	homens com orelhas de coelho: pele clara e pele morena escura
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FF	homens com orelhas de coelho: pele clara e pele escura
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FB	homens com orelhas de coelho: pele morena clara e pele clara
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FD	homens com orelhas de coelho: pele morena clara e pele morena
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FE	homens com orelhas de coelho: pele morena clara e pele morena escura
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FF	homens com orelhas de coelho: pele morena clara e pele escura
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FB	homens com orelhas de coelho: pele morena e pele clara
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FC	homens com orelhas de coelho: pele morena e pele morena clara
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FE	homens com orelhas de coelho: pele morena e pele morena escura
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FF	homens com orelhas de coelho: pele morena e pele escura
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FB	homens com orelhas de coelho: pele morena escura e pele clara
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FC	homens com orelhas de coelho: pele morena escura e pele morena clara
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FD	homens com orelhas de coelho: pele morena escura e pele morena
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FF	homens com orelhas de coelho: pele morena escura e pele escura
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FB	homens com orelhas de coelho: pele escura e pele clara
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FC	homens com orelhas de coelho: pele escura e pele morena clara
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FD	homens com orelhas de coelho: pele escura e pele morena
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FE	homens com orelhas de coelho: pele escura e pele morena escura
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FC	mulheres com orelhas de coelho: pele clara e pele morena clara
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FD	mulheres com orelhas de coelho: pele clara e pele morena
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FE	mulheres com orelhas de coelho: pele clara e pele morena escura
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FF	mulheres com orelhas de coelho: pele clara e pele escura
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FB	mulheres com orelhas de coelho: pele morena clara e pele clara
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FD	mulheres com orelhas de coelho: pele morena clara e pele morena
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FE	mulheres com orelhas de coelho: pele morena clara e pele morena escura
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FF	mulheres com orelhas de coelho: pele morena clara e pele escura
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FB	mulheres com orelhas de coelho: pele morena e pele clara
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FC	mulheres com orelhas de coelho: pele morena e pele morena clara
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FE	mulheres com orelhas de coelho: pele morena e pele morena escura
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FF	mulheres com orelhas de coelho: pele morena e pele escura
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FB	mulheres com orelhas de coelho: pele morena escura e pele clara
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FC	mulheres com orelhas de coelho: pele morena escura e pele morena clara
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FD	mulheres com orelhas de coelho: pele morena escura e pele morena
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FF	mulheres com orelhas de coelho: pele morena escura e pele escura
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FB	mulheres com orelhas de coelho: pele escura e pele clara
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FC	mulheres com orelhas de coelho: pele escura e pele morena clara
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FD	mulheres com orelhas de coelho: pele escura e pele morena
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FE	mulheres com orelhas de coelho: pele escura e pele morena escura
+1F9D6	pessoa na sauna
+1F9D6 1F3FB	pessoa na sauna: pele clara
+1F9D6 1F3FC	pessoa na sauna: pele morena clara
+1F9D6 1F3FD	pessoa na sauna: pele morena
+1F9D6 1F3FE	pessoa na sauna: pele morena escura
+1F9D6 1F3FF	pessoa na sauna: pele escura
+1F9D6 200D 2642	homem na sauna
+1F9D6 1F3FB 200D 2642	homem na sauna: pele clara
+1F9D6 1F3FC 200D 2642	homem na sauna: pele morena clara
+1F9D6 1F3FD 200D 2642	homem na sauna: pele morena
+1F9D6 1F3FE 200D 2642	homem na sauna: pele morena escura
+1F9D6 1F3FF 200D 2642	homem na sauna: pele escura
+1F9D6 200D 2640	mulher na sauna
+1F9D6 1F3FB 200D 2640	mulher na sauna: pele clara
+1F9D6 1F3FC 200D 2640	mulher na sauna: pele morena clara
+1F9D6 1F3FD 200D 2640	mulher na sauna: pele morena
+1F9D6 1F3FE 200D 2640	mulher na sauna: pele morena escura
+1F9D6 1F3FF 200D 2640	mulher na sauna: pele escura
+1F9D7	pessoa escalando
+1F9D7 1F3FB	pessoa escalando: pele clara
+1F9D7 1F3FC	pessoa escalando: pele morena clara
+1F9D7 1F3FD	pessoa escalando: pele morena
+1F9D7 1F3FE	pessoa escalando: pele morena escura
+1F9D7 1F3FF	pessoa escalando: pele escura
+1F9D7 200D 2642	homem escalando
+1F9D7 1F3FB 200D 2642	homem escalando: pele clara
+1F9D7 1F3FC 200D 2642	homem escalando: pele morena clara
+1F9D7 1F3FD 200D 2642	homem escalando: pele morena
+1F9D7 1F3FE 200D 2642	homem escalando: pele morena escura
+1F9D7 1F3FF 200D 2642	homem escalando: pele escura
+1F9D7 200D 2640	mulher escalando
+1F9D7 1F3FB 200D 2640	mulher escalando: pele clara
+1F9D7 1F3FC 200D 2640	mulher escalando: pele morena clara
+1F9D7 1F3FD 200D 2640	mulher escalando: pele morena
+1F9D7 1F3FE 200D 2640	mulher escalando: pele morena escura
+1F9D7 1F3FF 200D 2640	mulher escalando: pele escura
+1F93A	esgrimista
+1F3C7	corrida de cavalos
+1F3C7 1F3FB	corrida de cavalos: pele clara
+1F3C7 1F3FC	corrida de cavalos: pele morena clara
+1F3C7 1F3FD	corrida de cavalos: pele morena
+1F3C7 1F3FE	corrida de cavalos: pele morena escura
+1F3C7 1F3FF	corrida de cavalos: pele escura
+26F7	esquiador
+1F3C2	praticante de snowboard
+1F3C2 1F3FB	praticante de snowboard: pele clara
+1F3C2 1F3FC	praticante de snowboard: pele morena clara
+1F3C2 1F3FD	praticante de snowboard: pele morena
+1F3C2 1F3FE	praticante de snowboard: pele morena escura
+1F3C2 1F3FF	praticante de snowboard: pele escura
+1F3CC	golfista
+1F3CC 1F3FB	golfista: pele clara
+1F3CC 1F3FC	golfista: pele morena clara
+1F3CC 1F3FD	golfista: pele morena
+1F3CC 1F3FE	golfista: pele morena escura
+1F3CC 1F3FF	golfista: pele escura
+1F3CC 200D 2642	homem golfista
+1F3CC 1F3FB 200D 2642	homem golfista: pele clara
+1F3CC 1F3FC 200D 2642	homem golfista: pele morena clara
+1F3CC 1F3FD 200D 2642	homem golfista: pele morena
+1F3CC 1F3FE 200D 2642	homem golfista: pele morena escura
+1F3CC 1F3FF 200D 2642	homem golfista: pele escura
+1F3CC 200D 2640	mulher golfista
+1F3CC 1F3FB 200D 2640	mulher golfista: pele clara
+1F3CC 1F3FC 200D 2640	mulher golfista: pele morena clara
+1F3CC 1F3FD 200D 2640	mulher golfista: pele morena
+1F3CC 1F3FE 200D 2640	mulher golfista: pele morena escura
+1F3CC 1F3FF 200D 2640	mulher golfista: pele escura
+1F3C4	surfista
+1F3C4 1F3FB	surfista: pele clara
+1F3C4 1F3FC	surfista: pele morena clara
+1F3C4 1F3FD	surfista: pele morena
+1F3C4 1F3FE	surfista: pele morena escura
+1F3C4 1F3FF	surfista: pele escura
+1F3C4 200D 2642	homem surfista
+1F3C4 1F3FB 200D 2642	homem surfista: pele clara
+1F3C4 1F3FC 200D 2642	homem surfista: pele morena clara
+1F3C4 1F3FD 200D 2642	homem surfista: pele morena
+1F3C4 1F3FE 200D 2642	homem surfista: pele morena escura
+1F3C4 1F3FF 200D 2642	homem surfista: pele escura
+1F3C4 200D 2640	mulher surfista
+1F3C4 1F3FB 200D 2640	mulher surfista: pele clara
+1F3C4 1F3FC 200D 2640	mulher surfista: pele morena clara
+1F3C4 1F3FD 200D 2640	mulher surfista: pele morena
+1F3C4 1F3FE 200D 2640	mulher surfista: pele morena escura
+1F3C4 1F3FF 200D 2640	mulher surfista: pele escura
+1F6A3	pessoa remando
+1F6A3 1F3FB	pessoa remando: pele clara
+1F6A3 1F3FC	pessoa remando: pele morena clara
+1F6A3 1F3FD	pessoa remando: pele morena
+1F6A3 1F3FE	pessoa remando: pele morena escura
+1F6A3 1F3FF	pessoa remando: pele escura
+1F6A3 200D 2642	homem remando
+1F6A3 1F3FB 200D 2642	homem remando: pele clara
+1F6A3 1F3FC 200D 2642	homem remando: pele morena clara
+1F6A3 1F3FD 200D 2642	homem remando: pele morena
+1F6A3 1F3FE 200D 2642	homem remando: pele morena escura
+1F6A3 1F3FF 200D 2642	homem remando: pele escura
+1F6A3 200D 2640	mulher remando
+1F6A3 1F3FB 200D 2640	mulher remando: pele clara
+1F6A3 1F3FC 200D 2640	mulher remando: pele morena clara
+1F6A3 1F3FD 200D 2640	mulher remando: pele morena
+1F6A3 1F3FE 200D 2640	mulher remando: pele morena escura
+1F6A3 1F3FF 200D 2640	mulher remando: pele escura
+1F3CA	pessoa nadando
+1F3CA 1F3FB	pessoa nadando: pele clara
+1F3CA 1F3FC	pessoa nadando: pele morena clara
+1F3CA 1F3FD	pessoa nadando: pele morena
+1F3CA 1F3FE	pessoa nadando: pele morena escura
+1F3CA 1F3FF	pessoa nadando: pele escura
+1F3CA 200D 2642	homem nadando
+1F3CA 1F3FB 200D 2642	homem nadando: pele clara
+1F3CA 1F3FC 200D 2642	homem nadando: pele morena clara
+1F3CA 1F3FD 200D 2642	homem nadando: pele morena
+1F3CA 1F3FE 200D 2642	homem nadando: pele morena escura
+1F3CA 1F3FF 200D 2642	homem nadando: pele escura
+1F3CA 200D 2640	mulher nadando
+1F3CA 1F3FB 200D 2640	mulher nadando: pele clara
+1F3CA 1F3FC 200D 2640	mulher nadando: pele morena clara
+1F3CA 1F3FD 200D 2640	mulher nadando: pele morena
+1F3CA 1F3FE 200D 2640	mulher nadando: pele morena escura
+1F3CA 1F3FF 200D 2640	mulher nadando: pele escura
+26F9	pessoa jogando basquete
+26F9 1F3FB	pessoa jogando basquete: pele clara
+26F9 1F3FC	pessoa jogando basquete: pele morena clara
+26F9 1F3FD	pessoa jogando basquete: pele morena
+26F9 1F3FE	pessoa jogando basquete: pele morena escura
+26F9 1F3FF	pessoa jogando basquete: pele escura
+26F9 200D 2642	homem jogando basquete
+26F9 1F3FB 200D 2642	homem jogando basquete: pele clara
+26F9 1F3FC 200D 2642	homem jogando basquete: pele morena clara
+26F9 1F3FD 200D 2642	homem jogando basquete: pele morena
+26F9 1F3FE 200D 2642	homem jogando basquete: pele morena escura
+26F9 1F3FF 200D 2642	homem jogando basquete: pele escura
+26F9 200D 2640	mulher jogando basquete
+26F9 1F3FB 200D 2640	mulher jogando basquete: pele clara
+26F9 1F3FC 200D 2640	mulher jogando basquete: pele morena clara
+26F9 1F3FD 200D 2640	mulher jogando basquete: pele morena
+26F9 1F3FE 200D 2640	mulher jogando basquete: pele morena escura
+26F9 1F3FF 200D 2640	mulher jogando basquete: pele escura
+1F3CB	pessoa levantando peso
+1F3CB 1F3FB	pessoa levantando peso: pele clara
+1F3CB 1F3FC	pessoa levantando peso: pele morena clara
+1F3CB 1F3FD	pessoa levantando peso: pele morena
+1F3CB 1F3FE	pessoa levantando peso: pele morena escura
+1F3CB 1F3FF	pessoa levantando peso: pele escura
+1F3CB 200D 2642	homem levantando peso
+1F3CB 1F3FB 200D 2642	homem levantando peso: pele clara
+1F3CB 1F3FC 200D 2642	homem levantando peso: pele morena clara
+1F3CB 1F3FD 200D 2642	homem levantando peso: pele morena
+1F3CB 1F3FE 200D 2642	homem levantando peso: pele morena escura
+1F3CB 1F3FF 200D 2642	homem levantando peso: pele escura
+1F3CB 200D 2640	mulher levantando peso
+1F3CB 1F3FB 200D 2640	mulher levantando peso: pele clara
+1F3CB 1F3FC 200D 2640	mulher levantando peso: pele morena clara
+1F3CB 1F3FD 200D 2640	mulher levantando peso: pele morena
+1F3CB 1F3FE 200D 2640	mulher levantando peso: pele morena escura
+1F3CB 1F3FF 200D 2640	mulher levantando peso: pele escura
+1F6B4	ciclista
+1F6B4 1F3FB	ciclista: pele clara
+1F6B4 1F3FC	ciclista: pele morena clara
+1F6B4 1F3FD	ciclista: pele morena
+1F6B4 1F3FE	ciclista: pele morena escura
+1F6B4 1F3FF	ciclista: pele escura
+1F6B4 200D 2642	homem ciclista
+1F6B4 1F3FB 200D 2642	homem ciclista: pele clara
+1F6B4 1F3FC 200D 2642	homem ciclista: pele morena clara
+1F6B4 1F3FD 200D 2642	homem ciclista: pele morena
+1F6B4 1F3FE 200D 2642	homem ciclista: pele morena escura
+1F6B4 1F3FF 200D 2642	homem ciclista: pele escura
+1F6B4 200D 2640	mulher ciclista
+1F6B4 1F3FB 200D 2640	mulher ciclista: pele clara
+1F6B4 1F3FC 200D 2640	mulher ciclista: pele morena clara
+1F6B4 1F3FD 200D 2640	mulher ciclista: pele morena
+1F6B4 1F3FE 200D 2640	mulher ciclista: pele morena escura
+1F6B4 1F3FF 200D 2640	mulher ciclista: pele escura
+1F6B5	pessoa fazendo mountain bike
+1F6B5 1F3FB	pessoa fazendo mountain bike: pele clara
+1F6B5 1F3FC	pessoa fazendo mountain bike: pele morena clara
+1F6B5 1F3FD	pessoa fazendo mountain bike: pele morena
+1F6B5 1F3FE	pessoa fazendo mountain bike: pele morena escura
+1F6B5 1F3FF	pessoa fazendo mountain bike: pele escura
+1F6B5 200D 2642	homem fazendo mountain bike
+1F6B5 1F3FB 200D 2642	homem fazendo mountain bike: pele clara
+1F6B5 1F3FC 200D 2642	homem fazendo mountain bike: pele morena clara
+1F6B5 1F3FD 200D 2642	homem fazendo mountain bike: pele morena
+1F6B5 1F3FE 200D 2642	homem fazendo mountain bike: pele morena escura
+1F6B5 1F3FF 200D 2642	homem fazendo mountain bike: pele escura
+1F6B5 200D 2640	mulher fazendo mountain bike
+1F6B5 1F3FB 200D 2640	mulher fazendo mountain bike: pele clara
+1F6B5 1F3FC 200D 2640	mulher fazendo mountain bike: pele morena clara
+1F6B5 1F3FD 200D 2640	mulher fazendo mountain bike: pele morena
+1F6B5 1F3FE 200D 2640	mulher fazendo mountain bike: pele morena escura
+1F6B5 1F3FF 200D 2640	mulher fazendo mountain bike: pele escura
+1F938	pessoa fazendo estrela
+1F938 1F3FB	pessoa fazendo estrela: pele clara
+1F938 1F3FC	pessoa fazendo estrela: pele morena clara
+1F938 1F3FD	pessoa fazendo estrela: pele morena
+1F938 1F3FE	pessoa fazendo estrela: pele morena escura
+1F938 1F3FF	pessoa fazendo estrela: pele escura
+1F938 200D 2642	homem fazendo estrela
+1F938 1F3FB 200D 2642	homem fazendo estrela: pele clara
+1F938 1F3FC 200D 2642	homem fazendo estrela: pele morena clara
+1F938 1F3FD 200D 2642	homem fazendo estrela: pele morena
+1F938 1F3FE 200D 2642	homem fazendo estrela: pele morena escura
+1F938 1F3FF 200D 2642	homem fazendo estrela: pele escura
+1F938 200D 2640	mulher fazendo estrela
+1F938 1F3FB 200D 2640	mulher fazendo estrela: pele clara
+1F938 1F3FC 200D 2640	mulher fazendo estrela: pele morena clara
+1F938 1F3FD 200D 2640	mulher fazendo estrela: pele morena
+1F938 1F3FE 200D 2640	mulher fazendo estrela: pele morena escura
+1F938 1F3FF 200D 2640	mulher fazendo estrela: pele escura
+1F93C	pessoas lutando
+1F93C 1F3FB	pessoas lutando: pele clara
+1F93C 1F3FC	pessoas lutando: pele morena clara
+1F93C 1F3FD	pessoas lutando: pele morena
+1F93C 1F3FE	pessoas lutando: pele morena escura
+1F93C 1F3FF	pessoas lutando: pele escura
+1F93C 200D 2642	homens lutando
+1F93C 1F3FB 200D 2642	homens lutando: pele clara
+1F93C 1F3FC 200D 2642	homens lutando: pele morena clara
+1F93C 1F3FD 200D 2642	homens lutando: pele morena
+1F93C 1F3FE 200D 2642	homens lutando: pele morena escura
+1F93C 1F3FF 200D 2642	homens lutando: pele escura
+1F93C 200D 2640	mulheres lutando
+1F93C 1F3FB 200D 2640	mulheres lutando: pele clara
+1F93C 1F3FC 200D 2640	mulheres lutando: pele morena clara
+1F93C 1F3FD 200D 2640	mulheres lutando: pele morena
+1F93C 1F3FE 200D 2640	mulheres lutando: pele morena escura
+1F93C 1F3FF 200D 2640	mulheres lutando: pele escura
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FC	pessoas lutando: pele clara e pele morena clara
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FD	pessoas lutando: pele clara e pele morena
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FE	pessoas lutando: pele clara e pele morena escura
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FF	pessoas lutando: pele clara e pele escura
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FB	pessoas lutando: pele morena clara e pele clara
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FD	pessoas lutando: pele morena clara e pele morena
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FE	pessoas lutando: pele morena clara e pele morena escura
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FF	pessoas lutando: pele morena clara e pele escura
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FB	pessoas lutando: pele morena e pele clara
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FC	pessoas lutando: pele morena e pele morena clara
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FE	pessoas lutando: pele morena e pele morena escura
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FF	pessoas lutando: pele morena e pele escura
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FB	pessoas lutando: pele morena escura e pele clara
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FC	pessoas lutando: pele morena escura e pele morena clara
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FD	pessoas lutando: pele morena escura e pele morena
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FF	pessoas lutando: pele morena escura e pele escura
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FB	pessoas lutando: pele escura e pele clara
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FC	pessoas lutando: pele escura e pele morena clara
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FD	pessoas lutando: pele escura e pele morena
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FE	pessoas lutando: pele escura e pele morena escura
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FC	homens lutando: pele clara e pele morena clara
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FD	homens lutando: pele clara e pele morena
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FE	homens lutando: pele clara e pele morena escura
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FF	homens lutando: pele clara e pele escura
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FB	homens lutando: pele morena clara e pele clara
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FD	homens lutando: pele morena clara e pele morena
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FE	homens lutando: pele morena clara e pele morena escura
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FF	homens lutando: pele morena clara e pele escura
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FB	homens lutando: pele morena e pele clara
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FC	homens lutando: pele morena e pele morena clara
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FE	homens lutando: pele morena e pele morena escura
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FF	homens lutando: pele morena e pele escura
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FB	homens lutando: pele morena escura e pele clara
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FC	homens lutando: pele morena escura e pele morena clara
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FD	homens lutando: pele morena escura e pele morena
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FF	homens lutando: pele morena escura e pele escura
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FB	homens lutando: pele escura e pele clara
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FC	homens lutando: pele escura e pele morena clara
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FD	homens lutando: pele escura e pele morena
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FE	homens lutando: pele escura e pele morena escura
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FC	mulheres lutando: pele clara e pele morena clara
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FD	mulheres lutando: pele clara e pele morena
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FE	mulheres lutando: pele clara e pele morena escura
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FF	mulheres lutando: pele clara e pele escura
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FB	mulheres lutando: pele morena clara e pele clara
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FD	mulheres lutando: pele morena clara e pele morena
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FE	mulheres lutando: pele morena clara e pele morena escura
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FF	mulheres lutando: pele morena clara e pele escura
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FB	mulheres lutando: pele morena e pele clara
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FC	mulheres lutando: pele morena e pele morena clara
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FE	mulheres lutando: pele morena e pele morena escura
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FF	mulheres lutando: pele morena e pele escura
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FB	mulheres lutando: pele morena escura e pele clara
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FC	mulheres lutando: pele morena escura e pele morena clara
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FD	mulheres lutando: pele morena escura e pele morena
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FF	mulheres lutando: pele morena escura e pele escura
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FB	mulheres lutando: pele escura e pele clara
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FC	mulheres lutando: pele escura e pele morena clara
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FD	mulheres lutando: pele escura e pele morena
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FE	mulheres lutando: pele escura e pele morena escura
+1F93D	pessoa jogando polo aquático
+1F93D 1F3FB	pessoa jogando polo aquático: pele clara
+1F93D 1F3FC	pessoa jogando polo aquático: pele morena clara
+1F93D 1F3FD	pessoa jogando polo aquático: pele morena
+1F93D 1F3FE	pessoa jogando polo aquático: pele morena escura
+1F93D 1F3FF	pessoa jogando polo aquático: pele escura
+1F93D 200D 2642	homem jogando polo aquático
+1F93D 1F3FB 200D 2642	homem jogando polo aquático: pele clara
+1F93D 1F3FC 200D 2642	homem jogando polo aquático: pele morena clara
+1F93D 1F3FD 200D 2642	homem jogando polo aquático: pele morena
+1F93D 1F3FE 200D 2642	homem jogando polo aquático: pele morena escura
+1F93D 1F3FF 200D 2642	homem jogando polo aquático: pele escura
+1F93D 200D 2640	mulher jogando polo aquático
+1F93D 1F3FB 200D 2640	mulher jogando polo aquático: pele clara
+1F93D 1F3FC 200D 2640	mulher jogando polo aquático: pele morena clara
+1F93D 1F3FD 200D 2640	mulher jogando polo aquático: pele morena
+1F93D 1F3FE 200D 2640	mulher jogando polo aquático: pele morena escura
+1F93D 1F3FF 200D 2640	mulher jogando polo aquático: pele escura
+1F93E	handebol
+1F93E 1F3FB	handebol: pele clara
+1F93E 1F3FC	handebol: pele morena clara
+1F93E 1F3FD	handebol: pele morena
+1F93E 1F3FE	handebol: pele morena escura
+1F93E 1F3FF	handebol: pele escura
+1F93E 200D 2642	jogador de handebol
+1F93E 1F3FB 200D 2642	jogador de handebol: pele clara
+1F93E 1F3FC 200D 2642	jogador de handebol: pele morena clara
+1F93E 1F3FD 200D 2642	jogador de handebol: pele morena
+1F93E 1F3FE 200D 2642	jogador de handebol: pele morena escura
+1F93E 1F3FF 200D 2642	jogador de handebol: pele escura
+1F93E 200D 2640	jogadora de handebol
+1F93E 1F3FB 200D 2640	jogadora de handebol: pele clara
+1F93E 1F3FC 200D 2640	jogadora de handebol: pele morena clara
+1F93E 1F3FD 200D 2640	jogadora de handebol: pele morena
+1F93E 1F3FE 200D 2640	jogadora de handebol: pele morena escura
+1F93E 1F3FF 200D 2640	jogadora de handebol: pele escura
+1F939	malabarista
+1F939 1F3FB	malabarista: pele clara
+1F939 1F3FC	malabarista: pele morena clara
+1F939 1F3FD	malabarista: pele morena
+1F939 1F3FE	malabarista: pele morena escura
+1F939 1F3FF	malabarista: pele escura
+1F939 200D 2642	homem malabarista
+1F939 1F3FB 200D 2642	homem malabarista: pele clara
+1F939 1F3FC 200D 2642	homem malabarista: pele morena clara
+1F939 1F3FD 200D 2642	homem malabarista: pele morena
+1F939 1F3FE 200D 2642	homem malabarista: pele morena escura
+1F939 1F3FF 200D 2642	homem malabarista: pele escura
+1F939 200D 2640	mulher malabarista
+1F939 1F3FB 200D 2640	mulher malabarista: pele clara
+1F939 1F3FC 200D 2640	mulher malabarista: pele morena clara
+1F939 1F3FD 200D 2640	mulher malabarista: pele morena
+1F939 1F3FE 200D 2640	mulher malabarista: pele morena escura
+1F939 1F3FF 200D 2640	mulher malabarista: pele escura
+1F9D8	pessoa na posição de lótus
+1F9D8 1F3FB	pessoa na posição de lótus: pele clara
+1F9D8 1F3FC	pessoa na posição de lótus: pele morena clara
+1F9D8 1F3FD	pessoa na posição de lótus: pele morena
+1F9D8 1F3FE	pessoa na posição de lótus: pele morena escura
+1F9D8 1F3FF	pessoa na posição de lótus: pele escura
+1F9D8 200D 2642	homem na posição de lótus
+1F9D8 1F3FB 200D 2642	homem na posição de lótus: pele clara
+1F9D8 1F3FC 200D 2642	homem na posição de lótus: pele morena clara
+1F9D8 1F3FD 200D 2642	homem na posição de lótus: pele morena
+1F9D8 1F3FE 200D 2642	homem na posição de lótus: pele morena escura
+1F9D8 1F3FF 200D 2642	homem na posição de lótus: pele escura
+1F9D8 200D 2640	mulher na posição de lótus
+1F9D8 1F3FB 200D 2640	mulher na posição de lótus: pele clara
+1F9D8 1F3FC 200D 2640	mulher na posição de lótus: pele morena clara
+1F9D8 1F3FD 200D 2640	mulher na posição de lótus: pele morena
+1F9D8 1F3FE 200D 2640	mulher na posição de lótus: pele morena escura
+1F9D8 1F3FF 200D 2640	mulher na posição de lótus: pele escura
+1F6C0	pessoa tomando banho
+1F6C0 1F3FB	pessoa tomando banho: pele clara
+1F6C0 1F3FC	pessoa tomando banho: pele morena clara
+1F6C0 1F3FD	pessoa tomando banho: pele morena
+1F6C0 1F3FE	pessoa tomando banho: pele morena escura
+1F6C0 1F3FF	pessoa tomando banho: pele escura
+1F6CC	pessoa deitada na cama
+1F6CC 1F3FB	pessoa deitada na cama: pele clara
+1F6CC 1F3FC	pessoa deitada na cama: pele morena clara
+1F6CC 1F3FD	pessoa deitada na cama: pele morena
+1F6CC 1F3FE	pessoa deitada na cama: pele morena escura
+1F6CC 1F3FF	pessoa deitada na cama: pele escura
+1F9D1 200D 1F91D 200D 1F9D1	pessoas de mãos dadas
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FB	pessoas de mãos dadas: pele clara
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FC	pessoas de mãos dadas: pele clara e pele morena clara
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FD	pessoas de mãos dadas: pele clara e pele morena
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FE	pessoas de mãos dadas: pele clara e pele morena escura
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FF	pessoas de mãos dadas: pele clara e pele escura
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FB	pessoas de mãos dadas: pele morena clara e pele clara
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FC	pessoas de mãos dadas: pele morena clara
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FD	pessoas de mãos dadas: pele morena clara e pele morena
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FE	pessoas de mãos dadas: pele morena clara e pele morena escura
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FF	pessoas de mãos dadas: pele morena clara e pele escura
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FB	pessoas de mãos dadas: pele morena e pele clara
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FC	pessoas de mãos dadas: pele morena e pele morena clara
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FD	pessoas de mãos dadas: pele morena
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FE	pessoas de mãos dadas: pele morena e pele morena escura
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FF	pessoas de mãos dadas: pele morena e pele escura
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FB	pessoas de mãos dadas: pele morena escura e pele clara
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FC	pessoas de mãos dadas: pele morena escura e pele morena clara
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FD	pessoas de mãos dadas: pele morena escura e pele morena
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FE	pessoas de mãos dadas: pele morena escura
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FF	pessoas de mãos dadas: pele morena escura e pele escura
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FB	pessoas de mãos dadas: pele escura e pele clara
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FC	pessoas de mãos dadas: pele escura e pele morena clara
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FD	pessoas de mãos dadas: pele escura e pele morena
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FE	pessoas de mãos dadas: pele escura e pele morena escura
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FF	pessoas de mãos dadas: pele escura
+1F46D	duas mulheres de mãos dadas
+1F46D 1F3FB	duas mulheres de mãos dadas: pele clara
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FC	duas mulheres de mãos dadas: pele clara e pele morena clara
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FD	duas mulheres de mãos dadas: pele clara e pele morena
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FE	duas mulheres de mãos dadas: pele clara e pele morena escura
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FF	duas mulheres de mãos dadas: pele clara e pele escura
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FB	duas mulheres de mãos dadas: pele morena clara e pele clara
+1F46D 1F3FC	duas mulheres de mãos dadas: pele morena clara
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FD	duas mulheres de mãos dadas: pele morena clara e pele morena
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FE	duas mulheres de mãos dadas: pele morena clara e pele morena escura
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FF	duas mulheres de mãos dadas: pele morena clara e pele escura
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FB	duas mulheres de mãos dadas: pele morena e pele clara
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FC	duas mulheres de mãos dadas: pele morena e pele morena clara
+1F46D 1F3FD	duas mulheres de mãos dadas: pele morena
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FE	duas mulheres de mãos dadas: pele morena e pele morena escura
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FF	duas mulheres de mãos dadas: pele morena e pele escura
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FB	duas mulheres de mãos dadas: pele morena escura e pele clara
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FC	duas mulheres de mãos dadas: pele morena escura e pele morena clara
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FD	duas mulheres de mãos dadas: pele morena escura e pele morena
+1F46D 1F3FE	duas mulheres de mãos dadas: pele morena escura
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FF	duas mulheres de mãos dadas: pele morena escura e pele escura
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FB	duas mulheres de mãos dadas: pele escura e pele clara
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FC	duas mulheres de mãos dadas: pele escura e pele morena clara
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FD	duas mulheres de mãos dadas: pele escura e pele morena
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FE	duas mulheres de mãos dadas: pele escura e pele morena escura
+1F46D 1F3FF	duas mulheres de mãos dadas: pele escura
+1F46B	homem e mulher de mãos dadas
+1F46B 1F3FB	homem e mulher de mãos dadas: pele clara
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FC	homem e mulher de mãos dadas: pele clara e pele morena clara
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FD	homem e mulher de mãos dadas: pele clara e pele morena
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FE	homem e mulher de mãos dadas: pele clara e pele morena escura
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FF	homem e mulher de mãos dadas: pele clara e pele escura
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FB	homem e mulher de mãos dadas: pele morena clara e pele clara
+1F46B 1F3FC	homem e mulher de mãos dadas: pele morena clara
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FD	homem e mulher de mãos dadas: pele morena clara e pele morena
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FE	homem e mulher de mãos dadas: pele morena clara e pele morena escura
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FF	homem e mulher de mãos dadas: pele morena clara e pele escura
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FB	homem e mulher de mãos dadas: pele morena e pele clara
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FC	homem e mulher de mãos dadas: pele morena e pele morena clara
+1F46B 1F3FD	homem e mulher de mãos dadas: pele morena
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FE	homem e mulher de mãos dadas: pele morena e pele morena escura
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FF	homem e mulher de mãos dadas: pele morena e pele escura
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FB	homem e mulher de mãos dadas: pele morena escura e pele clara
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FC	homem e mulher de mãos dadas: pele morena escura e pele morena clara
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FD	homem e mulher de mãos dadas: pele morena escura e pele morena
+1F46B 1F3FE	homem e mulher de mãos dadas: pele morena escura
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FF	homem e mulher de mãos dadas: pele morena escura e pele escura
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FB	homem e mulher de mãos dadas: pele escura e pele clara
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FC	homem e mulher de mãos dadas: pele escura e pele morena clara
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FD	homem e mulher de mãos dadas: pele escura e pele morena
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FE	homem e mulher de mãos dadas: pele escura e pele morena escura
+1F46B 1F3FF	homem e mulher de mãos dadas: pele escura
+1F46C	dois homens de mãos dadas
+1F46C 1F3FB	dois homens de mãos dadas: pele clara
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FC	dois homens de mãos dadas: pele clara e pele morena clara
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FD	dois homens de mãos dadas: pele clara e pele morena
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FE	dois homens de mãos dadas: pele clara e pele morena escura
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FF	dois homens de mãos dadas: pele clara e pele escura
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FB	dois homens de mãos dadas: pele morena clara e pele clara
+1F46C 1F3FC	dois homens de mãos dadas: pele morena clara
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FD	dois homens de mãos dadas: pele morena clara e pele morena
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FE	dois homens de mãos dadas: pele morena clara e pele morena escura
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FF	dois homens de mãos dadas: pele morena clara e pele escura
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FB	dois homens de mãos dadas: pele morena e pele clara
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FC	dois homens de mãos dadas: pele morena e pele morena clara
+1F46C 1F3FD	dois homens de mãos dadas: pele morena
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FE	dois homens de mãos dadas: pele morena e pele morena escura
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FF	dois homens de mãos dadas: pele morena e pele escura
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FB	dois homens de mãos dadas: pele morena escura e pele clara
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FC	dois homens de mãos dadas: pele morena escura e pele morena clara
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FD	dois homens de mãos dadas: pele morena escura e pele morena
+1F46C 1F3FE	dois homens de mãos dadas: pele morena escura
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FF	dois homens de mãos dadas: pele morena escura e pele escura
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FB	dois homens de mãos dadas: pele escura e pele clara
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FC	dois homens de mãos dadas: pele escura e pele morena clara
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FD	dois homens de mãos dadas: pele escura e pele morena
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FE	dois homens de mãos dadas: pele escura e pele morena escura
+1F46C 1F3FF	dois homens de mãos dadas: pele escura
+1F48F	beijo
+1F48F 1F3FB	beijo: pele clara
+1F48F 1F3FC	beijo: pele morena clara
+1F48F 1F3FD	beijo: pele morena
+1F48F 1F3FE	beijo: pele morena escura
+1F48F 1F3FF	beijo: pele escura
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	beijo: pessoa, pessoa, pele clara e pele morena clara
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	beijo: pessoa, pessoa, pele clara e pele morena
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	beijo: pessoa, pessoa, pele clara e pele morena escura
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	beijo: pessoa, pessoa, pele clara e pele escura
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	beijo: pessoa, pessoa, pele morena clara e pele clara
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	beijo: pessoa, pessoa, pele morena clara e pele morena
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	beijo: pessoa, pessoa, pele morena clara e pele morena escura
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	beijo: pessoa, pessoa, pele morena clara e pele escura
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	beijo: pessoa, pessoa, pele morena e pele clara
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	beijo: pessoa, pessoa, pele morena e pele morena clara
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	beijo: pessoa, pessoa, pele morena e pele morena escura
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	beijo: pessoa, pessoa, pele morena e pele escura
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	beijo: pessoa, pessoa, pele morena escura e pele clara
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	beijo: pessoa, pessoa, pele morena escura e pele morena clara
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	beijo: pessoa, pessoa, pele morena escura e pele morena
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	beijo: pessoa, pessoa, pele morena escura e pele escura
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	beijo: pessoa, pessoa, pele escura e pele clara
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	beijo: pessoa, pessoa, pele escura e pele morena clara
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	beijo: pessoa, pessoa, pele escura e pele morena
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	beijo: pessoa, pessoa, pele escura e pele morena escura
+1F469 200D 2764 200D 1F48B 200D 1F468	beijo: mulher e homem
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: mulher, homem e pele clara
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: mulher, homem, pele clara e pele morena clara
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: mulher, homem, pele clara e pele morena
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: mulher, homem, pele clara e pele morena escura
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: mulher, homem, pele clara e pele escura
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: mulher, homem, pele morena clara e pele clara
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: mulher, homem e pele morena clara
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: mulher, homem, pele morena clara e pele morena
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: mulher, homem, pele morena clara e pele morena escura
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: mulher, homem, pele morena clara e pele escura
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: mulher, homem, pele morena e pele clara
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: mulher, homem, pele morena e pele morena clara
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: mulher, homem e pele morena
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: mulher, homem, pele morena e pele morena escura
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: mulher, homem, pele morena e pele escura
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: mulher, homem, pele morena escura e pele clara
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: mulher, homem, pele morena escura e pele morena clara
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: mulher, homem, pele morena escura e pele morena
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: mulher, homem e pele morena escura
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: mulher, homem, pele morena escura e pele escura
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: mulher, homem, pele escura e pele clara
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: mulher, homem, pele escura e pele morena clara
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: mulher, homem, pele escura e pele morena
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: mulher, homem, pele escura e pele morena escura
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: mulher, homem e pele escura
+1F468 200D 2764 200D 1F48B 200D 1F468	beijo: homem e homem
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: homem, homem e pele clara
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: homem, homem, pele clara e pele morena clara
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: homem, homem, pele clara e pele morena
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: homem, homem, pele clara e pele morena escura
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: homem, homem, pele clara e pele escura
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: homem, homem, pele morena clara e pele clara
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: homem, homem e pele morena clara
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: homem, homem, pele morena clara e pele morena
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: homem, homem, pele morena clara e pele morena escura
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: homem, homem, pele morena clara e pele escura
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: homem, homem, pele morena e pele clara
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: homem, homem, pele morena e pele morena clara
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: homem, homem e pele morena
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: homem, homem, pele morena e pele morena escura
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: homem, homem, pele morena e pele escura
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: homem, homem, pele morena escura e pele clara
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: homem, homem, pele morena escura e pele morena clara
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: homem, homem, pele morena escura e pele morena
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: homem, homem e pele morena escura
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: homem, homem, pele morena escura e pele escura
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	beijo: homem, homem, pele escura e pele clara
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	beijo: homem, homem, pele escura e pele morena clara
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	beijo: homem, homem, pele escura e pele morena
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	beijo: homem, homem, pele escura e pele morena escura
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	beijo: homem, homem e pele escura
+1F469 200D 2764 200D 1F48B 200D 1F469	beijo: mulher e mulher
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FB	beijo: mulher, mulher e pele clara
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FC	beijo: mulher, mulher, pele clara e pele morena clara
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FD	beijo: mulher, mulher, pele clara e pele morena
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FE	beijo: mulher, mulher, pele clara e pele morena escura
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FF	beijo: mulher, mulher, pele clara e pele escura
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FB	beijo: mulher, mulher, pele morena clara e pele clara
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FC	beijo: mulher, mulher e pele morena clara
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FD	beijo: mulher, mulher, pele morena clara e pele morena
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FE	beijo: mulher, mulher, pele morena clara e pele morena escura
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FF	beijo: mulher, mulher, pele morena clara e pele escura
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FB	beijo: mulher, mulher, pele morena e pele clara
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FC	beijo: mulher, mulher, pele morena e pele morena clara
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FD	beijo: mulher, mulher e pele morena
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FE	beijo: mulher, mulher, pele morena e pele morena escura
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FF	beijo: mulher, mulher, pele morena e pele escura
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FB	beijo: mulher, mulher, pele morena escura e pele clara
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FC	beijo: mulher, mulher, pele morena escura e pele morena clara
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FD	beijo: mulher, mulher, pele morena escura e pele morena
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FE	beijo: mulher, mulher e pele morena escura
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FF	beijo: mulher, mulher, pele morena escura e pele escura
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FB	beijo: mulher, mulher, pele escura e pele clara
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FC	beijo: mulher, mulher, pele escura e pele morena clara
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FD	beijo: mulher, mulher, pele escura e pele morena
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FE	beijo: mulher, mulher, pele escura e pele morena escura
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FF	beijo: mulher, mulher e pele escura
+1F491	casal apaixonado
+1F491 1F3FB	casal apaixonado: pele clara
+1F491 1F3FC	casal apaixonado: pele morena clara
+1F491 1F3FD	casal apaixonado: pele morena
+1F491 1F3FE	casal apaixonado: pele morena escura
+1F491 1F3FF	casal apaixonado: pele escura
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FC	casal apaixonado: pessoa, pessoa, pele clara e pele morena clara
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FD	casal apaixonado: pessoa, pessoa, pele clara e pele morena
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FE	casal apaixonado: pessoa, pessoa, pele clara e pele morena escura
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FF	casal apaixonado: pessoa, pessoa, pele clara e pele escura
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FB	casal apaixonado: pessoa, pessoa, pele morena clara e pele clara
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FD	casal apaixonado: pessoa, pessoa, pele morena clara e pele morena
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FE	casal apaixonado: pessoa, pessoa, pele morena clara e pele morena escura
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FF	casal apaixonado: pessoa, pessoa, pele morena clara e pele escura
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FB	casal apaixonado: pessoa, pessoa, pele morena e pele clara
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FC	casal apaixonado: pessoa, pessoa, pele morena e pele morena clara
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FE	casal apaixonado: pessoa, pessoa, pele morena e pele morena escura
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FF	casal apaixonado: pessoa, pessoa, pele morena e pele escura
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FB	casal apaixonado: pessoa, pessoa, pele morena escura e pele clara
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FC	casal apaixonado: pessoa, pessoa, pele morena escura e pele morena clara
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FD	casal apaixonado: pessoa, pessoa, pele morena escura e pele morena
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FF	casal apaixonado: pessoa, pessoa, pele morena escura e pele escura
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FB	casal apaixonado: pessoa, pessoa, pele escura e pele clara
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FC	casal apaixonado: pessoa, pessoa, pele escura e pele morena clara
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FD	casal apaixonado: pessoa, pessoa, pele escura e pele morena
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FE	casal apaixonado: pessoa, pessoa, pele escura e pele morena escura
+1F469 200D 2764 200D 1F468	casal apaixonado: mulher e homem
+1F469 1F3FB 200D 2764 200D 1F468 1F3FB	casal apaixonado: mulher, homem e pele clara
+1F469 1F3FB 200D 2764 200D 1F468 1F3FC	casal apaixonado: mulher, homem, pele clara e pele morena clara
+1F469 1F3FB 200D 2764 200D 1F468 1F3FD	casal apaixonado: mulher, homem, pele clara e pele morena
+1F469 1F3FB 200D 2764 200D 1F468 1F3FE	casal apaixonado: mulher, homem, pele clara e pele morena escura
+1F469 1F3FB 200D 2764 200D 1F468 1F3FF	casal apaixonado: mulher, homem, pele clara e pele escura
+1F469 1F3FC 200D 2764 200D 1F468 1F3FB	casal apaixonado: mulher, homem, pele morena clara e pele clara
+1F469 1F3FC 200D 2764 200D 1F468 1F3FC	casal apaixonado: mulher, homem e pele morena clara
+1F469 1F3FC 200D 2764 200D 1F468 1F3FD	casal apaixonado: mulher, homem, pele morena clara e pele morena
+1F469 1F3FC 200D 2764 200D 1F468 1F3FE	casal apaixonado: mulher, homem, pele morena clara e pele morena escura
+1F469 1F3FC 200D 2764 200D 1F468 1F3FF	casal apaixonado: mulher, homem, pele morena clara e pele escura
+1F469 1F3FD 200D 2764 200D 1F468 1F3FB	casal apaixonado: mulher, homem, pele morena e pele clara
+1F469 1F3FD 200D 2764 200D 1F468 1F3FC	casal apaixonado: mulher, homem, pele morena e pele morena clara
+1F469 1F3FD 200D 2764 200D 1F468 1F3FD	casal apaixonado: mulher, homem e pele morena
+1F469 1F3FD 200D 2764 200D 1F468 1F3FE	casal apaixonado: mulher, homem, pele morena e pele morena escura
+1F469 1F3FD 200D 2764 200D 1F468 1F3FF	casal apaixonado: mulher, homem, pele morena e pele escura
+1F469 1F3FE 200D 2764 200D 1F468 1F3FB	casal apaixonado: mulher, homem, pele morena escura e pele clara
+1F469 1F3FE 200D 2764 200D 1F468 1F3FC	casal apaixonado: mulher, homem, pele morena escura e pele morena clara
+1F469 1F3FE 200D 2764 200D 1F468 1F3FD	casal apaixonado: mulher, homem, pele morena escura e pele morena
+1F469 1F3FE 200D 2764 200D 1F468 1F3FE	casal apaixonado: mulher, homem e pele morena escura
+1F469 1F3FE 200D 2764 200D 1F468 1F3FF	casal apaixonado: mulher, homem, pele morena escura e pele escura
+1F469 1F3FF 200D 2764 200D 1F468 1F3FB	casal apaixonado: mulher, homem, pele escura e pele clara
+1F469 1F3FF 200D 2764 200D 1F468 1F3FC	casal apaixonado: mulher, homem, pele escura e pele morena clara
+1F469 1F3FF 200D 2764 200D 1F468 1F3FD	casal apaixonado: mulher, homem, pele escura e pele morena
+1F469 1F3FF 200D 2764 200D 1F468 1F3FE	casal apaixonado: mulher, homem, pele escura e pele morena escura
+1F469 1F3FF 200D 2764 200D 1F468 1F3FF	casal apaixonado: mulher, homem e pele escura
+1F468 200D 2764 200D 1F468	casal apaixonado: homem e homem
+1F468 1F3FB 200D 2764 200D 1F468 1F3FB	casal apaixonado: homem, homem e pele clara
+1F468 1F3FB 200D 2764 200D 1F468 1F3FC	casal apaixonado: homem, homem, pele clara e pele morena clara
+1F468 1F3FB 200D 2764 200D 1F468 1F3FD	casal apaixonado: homem, homem, pele clara e pele morena
+1F468 1F3FB 200D 2764 200D 1F468 1F3FE	casal apaixonado: homem, homem, pele clara e pele morena escura
+1F468 1F3FB 200D 2764 200D 1F468 1F3FF	casal apaixonado: homem, homem, pele clara e pele escura
+1F468 1F3FC 200D 2764 200D 1F468 1F3FB	casal apaixonado: homem, homem, pele morena clara e pele clara
+1F468 1F3FC 200D 2764 200D 1F468 1F3FC	casal apaixonado: homem, homem e pele morena clara
+1F468 1F3FC 200D 2764 200D 1F468 1F3FD	casal apaixonado: homem, homem, pele morena clara e pele morena
+1F468 1F3FC 200D 2764 200D 1F468 1F3FE	casal apaixonado: homem, homem, pele morena clara e pele morena escura
+1F468 1F3FC 200D 2764 200D 1F468 1F3FF	casal apaixonado: homem, homem, pele morena clara e pele escura
+1F468 1F3FD 200D 2764 200D 1F468 1F3FB	casal apaixonado: homem, homem, pele morena e pele clara
+1F468 1F3FD 200D 2764 200D 1F468 1F3FC	casal apaixonado: homem, homem, pele morena e pele morena clara
+1F468 1F3FD 200D 2764 200D 1F468 1F3FD	casal apaixonado: homem, homem e pele morena
+1F468 1F3FD 200D 2764 200D 1F468 1F3FE	casal apaixonado: homem, homem, pele morena e pele morena escura
+1F468 1F3FD 200D 2764 200D 1F468 1F3FF	casal apaixonado: homem, homem, pele morena e pele escura
+1F468 1F3FE 200D 2764 200D 1F468 1F3FB	casal apaixonado: homem, homem, pele morena escura e pele clara
+1F468 1F3FE 200D 2764 200D 1F468 1F3FC	casal apaixonado: homem, homem, pele morena escura e pele morena clara
+1F468 1F3FE 200D 2764 200D 1F468 1F3FD	casal apaixonado: homem, homem, pele morena escura e pele morena
+1F468 1F3FE 200D 2764 200D 1F468 1F3FE	casal apaixonado: homem, homem e pele morena escura
+1F468 1F3FE 200D 2764 200D 1F468 1F3FF	casal apaixonado: homem, homem, pele morena escura e pele escura
+1F468 1F3FF 200D 2764 200D 1F468 1F3FB	casal apaixonado: homem, homem, pele escura e pele clara
+1F468 1F3FF 200D 2764 200D 1F468 1F3FC	casal apaixonado: homem, homem, pele escura e pele morena clara
+1F468 1F3FF 200D 2764 200D 1F468 1F3FD	casal apaixonado: homem, homem, pele escura e pele morena
+1F468 1F3FF 200D 2764 200D 1F468 1F3FE	casal apaixonado: homem, homem, pele escura e pele morena escura
+1F468 1F3FF 200D 2764 200D 1F468 1F3FF	casal apaixonado: homem, homem e pele escura
+1F469 200D 2764 200D 1F469	casal apaixonado: mulher e mulher
+1F469 1F3FB 200D 2764 200D 1F469 1F3FB	casal apaixonado: mulher, mulher e pele clara
+1F469 1F3FB 200D 2764 200D 1F469 1F3FC	casal apaixonado: mulher, mulher, pele clara e pele morena clara
+1F469 1F3FB 200D 2764 200D 1F469 1F3FD	casal apaixonado: mulher, mulher, pele clara e pele morena
+1F469 1F3FB 200D 2764 200D 1F469 1F3FE	casal apaixonado: mulher, mulher, pele clara e pele morena escura
+1F469 1F3FB 200D 2764 200D 1F469 1F3FF	casal apaixonado: mulher, mulher, pele clara e pele escura
+1F469 1F3FC 200D 2764 200D 1F469 1F3FB	casal apaixonado: mulher, mulher, pele morena clara e pele clara
+1F469 1F3FC 200D 2764 200D 1F469 1F3FC	casal apaixonado: mulher, mulher e pele morena clara
+1F469 1F3FC 200D 2764 200D 1F469 1F3FD	casal apaixonado: mulher, mulher, pele morena clara e pele morena
+1F469 1F3FC 200D 2764 200D 1F469 1F3FE	casal apaixonado: mulher, mulher, pele morena clara e pele morena escura
+1F469 1F3FC 200D 2764 200D 1F469 1F3FF	casal apaixonado: mulher, mulher, pele morena clara e pele escura
+1F469 1F3FD 200D 2764 200D 1F469 1F3FB	casal apaixonado: mulher, mulher, pele morena e pele clara
+1F469 1F3FD 200D 2764 200D 1F469 1F3FC	casal apaixonado: mulher, mulher, pele morena e pele morena clara
+1F469 1F3FD 200D 2764 200D 1F469 1F3FD	casal apaixonado: mulher, mulher e pele morena
+1F469 1F3FD 200D 2764 200D 1F469 1F3FE	casal apaixonado: mulher, mulher, pele morena e pele morena escura
+1F469 1F3FD 200D 2764 200D 1F469 1F3FF	casal apaixonado: mulher, mulher, pele morena e pele escura
+1F469 1F3FE 200D 2764 200D 1F469 1F3FB	casal apaixonado: mulher, mulher, pele morena escura e pele clara
+1F469 1F3FE 200D 2764 200D 1F469 1F3FC	casal apaixonado: mulher, mulher, pele morena escura e pele morena clara
+1F469 1F3FE 200D 2764 200D 1F469 1F3FD	casal apaixonado: mulher, mulher, pele morena escura e pele morena
+1F469 1F3FE 200D 2764 200D 1F469 1F3FE	casal apaixonado: mulher, mulher e pele morena escura
+1F469 1F3FE 200D 2764 200D 1F469 1F3FF	casal apaixonado: mulher, mulher, pele morena escura e pele escura
+1F469 1F3FF 200D 2764 200D 1F469 1F3FB	casal apaixonado: mulher, mulher, pele escura e pele clara
+1F469 1F3FF 200D 2764 200D 1F469 1F3FC	casal apaixonado: mulher, mulher, pele escura e pele morena clara
+1F469 1F3FF 200D 2764 200D 1F469 1F3FD	casal apaixonado: mulher, mulher, pele escura e pele morena
+1F469 1F3FF 200D 2764 200D 1F469 1F3FE	casal apaixonado: mulher, mulher, pele escura e pele morena escura
+1F469 1F3FF 200D 2764 200D 1F469 1F3FF	casal apaixonado: mulher, mulher e pele escura
+1F468 200D 1F469 200D 1F466	família: homem, mulher e menino
+1F468 200D 1F469 200D 1F467	família: homem, mulher e menina
+1F468 200D 1F469 200D 1F467 200D 1F466	família: homem, mulher, menina e menino
+1F468 200D 1F469 200D 1F466 200D 1F466	família: homem, mulher, menino e menino
+1F468 200D 1F469 200D 1F467 200D 1F467	família: homem, mulher, menina e menina
+1F468 200D 1F468 200D 1F466	família: homem, homem e menino
+1F468 200D 1F468 200D 1F467	família: homem, homem e menina
+1F468 200D 1F468 200D 1F467 200D 1F466	família: homem, homem, menina e menino
+1F468 200D 1F468 200D 1F466 200D 1F466	família: homem, homem, menino e menino
+1F468 200D 1F468 200D 1F467 200D 1F467	família: homem, homem, menina e menina
+1F469 200D 1F469 200D 1F466	família: mulher, mulher e menino
+1F469 200D 1F469 200D 1F467	família: mulher, mulher e menina
+1F469 200D 1F469 200D 1F467 200D 1F466	família: mulher, mulher, menina e menino
+1F469 200D 1F469 200D 1F466 200D 1F466	família: mulher, mulher, menino e menino
+1F469 200D 1F469 200D 1F467 200D 1F467	família: mulher, mulher, menina e menina
+1F468 200D 1F466	família: homem e menino
+1F468 200D 1F466 200D 1F466	família: homem, menino e menino
+1F468 200D 1F467	família: homem e menina
+1F468 200D 1F467 200D 1F466	família: homem, menina e menino
+1F468 200D 1F467 200D 1F467	família: homem, menina e menina
+1F469 200D 1F466	família: mulher e menino
+1F469 200D 1F466 200D 1F466	família: mulher, menino e menino
+1F469 200D 1F467	família: mulher e menina
+1F469 200D 1F467 200D 1F466	família: mulher, menina e menino
+1F469 200D 1F467 200D 1F467	família: mulher, menina e menina
+1F5E3	silhueta falando
+1F464	silhueta de busto
+1F465	silhueta de bustos
+1FAC2	pessoas se abraçando
+1F46A	família
+1F9D1 200D 1F9D1 200D 1F9D2	família: adulto, adulto, criança
+1F9D1 200D 1F9D1 200D 1F9D2 200D 1F9D2	família: adulto, adulto, criança, criança
+1F9D1 200D 1F9D2	família: adulto, criança
+1F9D1 200D 1F9D2 200D 1F9D2	família: adulto, criança, criança
+1F463	pegadas
+1FAC6	impressão digital
+1F3FB	pele clara
+1F3FC	pele morena clara
+1F3FD	pele morena
+1F3FE	pele morena escura
+1F3FF	pele escura
+1F9B0	cabelo vermelho
+1F9B1	cabelo cacheado
+1F9B3	cabelo branco
+1F9B2	careca
+1F435	rosto de macaco
+1F412	macaco
+1F98D	gorila
+1F9A7	orangotango
+1F436	rosto de cachorro
+1F415	cachorro
+1F9AE	cão-guia
+1F415 200D 1F9BA	cão de serviço
+1F429	poodle
+1F43A	rosto de lobo
+1F98A	rosto de raposa
+1F99D	guaxinim
+1F431	rosto de gato
+1F408	gato
+1F408 200D 2B1B	gato preto
+1F981	rosto de leão
+1F42F	rosto de tigre
+1F405	tigre
+1F406	leopardo
+1F434	rosto de cavalo
+1FACE	alce
+1FACF	burro
+1F40E	cavalo
+1F984	rosto de unicórnio
+1F993	zebra
+1F98C	cervo
+1F9AC	bisão
+1F42E	rosto de vaca
+1F402	boi
+1F403	búfalo-asiático
+1F404	vaca
+1F437	rosto de porco
+1F416	porco
+1F417	javali
+1F43D	nariz de porco
+1F40F	carneiro
+1F411	ovelha
+1F410	cabra
+1F42A	camelo
+1F42B	camelo com duas corcovas
+1F999	lhama
+1F992	girafa
+1F418	elefante
+1F9A3	mamute
+1F98F	rinoceronte
+1F99B	hipopótamo
+1F42D	rosto de camundongo
+1F401	camundongo
+1F400	rato
+1F439	rosto de hamster
+1F430	rosto de coelho
+1F407	coelho
+1F43F	esquilo
+1F9AB	castor
+1F994	porco-espinho
+1F987	morcego
+1F43B	rosto de urso
+1F43B 200D 2744	urso polar
+1F428	coala
+1F43C	rosto de panda
+1F9A5	preguiça
+1F9A6	lontra
+1F9A8	gambá
+1F998	canguru
+1F9A1	texugo
+1F43E	patas
+1F983	peru
+1F414	galinha
+1F413	galo
+1F423	pintinho chocando
+1F424	pintinho de perfil
+1F425	pintinho de frente
+1F426	pássaro
+1F427	pinguim
+1F54A	pomba branca
+1F985	águia
+1F986	pato
+1F9A2	cisne
+1F989	coruja
+1F9A4	dodô
+1FAB6	pena
+1F9A9	flamingo
+1F99A	pavão
+1F99C	papagaio
+1FABD	asa
+1F426 200D 2B1B	pássaro preto
+1FABF	ganso
+1F426 200D 1F525	fênix
+1F438	sapo
+1F40A	crocodilo
+1F422	tartaruga
+1F98E	lagartixa
+1F40D	cobra
+1F432	rosto de dragão
+1F409	dragão
+1F995	saurópode
+1F996	tiranossauro rex
+1F433	baleia esguichando água
+1F40B	baleia
+1F42C	golfinho
+1FACD	orca
+1F9AD	foca
+1F41F	peixe
+1F420	peixe tropical
+1F421	baiacu
+1F988	tubarão
+1F419	polvo
+1F41A	caramujo
+1FAB8	coral
+1FABC	água-viva
+1F980	caranguejo
+1F99E	lagosta
+1F990	camarão
+1F991	lula
+1F9AA	ostra
+1F40C	caracol
+1F98B	borboleta
+1FACC	borboleta-monarca
+1F41B	inseto
+1F41C	formiga
+1F41D	abelha
+1FAB2	besouro
+1F41E	joaninha
+1F997	grilo
+1FAB3	barata
+1F577	aranha
+1F578	teia de aranha
+1F982	escorpião
+1F99F	mosquito
+1FAB0	mosca
+1FAB1	minhoca
+1F9A0	micróbio
+1F490	buquê
+1F338	flor de cerejeira
+1F4AE	flor branca
+1FAB7	lótus
+1F3F5	roseta
+1F339	rosa
+1F940	flor murcha
+1F33A	hibisco
+1F33B	girassol
+1F33C	flor
+1F337	tulipa
+1FABB	jacinto
+1F331	muda de planta
+1FAB4	vaso com planta
+1F332	conífera
+1F333	árvore caidiça
+1F334	palmeira
+1F335	cacto
+1F33E	planta de arroz
+1F33F	erva
+2618	trevo
+1F340	trevo de quatro folhas
+1F341	folha de bordo
+1F342	folhas caídas
+1F343	folha ao vento
+1FAB9	ninho vazio
+1FABA	ninho com ovos
+1F344	cogumelo
+1FABE	árvore seca
+1F347	uvas
+1F348	melão
+1F349	melancia
+1F34A	tangerina
+1F34B	limão
+1F34B 200D 1F7E9	lima
+1F34C	banana
+1F34D	abacaxi
+1F96D	manga
+1F34E	maçã vermelha
+1F34F	maçã verde
+1F350	pera
+1F351	pêssego
+1F352	cereja
+1F353	morango
+1FAD0	mirtilos
+1F95D	kiwi
+1F345	tomate
+1FAD2	azeitona
+1F965	coco
+1F951	abacate
+1F346	berinjela
+1F954	batata
+1F955	cenoura
+1F33D	milho
+1F336	pimenta
+1FAD1	pimentão
+1F952	pepino
+1FADD	picles
+1F96C	verdura
+1F966	brócolis
+1F9C4	alho
+1F9C5	cebola
+1F95C	amendoim
+1FAD8	feijões
+1F330	castanha
+1FADA	gengibre
+1FADB	vagem
+1F344 200D 1F7EB	cogumelo marrom
+1FADC	tubérculo
+1F35E	pão
+1F950	croissant
+1F956	baguete
+1FAD3	pão sírio
+1F968	pretzel
+1F96F	bagel
+1F95E	panquecas
+1F9C7	waffle
+1F9C0	queijo
+1F356	carne
+1F357	coxa de frango
+1F969	corte de carne
+1F953	bacon
+1F354	hambúrguer
+1F35F	batata frita
+1F355	pizza
+1F32D	cachorro-quente
+1F96A	sanduíche
+1F32E	taco
+1F32F	burrito
+1FAD4	tamale
+1F959	pão recheado
+1F9C6	falafel
+1F95A	ovo
+1F373	ovo frito
+1F958	caçarola com comida
+1F372	panela
+1FAD5	fondue
+1F963	tigela com colher
+1F957	salada verde
+1F37F	pipoca
+1F9C8	manteiga
+1F9C2	sal
+1F96B	comida enlatada
+1F371	bentô
+1F358	biscoito de arroz
+1F359	arroz japonês
+1F35A	arroz cozido
+1F35B	arroz com curry
+1F35C	lámen
+1F35D	espaguete
+1F360	batata assada
+1F362	oden
+1F363	sushi
+1F364	camarão frito
+1F365	bolinho de peixe
+1F96E	bolo lunar
+1F361	dango
+1F95F	bolinho asiático
+1F960	biscoito da sorte
+1F961	caixa para viagem
+1F366	sorvete italiano
+1F367	raspadinha de gelo
+1F368	sorvete
+1F369	donut
+1F36A	biscoito
+1F382	bolo de aniversário
+1F370	pão de ló de morango
+1F9C1	cupcake
+1F967	torta
+1F36B	chocolate
+1F36C	bala
+1F36D	pirulito
+1F36E	pudim
+1F36F	pote de mel
+1F37C	mamadeira
+1F95B	copo de leite
+2615	café
+1FAD6	bule
+1F375	xícara de chá sem alça
+1F376	saquê
+1F37E	garrafa de champanhe
+1F377	vinho
+1F378	coquetel
+1F379	bebida tropical
+1F37A	cerveja
+1F37B	canecas de cerveja
+1F942	taças brindando
+1F943	copo
+1FAD7	derramando líquido
+1F964	copo com canudo
+1F9CB	chá perolado
+1F9C3	suco de caixa
+1F9C9	mate
+1F9CA	cubo de gelo
+1F962	hashi
+1F37D	prato com talheres
+1F374	garfo e faca
+1F944	colher
+1F52A	faca de cozinha
+1FAD9	jarro
+1F3FA	ânfora
+1F30D	globo mostrando Europa e África
+1F30E	globo mostrando as Américas
+1F30F	globo mostrando Ásia e Oceania
+1F310	globo com meridianos
+1F5FA	mapa-múndi
+1F5FE	mapa do Japão
+1F9ED	bússola
+1F3D4	montanha com neve
+26F0	montanha
+1F6D8	deslizamento
+1F30B	vulcão
+1F5FB	Monte Fuji
+1F3D5	acampamento
+1F3D6	praia e guarda-sol
+1F3DC	deserto
+1F3DD	ilha deserta
+1F3DE	parque nacional
+1F3DF	estádio
+1F3DB	prédio grego
+1F3D7	construção
+1F9F1	tijolo
+1FAA8	pedra
+1FAB5	madeira
+1F6D6	cabana
+1F3D8	casas
+1F3DA	casa abandonada
+1F3E0	casa
+1F3E1	casa com jardim
+1F3E2	edifício comercial
+1F3E3	correio japonês
+1F3E4	correio
+1F3E5	hospital
+1F3E6	banco
+1F3E8	hotel
+1F3E9	motel
+1F3EA	loja de conveniência
+1F3EB	escola
+1F3EC	loja de departamentos
+1F3ED	fábrica
+1F3EF	castelo japonês
+1F3F0	castelo
+1F492	capela de casamento
+1F5FC	Torre de Tóquio
+1F5FD	Estátua da Liberdade
+26EA	igreja
+1F54C	mesquita
+1F6D5	templo hindu
+1F54D	sinagoga
+26E9	santuário japonês
+1F54B	caaba islã
+26F2	fonte
+26FA	barraca
+1F301	enevoado
+1F303	noite estrelada
+1F3D9	cidade
+1F304	aurora sobre montanhas
+1F305	aurora sobre água
+1F306	cidade ao anoitecer
+1F307	pôr do sol
+1F309	ponte à noite
+2668	chamas
+1F3A0	carrossel
+1F6DD	escorregador
+1F3A1	roda gigante
+1F3A2	montanha russa
+1F488	barbearia
+1F3AA	circo
+1F682	locomotiva
+1F683	vagão de trem
+1F684	trem de alta velocidade
+1F685	trem de alta velocidade japonês
+1F686	trem
+1F687	metrô
+1F688	trem urbano
+1F689	estação
+1F68A	bonde elétrico
+1F69D	monotrilho
+1F69E	estrada de ferro na montanha
+1F68B	bonde
+1F68C	ônibus
+1F68D	ônibus se aproximando
+1F68E	trólebus
+1F690	van
+1F691	ambulância
+1F692	carro do corpo de bombeiros
+1F693	viatura policial
+1F694	viatura policial se aproximando
+1F695	táxi
+1F696	táxi se aproximando
+1F697	carro
+1F698	carro se aproximando
+1F699	SUV
+1F6FB	caminhonete
+1F69A	caminhão de entrega
+1F69B	caminhão
+1F69C	trator
+1F3CE	carro de corrida
+1F3CD	motocicleta
+1F6F5	scooter
+1F9BD	cadeira de rodas manual
+1F9BC	cadeira de rodas motorizada
+1F6FA	automóvel riquixá
+1F6B2	bicicleta
+1F6F4	patinete
+1F6F9	skate
+1F6FC	patins de rodas
+1F68F	ponto de ônibus
+1F6E3	estrada
+1F6E4	trilhos
+1F6E2	barril de óleo
+26FD	posto de gasolina
+1F6DE	roda
+1F6A8	sirene
+1F6A5	semáforo horizontal
+1F6A6	semáforo vertical
+1F6D1	sinal de pare
+1F6A7	em construção
+1F6D9	farol
+2693	âncora
+1F6DF	boia
+26F5	barco a vela
+1F6F6	canoa
+1F6A4	lancha
+1F6F3	cruzeiro
+26F4	balsa
+1F6E5	barco
+1F6A2	navio
+2708	avião
+1F6E9	avião pequeno
+1F6EB	avião decolando
+1F6EC	avião aterrissando
+1FA82	paraquedas
+1F4BA	assento
+1F681	helicóptero
+1F69F	estrada de ferro suspensa
+1F6A0	teleférico de montanha
+1F6A1	teleférico
+1F6F0	satélite
+1F680	foguete
+1F6F8	disco voador
+1F6CE	sineta
+1F9F3	mala
+231B	ampulheta
+23F3	ampulheta contando o tempo
+231A	relógio de pulso
+23F0	despertador
+23F1	cronômetro
+23F2	relógio temporizador
+1F570	relógio de mesa
+1F55B	12 horas
+1F567	doze e meia
+1F550	1 hora
+1F55C	uma e meia
+1F551	2 horas
+1F55D	duas e meia
+1F552	3 horas
+1F55E	três e meia
+1F553	4 horas
+1F55F	quatro e meia
+1F554	5 horas
+1F560	cinco e meia
+1F555	6 horas
+1F561	seis e meia
+1F556	7 horas
+1F562	sete e meia
+1F557	8 horas
+1F563	oito e meia
+1F558	9 horas
+1F564	nove e meia
+1F559	10 horas
+1F565	dez e meia
+1F55A	11 horas
+1F566	onze e meia
+1F311	lua nova
+1F312	lua crescente côncava
+1F313	quarto crescente
+1F314	lua crescente convexa
+1F315	lua cheia
+1F316	lua minguante convexa
+1F317	quarto minguante
+1F318	lua minguante côncava
+1F319	lua crescente
+1F31A	rosto da lua nova
+1F31B	rosto da lua de quarto crescente
+1F31C	rosto da lua de quarto minguante
+1F321	termômetro
+2600	sol
+1F31D	rosto da lua cheia
+1F31E	rosto do sol
+1FA90	planeta com anéis
+2B50	estrela branca média
+1F31F	estrela brilhante
+1F320	estrela cadente
+1F30C	via láctea
+2601	nuvem
+26C5	sol por trás das nuvens
+26C8	chuva com trovão
+1F324	sol com nuvens
+1F325	nublado
+1F326	sol com chuva
+1F327	nuvem com chuva
+1F328	nuvem com neve
+1F329	nuvem com relâmpago
+1F32A	tornado
+1F32B	nevoeiro
+1F32C	rosto de vento
+1F300	ciclone
+1F308	arco-íris
+1F302	guarda-chuva fechado
+2602	guarda-chuva
+2614	sombrinha na chuva
+26F1	guarda-sol
+26A1	alta tensão
+2744	floco de neve
+2603	boneco de neve
+26C4	boneco de neve sem neve
+2604	cometa
+1FA8B	meteoro
+1F525	fogo
+1F4A7	gota
+1F30A	onda
+1F383	abóbora de halloween
+1F384	árvore de natal
+1F386	fogos de artifício
+1F387	vela estrela
+1F9E8	bombinha
+2728	brilhos
+1F388	balão
+1F389	cone de festa
+1F38A	confete
+1F38B	árvore de tanabata
+1F38D	decoração de pinhos
+1F38E	bonecas japonesas
+1F38F	bandeira de carpas
+1F390	carrilhão de vento
+1F391	contemplação da lua
+1F9E7	envelope vermelho
+1F380	laço de fita
+1F381	presente
+1F397	fita de lembrete
+1F39F	ingresso de cinema
+1F3AB	ingresso
+1F396	medalha militar
+1F3C6	troféu
+1F3C5	medalha esportiva
+1F947	medalha de ouro
+1F948	medalha de prata
+1F949	medalha de bronze
+26BD	bola de futebol
+26BE	bola de beisebol
+1F94E	softbol
+1F3C0	bola de basquete
+1F3D0	bola de vôlei
+1F3C8	bola de futebol americano
+1F3C9	bola de rugby
+1F3BE	tênis
+1F94F	frisbee
+1F3B3	boliche
+1F3CF	críquete
+1F3D1	hóquei de campo
+1F3D2	hóquei no gelo
+1F94D	lacrosse
+1F3D3	pingue-pongue
+1F3F8	badminton
+1F94A	luva de boxe
+1F94B	quimono de artes marciais
+1F945	gol
+26F3	bandeira no buraco
+26F8	patins de gelo
+1F3A3	pesca
+1F93F	máscara de mergulho
+1F3BD	camiseta de corrida
+1F3BF	esqui
+1F6F7	trenó
+1F94C	pedra de curling
+1F3AF	no alvo
+1FA80	ioiô
+1FA81	pipa
+1F52B	pistola d’água
+1F3B1	bilhar
+1F52E	bola de cristal
+1FA84	varinha mágica
+1F3AE	videogame
+1F579	joystick
+1F3B0	caça-níquel
+1F3B2	jogo de dado
+1F9E9	quebra-cabeça
+1F9F8	ursinho de pelúcia
+1FA85	pinhata
+1FAA9	globo de espelhos
+1FA86	boneca russa
+2660	naipe de espadas
+2665	naipe de copas
+2666	naipe de ouros
+2663	naipe de paus
+265F	peão de xadrez
+1F0CF	curinga
+1F004	dragão vermelho de mahjong
+1F3B4	carta de flores
+1F3AD	máscara
+1F5BC	quadro emoldurado
+1F3A8	paleta de tintas
+1F9F5	carretel
+1FAA1	agulha de costura
+1F9F6	novelo
+1FAA2	nó
+1F453	óculos
+1F576	óculos escuros
+1F97D	óculos de proteção
+1F97C	jaleco
+1F9BA	colete salva-vidas
+1F454	gravata
+1F455	camiseta
+1F456	jeans
+1F9E3	cachecol
+1F9E4	luvas
+1F9E5	casaco
+1F9E6	meias
+1F457	vestido
+1F458	quimono
+1F97B	sari
+1FA71	maiô
+1FA72	cueca
+1FA73	shorts
+1F459	biquíni
+1F45A	roupas femininas
+1FAAD	leque dobrável
+1F45B	bolsinha
+1F45C	bolsa de mão
+1F45D	bolsa pequena
+1F6CD	sacolas de compras
+1F392	mochila
+1FA74	chinelo
+1F45E	sapato masculino
+1F45F	tênis de corrida
+1F97E	bota de trekking
+1F97F	sapatilha
+1F460	sapato de salto alto
+1F461	sandália feminina
+1FA70	sapatilha de balé
+1F462	bota feminina
+1FAAE	pente de cabelo
+1F451	coroa
+1F452	chapéu feminino
+1F3A9	cartola
+1F393	chapéu de formatura
+1F9E2	boné
+1FA96	capacete militar
+26D1	capacacete de socorrista
+1F4FF	rosário de oração
+1F484	batom
+1F48D	anel
+1F48E	pedra preciosa
+1F507	alto-falante silenciado
+1F508	alto-falante com volume baixo
+1F509	alto-falante com volume médio
+1F50A	alto-falante com volume alto
+1F4E2	buzina
+1F4E3	megafone
+1F4EF	corneta postal
+1F514	sino
+1F515	sino silenciado
+1F3BC	partitura musical
+1F3B5	nota musical
+1F3B6	notas musicais
+1F399	microfone de estúdio
+1F39A	controle de volume
+1F39B	botões giratórios
+1F3A4	microfone
+1F3A7	fones de ouvido
+1F4FB	rádio
+1F3B7	saxofone
+1F3BA	trompete
+1FA8A	trombone
+1FA97	acordeão
+1F3B8	guitarra
+1F3B9	teclado musical
+1F3BB	violino
+1FA95	banjo
+1F941	tambor
+1FA98	tambor comprido
+1FA87	maracás
+1FA88	flauta
+1FA89	harpa
+1F4F1	telefone celular
+1F4F2	telefone celular com seta
+260E	telefone no gancho
+1F4DE	telefone
+1F4DF	pager
+1F4E0	fax
+1F50B	pilha
+1FAAB	pouca bateria
+1F50C	tomada elétrica
+1F4BB	laptop
+1F5A5	computador de mesa
+1F5A8	impressora
+2328	teclado
+1F5B1	mouse
+1F5B2	trackball
+1F4BD	minidisc
+1F4BE	disquete
+1F4BF	cd
+1F4C0	DVD
+1F9EE	ábaco
+1F3A5	câmera de cinema
+1F39E	rolo de filmes
+1F4FD	projetor de filmes
+1F3AC	claquete
+1F4FA	televisão
+1F4F7	câmera
+1F4F8	câmera com flash
+1F4F9	câmera de vídeo
+1F4FC	videocassete
+1F50D	lupa para a esquerda
+1F50E	lupa para a direita
+1F56F	vela
+1F4A1	lâmpada
+1F526	lanterna
+1F3EE	lanterna vermelha de papel
+1FA94	lâmpada de óleo
+1F4D4	caderno decorado
+1F4D5	livro fechado
+1F4D6	livro aberto
+1F4D7	livro verde
+1F4D8	livro azul
+1F4D9	livro laranja
+1F4DA	livros
+1F4D3	caderno
+1F4D2	livro contábil
+1F4C3	página dobrada
+1F4DC	pergaminho
+1F4C4	página voltada para cima
+1F4F0	jornal
+1F5DE	jornal enrolado
+1F4D1	marcadores de página
+1F516	marcador de página
+1F3F7	etiqueta
+1FA99	moeda
+1F4B0	saco de dinheiro
+1FA8E	baú de tesouro
+1F4B4	nota de iene
+1F4B5	nota de dólar
+1F4B6	nota de euro
+1F4B7	nota de libra
+1F4B8	dinheiro voando
+1F4B3	cartão de crédito
+1F9FE	recibo
+1F4B9	gráfico subindo com iene
+2709	envelope
+1F4E7	e-mail
+1F4E8	envelope chegando
+1F4E9	envelope com seta
+1F4E4	bandeja de saída
+1F4E5	bandeja de entrada
+1F4E6	pacote
+1F4EB	caixa de correio fechada com bandeira levantada
+1F4EA	caixa de correio fechada com bandeira abaixada
+1F4EC	caixa de correio aberta com bandeira levantada
+1F4ED	caixa de correio aberta com bandeira abaixada
+1F4EE	caixa de correio
+1F5F3	urna eleitoral com cédula
+270F	lápis
+2712	ponta de caneta tinteiro
+1F58B	caneta tinteiro
+1F58A	caneta
+1F58C	pincel
+1F58D	giz de cera
+1F4DD	memorando
+1FA8C	borracha
+1F4BC	maleta
+1F4C1	pasta de arquivos
+1F4C2	pasta de arquivos aberta
+1F5C2	divisores de pastas
+1F4C5	calendário
+1F4C6	calendário com folhas destacáveis
+1F5D2	bloco espiral
+1F5D3	calendário espiral
+1F4C7	índice de cartões
+1F4C8	gráfico subindo
+1F4C9	gráfico caindo
+1F4CA	gráfico de barras
+1F4CB	prancheta
+1F4CC	tacha
+1F4CD	tacha redonda
+1F4CE	clipe de papel
+1F587	clipes de papel conectados
+1F4CF	régua reta
+1F4D0	régua triangular
+2702	tesoura
+1F5C3	caixa de arquivos
+1F5C4	gavetas de escritório
+1F5D1	lixeira
+1F512	cadeado
+1F513	cadeado aberto
+1F50F	cadeado com caneta
+1F510	cadeado fechado com chave
+1F511	chave
+1F5DD	chave antiga
+1FA8D	rede com cabo
+1F528	martelo
+1FA93	machado
+26CF	picareta
+2692	martelo e picareta
+1F6E0	martelo e chave-inglesa
+1F5E1	adaga
+2694	espadas cruzadas
+1F4A3	bomba
+1FA83	bumerangue
+1F3F9	arco e flecha
+1F6E1	escudo
+1FA9A	serrote
+1F527	chave inglesa
+1FA9B	chave de fenda
+1F529	porca e parafuso
+2699	engrenagem
+1F5DC	braçadeira
+2696	balança
+1F9AF	bengala para cegos
+1F517	link
+26D3 200D 1F4A5	corrente quebrada
+26D3	correntes
+1FA9D	gancho
+1F9F0	caixa de ferramentas
+1F9F2	ímã
+1FA9C	escada
+1FA8F	pá
+2697	alambique
+1F9EA	tubo de ensaio
+1F9EB	placa de Petri
+1F9EC	dna
+1F52C	microscópio
+1F52D	telescópio
+1F4E1	antena parabólica
+1F489	seringa
+1FA78	gota de sangue
+1F48A	comprimido
+1FA79	atadura adesiva
+1FA7C	muleta
+1FA7A	estetoscópio
+1FA7B	raio x
+1F6AA	porta
+1F6D7	elevador
+1FA9E	espelho
+1FA9F	janela
+1F6CF	cama
+1F6CB	sofá e luminária
+1FA91	cadeira
+1F6BD	vaso sanitário
+1FAA0	desentupidor
+1F6BF	chuveiro
+1F6C1	banheira
+1FAA4	ratoeira
+1FA92	lâmina
+1F9F4	frasco de loção
+1F9F7	alfinete de segurança
+1F9F9	vassoura
+1F9FA	cesta
+1F9FB	rolo de papel
+1FAA3	balde
+1F9FC	sabonete
+1FAE7	bolhas
+1FAA5	escova de dentes
+1F9FD	esponja
+1F9EF	extintor de incêndio
+1F6D2	carrinho de compras
+1F6AC	cigarro
+26B0	caixão
+1FAA6	lápide
+26B1	urna funerária
+1F9FF	olho grego
+1FAAC	hamsá
+1F5FF	moai
+1FAA7	placa
+1FAAA	cartão de identificação
+1F3E7	símbolo de caixa automático
+1F6AE	símbolo de lixeira
+1F6B0	água potável
+267F	símbolo de cadeira de rodas
+1F6B9	banheiro masculino
+1F6BA	banheiro feminino
+1F6BB	banheiro
+1F6BC	símbolo de bebê
+1F6BE	WC
+1F6C2	controle de passaportes
+1F6C3	alfândega
+1F6C4	restituição de bagagem
+1F6C5	depósito de bagagem
+26A0	aviso
+1F6B8	crianças atravessando
+26D4	entrada proibida
+1F6AB	proibido
+1F6B3	proibido andar de bicicleta
+1F6AD	proibido fumar
+1F6AF	proibido jogar lixo no chão
+1F6B1	água não potável
+1F6B7	proibida a passagem de pedestres
+1F4F5	proibido o uso de telefone celular
+1F51E	proibido para menores de 18 anos
+2622	radioativo
+2623	risco biológico
+2B06 FE0F	seta para cima
+2197 FE0F	seta para cima e para a direita
+27A1 FE0F	seta para a direita
+2198 FE0F	seta para baixo e para a direita
+2B07 FE0F	seta para baixo
+2199 FE0F	seta para baixo e para a esquerda
+2B05 FE0F	seta para a esquerda
+2196 FE0F	seta para cima e para a esquerda
+2195 FE0F	seta para cima e para baixo
+2194 FE0F	seta para esquerda e direita
+21A9 FE0F	seta curva da direita para a esquerda
+21AA FE0F	seta curva da esquerda para a direita
+2934 FE0F	seta para a direita curvada para cima
+2935 FE0F	seta para a direita curvada para baixo
+1F503	setas verticais no sentido horário
+1F504	botão de setas em sentido anti-horário
+1F519	seta "BACK"
+1F51A	seta "END"
+1F51B	seta "ON!"
+1F51C	seta "SOON"
+1F51D	seta "TOP"
+1F6D0	local de culto
+269B	símbolo de átomo
+1F549	om
+2721	estrela de Davi
+2638	roda do Dharma
+262F	yin yang
+271D	cruz latina
+2626	cruz ortodoxa
+262A	estrela e lua crescente
+262E	símbolo da paz
+1F54E	menorá
+1F52F	estrela de seis pontas
+1FAAF	khanda
+2648	signo de Áries
+2649	signo de Touro
+264A	signo de Gêmeos
+264B	signo de Câncer
+264C	signo de Leão
+264D	signo de Virgem
+264E	signo de Libra
+264F	signo de Escorpião
+2650	signo de Sagitário
+2651	signo de Capricórnio
+2652	signo de Aquário
+2653	signo de Peixes
+26CE	signo de Ofiúco
+1F500	botão de músicas aleatórias
+1F501	botão de repetir
+1F502	botão de repetir uma única faixa
+25B6 FE0F	botão reproduzir
+23E9	botão avançar
+23ED	botão de próxima faixa
+23EF	botão de reproduzir ou pausar
+25C0 FE0F	botão de voltar
+23EA	botão de retroceder
+23EE	botão de faixa anterior
+1F53C	botão apontando para cima
+23EB	botão de avanço para cima
+1F53D	botão apontando para baixo
+23EC	botão de avanço para baixo
+23F8	botão pausar
+23F9	botão parar
+23FA	botão gravar
+23CF	botão ejetar
+1F3A6	cinema
+1F505	botão de diminuir brilho
+1F506	botão de aumentar brilho
+1F4F6	barras de sinal
+1F6DC	sem fio
+1F4F3	modo vibratório
+1F4F4	telefone celular desligado
+2640	símbolo de feminino
+2642	símbolo de masculino
+26A7	símbolo transgênero
+2716	sinal de multiplicação
+2795	símbolo de adição
+2796	símbolo de subtração
+2797	símbolo de divisão
+1F7F0	sinal de igual
+267E	infinito
+203C FE0F	dupla exclamação
+2049 FE0F	exclamação com interrogação
+2753	ponto de interrogação vermelho
+2754	ponto de interrogação branco
+2755	ponto de exclamação branco
+2757	ponto de exclamação vermelho
+3030 FE0F	travessão ondulado
+1F4B1	câmbio de moeda
+1F4B2	cifrão
+2695	símbolo da medicina
+267B	símbolo de reciclagem
+269C	flor-de-lis
+1F531	emblema de tridente
+1F4DB	crachá
+1F530	símbolo japonês de principiante
+2B55	círculo grande oco
+2705	marca de seleção branca
+2611	caixa de seleção marcada com tique
+2714	marca de seleção
+274C	xis
+274E	botão de xis
+27B0	laço encaracolado
+27BF	loop encaracolado duas vezes
+303D FE0F	sinal japonês indicando início de música
+2733	asterisco de oito pontas
+2734	estrela de oito pontas
+2747	faísca
+00A9 FE0F	símbolo de copyright
+00AE FE0F	símbolo de registrado
+2122 FE0F	símbolo de marca registrada
+1FADF	respingo
+0023 20E3	tecla: #
+002A 20E3	tecla: *
+0030 20E3	tecla: 0
+0031 20E3	tecla: 1
+0032 20E3	tecla: 2
+0033 20E3	tecla: 3
+0034 20E3	tecla: 4
+0035 20E3	tecla: 5
+0036 20E3	tecla: 6
+0037 20E3	tecla: 7
+0038 20E3	tecla: 8
+0039 20E3	tecla: 9
+1F51F	tecla: 10
+1F520	letras latinas maiúsculas
+1F521	letras latinas minúsculas
+1F522	números
+1F523	símbolos
+1F524	letras latinas
+1F170	botão A (tipo sanguíneo)
+1F18E	botão AB (tipo sanguíneo)
+1F171	botão B (tipo sanguíneo)
+1F191	botão CL
+1F192	botão "COOL"
+1F193	botão "FREE"
+2139	informações
+1F194	botão ID
+24C2	círculo com a letra M
+1F195	botão "NEW"
+1F196	botão NG
+1F17E	botão O (tipo sanguíneo)
+1F197	botão OK
+1F17F	botão P
+1F198	botão SOS
+1F199	botão "UP!"
+1F19A	botão VS
+1F201	botão japonês de “aqui”
+1F202	botão japonês de “taxa de serviço”
+1F237	botão japonês de “quantidade mensal”
+1F236	botão japonês de “não gratuito”
+1F22F	botão japonês de “reservado”
+1F250	botão japonês de “barganha”
+1F239	botão japonês de “desconto”
+1F21A	botão japonês de “gratuito”
+1F232	botão japonês de “proibido”
+1F251	botão japonês de “aceitável”
+1F238	botão japonês de “aplicação”
+1F234	botão japonês de “nota mínima”
+1F233	botão japonês de “vago”
+3297	botão japonês de “parabéns”
+3299	botão japonês de “segredo”
+1F23A	botão japonês de “aberto para negócios”
+1F235	botão japonês de “sem vagas”
+1F534	círculo vermelho
+1F7E0	círculo laranja
+1F7E1	círculo amarelo
+1F7E2	círculo verde
+1F535	círculo azul
+1F7E3	círculo roxo
+1F7E4	círculo marrom
+26AB	círculo preto
+26AA	círculo branco
+1F7E5	quadrado vermelho
+1F7E7	quadrado laranja
+1F7E8	quadrado amarelo
+1F7E9	quadrado verde
+1F7E6	quadrado azul
+1F7EA	quadrado roxo
+1F7EB	quadrado marrom
+2B1B	quadrado preto grande
+2B1C	quadrado branco grande
+25FC FE0F	quadrado preto médio
+25FB FE0F	quadrado branco médio
+25FE	quadrado preto médio menor
+25FD	quadrado branco médio menor
+25AA FE0F	quadrado preto pequeno
+25AB FE0F	quadrado branco pequeno
+1F536	losango laranja grande
+1F537	losango azul grande
+1F538	losango laranja pequeno
+1F539	losango azul pequeno
+1F53A	triângulo vermelho para cima
+1F53B	triângulo vermelho para baixo
+1F4A0	diamante com um ponto
+1F518	botão de opção
+1F533	botão quadrado branco
+1F532	botão quadrado preto
+1F3C1	bandeira quadriculada
+1F6A9	bandeira triangular
+1F38C	bandeiras cruzadas
+1F3F4	bandeira preta
+1F3F3	bandeira branca
+1F3F3 200D 1F308	bandeira do arco-íris
+1F3F3 200D 26A7	bandeira transgênero
+1F3F4 200D 2620	bandeira de pirata
+1F1E6 1F1E8	bandeira: Ilha de Ascensão
+1F1E6 1F1E9	bandeira: Andorra
+1F1E6 1F1EA	bandeira: Emirados Árabes Unidos
+1F1E6 1F1EB	bandeira: Afeganistão
+1F1E6 1F1EC	bandeira: Antígua e Barbuda
+1F1E6 1F1EE	bandeira: Anguila
+1F1E6 1F1F1	bandeira: Albânia
+1F1E6 1F1F2	bandeira: Armênia
+1F1E6 1F1F4	bandeira: Angola
+1F1E6 1F1F6	bandeira: Antártida
+1F1E6 1F1F7	bandeira: Argentina
+1F1E6 1F1F8	bandeira: Samoa Americana
+1F1E6 1F1F9	bandeira: Áustria
+1F1E6 1F1FA	bandeira: Austrália
+1F1E6 1F1FC	bandeira: Aruba
+1F1E6 1F1FD	bandeira: Ilhas Aland
+1F1E6 1F1FF	bandeira: Azerbaijão
+1F1E7 1F1E6	bandeira: Bósnia e Herzegovina
+1F1E7 1F1E7	bandeira: Barbados
+1F1E7 1F1E9	bandeira: Bangladesh
+1F1E7 1F1EA	bandeira: Bélgica
+1F1E7 1F1EB	bandeira: Burquina Faso
+1F1E7 1F1EC	bandeira: Bulgária
+1F1E7 1F1ED	bandeira: Barein
+1F1E7 1F1EE	bandeira: Burundi
+1F1E7 1F1EF	bandeira: Benin
+1F1E7 1F1F1	bandeira: São Bartolomeu
+1F1E7 1F1F2	bandeira: Bermudas
+1F1E7 1F1F3	bandeira: Brunei
+1F1E7 1F1F4	bandeira: Bolívia
+1F1E7 1F1F6	bandeira: Países Baixos Caribenhos
+1F1E7 1F1F7	bandeira: Brasil
+1F1E7 1F1F8	bandeira: Bahamas
+1F1E7 1F1F9	bandeira: Butão
+1F1E7 1F1FB	bandeira: Ilha Bouvet
+1F1E7 1F1FC	bandeira: Botsuana
+1F1E7 1F1FE	bandeira: Bielorrússia
+1F1E7 1F1FF	bandeira: Belize
+1F1E8 1F1E6	bandeira: Canadá
+1F1E8 1F1E8	bandeira: Ilhas Cocos (Keeling)
+1F1E8 1F1E9	bandeira: Congo - Kinshasa
+1F1E8 1F1EB	bandeira: República Centro-Africana
+1F1E8 1F1EC	bandeira: República do Congo
+1F1E8 1F1ED	bandeira: Suíça
+1F1E8 1F1EE	bandeira: Costa do Marfim
+1F1E8 1F1F0	bandeira: Ilhas Cook
+1F1E8 1F1F1	bandeira: Chile
+1F1E8 1F1F2	bandeira: Camarões
+1F1E8 1F1F3	bandeira: China
+1F1E8 1F1F4	bandeira: Colômbia
+1F1E8 1F1F5	bandeira: Ilha de Clipperton
+1F1E8 1F1F6	bandeira: Sark
+1F1E8 1F1F7	bandeira: Costa Rica
+1F1E8 1F1FA	bandeira: Cuba
+1F1E8 1F1FB	bandeira: Cabo Verde
+1F1E8 1F1FC	bandeira: Curaçao
+1F1E8 1F1FD	bandeira: Ilha Christmas
+1F1E8 1F1FE	bandeira: Chipre
+1F1E8 1F1FF	bandeira: Tchéquia
+1F1E9 1F1EA	bandeira: Alemanha
+1F1E9 1F1EC	bandeira: Diego Garcia
+1F1E9 1F1EF	bandeira: Djibuti
+1F1E9 1F1F0	bandeira: Dinamarca
+1F1E9 1F1F2	bandeira: Dominica
+1F1E9 1F1F4	bandeira: República Dominicana
+1F1E9 1F1FF	bandeira: Argélia
+1F1EA 1F1E6	bandeira: Ceuta e Melilla
+1F1EA 1F1E8	bandeira: Equador
+1F1EA 1F1EA	bandeira: Estônia
+1F1EA 1F1EC	bandeira: Egito
+1F1EA 1F1ED	bandeira: Saara Ocidental
+1F1EA 1F1F7	bandeira: Eritreia
+1F1EA 1F1F8	bandeira: Espanha
+1F1EA 1F1F9	bandeira: Etiópia
+1F1EA 1F1FA	bandeira: União Europeia
+1F1EB 1F1EE	bandeira: Finlândia
+1F1EB 1F1EF	bandeira: Fiji
+1F1EB 1F1F0	bandeira: Ilhas Malvinas
+1F1EB 1F1F2	bandeira: Micronésia
+1F1EB 1F1F4	bandeira: Ilhas Faroé
+1F1EB 1F1F7	bandeira: França
+1F1EC 1F1E6	bandeira: Gabão
+1F1EC 1F1E7	bandeira: Reino Unido
+1F1EC 1F1E9	bandeira: Granada
+1F1EC 1F1EA	bandeira: Geórgia
+1F1EC 1F1EB	bandeira: Guiana Francesa
+1F1EC 1F1EC	bandeira: Guernsey
+1F1EC 1F1ED	bandeira: Gana
+1F1EC 1F1EE	bandeira: Gibraltar
+1F1EC 1F1F1	bandeira: Groenlândia
+1F1EC 1F1F2	bandeira: Gâmbia
+1F1EC 1F1F3	bandeira: Guiné
+1F1EC 1F1F5	bandeira: Guadalupe
+1F1EC 1F1F6	bandeira: Guiné Equatorial
+1F1EC 1F1F7	bandeira: Grécia
+1F1EC 1F1F8	bandeira: Ilhas Geórgia do Sul e Sandwich do Sul
+1F1EC 1F1F9	bandeira: Guatemala
+1F1EC 1F1FA	bandeira: Guam
+1F1EC 1F1FC	bandeira: Guiné-Bissau
+1F1EC 1F1FE	bandeira: Guiana
+1F1ED 1F1F0	bandeira: Hong Kong, RAE da China
+1F1ED 1F1F2	bandeira: Ilhas Heard e McDonald
+1F1ED 1F1F3	bandeira: Honduras
+1F1ED 1F1F7	bandeira: Croácia
+1F1ED 1F1F9	bandeira: Haiti
+1F1ED 1F1FA	bandeira: Hungria
+1F1EE 1F1E8	bandeira: Ilhas Canárias
+1F1EE 1F1E9	bandeira: Indonésia
+1F1EE 1F1EA	bandeira: Irlanda
+1F1EE 1F1F1	bandeira: Israel
+1F1EE 1F1F2	bandeira: Ilha de Man
+1F1EE 1F1F3	bandeira: Índia
+1F1EE 1F1F4	bandeira: Território Britânico do Oceano Índico
+1F1EE 1F1F6	bandeira: Iraque
+1F1EE 1F1F7	bandeira: Irã
+1F1EE 1F1F8	bandeira: Islândia
+1F1EE 1F1F9	bandeira: Itália
+1F1EF 1F1EA	bandeira: Jersey
+1F1EF 1F1F2	bandeira: Jamaica
+1F1EF 1F1F4	bandeira: Jordânia
+1F1EF 1F1F5	bandeira: Japão
+1F1F0 1F1EA	bandeira: Quênia
+1F1F0 1F1EC	bandeira: Quirguistão
+1F1F0 1F1ED	bandeira: Camboja
+1F1F0 1F1EE	bandeira: Quiribati
+1F1F0 1F1F2	bandeira: Comores
+1F1F0 1F1F3	bandeira: São Cristóvão e Névis
+1F1F0 1F1F5	bandeira: Coreia do Norte
+1F1F0 1F1F7	bandeira: Coreia do Sul
+1F1F0 1F1FC	bandeira: Kuwait
+1F1F0 1F1FE	bandeira: Ilhas Cayman
+1F1F0 1F1FF	bandeira: Cazaquistão
+1F1F1 1F1E6	bandeira: Laos
+1F1F1 1F1E7	bandeira: Líbano
+1F1F1 1F1E8	bandeira: Santa Lúcia
+1F1F1 1F1EE	bandeira: Liechtenstein
+1F1F1 1F1F0	bandeira: Sri Lanka
+1F1F1 1F1F7	bandeira: Libéria
+1F1F1 1F1F8	bandeira: Lesoto
+1F1F1 1F1F9	bandeira: Lituânia
+1F1F1 1F1FA	bandeira: Luxemburgo
+1F1F1 1F1FB	bandeira: Letônia
+1F1F1 1F1FE	bandeira: Líbia
+1F1F2 1F1E6	bandeira: Marrocos
+1F1F2 1F1E8	bandeira: Mônaco
+1F1F2 1F1E9	bandeira: Moldávia
+1F1F2 1F1EA	bandeira: Montenegro
+1F1F2 1F1EB	bandeira: São Martinho
+1F1F2 1F1EC	bandeira: Madagascar
+1F1F2 1F1ED	bandeira: Ilhas Marshall
+1F1F2 1F1F0	bandeira: Macedônia do Norte
+1F1F2 1F1F1	bandeira: Mali
+1F1F2 1F1F2	bandeira: Mianmar (Birmânia)
+1F1F2 1F1F3	bandeira: Mongólia
+1F1F2 1F1F4	bandeira: Macau, RAE da China
+1F1F2 1F1F5	bandeira: Ilhas Marianas do Norte
+1F1F2 1F1F6	bandeira: Martinica
+1F1F2 1F1F7	bandeira: Mauritânia
+1F1F2 1F1F8	bandeira: Montserrat
+1F1F2 1F1F9	bandeira: Malta
+1F1F2 1F1FA	bandeira: Maurício
+1F1F2 1F1FB	bandeira: Maldivas
+1F1F2 1F1FC	bandeira: Malaui
+1F1F2 1F1FD	bandeira: México
+1F1F2 1F1FE	bandeira: Malásia
+1F1F2 1F1FF	bandeira: Moçambique
+1F1F3 1F1E6	bandeira: Namíbia
+1F1F3 1F1E8	bandeira: Nova Caledônia
+1F1F3 1F1EA	bandeira: Níger
+1F1F3 1F1EB	bandeira: Ilha Norfolk
+1F1F3 1F1EC	bandeira: Nigéria
+1F1F3 1F1EE	bandeira: Nicarágua
+1F1F3 1F1F1	bandeira: Países Baixos
+1F1F3 1F1F4	bandeira: Noruega
+1F1F3 1F1F5	bandeira: Nepal
+1F1F3 1F1F7	bandeira: Nauru
+1F1F3 1F1FA	bandeira: Niue
+1F1F3 1F1FF	bandeira: Nova Zelândia
+1F1F4 1F1F2	bandeira: Omã
+1F1F5 1F1E6	bandeira: Panamá
+1F1F5 1F1EA	bandeira: Peru
+1F1F5 1F1EB	bandeira: Polinésia Francesa
+1F1F5 1F1EC	bandeira: Papua-Nova Guiné
+1F1F5 1F1ED	bandeira: Filipinas
+1F1F5 1F1F0	bandeira: Paquistão
+1F1F5 1F1F1	bandeira: Polônia
+1F1F5 1F1F2	bandeira: São Pedro e Miquelão
+1F1F5 1F1F3	bandeira: Ilhas Pitcairn
+1F1F5 1F1F7	bandeira: Porto Rico
+1F1F5 1F1F8	bandeira: Territórios palestinos
+1F1F5 1F1F9	bandeira: Portugal
+1F1F5 1F1FC	bandeira: Palau
+1F1F5 1F1FE	bandeira: Paraguai
+1F1F6 1F1E6	bandeira: Catar
+1F1F7 1F1EA	bandeira: Reunião
+1F1F7 1F1F4	bandeira: Romênia
+1F1F7 1F1F8	bandeira: Sérvia
+1F1F7 1F1FA	bandeira: Rússia
+1F1F7 1F1FC	bandeira: Ruanda
+1F1F8 1F1E6	bandeira: Arábia Saudita
+1F1F8 1F1E7	bandeira: Ilhas Salomão
+1F1F8 1F1E8	bandeira: Seicheles
+1F1F8 1F1E9	bandeira: Sudão
+1F1F8 1F1EA	bandeira: Suécia
+1F1F8 1F1EC	bandeira: Singapura
+1F1F8 1F1ED	bandeira: Santa Helena
+1F1F8 1F1EE	bandeira: Eslovênia
+1F1F8 1F1EF	bandeira: Svalbard e Jan Mayen
+1F1F8 1F1F0	bandeira: Eslováquia
+1F1F8 1F1F1	bandeira: Serra Leoa
+1F1F8 1F1F2	bandeira: San Marino
+1F1F8 1F1F3	bandeira: Senegal
+1F1F8 1F1F4	bandeira: Somália
+1F1F8 1F1F7	bandeira: Suriname
+1F1F8 1F1F8	bandeira: Sudão do Sul
+1F1F8 1F1F9	bandeira: São Tomé e Príncipe
+1F1F8 1F1FB	bandeira: El Salvador
+1F1F8 1F1FD	bandeira: Sint Maarten
+1F1F8 1F1FE	bandeira: Síria
+1F1F8 1F1FF	bandeira: Essuatíni
+1F1F9 1F1E6	bandeira: Tristão da Cunha
+1F1F9 1F1E8	bandeira: Ilhas Turcas e Caicos
+1F1F9 1F1E9	bandeira: Chade
+1F1F9 1F1EB	bandeira: Territórios Franceses do Sul
+1F1F9 1F1EC	bandeira: Togo
+1F1F9 1F1ED	bandeira: Tailândia
+1F1F9 1F1EF	bandeira: Tadjiquistão
+1F1F9 1F1F0	bandeira: Tokelau
+1F1F9 1F1F1	bandeira: Timor-Leste
+1F1F9 1F1F2	bandeira: Turcomenistão
+1F1F9 1F1F3	bandeira: Tunísia
+1F1F9 1F1F4	bandeira: Tonga
+1F1F9 1F1F7	bandeira: Turquia
+1F1F9 1F1F9	bandeira: Trinidad e Tobago
+1F1F9 1F1FB	bandeira: Tuvalu
+1F1F9 1F1FC	bandeira: Taiwan
+1F1F9 1F1FF	bandeira: Tanzânia
+1F1FA 1F1E6	bandeira: Ucrânia
+1F1FA 1F1EC	bandeira: Uganda
+1F1FA 1F1F2	bandeira: Ilhas Menores Distantes dos EUA
+1F1FA 1F1F3	bandeira: Nações Unidas
+1F1FA 1F1F8	bandeira: Estados Unidos
+1F1FA 1F1FE	bandeira: Uruguai
+1F1FA 1F1FF	bandeira: Uzbequistão
+1F1FB 1F1E6	bandeira: Cidade do Vaticano
+1F1FB 1F1E8	bandeira: São Vicente e Granadinas
+1F1FB 1F1EA	bandeira: Venezuela
+1F1FB 1F1EC	bandeira: Ilhas Virgens Britânicas
+1F1FB 1F1EE	bandeira: Ilhas Virgens Americanas
+1F1FB 1F1F3	bandeira: Vietnã
+1F1FB 1F1FA	bandeira: Vanuatu
+1F1FC 1F1EB	bandeira: Wallis e Futuna
+1F1FC 1F1F8	bandeira: Samoa
+1F1FD 1F1F0	bandeira: Kosovo
+1F1FE 1F1EA	bandeira: Iêmen
+1F1FE 1F1F9	bandeira: Mayotte
+1F1FF 1F1E6	bandeira: África do Sul
+1F1FF 1F1F2	bandeira: Zâmbia
+1F1FF 1F1FC	bandeira: Zimbábue
+1F3F4 E0067 E0062 E0065 E006E E0067 E007F	bandeira: Inglaterra
+1F3F4 E0067 E0062 E0073 E0063 E0074 E007F	bandeira: Escócia
+1F3F4 E0067 E0062 E0077 E006C E0073 E007F	bandeira: País de Gales

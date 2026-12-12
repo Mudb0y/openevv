@@ -1,0 +1,3976 @@
+# What the Android voice calls each emoji in fra-FRA: code points, a tab, a name.
+# Written by tools/android/emoji.py out of Unicode CLDR 49 and Emoji 18.0.
+# Copyright (c) 1991-2026 Unicode, Inc. SPDX-License-Identifier: Unicode-3.0
+# The licence is in LICENSE beside this file.
+1F600	visage rieur
+1F603	visage souriant avec de grands yeux
+1F604	visage très souriant aux yeux rieurs
+1F601	visage souriant aux yeux rieurs
+1F606	visage souriant avec yeux plissés
+1F605	visage souriant avec une goutte de sueur
+1F923	se rouler par terre de rire
+1F602	visage riant aux larmes
+1F642	visage avec un léger sourire
+1F643	tête à l’envers
+1FAE0	visage qui fond
+1FAEB	visage craquelé
+1F609	visage faisant un clin d’œil
+1F60A	visage souriant avec yeux rieurs
+1F607	visage souriant avec auréole
+1F970	visage souriant avec cœurs
+1F60D	visage souriant avec yeux en forme de cœur
+1F929	visage avec des étoiles à la place des yeux
+1F618	visage envoyant un bisou
+1F617	visage faisant un bisou
+263A	visage souriant
+1F61A	visage faisant un bisou avec les yeux fermés
+1F619	visage aux yeux rieurs faisant un bisou
+1F972	visage souriant avec une larme
+1F60B	miam
+1F61B	visage qui tire la langue
+1F61C	visage qui tire la langue et fait un clin d’œil
+1F92A	tête de fou
+1F61D	visage qui tire la langue les yeux plissés
+1F911	argent dans les yeux et la bouche
+1F917	visage qui fait un câlin
+1F92D	visage avec une main sur la bouche
+1FAE2	visage avec yeux ouverts et main sur la bouche
+1FAE3	visage qui regarde entre ses doigts
+1F92B	visage avec un doigt sur la bouche
+1F914	visage en pleine réflexion
+1FAE1	visage qui fait un salut militaire
+1F910	visage avec bouche fermeture éclair
+1F928	visage avec les sourcils relevés
+1F610	visage neutre
+1F611	visage sans expression
+1F636	visage sans bouche
+1FAE5	visage en pointillés
+1F636 200D 1F32B	visage dans les nuages
+1F60F	visage avec un sourire malin
+1F612	visage blasé
+1F644	visage roulant des yeux
+1F62C	visage grimaçant
+1F62E 200D 1F4A8	visage expirant
+1F925	visage de menteur
+1FAE8	visage secoué
+1F642 200D 2194	tête secouée horizontalement
+1F642 200D 2195	tête secouée verticalement
+1F60C	visage soulagé
+1F614	visage pensif
+1F62A	visage endormi
+1F924	visage qui bave
+1F634	visage somnolent
+1FAE9	visage avec des valises sous les yeux
+1F637	visage avec masque
+1F912	visage avec thermomètre
+1F915	visage avec bandage autour de la tête
+1F922	visage nauséeux
+1F92E	visage qui vomit
+1F927	visage qui éternue
+1F975	visage rouge et chaud
+1F976	visage bleu et froid
+1F974	visage éméché
+1F635	visage étourdi
+1F635 200D 1F4AB	visage aux yeux en spirales
+1F92F	tête qui explose
+1F920	visage avec chapeau de cowboy
+1F973	visage festif
+1F978	visage déguisé
+1F60E	visage avec lunettes de soleil
+1F913	visage de geek
+1F9D0	visage avec un monocle
+1F615	visage confus
+1FAE4	visage avec bouche en diagonale
+1F61F	visage inquiet
+1F641	visage légèrement mécontent
+2639	visage mécontent
+1F62E	visage avec bouche ouverte
+1F62F	visage ébahi
+1F632	visage stupéfait
+1F633	visage qui rougit
+1FAEA	visage déformé
+1F97A	visage implorant
+1F979	visage retenant ses larmes
+1F626	visage mécontent avec bouche ouverte
+1F627	visage angoissé
+1F628	visage effrayé
+1F630	visage anxieux avec goutte de sueur
+1F625	visage triste mais soulagé
+1F622	visage qui pleure
+1F62D	visage qui pleure à chaudes larmes
+1F631	visage qui hurle de peur
+1F616	visage déconcerté
+1F623	visage persévérant
+1F61E	visage déçu
+1F613	visage démoralisé avec goutte de sueur
+1F629	visage épuisé
+1F62B	visage fatigué
+1F971	visage bâillant
+1F624	visage avec fumée sortant des narines
+1F621	visage boudeur
+1F620	visage en colère
+1F92C	visage avec des symboles dans la bouche
+1F608	visage souriant avec des cornes
+1F47F	visage en colère avec des cornes
+1F480	crâne
+2620	tête de mort
+1F4A9	tas de crotte
+1F921	visage de clown
+1F479	ogre
+1F47A	monstre japonais
+1F47B	fantôme
+1F47D	alien
+1F47E	monstre de l’espace
+1F916	robot
+1F63A	chat qui sourit
+1F638	chat qui sourit avec des yeux rieurs
+1F639	chat qui pleure de joie
+1F63B	chat souriant aux yeux en cœurs
+1F63C	chat avec sourire en coin
+1F63D	chat qui fait un bisou
+1F640	chat fatigué
+1F63F	chat qui pleure
+1F63E	chat qui boude
+1F648	singe ne rien voir
+1F649	singe ne rien entendre
+1F64A	singe ne rien dire
+1F48C	lettre d’amour
+1F498	cœur et flèche
+1F49D	cœur avec ruban
+1F496	cœur étincelant
+1F497	cœur grandissant
+1F493	cœur battant
+1F49E	cœurs qui tournent
+1F495	deux cœurs
+1F49F	décoration avec cœur
+2763	cœur point d’exclamation
+1F494	cœur brisé
+2764 200D 1F525	cœur enflammé
+2764 200D 1FA79	cœur avec bandages
+2764	cœur rouge
+1FA77	cœur rose
+1F9E1	cœur orange
+1F49B	cœur jaune
+1F49A	cœur vert
+1F499	cœur bleu
+1FA75	cœur bleu clair
+1F49C	cœur violet
+1F90E	cœur marron
+1F5A4	cœur noir
+1FA76	cœur gris
+1F90D	cœur blanc
+1F48B	trace de rouge à lèvres
+1F4AF	cent points
+1F4A2	symbole de colère
+1FAEF	nuage de colère
+1F4A5	explosion
+1F4AB	étourdissement
+1F4A6	gouttes de sueur
+1F4A8	décamper
+1F573	trou
+1F4AC	bulle de parole
+1F441 200D 1F5E8	œil dans une bulle de BD
+1F5E8	bulle de parole gauche
+1F5EF	bulle colère droite
+1F4AD	bulle de pensée
+1F4A4	endormi
+1F44B	signe de la main
+1F44B 1F3FB	signe de la main : peau claire
+1F44B 1F3FC	signe de la main : peau moyennement claire
+1F44B 1F3FD	signe de la main : peau légèrement mate
+1F44B 1F3FE	signe de la main : peau mate
+1F44B 1F3FF	signe de la main : peau foncée
+1F91A	dos de main levée
+1F91A 1F3FB	dos de main levée : peau claire
+1F91A 1F3FC	dos de main levée : peau moyennement claire
+1F91A 1F3FD	dos de main levée : peau légèrement mate
+1F91A 1F3FE	dos de main levée : peau mate
+1F91A 1F3FF	dos de main levée : peau foncée
+1F590	main levée doigts écartés
+1F590 1F3FB	main levée doigts écartés : peau claire
+1F590 1F3FC	main levée doigts écartés : peau moyennement claire
+1F590 1F3FD	main levée doigts écartés : peau légèrement mate
+1F590 1F3FE	main levée doigts écartés : peau mate
+1F590 1F3FF	main levée doigts écartés : peau foncée
+270B	main levée
+270B 1F3FB	main levée : peau claire
+270B 1F3FC	main levée : peau moyennement claire
+270B 1F3FD	main levée : peau légèrement mate
+270B 1F3FE	main levée : peau mate
+270B 1F3FF	main levée : peau foncée
+1F596	salut vulcain
+1F596 1F3FB	salut vulcain : peau claire
+1F596 1F3FC	salut vulcain : peau moyennement claire
+1F596 1F3FD	salut vulcain : peau légèrement mate
+1F596 1F3FE	salut vulcain : peau mate
+1F596 1F3FF	salut vulcain : peau foncée
+1FAF1	main vers la droite
+1FAF1 1F3FB	main vers la droite : peau claire
+1FAF1 1F3FC	main vers la droite : peau moyennement claire
+1FAF1 1F3FD	main vers la droite : peau légèrement mate
+1FAF1 1F3FE	main vers la droite : peau mate
+1FAF1 1F3FF	main vers la droite : peau foncée
+1FAF2	main vers la gauche
+1FAF2 1F3FB	main vers la gauche : peau claire
+1FAF2 1F3FC	main vers la gauche : peau moyennement claire
+1FAF2 1F3FD	main vers la gauche : peau légèrement mate
+1FAF2 1F3FE	main vers la gauche : peau mate
+1FAF2 1F3FF	main vers la gauche : peau foncée
+1FAF3	main paume vers le bas
+1FAF3 1F3FB	main paume vers le bas : peau claire
+1FAF3 1F3FC	main paume vers le bas : peau moyennement claire
+1FAF3 1F3FD	main paume vers le bas : peau légèrement mate
+1FAF3 1F3FE	main paume vers le bas : peau mate
+1FAF3 1F3FF	main paume vers le bas : peau foncée
+1FAF4	main paume vers le haut
+1FAF4 1F3FB	main paume vers le haut : peau claire
+1FAF4 1F3FC	main paume vers le haut : peau moyennement claire
+1FAF4 1F3FD	main paume vers le haut : peau légèrement mate
+1FAF4 1F3FE	main paume vers le haut : peau mate
+1FAF4 1F3FF	main paume vers le haut : peau foncée
+1FAF7	main qui pousse vers la gauche
+1FAF7 1F3FB	main qui pousse vers la gauche : peau claire
+1FAF7 1F3FC	main qui pousse vers la gauche : peau moyennement claire
+1FAF7 1F3FD	main qui pousse vers la gauche : peau légèrement mate
+1FAF7 1F3FE	main qui pousse vers la gauche : peau mate
+1FAF7 1F3FF	main qui pousse vers la gauche : peau foncée
+1FAF8	main qui pousse vers la droite
+1FAF8 1F3FB	main qui pousse vers la droite : peau claire
+1FAF8 1F3FC	main qui pousse vers la droite : peau moyennement claire
+1FAF8 1F3FD	main qui pousse vers la droite : peau légèrement mate
+1FAF8 1F3FE	main qui pousse vers la droite : peau mate
+1FAF8 1F3FF	main qui pousse vers la droite : peau foncée
+1F44C	ok
+1F44C 1F3FB	ok : peau claire
+1F44C 1F3FC	ok : peau moyennement claire
+1F44C 1F3FD	ok : peau légèrement mate
+1F44C 1F3FE	ok : peau mate
+1F44C 1F3FF	ok : peau foncée
+1F90C	bout des doigts joints
+1F90C 1F3FB	bout des doigts joints : peau claire
+1F90C 1F3FC	bout des doigts joints : peau moyennement claire
+1F90C 1F3FD	bout des doigts joints : peau légèrement mate
+1F90C 1F3FE	bout des doigts joints : peau mate
+1F90C 1F3FF	bout des doigts joints : peau foncée
+1F90F	pouce et index rapprochés
+1F90F 1F3FB	pouce et index rapprochés : peau claire
+1F90F 1F3FC	pouce et index rapprochés : peau moyennement claire
+1F90F 1F3FD	pouce et index rapprochés : peau légèrement mate
+1F90F 1F3FE	pouce et index rapprochés : peau mate
+1F90F 1F3FF	pouce et index rapprochés : peau foncée
+270C	V de la victoire
+270C 1F3FB	V de la victoire : peau claire
+270C 1F3FC	V de la victoire : peau moyennement claire
+270C 1F3FD	V de la victoire : peau légèrement mate
+270C 1F3FE	V de la victoire : peau mate
+270C 1F3FF	V de la victoire : peau foncée
+1F91E	doigts croisés
+1F91E 1F3FB	doigts croisés : peau claire
+1F91E 1F3FC	doigts croisés : peau moyennement claire
+1F91E 1F3FD	doigts croisés : peau légèrement mate
+1F91E 1F3FE	doigts croisés : peau mate
+1F91E 1F3FF	doigts croisés : peau foncée
+1FAF0	main avec index et pouce croisés
+1FAF0 1F3FB	main avec index et pouce croisés : peau claire
+1FAF0 1F3FC	main avec index et pouce croisés : peau moyennement claire
+1FAF0 1F3FD	main avec index et pouce croisés : peau légèrement mate
+1FAF0 1F3FE	main avec index et pouce croisés : peau mate
+1FAF0 1F3FF	main avec index et pouce croisés : peau foncée
+1F91F	signe je t’aime
+1F91F 1F3FB	signe je t’aime : peau claire
+1F91F 1F3FC	signe je t’aime : peau moyennement claire
+1F91F 1F3FD	signe je t’aime : peau légèrement mate
+1F91F 1F3FE	signe je t’aime : peau mate
+1F91F 1F3FF	signe je t’aime : peau foncée
+1F918	cornes avec les doigts
+1F918 1F3FB	cornes avec les doigts : peau claire
+1F918 1F3FC	cornes avec les doigts : peau moyennement claire
+1F918 1F3FD	cornes avec les doigts : peau légèrement mate
+1F918 1F3FE	cornes avec les doigts : peau mate
+1F918 1F3FF	cornes avec les doigts : peau foncée
+1F919	signe appel téléphonique avec les doigts
+1F919 1F3FB	signe appel téléphonique avec les doigts : peau claire
+1F919 1F3FC	signe appel téléphonique avec les doigts : peau moyennement claire
+1F919 1F3FD	signe appel téléphonique avec les doigts : peau légèrement mate
+1F919 1F3FE	signe appel téléphonique avec les doigts : peau mate
+1F919 1F3FF	signe appel téléphonique avec les doigts : peau foncée
+1F448	main avec index pointant à gauche
+1F448 1F3FB	main avec index pointant à gauche : peau claire
+1F448 1F3FC	main avec index pointant à gauche : peau moyennement claire
+1F448 1F3FD	main avec index pointant à gauche : peau légèrement mate
+1F448 1F3FE	main avec index pointant à gauche : peau mate
+1F448 1F3FF	main avec index pointant à gauche : peau foncée
+1F449	main avec index pointant à droite
+1F449 1F3FB	main avec index pointant à droite : peau claire
+1F449 1F3FC	main avec index pointant à droite : peau moyennement claire
+1F449 1F3FD	main avec index pointant à droite : peau légèrement mate
+1F449 1F3FE	main avec index pointant à droite : peau mate
+1F449 1F3FF	main avec index pointant à droite : peau foncée
+1F446	main avec index pointant vers le haut
+1F446 1F3FB	main avec index pointant vers le haut : peau claire
+1F446 1F3FC	main avec index pointant vers le haut : peau moyennement claire
+1F446 1F3FD	main avec index pointant vers le haut : peau légèrement mate
+1F446 1F3FE	main avec index pointant vers le haut : peau mate
+1F446 1F3FF	main avec index pointant vers le haut : peau foncée
+1F595	doigt d’honneur
+1F595 1F3FB	doigt d’honneur : peau claire
+1F595 1F3FC	doigt d’honneur : peau moyennement claire
+1F595 1F3FD	doigt d’honneur : peau légèrement mate
+1F595 1F3FE	doigt d’honneur : peau mate
+1F595 1F3FF	doigt d’honneur : peau foncée
+1F447	main avec index pointant vers le bas
+1F447 1F3FB	main avec index pointant vers le bas : peau claire
+1F447 1F3FC	main avec index pointant vers le bas : peau moyennement claire
+1F447 1F3FD	main avec index pointant vers le bas : peau légèrement mate
+1F447 1F3FE	main avec index pointant vers le bas : peau mate
+1F447 1F3FF	main avec index pointant vers le bas : peau foncée
+261D	index pointant vers le haut
+261D 1F3FB	index pointant vers le haut : peau claire
+261D 1F3FC	index pointant vers le haut : peau moyennement claire
+261D 1F3FD	index pointant vers le haut : peau légèrement mate
+261D 1F3FE	index pointant vers le haut : peau mate
+261D 1F3FF	index pointant vers le haut : peau foncée
+1FAF5	index pointant vers l’utilisateur
+1FAF5 1F3FB	index pointant vers l’utilisateur : peau claire
+1FAF5 1F3FC	index pointant vers l’utilisateur : peau moyennement claire
+1FAF5 1F3FD	index pointant vers l’utilisateur : peau légèrement mate
+1FAF5 1F3FE	index pointant vers l’utilisateur : peau mate
+1FAF5 1F3FF	index pointant vers l’utilisateur : peau foncée
+1F44D	pouce vers le haut
+1F44D 1F3FB	pouce vers le haut : peau claire
+1F44D 1F3FC	pouce vers le haut : peau moyennement claire
+1F44D 1F3FD	pouce vers le haut : peau légèrement mate
+1F44D 1F3FE	pouce vers le haut : peau mate
+1F44D 1F3FF	pouce vers le haut : peau foncée
+1F44E	pouce vers le bas
+1F44E 1F3FB	pouce vers le bas : peau claire
+1F44E 1F3FC	pouce vers le bas : peau moyennement claire
+1F44E 1F3FD	pouce vers le bas : peau légèrement mate
+1F44E 1F3FE	pouce vers le bas : peau mate
+1F44E 1F3FF	pouce vers le bas : peau foncée
+1FAF9	pouce vers la gauche
+1FAF9 1F3FB	pouce vers la gauche : peau claire
+1FAF9 1F3FC	pouce vers la gauche : peau moyennement claire
+1FAF9 1F3FD	pouce vers la gauche : peau légèrement mate
+1FAF9 1F3FE	pouce vers la gauche : peau mate
+1FAF9 1F3FF	pouce vers la gauche : peau foncée
+1FAFA	pouce vers la droite
+1FAFA 1F3FB	pouce vers la droite : peau claire
+1FAFA 1F3FC	pouce vers la droite : peau moyennement claire
+1FAFA 1F3FD	pouce vers la droite : peau légèrement mate
+1FAFA 1F3FE	pouce vers la droite : peau mate
+1FAFA 1F3FF	pouce vers la droite : peau foncée
+270A	poing levé
+270A 1F3FB	poing levé : peau claire
+270A 1F3FC	poing levé : peau moyennement claire
+270A 1F3FD	poing levé : peau légèrement mate
+270A 1F3FE	poing levé : peau mate
+270A 1F3FF	poing levé : peau foncée
+1F44A	poing de face
+1F44A 1F3FB	poing de face : peau claire
+1F44A 1F3FC	poing de face : peau moyennement claire
+1F44A 1F3FD	poing de face : peau légèrement mate
+1F44A 1F3FE	poing de face : peau mate
+1F44A 1F3FF	poing de face : peau foncée
+1F91B	poing à gauche
+1F91B 1F3FB	poing à gauche : peau claire
+1F91B 1F3FC	poing à gauche : peau moyennement claire
+1F91B 1F3FD	poing à gauche : peau légèrement mate
+1F91B 1F3FE	poing à gauche : peau mate
+1F91B 1F3FF	poing à gauche : peau foncée
+1F91C	poing à droite
+1F91C 1F3FB	poing à droite : peau claire
+1F91C 1F3FC	poing à droite : peau moyennement claire
+1F91C 1F3FD	poing à droite : peau légèrement mate
+1F91C 1F3FE	poing à droite : peau mate
+1F91C 1F3FF	poing à droite : peau foncée
+1F44F	applaudissements
+1F44F 1F3FB	applaudissements : peau claire
+1F44F 1F3FC	applaudissements : peau moyennement claire
+1F44F 1F3FD	applaudissements : peau légèrement mate
+1F44F 1F3FE	applaudissements : peau mate
+1F44F 1F3FF	applaudissements : peau foncée
+1F64C	mains levées
+1F64C 1F3FB	mains levées : peau claire
+1F64C 1F3FC	mains levées : peau moyennement claire
+1F64C 1F3FD	mains levées : peau légèrement mate
+1F64C 1F3FE	mains levées : peau mate
+1F64C 1F3FF	mains levées : peau foncée
+1FAF6	mains qui forment un cœur
+1FAF6 1F3FB	mains qui forment un cœur : peau claire
+1FAF6 1F3FC	mains qui forment un cœur : peau moyennement claire
+1FAF6 1F3FD	mains qui forment un cœur : peau légèrement mate
+1FAF6 1F3FE	mains qui forment un cœur : peau mate
+1FAF6 1F3FF	mains qui forment un cœur : peau foncée
+1F450	mains ouvertes
+1F450 1F3FB	mains ouvertes : peau claire
+1F450 1F3FC	mains ouvertes : peau moyennement claire
+1F450 1F3FD	mains ouvertes : peau légèrement mate
+1F450 1F3FE	mains ouvertes : peau mate
+1F450 1F3FF	mains ouvertes : peau foncée
+1F932	paume contre paume doigts vers le haut
+1F932 1F3FB	paume contre paume doigts vers le haut : peau claire
+1F932 1F3FC	paume contre paume doigts vers le haut : peau moyennement claire
+1F932 1F3FD	paume contre paume doigts vers le haut : peau légèrement mate
+1F932 1F3FE	paume contre paume doigts vers le haut : peau mate
+1F932 1F3FF	paume contre paume doigts vers le haut : peau foncée
+1F91D	poignée de main
+1F91D 1F3FB	poignée de main : peau claire
+1F91D 1F3FC	poignée de main : peau moyennement claire
+1F91D 1F3FD	poignée de main : peau légèrement mate
+1F91D 1F3FE	poignée de main : peau mate
+1F91D 1F3FF	poignée de main : peau foncée
+1FAF1 1F3FB 200D 1FAF2 1F3FC	poignée de main : peau claire et peau moyennement claire
+1FAF1 1F3FB 200D 1FAF2 1F3FD	poignée de main : peau claire et peau légèrement mate
+1FAF1 1F3FB 200D 1FAF2 1F3FE	poignée de main : peau claire et peau mate
+1FAF1 1F3FB 200D 1FAF2 1F3FF	poignée de main : peau claire et peau foncée
+1FAF1 1F3FC 200D 1FAF2 1F3FB	poignée de main : peau moyennement claire et peau claire
+1FAF1 1F3FC 200D 1FAF2 1F3FD	poignée de main : peau moyennement claire et peau légèrement mate
+1FAF1 1F3FC 200D 1FAF2 1F3FE	poignée de main : peau moyennement claire et peau mate
+1FAF1 1F3FC 200D 1FAF2 1F3FF	poignée de main : peau moyennement claire et peau foncée
+1FAF1 1F3FD 200D 1FAF2 1F3FB	poignée de main : peau légèrement mate et peau claire
+1FAF1 1F3FD 200D 1FAF2 1F3FC	poignée de main : peau légèrement mate et peau moyennement claire
+1FAF1 1F3FD 200D 1FAF2 1F3FE	poignée de main : peau légèrement mate et peau mate
+1FAF1 1F3FD 200D 1FAF2 1F3FF	poignée de main : peau légèrement mate et peau foncée
+1FAF1 1F3FE 200D 1FAF2 1F3FB	poignée de main : peau mate et peau claire
+1FAF1 1F3FE 200D 1FAF2 1F3FC	poignée de main : peau mate et peau moyennement claire
+1FAF1 1F3FE 200D 1FAF2 1F3FD	poignée de main : peau mate et peau légèrement mate
+1FAF1 1F3FE 200D 1FAF2 1F3FF	poignée de main : peau mate et peau foncée
+1FAF1 1F3FF 200D 1FAF2 1F3FB	poignée de main : peau foncée et peau claire
+1FAF1 1F3FF 200D 1FAF2 1F3FC	poignée de main : peau foncée et peau moyennement claire
+1FAF1 1F3FF 200D 1FAF2 1F3FD	poignée de main : peau foncée et peau légèrement mate
+1FAF1 1F3FF 200D 1FAF2 1F3FE	poignée de main : peau foncée et peau mate
+1F64F	mains en prière
+1F64F 1F3FB	mains en prière : peau claire
+1F64F 1F3FC	mains en prière : peau moyennement claire
+1F64F 1F3FD	mains en prière : peau légèrement mate
+1F64F 1F3FE	mains en prière : peau mate
+1F64F 1F3FF	mains en prière : peau foncée
+270D	main qui écrit
+270D 1F3FB	main qui écrit : peau claire
+270D 1F3FC	main qui écrit : peau moyennement claire
+270D 1F3FD	main qui écrit : peau légèrement mate
+270D 1F3FE	main qui écrit : peau mate
+270D 1F3FF	main qui écrit : peau foncée
+1F485	vernis à ongles
+1F485 1F3FB	vernis à ongles : peau claire
+1F485 1F3FC	vernis à ongles : peau moyennement claire
+1F485 1F3FD	vernis à ongles : peau légèrement mate
+1F485 1F3FE	vernis à ongles : peau mate
+1F485 1F3FF	vernis à ongles : peau foncée
+1F933	selfie
+1F933 1F3FB	selfie : peau claire
+1F933 1F3FC	selfie : peau moyennement claire
+1F933 1F3FD	selfie : peau légèrement mate
+1F933 1F3FE	selfie : peau mate
+1F933 1F3FF	selfie : peau foncée
+1F4AA	biceps contracté
+1F4AA 1F3FB	biceps contracté : peau claire
+1F4AA 1F3FC	biceps contracté : peau moyennement claire
+1F4AA 1F3FD	biceps contracté : peau légèrement mate
+1F4AA 1F3FE	biceps contracté : peau mate
+1F4AA 1F3FF	biceps contracté : peau foncée
+1F9BE	bras mécanique
+1F9BF	jambe mécanique
+1F9B5	jambe
+1F9B5 1F3FB	jambe : peau claire
+1F9B5 1F3FC	jambe : peau moyennement claire
+1F9B5 1F3FD	jambe : peau légèrement mate
+1F9B5 1F3FE	jambe : peau mate
+1F9B5 1F3FF	jambe : peau foncée
+1F9B6	pied
+1F9B6 1F3FB	pied : peau claire
+1F9B6 1F3FC	pied : peau moyennement claire
+1F9B6 1F3FD	pied : peau légèrement mate
+1F9B6 1F3FE	pied : peau mate
+1F9B6 1F3FF	pied : peau foncée
+1F442	oreille
+1F442 1F3FB	oreille : peau claire
+1F442 1F3FC	oreille : peau moyennement claire
+1F442 1F3FD	oreille : peau légèrement mate
+1F442 1F3FE	oreille : peau mate
+1F442 1F3FF	oreille : peau foncée
+1F9BB	oreille appareillée
+1F9BB 1F3FB	oreille appareillée : peau claire
+1F9BB 1F3FC	oreille appareillée : peau moyennement claire
+1F9BB 1F3FD	oreille appareillée : peau légèrement mate
+1F9BB 1F3FE	oreille appareillée : peau mate
+1F9BB 1F3FF	oreille appareillée : peau foncée
+1F443	nez
+1F443 1F3FB	nez : peau claire
+1F443 1F3FC	nez : peau moyennement claire
+1F443 1F3FD	nez : peau légèrement mate
+1F443 1F3FE	nez : peau mate
+1F443 1F3FF	nez : peau foncée
+1F9E0	cerveau
+1FAC0	cœur
+1FAC1	poumons
+1F9B7	dent
+1F9B4	os
+1F440	yeux
+1F441	œil
+1F445	langue
+1F444	bouche
+1FAE6	lèvres qui se mordent
+1F476	bébé
+1F476 1F3FB	bébé : peau claire
+1F476 1F3FC	bébé : peau moyennement claire
+1F476 1F3FD	bébé : peau légèrement mate
+1F476 1F3FE	bébé : peau mate
+1F476 1F3FF	bébé : peau foncée
+1F9D2	enfant
+1F9D2 1F3FB	enfant : peau claire
+1F9D2 1F3FC	enfant : peau moyennement claire
+1F9D2 1F3FD	enfant : peau légèrement mate
+1F9D2 1F3FE	enfant : peau mate
+1F9D2 1F3FF	enfant : peau foncée
+1F466	garçon
+1F466 1F3FB	garçon : peau claire
+1F466 1F3FC	garçon : peau moyennement claire
+1F466 1F3FD	garçon : peau légèrement mate
+1F466 1F3FE	garçon : peau mate
+1F466 1F3FF	garçon : peau foncée
+1F467	fille
+1F467 1F3FB	fille : peau claire
+1F467 1F3FC	fille : peau moyennement claire
+1F467 1F3FD	fille : peau légèrement mate
+1F467 1F3FE	fille : peau mate
+1F467 1F3FF	fille : peau foncée
+1F9D1	adulte
+1F9D1 1F3FB	adulte : peau claire
+1F9D1 1F3FC	adulte : peau moyennement claire
+1F9D1 1F3FD	adulte : peau légèrement mate
+1F9D1 1F3FE	adulte : peau mate
+1F9D1 1F3FF	adulte : peau foncée
+1F471	personne blonde
+1F471 1F3FB	personne blonde : peau claire
+1F471 1F3FC	personne blonde : peau moyennement claire
+1F471 1F3FD	personne blonde : peau légèrement mate
+1F471 1F3FE	personne blonde : peau mate
+1F471 1F3FF	personne blonde : peau foncée
+1F468	homme
+1F468 1F3FB	homme : peau claire
+1F468 1F3FC	homme : peau moyennement claire
+1F468 1F3FD	homme : peau légèrement mate
+1F468 1F3FE	homme : peau mate
+1F468 1F3FF	homme : peau foncée
+1F9D4	personne barbue
+1F9D4 1F3FB	personne barbue : peau claire
+1F9D4 1F3FC	personne barbue : peau moyennement claire
+1F9D4 1F3FD	personne barbue : peau légèrement mate
+1F9D4 1F3FE	personne barbue : peau mate
+1F9D4 1F3FF	personne barbue : peau foncée
+1F9D4 200D 2642	homme barbu
+1F9D4 1F3FB 200D 2642	homme barbu : peau claire
+1F9D4 1F3FC 200D 2642	homme barbu : peau moyennement claire
+1F9D4 1F3FD 200D 2642	homme barbu : peau légèrement mate
+1F9D4 1F3FE 200D 2642	homme barbu : peau mate
+1F9D4 1F3FF 200D 2642	homme barbu : peau foncée
+1F9D4 200D 2640	femme barbue
+1F9D4 1F3FB 200D 2640	femme barbue : peau claire
+1F9D4 1F3FC 200D 2640	femme barbue : peau moyennement claire
+1F9D4 1F3FD 200D 2640	femme barbue : peau légèrement mate
+1F9D4 1F3FE 200D 2640	femme barbue : peau mate
+1F9D4 1F3FF 200D 2640	femme barbue : peau foncée
+1F468 200D 1F9B0	homme : cheveux roux
+1F468 1F3FB 200D 1F9B0	homme : peau claire et cheveux roux
+1F468 1F3FC 200D 1F9B0	homme : peau moyennement claire et cheveux roux
+1F468 1F3FD 200D 1F9B0	homme : peau légèrement mate et cheveux roux
+1F468 1F3FE 200D 1F9B0	homme : peau mate et cheveux roux
+1F468 1F3FF 200D 1F9B0	homme : peau foncée et cheveux roux
+1F468 200D 1F9B1	homme : cheveux bouclés
+1F468 1F3FB 200D 1F9B1	homme : peau claire et cheveux bouclés
+1F468 1F3FC 200D 1F9B1	homme : peau moyennement claire et cheveux bouclés
+1F468 1F3FD 200D 1F9B1	homme : peau légèrement mate et cheveux bouclés
+1F468 1F3FE 200D 1F9B1	homme : peau mate et cheveux bouclés
+1F468 1F3FF 200D 1F9B1	homme : peau foncée et cheveux bouclés
+1F468 200D 1F9B3	homme : cheveux blancs
+1F468 1F3FB 200D 1F9B3	homme : peau claire et cheveux blancs
+1F468 1F3FC 200D 1F9B3	homme : peau moyennement claire et cheveux blancs
+1F468 1F3FD 200D 1F9B3	homme : peau légèrement mate et cheveux blancs
+1F468 1F3FE 200D 1F9B3	homme : peau mate et cheveux blancs
+1F468 1F3FF 200D 1F9B3	homme : peau foncée et cheveux blancs
+1F468 200D 1F9B2	homme : chauve
+1F468 1F3FB 200D 1F9B2	homme : peau claire et chauve
+1F468 1F3FC 200D 1F9B2	homme : peau moyennement claire et chauve
+1F468 1F3FD 200D 1F9B2	homme : peau légèrement mate et chauve
+1F468 1F3FE 200D 1F9B2	homme : peau mate et chauve
+1F468 1F3FF 200D 1F9B2	homme : peau foncée et chauve
+1F469	femme
+1F469 1F3FB	femme : peau claire
+1F469 1F3FC	femme : peau moyennement claire
+1F469 1F3FD	femme : peau légèrement mate
+1F469 1F3FE	femme : peau mate
+1F469 1F3FF	femme : peau foncée
+1F469 200D 1F9B0	femme : cheveux roux
+1F469 1F3FB 200D 1F9B0	femme : peau claire et cheveux roux
+1F469 1F3FC 200D 1F9B0	femme : peau moyennement claire et cheveux roux
+1F469 1F3FD 200D 1F9B0	femme : peau légèrement mate et cheveux roux
+1F469 1F3FE 200D 1F9B0	femme : peau mate et cheveux roux
+1F469 1F3FF 200D 1F9B0	femme : peau foncée et cheveux roux
+1F9D1 200D 1F9B0	adulte : cheveux roux
+1F9D1 1F3FB 200D 1F9B0	adulte : peau claire et cheveux roux
+1F9D1 1F3FC 200D 1F9B0	adulte : peau moyennement claire et cheveux roux
+1F9D1 1F3FD 200D 1F9B0	adulte : peau légèrement mate et cheveux roux
+1F9D1 1F3FE 200D 1F9B0	adulte : peau mate et cheveux roux
+1F9D1 1F3FF 200D 1F9B0	adulte : peau foncée et cheveux roux
+1F469 200D 1F9B1	femme : cheveux bouclés
+1F469 1F3FB 200D 1F9B1	femme : peau claire et cheveux bouclés
+1F469 1F3FC 200D 1F9B1	femme : peau moyennement claire et cheveux bouclés
+1F469 1F3FD 200D 1F9B1	femme : peau légèrement mate et cheveux bouclés
+1F469 1F3FE 200D 1F9B1	femme : peau mate et cheveux bouclés
+1F469 1F3FF 200D 1F9B1	femme : peau foncée et cheveux bouclés
+1F9D1 200D 1F9B1	adulte : cheveux bouclés
+1F9D1 1F3FB 200D 1F9B1	adulte : peau claire et cheveux bouclés
+1F9D1 1F3FC 200D 1F9B1	adulte : peau moyennement claire et cheveux bouclés
+1F9D1 1F3FD 200D 1F9B1	adulte : peau légèrement mate et cheveux bouclés
+1F9D1 1F3FE 200D 1F9B1	adulte : peau mate et cheveux bouclés
+1F9D1 1F3FF 200D 1F9B1	adulte : peau foncée et cheveux bouclés
+1F469 200D 1F9B3	femme : cheveux blancs
+1F469 1F3FB 200D 1F9B3	femme : peau claire et cheveux blancs
+1F469 1F3FC 200D 1F9B3	femme : peau moyennement claire et cheveux blancs
+1F469 1F3FD 200D 1F9B3	femme : peau légèrement mate et cheveux blancs
+1F469 1F3FE 200D 1F9B3	femme : peau mate et cheveux blancs
+1F469 1F3FF 200D 1F9B3	femme : peau foncée et cheveux blancs
+1F9D1 200D 1F9B3	adulte : cheveux blancs
+1F9D1 1F3FB 200D 1F9B3	adulte : peau claire et cheveux blancs
+1F9D1 1F3FC 200D 1F9B3	adulte : peau moyennement claire et cheveux blancs
+1F9D1 1F3FD 200D 1F9B3	adulte : peau légèrement mate et cheveux blancs
+1F9D1 1F3FE 200D 1F9B3	adulte : peau mate et cheveux blancs
+1F9D1 1F3FF 200D 1F9B3	adulte : peau foncée et cheveux blancs
+1F469 200D 1F9B2	femme : chauve
+1F469 1F3FB 200D 1F9B2	femme : peau claire et chauve
+1F469 1F3FC 200D 1F9B2	femme : peau moyennement claire et chauve
+1F469 1F3FD 200D 1F9B2	femme : peau légèrement mate et chauve
+1F469 1F3FE 200D 1F9B2	femme : peau mate et chauve
+1F469 1F3FF 200D 1F9B2	femme : peau foncée et chauve
+1F9D1 200D 1F9B2	adulte : chauve
+1F9D1 1F3FB 200D 1F9B2	adulte : peau claire et chauve
+1F9D1 1F3FC 200D 1F9B2	adulte : peau moyennement claire et chauve
+1F9D1 1F3FD 200D 1F9B2	adulte : peau légèrement mate et chauve
+1F9D1 1F3FE 200D 1F9B2	adulte : peau mate et chauve
+1F9D1 1F3FF 200D 1F9B2	adulte : peau foncée et chauve
+1F471 200D 2640	femme blonde
+1F471 1F3FB 200D 2640	femme blonde : peau claire
+1F471 1F3FC 200D 2640	femme blonde : peau moyennement claire
+1F471 1F3FD 200D 2640	femme blonde : peau légèrement mate
+1F471 1F3FE 200D 2640	femme blonde : peau mate
+1F471 1F3FF 200D 2640	femme blonde : peau foncée
+1F471 200D 2642	homme blond
+1F471 1F3FB 200D 2642	homme blond : peau claire
+1F471 1F3FC 200D 2642	homme blond : peau moyennement claire
+1F471 1F3FD 200D 2642	homme blond : peau légèrement mate
+1F471 1F3FE 200D 2642	homme blond : peau mate
+1F471 1F3FF 200D 2642	homme blond : peau foncée
+1F9D3	personne âgée
+1F9D3 1F3FB	personne âgée : peau claire
+1F9D3 1F3FC	personne âgée : peau moyennement claire
+1F9D3 1F3FD	personne âgée : peau légèrement mate
+1F9D3 1F3FE	personne âgée : peau mate
+1F9D3 1F3FF	personne âgée : peau foncée
+1F474	homme âgé
+1F474 1F3FB	homme âgé : peau claire
+1F474 1F3FC	homme âgé : peau moyennement claire
+1F474 1F3FD	homme âgé : peau légèrement mate
+1F474 1F3FE	homme âgé : peau mate
+1F474 1F3FF	homme âgé : peau foncée
+1F475	femme âgée
+1F475 1F3FB	femme âgée : peau claire
+1F475 1F3FC	femme âgée : peau moyennement claire
+1F475 1F3FD	femme âgée : peau légèrement mate
+1F475 1F3FE	femme âgée : peau mate
+1F475 1F3FF	femme âgée : peau foncée
+1F64D	personne fronçant les sourcils
+1F64D 1F3FB	personne fronçant les sourcils : peau claire
+1F64D 1F3FC	personne fronçant les sourcils : peau moyennement claire
+1F64D 1F3FD	personne fronçant les sourcils : peau légèrement mate
+1F64D 1F3FE	personne fronçant les sourcils : peau mate
+1F64D 1F3FF	personne fronçant les sourcils : peau foncée
+1F64D 200D 2642	homme fronçant les sourcils
+1F64D 1F3FB 200D 2642	homme fronçant les sourcils : peau claire
+1F64D 1F3FC 200D 2642	homme fronçant les sourcils : peau moyennement claire
+1F64D 1F3FD 200D 2642	homme fronçant les sourcils : peau légèrement mate
+1F64D 1F3FE 200D 2642	homme fronçant les sourcils : peau mate
+1F64D 1F3FF 200D 2642	homme fronçant les sourcils : peau foncée
+1F64D 200D 2640	femme fronçant les sourcils
+1F64D 1F3FB 200D 2640	femme fronçant les sourcils : peau claire
+1F64D 1F3FC 200D 2640	femme fronçant les sourcils : peau moyennement claire
+1F64D 1F3FD 200D 2640	femme fronçant les sourcils : peau légèrement mate
+1F64D 1F3FE 200D 2640	femme fronçant les sourcils : peau mate
+1F64D 1F3FF 200D 2640	femme fronçant les sourcils : peau foncée
+1F64E	personne qui boude
+1F64E 1F3FB	personne qui boude : peau claire
+1F64E 1F3FC	personne qui boude : peau moyennement claire
+1F64E 1F3FD	personne qui boude : peau légèrement mate
+1F64E 1F3FE	personne qui boude : peau mate
+1F64E 1F3FF	personne qui boude : peau foncée
+1F64E 200D 2642	homme qui boude
+1F64E 1F3FB 200D 2642	homme qui boude : peau claire
+1F64E 1F3FC 200D 2642	homme qui boude : peau moyennement claire
+1F64E 1F3FD 200D 2642	homme qui boude : peau légèrement mate
+1F64E 1F3FE 200D 2642	homme qui boude : peau mate
+1F64E 1F3FF 200D 2642	homme qui boude : peau foncée
+1F64E 200D 2640	femme qui boude
+1F64E 1F3FB 200D 2640	femme qui boude : peau claire
+1F64E 1F3FC 200D 2640	femme qui boude : peau moyennement claire
+1F64E 1F3FD 200D 2640	femme qui boude : peau légèrement mate
+1F64E 1F3FE 200D 2640	femme qui boude : peau mate
+1F64E 1F3FF 200D 2640	femme qui boude : peau foncée
+1F645	personne faisant un geste d’interdiction
+1F645 1F3FB	personne faisant un geste d’interdiction : peau claire
+1F645 1F3FC	personne faisant un geste d’interdiction : peau moyennement claire
+1F645 1F3FD	personne faisant un geste d’interdiction : peau légèrement mate
+1F645 1F3FE	personne faisant un geste d’interdiction : peau mate
+1F645 1F3FF	personne faisant un geste d’interdiction : peau foncée
+1F645 200D 2642	homme faisant un geste d’interdiction
+1F645 1F3FB 200D 2642	homme faisant un geste d’interdiction : peau claire
+1F645 1F3FC 200D 2642	homme faisant un geste d’interdiction : peau moyennement claire
+1F645 1F3FD 200D 2642	homme faisant un geste d’interdiction : peau légèrement mate
+1F645 1F3FE 200D 2642	homme faisant un geste d’interdiction : peau mate
+1F645 1F3FF 200D 2642	homme faisant un geste d’interdiction : peau foncée
+1F645 200D 2640	femme faisant un geste d’interdiction
+1F645 1F3FB 200D 2640	femme faisant un geste d’interdiction : peau claire
+1F645 1F3FC 200D 2640	femme faisant un geste d’interdiction : peau moyennement claire
+1F645 1F3FD 200D 2640	femme faisant un geste d’interdiction : peau légèrement mate
+1F645 1F3FE 200D 2640	femme faisant un geste d’interdiction : peau mate
+1F645 1F3FF 200D 2640	femme faisant un geste d’interdiction : peau foncée
+1F646	personne faisant un geste d’acceptation
+1F646 1F3FB	personne faisant un geste d’acceptation : peau claire
+1F646 1F3FC	personne faisant un geste d’acceptation : peau moyennement claire
+1F646 1F3FD	personne faisant un geste d’acceptation : peau légèrement mate
+1F646 1F3FE	personne faisant un geste d’acceptation : peau mate
+1F646 1F3FF	personne faisant un geste d’acceptation : peau foncée
+1F646 200D 2642	homme faisant un geste d’acceptation
+1F646 1F3FB 200D 2642	homme faisant un geste d’acceptation : peau claire
+1F646 1F3FC 200D 2642	homme faisant un geste d’acceptation : peau moyennement claire
+1F646 1F3FD 200D 2642	homme faisant un geste d’acceptation : peau légèrement mate
+1F646 1F3FE 200D 2642	homme faisant un geste d’acceptation : peau mate
+1F646 1F3FF 200D 2642	homme faisant un geste d’acceptation : peau foncée
+1F646 200D 2640	femme faisant un geste d’acceptation
+1F646 1F3FB 200D 2640	femme faisant un geste d’acceptation : peau claire
+1F646 1F3FC 200D 2640	femme faisant un geste d’acceptation : peau moyennement claire
+1F646 1F3FD 200D 2640	femme faisant un geste d’acceptation : peau légèrement mate
+1F646 1F3FE 200D 2640	femme faisant un geste d’acceptation : peau mate
+1F646 1F3FF 200D 2640	femme faisant un geste d’acceptation : peau foncée
+1F481	personne paume vers le haut
+1F481 1F3FB	personne paume vers le haut : peau claire
+1F481 1F3FC	personne paume vers le haut : peau moyennement claire
+1F481 1F3FD	personne paume vers le haut : peau légèrement mate
+1F481 1F3FE	personne paume vers le haut : peau mate
+1F481 1F3FF	personne paume vers le haut : peau foncée
+1F481 200D 2642	homme paume vers le haut
+1F481 1F3FB 200D 2642	homme paume vers le haut : peau claire
+1F481 1F3FC 200D 2642	homme paume vers le haut : peau moyennement claire
+1F481 1F3FD 200D 2642	homme paume vers le haut : peau légèrement mate
+1F481 1F3FE 200D 2642	homme paume vers le haut : peau mate
+1F481 1F3FF 200D 2642	homme paume vers le haut : peau foncée
+1F481 200D 2640	femme paume vers le haut
+1F481 1F3FB 200D 2640	femme paume vers le haut : peau claire
+1F481 1F3FC 200D 2640	femme paume vers le haut : peau moyennement claire
+1F481 1F3FD 200D 2640	femme paume vers le haut : peau légèrement mate
+1F481 1F3FE 200D 2640	femme paume vers le haut : peau mate
+1F481 1F3FF 200D 2640	femme paume vers le haut : peau foncée
+1F64B	personne qui lève la main
+1F64B 1F3FB	personne qui lève la main : peau claire
+1F64B 1F3FC	personne qui lève la main : peau moyennement claire
+1F64B 1F3FD	personne qui lève la main : peau légèrement mate
+1F64B 1F3FE	personne qui lève la main : peau mate
+1F64B 1F3FF	personne qui lève la main : peau foncée
+1F64B 200D 2642	homme qui lève la main
+1F64B 1F3FB 200D 2642	homme qui lève la main : peau claire
+1F64B 1F3FC 200D 2642	homme qui lève la main : peau moyennement claire
+1F64B 1F3FD 200D 2642	homme qui lève la main : peau légèrement mate
+1F64B 1F3FE 200D 2642	homme qui lève la main : peau mate
+1F64B 1F3FF 200D 2642	homme qui lève la main : peau foncée
+1F64B 200D 2640	femme qui lève la main
+1F64B 1F3FB 200D 2640	femme qui lève la main : peau claire
+1F64B 1F3FC 200D 2640	femme qui lève la main : peau moyennement claire
+1F64B 1F3FD 200D 2640	femme qui lève la main : peau légèrement mate
+1F64B 1F3FE 200D 2640	femme qui lève la main : peau mate
+1F64B 1F3FF 200D 2640	femme qui lève la main : peau foncée
+1F9CF	personne sourde
+1F9CF 1F3FB	personne sourde : peau claire
+1F9CF 1F3FC	personne sourde : peau moyennement claire
+1F9CF 1F3FD	personne sourde : peau légèrement mate
+1F9CF 1F3FE	personne sourde : peau mate
+1F9CF 1F3FF	personne sourde : peau foncée
+1F9CF 200D 2642	homme sourd
+1F9CF 1F3FB 200D 2642	homme sourd : peau claire
+1F9CF 1F3FC 200D 2642	homme sourd : peau moyennement claire
+1F9CF 1F3FD 200D 2642	homme sourd : peau légèrement mate
+1F9CF 1F3FE 200D 2642	homme sourd : peau mate
+1F9CF 1F3FF 200D 2642	homme sourd : peau foncée
+1F9CF 200D 2640	femme sourde
+1F9CF 1F3FB 200D 2640	femme sourde : peau claire
+1F9CF 1F3FC 200D 2640	femme sourde : peau moyennement claire
+1F9CF 1F3FD 200D 2640	femme sourde : peau légèrement mate
+1F9CF 1F3FE 200D 2640	femme sourde : peau mate
+1F9CF 1F3FF 200D 2640	femme sourde : peau foncée
+1F647	personne qui s’incline
+1F647 1F3FB	personne qui s’incline : peau claire
+1F647 1F3FC	personne qui s’incline : peau moyennement claire
+1F647 1F3FD	personne qui s’incline : peau légèrement mate
+1F647 1F3FE	personne qui s’incline : peau mate
+1F647 1F3FF	personne qui s’incline : peau foncée
+1F647 200D 2642	homme qui s’incline
+1F647 1F3FB 200D 2642	homme qui s’incline : peau claire
+1F647 1F3FC 200D 2642	homme qui s’incline : peau moyennement claire
+1F647 1F3FD 200D 2642	homme qui s’incline : peau légèrement mate
+1F647 1F3FE 200D 2642	homme qui s’incline : peau mate
+1F647 1F3FF 200D 2642	homme qui s’incline : peau foncée
+1F647 200D 2640	femme qui s’incline
+1F647 1F3FB 200D 2640	femme qui s’incline : peau claire
+1F647 1F3FC 200D 2640	femme qui s’incline : peau moyennement claire
+1F647 1F3FD 200D 2640	femme qui s’incline : peau légèrement mate
+1F647 1F3FE 200D 2640	femme qui s’incline : peau mate
+1F647 1F3FF 200D 2640	femme qui s’incline : peau foncée
+1F926	personne avec la paume sur le visage
+1F926 1F3FB	personne avec la paume sur le visage : peau claire
+1F926 1F3FC	personne avec la paume sur le visage : peau moyennement claire
+1F926 1F3FD	personne avec la paume sur le visage : peau légèrement mate
+1F926 1F3FE	personne avec la paume sur le visage : peau mate
+1F926 1F3FF	personne avec la paume sur le visage : peau foncée
+1F926 200D 2642	homme avec la paume sur le visage
+1F926 1F3FB 200D 2642	homme avec la paume sur le visage : peau claire
+1F926 1F3FC 200D 2642	homme avec la paume sur le visage : peau moyennement claire
+1F926 1F3FD 200D 2642	homme avec la paume sur le visage : peau légèrement mate
+1F926 1F3FE 200D 2642	homme avec la paume sur le visage : peau mate
+1F926 1F3FF 200D 2642	homme avec la paume sur le visage : peau foncée
+1F926 200D 2640	femme avec la paume sur le visage
+1F926 1F3FB 200D 2640	femme avec la paume sur le visage : peau claire
+1F926 1F3FC 200D 2640	femme avec la paume sur le visage : peau moyennement claire
+1F926 1F3FD 200D 2640	femme avec la paume sur le visage : peau légèrement mate
+1F926 1F3FE 200D 2640	femme avec la paume sur le visage : peau mate
+1F926 1F3FF 200D 2640	femme avec la paume sur le visage : peau foncée
+1F937	personne qui hausse les épaules
+1F937 1F3FB	personne qui hausse les épaules : peau claire
+1F937 1F3FC	personne qui hausse les épaules : peau moyennement claire
+1F937 1F3FD	personne qui hausse les épaules : peau légèrement mate
+1F937 1F3FE	personne qui hausse les épaules : peau mate
+1F937 1F3FF	personne qui hausse les épaules : peau foncée
+1F937 200D 2642	homme qui hausse les épaules
+1F937 1F3FB 200D 2642	homme qui hausse les épaules : peau claire
+1F937 1F3FC 200D 2642	homme qui hausse les épaules : peau moyennement claire
+1F937 1F3FD 200D 2642	homme qui hausse les épaules : peau légèrement mate
+1F937 1F3FE 200D 2642	homme qui hausse les épaules : peau mate
+1F937 1F3FF 200D 2642	homme qui hausse les épaules : peau foncée
+1F937 200D 2640	femme qui hausse les épaules
+1F937 1F3FB 200D 2640	femme qui hausse les épaules : peau claire
+1F937 1F3FC 200D 2640	femme qui hausse les épaules : peau moyennement claire
+1F937 1F3FD 200D 2640	femme qui hausse les épaules : peau légèrement mate
+1F937 1F3FE 200D 2640	femme qui hausse les épaules : peau mate
+1F937 1F3FF 200D 2640	femme qui hausse les épaules : peau foncée
+1F9D1 200D 2695	professionnel de la santé (tous genres)
+1F9D1 1F3FB 200D 2695	professionnel de la santé (tous genres) : peau claire
+1F9D1 1F3FC 200D 2695	professionnel de la santé (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 2695	professionnel de la santé (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 2695	professionnel de la santé (tous genres) : peau mate
+1F9D1 1F3FF 200D 2695	professionnel de la santé (tous genres) : peau foncée
+1F468 200D 2695	professionnel de la santé
+1F468 1F3FB 200D 2695	professionnel de la santé : peau claire
+1F468 1F3FC 200D 2695	professionnel de la santé : peau moyennement claire
+1F468 1F3FD 200D 2695	professionnel de la santé : peau légèrement mate
+1F468 1F3FE 200D 2695	professionnel de la santé : peau mate
+1F468 1F3FF 200D 2695	professionnel de la santé : peau foncée
+1F469 200D 2695	professionnelle de la santé
+1F469 1F3FB 200D 2695	professionnelle de la santé : peau claire
+1F469 1F3FC 200D 2695	professionnelle de la santé : peau moyennement claire
+1F469 1F3FD 200D 2695	professionnelle de la santé : peau légèrement mate
+1F469 1F3FE 200D 2695	professionnelle de la santé : peau mate
+1F469 1F3FF 200D 2695	professionnelle de la santé : peau foncée
+1F9D1 200D 1F393	étudiant (tous genres)
+1F9D1 1F3FB 200D 1F393	étudiant (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F393	étudiant (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F393	étudiant (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F393	étudiant (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F393	étudiant (tous genres) : peau foncée
+1F468 200D 1F393	étudiant
+1F468 1F3FB 200D 1F393	étudiant : peau claire
+1F468 1F3FC 200D 1F393	étudiant : peau moyennement claire
+1F468 1F3FD 200D 1F393	étudiant : peau légèrement mate
+1F468 1F3FE 200D 1F393	étudiant : peau mate
+1F468 1F3FF 200D 1F393	étudiant : peau foncée
+1F469 200D 1F393	étudiante
+1F469 1F3FB 200D 1F393	étudiante : peau claire
+1F469 1F3FC 200D 1F393	étudiante : peau moyennement claire
+1F469 1F3FD 200D 1F393	étudiante : peau légèrement mate
+1F469 1F3FE 200D 1F393	étudiante : peau mate
+1F469 1F3FF 200D 1F393	étudiante : peau foncée
+1F9D1 200D 1F3EB	personnel enseignant
+1F9D1 1F3FB 200D 1F3EB	personnel enseignant : peau claire
+1F9D1 1F3FC 200D 1F3EB	personnel enseignant : peau moyennement claire
+1F9D1 1F3FD 200D 1F3EB	personnel enseignant : peau légèrement mate
+1F9D1 1F3FE 200D 1F3EB	personnel enseignant : peau mate
+1F9D1 1F3FF 200D 1F3EB	personnel enseignant : peau foncée
+1F468 200D 1F3EB	enseignant
+1F468 1F3FB 200D 1F3EB	enseignant : peau claire
+1F468 1F3FC 200D 1F3EB	enseignant : peau moyennement claire
+1F468 1F3FD 200D 1F3EB	enseignant : peau légèrement mate
+1F468 1F3FE 200D 1F3EB	enseignant : peau mate
+1F468 1F3FF 200D 1F3EB	enseignant : peau foncée
+1F469 200D 1F3EB	enseignante
+1F469 1F3FB 200D 1F3EB	enseignante : peau claire
+1F469 1F3FC 200D 1F3EB	enseignante : peau moyennement claire
+1F469 1F3FD 200D 1F3EB	enseignante : peau légèrement mate
+1F469 1F3FE 200D 1F3EB	enseignante : peau mate
+1F469 1F3FF 200D 1F3EB	enseignante : peau foncée
+1F9D1 200D 2696	juge
+1F9D1 1F3FB 200D 2696	juge : peau claire
+1F9D1 1F3FC 200D 2696	juge : peau moyennement claire
+1F9D1 1F3FD 200D 2696	juge : peau légèrement mate
+1F9D1 1F3FE 200D 2696	juge : peau mate
+1F9D1 1F3FF 200D 2696	juge : peau foncée
+1F468 200D 2696	juge homme
+1F468 1F3FB 200D 2696	juge homme : peau claire
+1F468 1F3FC 200D 2696	juge homme : peau moyennement claire
+1F468 1F3FD 200D 2696	juge homme : peau légèrement mate
+1F468 1F3FE 200D 2696	juge homme : peau mate
+1F468 1F3FF 200D 2696	juge homme : peau foncée
+1F469 200D 2696	juge femme
+1F469 1F3FB 200D 2696	juge femme : peau claire
+1F469 1F3FC 200D 2696	juge femme : peau moyennement claire
+1F469 1F3FD 200D 2696	juge femme : peau légèrement mate
+1F469 1F3FE 200D 2696	juge femme : peau mate
+1F469 1F3FF 200D 2696	juge femme : peau foncée
+1F9D1 200D 1F33E	fermier (tous genres)
+1F9D1 1F3FB 200D 1F33E	fermier (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F33E	fermier (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F33E	fermier (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F33E	fermier (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F33E	fermier (tous genres) : peau foncée
+1F468 200D 1F33E	fermier
+1F468 1F3FB 200D 1F33E	fermier : peau claire
+1F468 1F3FC 200D 1F33E	fermier : peau moyennement claire
+1F468 1F3FD 200D 1F33E	fermier : peau légèrement mate
+1F468 1F3FE 200D 1F33E	fermier : peau mate
+1F468 1F3FF 200D 1F33E	fermier : peau foncée
+1F469 200D 1F33E	fermière
+1F469 1F3FB 200D 1F33E	fermière : peau claire
+1F469 1F3FC 200D 1F33E	fermière : peau moyennement claire
+1F469 1F3FD 200D 1F33E	fermière : peau légèrement mate
+1F469 1F3FE 200D 1F33E	fermière : peau mate
+1F469 1F3FF 200D 1F33E	fermière : peau foncée
+1F9D1 200D 1F373	cuisinier (tous genres)
+1F9D1 1F3FB 200D 1F373	cuisinier (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F373	cuisinier (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F373	cuisinier (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F373	cuisinier (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F373	cuisinier (tous genres) : peau foncée
+1F468 200D 1F373	cuisinier
+1F468 1F3FB 200D 1F373	cuisinier : peau claire
+1F468 1F3FC 200D 1F373	cuisinier : peau moyennement claire
+1F468 1F3FD 200D 1F373	cuisinier : peau légèrement mate
+1F468 1F3FE 200D 1F373	cuisinier : peau mate
+1F468 1F3FF 200D 1F373	cuisinier : peau foncée
+1F469 200D 1F373	cuisinière
+1F469 1F3FB 200D 1F373	cuisinière : peau claire
+1F469 1F3FC 200D 1F373	cuisinière : peau moyennement claire
+1F469 1F3FD 200D 1F373	cuisinière : peau légèrement mate
+1F469 1F3FE 200D 1F373	cuisinière : peau mate
+1F469 1F3FF 200D 1F373	cuisinière : peau foncée
+1F9D1 200D 1F527	mécanicien (tous genres)
+1F9D1 1F3FB 200D 1F527	mécanicien (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F527	mécanicien (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F527	mécanicien (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F527	mécanicien (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F527	mécanicien (tous genres) : peau foncée
+1F468 200D 1F527	mécanicien
+1F468 1F3FB 200D 1F527	mécanicien : peau claire
+1F468 1F3FC 200D 1F527	mécanicien : peau moyennement claire
+1F468 1F3FD 200D 1F527	mécanicien : peau légèrement mate
+1F468 1F3FE 200D 1F527	mécanicien : peau mate
+1F468 1F3FF 200D 1F527	mécanicien : peau foncée
+1F469 200D 1F527	mécanicienne
+1F469 1F3FB 200D 1F527	mécanicienne : peau claire
+1F469 1F3FC 200D 1F527	mécanicienne : peau moyennement claire
+1F469 1F3FD 200D 1F527	mécanicienne : peau légèrement mate
+1F469 1F3FE 200D 1F527	mécanicienne : peau mate
+1F469 1F3FF 200D 1F527	mécanicienne : peau foncée
+1F9D1 200D 1F3ED	ouvrier (tous genres)
+1F9D1 1F3FB 200D 1F3ED	ouvrier (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F3ED	ouvrier (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F3ED	ouvrier (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F3ED	ouvrier (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F3ED	ouvrier (tous genres) : peau foncée
+1F468 200D 1F3ED	ouvrier
+1F468 1F3FB 200D 1F3ED	ouvrier : peau claire
+1F468 1F3FC 200D 1F3ED	ouvrier : peau moyennement claire
+1F468 1F3FD 200D 1F3ED	ouvrier : peau légèrement mate
+1F468 1F3FE 200D 1F3ED	ouvrier : peau mate
+1F468 1F3FF 200D 1F3ED	ouvrier : peau foncée
+1F469 200D 1F3ED	ouvrière
+1F469 1F3FB 200D 1F3ED	ouvrière : peau claire
+1F469 1F3FC 200D 1F3ED	ouvrière : peau moyennement claire
+1F469 1F3FD 200D 1F3ED	ouvrière : peau légèrement mate
+1F469 1F3FE 200D 1F3ED	ouvrière : peau mate
+1F469 1F3FF 200D 1F3ED	ouvrière : peau foncée
+1F9D1 200D 1F4BC	employé de bureau (tous genres)
+1F9D1 1F3FB 200D 1F4BC	employé de bureau (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F4BC	employé de bureau (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F4BC	employé de bureau (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F4BC	employé de bureau (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F4BC	employé de bureau (tous genres) : peau foncée
+1F468 200D 1F4BC	employé de bureau
+1F468 1F3FB 200D 1F4BC	employé de bureau : peau claire
+1F468 1F3FC 200D 1F4BC	employé de bureau : peau moyennement claire
+1F468 1F3FD 200D 1F4BC	employé de bureau : peau légèrement mate
+1F468 1F3FE 200D 1F4BC	employé de bureau : peau mate
+1F468 1F3FF 200D 1F4BC	employé de bureau : peau foncée
+1F469 200D 1F4BC	employée de bureau
+1F469 1F3FB 200D 1F4BC	employée de bureau : peau claire
+1F469 1F3FC 200D 1F4BC	employée de bureau : peau moyennement claire
+1F469 1F3FD 200D 1F4BC	employée de bureau : peau légèrement mate
+1F469 1F3FE 200D 1F4BC	employée de bureau : peau mate
+1F469 1F3FF 200D 1F4BC	employée de bureau : peau foncée
+1F9D1 200D 1F52C	scientifique
+1F9D1 1F3FB 200D 1F52C	scientifique : peau claire
+1F9D1 1F3FC 200D 1F52C	scientifique : peau moyennement claire
+1F9D1 1F3FD 200D 1F52C	scientifique : peau légèrement mate
+1F9D1 1F3FE 200D 1F52C	scientifique : peau mate
+1F9D1 1F3FF 200D 1F52C	scientifique : peau foncée
+1F468 200D 1F52C	scientifique homme
+1F468 1F3FB 200D 1F52C	scientifique homme : peau claire
+1F468 1F3FC 200D 1F52C	scientifique homme : peau moyennement claire
+1F468 1F3FD 200D 1F52C	scientifique homme : peau légèrement mate
+1F468 1F3FE 200D 1F52C	scientifique homme : peau mate
+1F468 1F3FF 200D 1F52C	scientifique homme : peau foncée
+1F469 200D 1F52C	scientifique femme
+1F469 1F3FB 200D 1F52C	scientifique femme : peau claire
+1F469 1F3FC 200D 1F52C	scientifique femme : peau moyennement claire
+1F469 1F3FD 200D 1F52C	scientifique femme : peau légèrement mate
+1F469 1F3FE 200D 1F52C	scientifique femme : peau mate
+1F469 1F3FF 200D 1F52C	scientifique femme : peau foncée
+1F9D1 200D 1F4BB	informaticien (tous genres)
+1F9D1 1F3FB 200D 1F4BB	informaticien (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F4BB	informaticien (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F4BB	informaticien (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F4BB	informaticien (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F4BB	informaticien (tous genres) : peau foncée
+1F468 200D 1F4BB	informaticien
+1F468 1F3FB 200D 1F4BB	informaticien : peau claire
+1F468 1F3FC 200D 1F4BB	informaticien : peau moyennement claire
+1F468 1F3FD 200D 1F4BB	informaticien : peau légèrement mate
+1F468 1F3FE 200D 1F4BB	informaticien : peau mate
+1F468 1F3FF 200D 1F4BB	informaticien : peau foncée
+1F469 200D 1F4BB	informaticienne
+1F469 1F3FB 200D 1F4BB	informaticienne : peau claire
+1F469 1F3FC 200D 1F4BB	informaticienne : peau moyennement claire
+1F469 1F3FD 200D 1F4BB	informaticienne : peau légèrement mate
+1F469 1F3FE 200D 1F4BB	informaticienne : peau mate
+1F469 1F3FF 200D 1F4BB	informaticienne : peau foncée
+1F9D1 200D 1F3A4	chanteur (tous genres)
+1F9D1 1F3FB 200D 1F3A4	chanteur (tous genres) : peau claire
+1F9D1 1F3FC 200D 1F3A4	chanteur (tous genres) : peau moyennement claire
+1F9D1 1F3FD 200D 1F3A4	chanteur (tous genres) : peau légèrement mate
+1F9D1 1F3FE 200D 1F3A4	chanteur (tous genres) : peau mate
+1F9D1 1F3FF 200D 1F3A4	chanteur (tous genres) : peau foncée
+1F468 200D 1F3A4	chanteur
+1F468 1F3FB 200D 1F3A4	chanteur : peau claire
+1F468 1F3FC 200D 1F3A4	chanteur : peau moyennement claire
+1F468 1F3FD 200D 1F3A4	chanteur : peau légèrement mate
+1F468 1F3FE 200D 1F3A4	chanteur : peau mate
+1F468 1F3FF 200D 1F3A4	chanteur : peau foncée
+1F469 200D 1F3A4	chanteuse
+1F469 1F3FB 200D 1F3A4	chanteuse : peau claire
+1F469 1F3FC 200D 1F3A4	chanteuse : peau moyennement claire
+1F469 1F3FD 200D 1F3A4	chanteuse : peau légèrement mate
+1F469 1F3FE 200D 1F3A4	chanteuse : peau mate
+1F469 1F3FF 200D 1F3A4	chanteuse : peau foncée
+1F9D1 200D 1F3A8	artiste
+1F9D1 1F3FB 200D 1F3A8	artiste : peau claire
+1F9D1 1F3FC 200D 1F3A8	artiste : peau moyennement claire
+1F9D1 1F3FD 200D 1F3A8	artiste : peau légèrement mate
+1F9D1 1F3FE 200D 1F3A8	artiste : peau mate
+1F9D1 1F3FF 200D 1F3A8	artiste : peau foncée
+1F468 200D 1F3A8	artiste homme
+1F468 1F3FB 200D 1F3A8	artiste homme : peau claire
+1F468 1F3FC 200D 1F3A8	artiste homme : peau moyennement claire
+1F468 1F3FD 200D 1F3A8	artiste homme : peau légèrement mate
+1F468 1F3FE 200D 1F3A8	artiste homme : peau mate
+1F468 1F3FF 200D 1F3A8	artiste homme : peau foncée
+1F469 200D 1F3A8	artiste femme
+1F469 1F3FB 200D 1F3A8	artiste femme : peau claire
+1F469 1F3FC 200D 1F3A8	artiste femme : peau moyennement claire
+1F469 1F3FD 200D 1F3A8	artiste femme : peau légèrement mate
+1F469 1F3FE 200D 1F3A8	artiste femme : peau mate
+1F469 1F3FF 200D 1F3A8	artiste femme : peau foncée
+1F9D1 200D 2708	pilote
+1F9D1 1F3FB 200D 2708	pilote : peau claire
+1F9D1 1F3FC 200D 2708	pilote : peau moyennement claire
+1F9D1 1F3FD 200D 2708	pilote : peau légèrement mate
+1F9D1 1F3FE 200D 2708	pilote : peau mate
+1F9D1 1F3FF 200D 2708	pilote : peau foncée
+1F468 200D 2708	pilote homme
+1F468 1F3FB 200D 2708	pilote homme : peau claire
+1F468 1F3FC 200D 2708	pilote homme : peau moyennement claire
+1F468 1F3FD 200D 2708	pilote homme : peau légèrement mate
+1F468 1F3FE 200D 2708	pilote homme : peau mate
+1F468 1F3FF 200D 2708	pilote homme : peau foncée
+1F469 200D 2708	pilote femme
+1F469 1F3FB 200D 2708	pilote femme : peau claire
+1F469 1F3FC 200D 2708	pilote femme : peau moyennement claire
+1F469 1F3FD 200D 2708	pilote femme : peau légèrement mate
+1F469 1F3FE 200D 2708	pilote femme : peau mate
+1F469 1F3FF 200D 2708	pilote femme : peau foncée
+1F9D1 200D 1F680	astronaute
+1F9D1 1F3FB 200D 1F680	astronaute : peau claire
+1F9D1 1F3FC 200D 1F680	astronaute : peau moyennement claire
+1F9D1 1F3FD 200D 1F680	astronaute : peau légèrement mate
+1F9D1 1F3FE 200D 1F680	astronaute : peau mate
+1F9D1 1F3FF 200D 1F680	astronaute : peau foncée
+1F468 200D 1F680	astronaute homme
+1F468 1F3FB 200D 1F680	astronaute homme : peau claire
+1F468 1F3FC 200D 1F680	astronaute homme : peau moyennement claire
+1F468 1F3FD 200D 1F680	astronaute homme : peau légèrement mate
+1F468 1F3FE 200D 1F680	astronaute homme : peau mate
+1F468 1F3FF 200D 1F680	astronaute homme : peau foncée
+1F469 200D 1F680	astronaute femme
+1F469 1F3FB 200D 1F680	astronaute femme : peau claire
+1F469 1F3FC 200D 1F680	astronaute femme : peau moyennement claire
+1F469 1F3FD 200D 1F680	astronaute femme : peau légèrement mate
+1F469 1F3FE 200D 1F680	astronaute femme : peau mate
+1F469 1F3FF 200D 1F680	astronaute femme : peau foncée
+1F9D1 200D 1F692	pompier
+1F9D1 1F3FB 200D 1F692	pompier : peau claire
+1F9D1 1F3FC 200D 1F692	pompier : peau moyennement claire
+1F9D1 1F3FD 200D 1F692	pompier : peau légèrement mate
+1F9D1 1F3FE 200D 1F692	pompier : peau mate
+1F9D1 1F3FF 200D 1F692	pompier : peau foncée
+1F468 200D 1F692	pompier homme
+1F468 1F3FB 200D 1F692	pompier homme : peau claire
+1F468 1F3FC 200D 1F692	pompier homme : peau moyennement claire
+1F468 1F3FD 200D 1F692	pompier homme : peau légèrement mate
+1F468 1F3FE 200D 1F692	pompier homme : peau mate
+1F468 1F3FF 200D 1F692	pompier homme : peau foncée
+1F469 200D 1F692	pompier femme
+1F469 1F3FB 200D 1F692	pompier femme : peau claire
+1F469 1F3FC 200D 1F692	pompier femme : peau moyennement claire
+1F469 1F3FD 200D 1F692	pompier femme : peau légèrement mate
+1F469 1F3FE 200D 1F692	pompier femme : peau mate
+1F469 1F3FF 200D 1F692	pompier femme : peau foncée
+1F46E	officier de police
+1F46E 1F3FB	officier de police : peau claire
+1F46E 1F3FC	officier de police : peau moyennement claire
+1F46E 1F3FD	officier de police : peau légèrement mate
+1F46E 1F3FE	officier de police : peau mate
+1F46E 1F3FF	officier de police : peau foncée
+1F46E 200D 2642	policier
+1F46E 1F3FB 200D 2642	policier : peau claire
+1F46E 1F3FC 200D 2642	policier : peau moyennement claire
+1F46E 1F3FD 200D 2642	policier : peau légèrement mate
+1F46E 1F3FE 200D 2642	policier : peau mate
+1F46E 1F3FF 200D 2642	policier : peau foncée
+1F46E 200D 2640	policière
+1F46E 1F3FB 200D 2640	policière : peau claire
+1F46E 1F3FC 200D 2640	policière : peau moyennement claire
+1F46E 1F3FD 200D 2640	policière : peau légèrement mate
+1F46E 1F3FE 200D 2640	policière : peau mate
+1F46E 1F3FF 200D 2640	policière : peau foncée
+1F575	détective
+1F575 1F3FB	détective : peau claire
+1F575 1F3FC	détective : peau moyennement claire
+1F575 1F3FD	détective : peau légèrement mate
+1F575 1F3FE	détective : peau mate
+1F575 1F3FF	détective : peau foncée
+1F575 200D 2642	détective homme
+1F575 1F3FB 200D 2642	détective homme : peau claire
+1F575 1F3FC 200D 2642	détective homme : peau moyennement claire
+1F575 1F3FD 200D 2642	détective homme : peau légèrement mate
+1F575 1F3FE 200D 2642	détective homme : peau mate
+1F575 1F3FF 200D 2642	détective homme : peau foncée
+1F575 200D 2640	détective femme
+1F575 1F3FB 200D 2640	détective femme : peau claire
+1F575 1F3FC 200D 2640	détective femme : peau moyennement claire
+1F575 1F3FD 200D 2640	détective femme : peau légèrement mate
+1F575 1F3FE 200D 2640	détective femme : peau mate
+1F575 1F3FF 200D 2640	détective femme : peau foncée
+1F482	garde
+1F482 1F3FB	garde : peau claire
+1F482 1F3FC	garde : peau moyennement claire
+1F482 1F3FD	garde : peau légèrement mate
+1F482 1F3FE	garde : peau mate
+1F482 1F3FF	garde : peau foncée
+1F482 200D 2642	garde homme
+1F482 1F3FB 200D 2642	garde homme : peau claire
+1F482 1F3FC 200D 2642	garde homme : peau moyennement claire
+1F482 1F3FD 200D 2642	garde homme : peau légèrement mate
+1F482 1F3FE 200D 2642	garde homme : peau mate
+1F482 1F3FF 200D 2642	garde homme : peau foncée
+1F482 200D 2640	garde femme
+1F482 1F3FB 200D 2640	garde femme : peau claire
+1F482 1F3FC 200D 2640	garde femme : peau moyennement claire
+1F482 1F3FD 200D 2640	garde femme : peau légèrement mate
+1F482 1F3FE 200D 2640	garde femme : peau mate
+1F482 1F3FF 200D 2640	garde femme : peau foncée
+1F977	ninja
+1F977 1F3FB	ninja : peau claire
+1F977 1F3FC	ninja : peau moyennement claire
+1F977 1F3FD	ninja : peau légèrement mate
+1F977 1F3FE	ninja : peau mate
+1F977 1F3FF	ninja : peau foncée
+1F477	personnel du bâtiment
+1F477 1F3FB	personnel du bâtiment : peau claire
+1F477 1F3FC	personnel du bâtiment : peau moyennement claire
+1F477 1F3FD	personnel du bâtiment : peau légèrement mate
+1F477 1F3FE	personnel du bâtiment : peau mate
+1F477 1F3FF	personnel du bâtiment : peau foncée
+1F477 200D 2642	ouvrier du bâtiment
+1F477 1F3FB 200D 2642	ouvrier du bâtiment : peau claire
+1F477 1F3FC 200D 2642	ouvrier du bâtiment : peau moyennement claire
+1F477 1F3FD 200D 2642	ouvrier du bâtiment : peau légèrement mate
+1F477 1F3FE 200D 2642	ouvrier du bâtiment : peau mate
+1F477 1F3FF 200D 2642	ouvrier du bâtiment : peau foncée
+1F477 200D 2640	ouvrière du bâtiment
+1F477 1F3FB 200D 2640	ouvrière du bâtiment : peau claire
+1F477 1F3FC 200D 2640	ouvrière du bâtiment : peau moyennement claire
+1F477 1F3FD 200D 2640	ouvrière du bâtiment : peau légèrement mate
+1F477 1F3FE 200D 2640	ouvrière du bâtiment : peau mate
+1F477 1F3FF 200D 2640	ouvrière du bâtiment : peau foncée
+1FAC5	personne avec une couronne
+1FAC5 1F3FB	personne avec une couronne : peau claire
+1FAC5 1F3FC	personne avec une couronne : peau moyennement claire
+1FAC5 1F3FD	personne avec une couronne : peau légèrement mate
+1FAC5 1F3FE	personne avec une couronne : peau mate
+1FAC5 1F3FF	personne avec une couronne : peau foncée
+1F934	prince
+1F934 1F3FB	prince : peau claire
+1F934 1F3FC	prince : peau moyennement claire
+1F934 1F3FD	prince : peau légèrement mate
+1F934 1F3FE	prince : peau mate
+1F934 1F3FF	prince : peau foncée
+1F478	princesse
+1F478 1F3FB	princesse : peau claire
+1F478 1F3FC	princesse : peau moyennement claire
+1F478 1F3FD	princesse : peau légèrement mate
+1F478 1F3FE	princesse : peau mate
+1F478 1F3FF	princesse : peau foncée
+1F473	personne en turban
+1F473 1F3FB	personne en turban : peau claire
+1F473 1F3FC	personne en turban : peau moyennement claire
+1F473 1F3FD	personne en turban : peau légèrement mate
+1F473 1F3FE	personne en turban : peau mate
+1F473 1F3FF	personne en turban : peau foncée
+1F473 200D 2642	homme en turban
+1F473 1F3FB 200D 2642	homme en turban : peau claire
+1F473 1F3FC 200D 2642	homme en turban : peau moyennement claire
+1F473 1F3FD 200D 2642	homme en turban : peau légèrement mate
+1F473 1F3FE 200D 2642	homme en turban : peau mate
+1F473 1F3FF 200D 2642	homme en turban : peau foncée
+1F473 200D 2640	femme en turban
+1F473 1F3FB 200D 2640	femme en turban : peau claire
+1F473 1F3FC 200D 2640	femme en turban : peau moyennement claire
+1F473 1F3FD 200D 2640	femme en turban : peau légèrement mate
+1F473 1F3FE 200D 2640	femme en turban : peau mate
+1F473 1F3FF 200D 2640	femme en turban : peau foncée
+1F472	homme avec casquette chinoise
+1F472 1F3FB	homme avec casquette chinoise : peau claire
+1F472 1F3FC	homme avec casquette chinoise : peau moyennement claire
+1F472 1F3FD	homme avec casquette chinoise : peau légèrement mate
+1F472 1F3FE	homme avec casquette chinoise : peau mate
+1F472 1F3FF	homme avec casquette chinoise : peau foncée
+1F9D5	femme avec foulard
+1F9D5 1F3FB	femme avec foulard : peau claire
+1F9D5 1F3FC	femme avec foulard : peau moyennement claire
+1F9D5 1F3FD	femme avec foulard : peau légèrement mate
+1F9D5 1F3FE	femme avec foulard : peau mate
+1F9D5 1F3FF	femme avec foulard : peau foncée
+1F935	personne en smoking
+1F935 1F3FB	personne en smoking : peau claire
+1F935 1F3FC	personne en smoking : peau moyennement claire
+1F935 1F3FD	personne en smoking : peau légèrement mate
+1F935 1F3FE	personne en smoking : peau mate
+1F935 1F3FF	personne en smoking : peau foncée
+1F935 200D 2642	homme en smoking
+1F935 1F3FB 200D 2642	homme en smoking : peau claire
+1F935 1F3FC 200D 2642	homme en smoking : peau moyennement claire
+1F935 1F3FD 200D 2642	homme en smoking : peau légèrement mate
+1F935 1F3FE 200D 2642	homme en smoking : peau mate
+1F935 1F3FF 200D 2642	homme en smoking : peau foncée
+1F935 200D 2640	femme en smoking
+1F935 1F3FB 200D 2640	femme en smoking : peau claire
+1F935 1F3FC 200D 2640	femme en smoking : peau moyennement claire
+1F935 1F3FD 200D 2640	femme en smoking : peau légèrement mate
+1F935 1F3FE 200D 2640	femme en smoking : peau mate
+1F935 1F3FF 200D 2640	femme en smoking : peau foncée
+1F470	personne mariée avec voile
+1F470 1F3FB	personne mariée avec voile : peau claire
+1F470 1F3FC	personne mariée avec voile : peau moyennement claire
+1F470 1F3FD	personne mariée avec voile : peau légèrement mate
+1F470 1F3FE	personne mariée avec voile : peau mate
+1F470 1F3FF	personne mariée avec voile : peau foncée
+1F470 200D 2642	homme avec voile
+1F470 1F3FB 200D 2642	homme avec voile : peau claire
+1F470 1F3FC 200D 2642	homme avec voile : peau moyennement claire
+1F470 1F3FD 200D 2642	homme avec voile : peau légèrement mate
+1F470 1F3FE 200D 2642	homme avec voile : peau mate
+1F470 1F3FF 200D 2642	homme avec voile : peau foncée
+1F470 200D 2640	femme avec voile
+1F470 1F3FB 200D 2640	femme avec voile : peau claire
+1F470 1F3FC 200D 2640	femme avec voile : peau moyennement claire
+1F470 1F3FD 200D 2640	femme avec voile : peau légèrement mate
+1F470 1F3FE 200D 2640	femme avec voile : peau mate
+1F470 1F3FF 200D 2640	femme avec voile : peau foncée
+1F930	femme enceinte
+1F930 1F3FB	femme enceinte : peau claire
+1F930 1F3FC	femme enceinte : peau moyennement claire
+1F930 1F3FD	femme enceinte : peau légèrement mate
+1F930 1F3FE	femme enceinte : peau mate
+1F930 1F3FF	femme enceinte : peau foncée
+1FAC3	homme enceint
+1FAC3 1F3FB	homme enceint : peau claire
+1FAC3 1F3FC	homme enceint : peau moyennement claire
+1FAC3 1F3FD	homme enceint : peau légèrement mate
+1FAC3 1F3FE	homme enceint : peau mate
+1FAC3 1F3FF	homme enceint : peau foncée
+1FAC4	personne enceinte
+1FAC4 1F3FB	personne enceinte : peau claire
+1FAC4 1F3FC	personne enceinte : peau moyennement claire
+1FAC4 1F3FD	personne enceinte : peau légèrement mate
+1FAC4 1F3FE	personne enceinte : peau mate
+1FAC4 1F3FF	personne enceinte : peau foncée
+1F931	allaitement
+1F931 1F3FB	allaitement : peau claire
+1F931 1F3FC	allaitement : peau moyennement claire
+1F931 1F3FD	allaitement : peau légèrement mate
+1F931 1F3FE	allaitement : peau mate
+1F931 1F3FF	allaitement : peau foncée
+1F469 200D 1F37C	femme allaitant un bébé
+1F469 1F3FB 200D 1F37C	femme allaitant un bébé : peau claire
+1F469 1F3FC 200D 1F37C	femme allaitant un bébé : peau moyennement claire
+1F469 1F3FD 200D 1F37C	femme allaitant un bébé : peau légèrement mate
+1F469 1F3FE 200D 1F37C	femme allaitant un bébé : peau mate
+1F469 1F3FF 200D 1F37C	femme allaitant un bébé : peau foncée
+1F468 200D 1F37C	homme allaitant un bébé
+1F468 1F3FB 200D 1F37C	homme allaitant un bébé : peau claire
+1F468 1F3FC 200D 1F37C	homme allaitant un bébé : peau moyennement claire
+1F468 1F3FD 200D 1F37C	homme allaitant un bébé : peau légèrement mate
+1F468 1F3FE 200D 1F37C	homme allaitant un bébé : peau mate
+1F468 1F3FF 200D 1F37C	homme allaitant un bébé : peau foncée
+1F9D1 200D 1F37C	personne allaitant un bébé
+1F9D1 1F3FB 200D 1F37C	personne allaitant un bébé : peau claire
+1F9D1 1F3FC 200D 1F37C	personne allaitant un bébé : peau moyennement claire
+1F9D1 1F3FD 200D 1F37C	personne allaitant un bébé : peau légèrement mate
+1F9D1 1F3FE 200D 1F37C	personne allaitant un bébé : peau mate
+1F9D1 1F3FF 200D 1F37C	personne allaitant un bébé : peau foncée
+1F47C	bébé ange
+1F47C 1F3FB	bébé ange : peau claire
+1F47C 1F3FC	bébé ange : peau moyennement claire
+1F47C 1F3FD	bébé ange : peau légèrement mate
+1F47C 1F3FE	bébé ange : peau mate
+1F47C 1F3FF	bébé ange : peau foncée
+1F385	père Noël
+1F385 1F3FB	père Noël : peau claire
+1F385 1F3FC	père Noël : peau moyennement claire
+1F385 1F3FD	père Noël : peau légèrement mate
+1F385 1F3FE	père Noël : peau mate
+1F385 1F3FF	père Noël : peau foncée
+1F936	mère Noël
+1F936 1F3FB	mère Noël : peau claire
+1F936 1F3FC	mère Noël : peau moyennement claire
+1F936 1F3FD	mère Noël : peau légèrement mate
+1F936 1F3FE	mère Noël : peau mate
+1F936 1F3FF	mère Noël : peau foncée
+1F9D1 200D 1F384	santa
+1F9D1 1F3FB 200D 1F384	santa : peau claire
+1F9D1 1F3FC 200D 1F384	santa : peau moyennement claire
+1F9D1 1F3FD 200D 1F384	santa : peau légèrement mate
+1F9D1 1F3FE 200D 1F384	santa : peau mate
+1F9D1 1F3FF 200D 1F384	santa : peau foncée
+1F9B8	super-héros
+1F9B8 1F3FB	super-héros : peau claire
+1F9B8 1F3FC	super-héros : peau moyennement claire
+1F9B8 1F3FD	super-héros : peau légèrement mate
+1F9B8 1F3FE	super-héros : peau mate
+1F9B8 1F3FF	super-héros : peau foncée
+1F9B8 200D 2642	super-héros homme
+1F9B8 1F3FB 200D 2642	super-héros homme : peau claire
+1F9B8 1F3FC 200D 2642	super-héros homme : peau moyennement claire
+1F9B8 1F3FD 200D 2642	super-héros homme : peau légèrement mate
+1F9B8 1F3FE 200D 2642	super-héros homme : peau mate
+1F9B8 1F3FF 200D 2642	super-héros homme : peau foncée
+1F9B8 200D 2640	super-héroïne
+1F9B8 1F3FB 200D 2640	super-héroïne : peau claire
+1F9B8 1F3FC 200D 2640	super-héroïne : peau moyennement claire
+1F9B8 1F3FD 200D 2640	super-héroïne : peau légèrement mate
+1F9B8 1F3FE 200D 2640	super-héroïne : peau mate
+1F9B8 1F3FF 200D 2640	super-héroïne : peau foncée
+1F9B9	super-vilain
+1F9B9 1F3FB	super-vilain : peau claire
+1F9B9 1F3FC	super-vilain : peau moyennement claire
+1F9B9 1F3FD	super-vilain : peau légèrement mate
+1F9B9 1F3FE	super-vilain : peau mate
+1F9B9 1F3FF	super-vilain : peau foncée
+1F9B9 200D 2642	super-vilain homme
+1F9B9 1F3FB 200D 2642	super-vilain homme : peau claire
+1F9B9 1F3FC 200D 2642	super-vilain homme : peau moyennement claire
+1F9B9 1F3FD 200D 2642	super-vilain homme : peau légèrement mate
+1F9B9 1F3FE 200D 2642	super-vilain homme : peau mate
+1F9B9 1F3FF 200D 2642	super-vilain homme : peau foncée
+1F9B9 200D 2640	super-vilain femme
+1F9B9 1F3FB 200D 2640	super-vilain femme : peau claire
+1F9B9 1F3FC 200D 2640	super-vilain femme : peau moyennement claire
+1F9B9 1F3FD 200D 2640	super-vilain femme : peau légèrement mate
+1F9B9 1F3FE 200D 2640	super-vilain femme : peau mate
+1F9B9 1F3FF 200D 2640	super-vilain femme : peau foncée
+1F9D9	mage
+1F9D9 1F3FB	mage : peau claire
+1F9D9 1F3FC	mage : peau moyennement claire
+1F9D9 1F3FD	mage : peau légèrement mate
+1F9D9 1F3FE	mage : peau mate
+1F9D9 1F3FF	mage : peau foncée
+1F9D9 200D 2642	mage homme
+1F9D9 1F3FB 200D 2642	mage homme : peau claire
+1F9D9 1F3FC 200D 2642	mage homme : peau moyennement claire
+1F9D9 1F3FD 200D 2642	mage homme : peau légèrement mate
+1F9D9 1F3FE 200D 2642	mage homme : peau mate
+1F9D9 1F3FF 200D 2642	mage homme : peau foncée
+1F9D9 200D 2640	mage femme
+1F9D9 1F3FB 200D 2640	mage femme : peau claire
+1F9D9 1F3FC 200D 2640	mage femme : peau moyennement claire
+1F9D9 1F3FD 200D 2640	mage femme : peau légèrement mate
+1F9D9 1F3FE 200D 2640	mage femme : peau mate
+1F9D9 1F3FF 200D 2640	mage femme : peau foncée
+1F9DA	personnage féérique
+1F9DA 1F3FB	personnage féérique : peau claire
+1F9DA 1F3FC	personnage féérique : peau moyennement claire
+1F9DA 1F3FD	personnage féérique : peau légèrement mate
+1F9DA 1F3FE	personnage féérique : peau mate
+1F9DA 1F3FF	personnage féérique : peau foncée
+1F9DA 200D 2642	féetaud
+1F9DA 1F3FB 200D 2642	féetaud : peau claire
+1F9DA 1F3FC 200D 2642	féetaud : peau moyennement claire
+1F9DA 1F3FD 200D 2642	féetaud : peau légèrement mate
+1F9DA 1F3FE 200D 2642	féetaud : peau mate
+1F9DA 1F3FF 200D 2642	féetaud : peau foncée
+1F9DA 200D 2640	fée
+1F9DA 1F3FB 200D 2640	fée : peau claire
+1F9DA 1F3FC 200D 2640	fée : peau moyennement claire
+1F9DA 1F3FD 200D 2640	fée : peau légèrement mate
+1F9DA 1F3FE 200D 2640	fée : peau mate
+1F9DA 1F3FF 200D 2640	fée : peau foncée
+1F9DB	vampire
+1F9DB 1F3FB	vampire : peau claire
+1F9DB 1F3FC	vampire : peau moyennement claire
+1F9DB 1F3FD	vampire : peau légèrement mate
+1F9DB 1F3FE	vampire : peau mate
+1F9DB 1F3FF	vampire : peau foncée
+1F9DB 200D 2642	vampire homme
+1F9DB 1F3FB 200D 2642	vampire homme : peau claire
+1F9DB 1F3FC 200D 2642	vampire homme : peau moyennement claire
+1F9DB 1F3FD 200D 2642	vampire homme : peau légèrement mate
+1F9DB 1F3FE 200D 2642	vampire homme : peau mate
+1F9DB 1F3FF 200D 2642	vampire homme : peau foncée
+1F9DB 200D 2640	vampire femme
+1F9DB 1F3FB 200D 2640	vampire femme : peau claire
+1F9DB 1F3FC 200D 2640	vampire femme : peau moyennement claire
+1F9DB 1F3FD 200D 2640	vampire femme : peau légèrement mate
+1F9DB 1F3FE 200D 2640	vampire femme : peau mate
+1F9DB 1F3FF 200D 2640	vampire femme : peau foncée
+1F9DC	créature aquatique
+1F9DC 1F3FB	créature aquatique : peau claire
+1F9DC 1F3FC	créature aquatique : peau moyennement claire
+1F9DC 1F3FD	créature aquatique : peau légèrement mate
+1F9DC 1F3FE	créature aquatique : peau mate
+1F9DC 1F3FF	créature aquatique : peau foncée
+1F9DC 200D 2642	triton
+1F9DC 1F3FB 200D 2642	triton : peau claire
+1F9DC 1F3FC 200D 2642	triton : peau moyennement claire
+1F9DC 1F3FD 200D 2642	triton : peau légèrement mate
+1F9DC 1F3FE 200D 2642	triton : peau mate
+1F9DC 1F3FF 200D 2642	triton : peau foncée
+1F9DC 200D 2640	sirène
+1F9DC 1F3FB 200D 2640	sirène : peau claire
+1F9DC 1F3FC 200D 2640	sirène : peau moyennement claire
+1F9DC 1F3FD 200D 2640	sirène : peau légèrement mate
+1F9DC 1F3FE 200D 2640	sirène : peau mate
+1F9DC 1F3FF 200D 2640	sirène : peau foncée
+1F9DD	elfe
+1F9DD 1F3FB	elfe : peau claire
+1F9DD 1F3FC	elfe : peau moyennement claire
+1F9DD 1F3FD	elfe : peau légèrement mate
+1F9DD 1F3FE	elfe : peau mate
+1F9DD 1F3FF	elfe : peau foncée
+1F9DD 200D 2642	elfe homme
+1F9DD 1F3FB 200D 2642	elfe homme : peau claire
+1F9DD 1F3FC 200D 2642	elfe homme : peau moyennement claire
+1F9DD 1F3FD 200D 2642	elfe homme : peau légèrement mate
+1F9DD 1F3FE 200D 2642	elfe homme : peau mate
+1F9DD 1F3FF 200D 2642	elfe homme : peau foncée
+1F9DD 200D 2640	elfe femme
+1F9DD 1F3FB 200D 2640	elfe femme : peau claire
+1F9DD 1F3FC 200D 2640	elfe femme : peau moyennement claire
+1F9DD 1F3FD 200D 2640	elfe femme : peau légèrement mate
+1F9DD 1F3FE 200D 2640	elfe femme : peau mate
+1F9DD 1F3FF 200D 2640	elfe femme : peau foncée
+1F9DE	génie
+1F9DE 200D 2642	génie homme
+1F9DE 200D 2640	génie femme
+1F9DF	zombie
+1F9DF 200D 2642	zombie homme
+1F9DF 200D 2640	zombie femme
+1F9CC	troll
+1FAC8	créature velue
+1F486	personne qui se fait masser
+1F486 1F3FB	personne qui se fait masser : peau claire
+1F486 1F3FC	personne qui se fait masser : peau moyennement claire
+1F486 1F3FD	personne qui se fait masser : peau légèrement mate
+1F486 1F3FE	personne qui se fait masser : peau mate
+1F486 1F3FF	personne qui se fait masser : peau foncée
+1F486 200D 2642	homme qui se fait masser
+1F486 1F3FB 200D 2642	homme qui se fait masser : peau claire
+1F486 1F3FC 200D 2642	homme qui se fait masser : peau moyennement claire
+1F486 1F3FD 200D 2642	homme qui se fait masser : peau légèrement mate
+1F486 1F3FE 200D 2642	homme qui se fait masser : peau mate
+1F486 1F3FF 200D 2642	homme qui se fait masser : peau foncée
+1F486 200D 2640	femme qui se fait masser
+1F486 1F3FB 200D 2640	femme qui se fait masser : peau claire
+1F486 1F3FC 200D 2640	femme qui se fait masser : peau moyennement claire
+1F486 1F3FD 200D 2640	femme qui se fait masser : peau légèrement mate
+1F486 1F3FE 200D 2640	femme qui se fait masser : peau mate
+1F486 1F3FF 200D 2640	femme qui se fait masser : peau foncée
+1F487	personne qui se fait couper les cheveux
+1F487 1F3FB	personne qui se fait couper les cheveux : peau claire
+1F487 1F3FC	personne qui se fait couper les cheveux : peau moyennement claire
+1F487 1F3FD	personne qui se fait couper les cheveux : peau légèrement mate
+1F487 1F3FE	personne qui se fait couper les cheveux : peau mate
+1F487 1F3FF	personne qui se fait couper les cheveux : peau foncée
+1F487 200D 2642	homme qui se fait couper les cheveux
+1F487 1F3FB 200D 2642	homme qui se fait couper les cheveux : peau claire
+1F487 1F3FC 200D 2642	homme qui se fait couper les cheveux : peau moyennement claire
+1F487 1F3FD 200D 2642	homme qui se fait couper les cheveux : peau légèrement mate
+1F487 1F3FE 200D 2642	homme qui se fait couper les cheveux : peau mate
+1F487 1F3FF 200D 2642	homme qui se fait couper les cheveux : peau foncée
+1F487 200D 2640	femme qui se fait couper les cheveux
+1F487 1F3FB 200D 2640	femme qui se fait couper les cheveux : peau claire
+1F487 1F3FC 200D 2640	femme qui se fait couper les cheveux : peau moyennement claire
+1F487 1F3FD 200D 2640	femme qui se fait couper les cheveux : peau légèrement mate
+1F487 1F3FE 200D 2640	femme qui se fait couper les cheveux : peau mate
+1F487 1F3FF 200D 2640	femme qui se fait couper les cheveux : peau foncée
+1F6B6	personne qui marche
+1F6B6 1F3FB	personne qui marche : peau claire
+1F6B6 1F3FC	personne qui marche : peau moyennement claire
+1F6B6 1F3FD	personne qui marche : peau légèrement mate
+1F6B6 1F3FE	personne qui marche : peau mate
+1F6B6 1F3FF	personne qui marche : peau foncée
+1F6B6 200D 2642	homme qui marche
+1F6B6 1F3FB 200D 2642	homme qui marche : peau claire
+1F6B6 1F3FC 200D 2642	homme qui marche : peau moyennement claire
+1F6B6 1F3FD 200D 2642	homme qui marche : peau légèrement mate
+1F6B6 1F3FE 200D 2642	homme qui marche : peau mate
+1F6B6 1F3FF 200D 2642	homme qui marche : peau foncée
+1F6B6 200D 2640	femme qui marche
+1F6B6 1F3FB 200D 2640	femme qui marche : peau claire
+1F6B6 1F3FC 200D 2640	femme qui marche : peau moyennement claire
+1F6B6 1F3FD 200D 2640	femme qui marche : peau légèrement mate
+1F6B6 1F3FE 200D 2640	femme qui marche : peau mate
+1F6B6 1F3FF 200D 2640	femme qui marche : peau foncée
+1F6B6 200D 27A1	personne qui marche : vers la droite
+1F6B6 1F3FB 200D 27A1	personne qui marche : peau claire et vers la droite
+1F6B6 1F3FC 200D 27A1	personne qui marche : peau moyennement claire et vers la droite
+1F6B6 1F3FD 200D 27A1	personne qui marche : peau légèrement mate et vers la droite
+1F6B6 1F3FE 200D 27A1	personne qui marche : peau mate et vers la droite
+1F6B6 1F3FF 200D 27A1	personne qui marche : peau foncée et vers la droite
+1F6B6 200D 2640 200D 27A1	femme qui marche : vers la droite
+1F6B6 1F3FB 200D 2640 200D 27A1	femme qui marche : peau claire et vers la droite
+1F6B6 1F3FC 200D 2640 200D 27A1	femme qui marche : peau moyennement claire et vers la droite
+1F6B6 1F3FD 200D 2640 200D 27A1	femme qui marche : peau légèrement mate et vers la droite
+1F6B6 1F3FE 200D 2640 200D 27A1	femme qui marche : peau mate et vers la droite
+1F6B6 1F3FF 200D 2640 200D 27A1	femme qui marche : peau foncée et vers la droite
+1F6B6 200D 2642 200D 27A1	homme qui marche : vers la droite
+1F6B6 1F3FB 200D 2642 200D 27A1	homme qui marche : peau claire et vers la droite
+1F6B6 1F3FC 200D 2642 200D 27A1	homme qui marche : peau moyennement claire et vers la droite
+1F6B6 1F3FD 200D 2642 200D 27A1	homme qui marche : peau légèrement mate et vers la droite
+1F6B6 1F3FE 200D 2642 200D 27A1	homme qui marche : peau mate et vers la droite
+1F6B6 1F3FF 200D 2642 200D 27A1	homme qui marche : peau foncée et vers la droite
+1F9CD	personne debout
+1F9CD 1F3FB	personne debout : peau claire
+1F9CD 1F3FC	personne debout : peau moyennement claire
+1F9CD 1F3FD	personne debout : peau légèrement mate
+1F9CD 1F3FE	personne debout : peau mate
+1F9CD 1F3FF	personne debout : peau foncée
+1F9CD 200D 2642	homme debout
+1F9CD 1F3FB 200D 2642	homme debout : peau claire
+1F9CD 1F3FC 200D 2642	homme debout : peau moyennement claire
+1F9CD 1F3FD 200D 2642	homme debout : peau légèrement mate
+1F9CD 1F3FE 200D 2642	homme debout : peau mate
+1F9CD 1F3FF 200D 2642	homme debout : peau foncée
+1F9CD 200D 2640	femme debout
+1F9CD 1F3FB 200D 2640	femme debout : peau claire
+1F9CD 1F3FC 200D 2640	femme debout : peau moyennement claire
+1F9CD 1F3FD 200D 2640	femme debout : peau légèrement mate
+1F9CD 1F3FE 200D 2640	femme debout : peau mate
+1F9CD 1F3FF 200D 2640	femme debout : peau foncée
+1F9CE	personne à genoux
+1F9CE 1F3FB	personne à genoux : peau claire
+1F9CE 1F3FC	personne à genoux : peau moyennement claire
+1F9CE 1F3FD	personne à genoux : peau légèrement mate
+1F9CE 1F3FE	personne à genoux : peau mate
+1F9CE 1F3FF	personne à genoux : peau foncée
+1F9CE 200D 2642	homme à genoux
+1F9CE 1F3FB 200D 2642	homme à genoux : peau claire
+1F9CE 1F3FC 200D 2642	homme à genoux : peau moyennement claire
+1F9CE 1F3FD 200D 2642	homme à genoux : peau légèrement mate
+1F9CE 1F3FE 200D 2642	homme à genoux : peau mate
+1F9CE 1F3FF 200D 2642	homme à genoux : peau foncée
+1F9CE 200D 2640	femme à genoux
+1F9CE 1F3FB 200D 2640	femme à genoux : peau claire
+1F9CE 1F3FC 200D 2640	femme à genoux : peau moyennement claire
+1F9CE 1F3FD 200D 2640	femme à genoux : peau légèrement mate
+1F9CE 1F3FE 200D 2640	femme à genoux : peau mate
+1F9CE 1F3FF 200D 2640	femme à genoux : peau foncée
+1F9CE 200D 27A1	personne à genoux : vers la droite
+1F9CE 1F3FB 200D 27A1	personne à genoux : peau claire et vers la droite
+1F9CE 1F3FC 200D 27A1	personne à genoux : peau moyennement claire et vers la droite
+1F9CE 1F3FD 200D 27A1	personne à genoux : peau légèrement mate et vers la droite
+1F9CE 1F3FE 200D 27A1	personne à genoux : peau mate et vers la droite
+1F9CE 1F3FF 200D 27A1	personne à genoux : peau foncée et vers la droite
+1F9CE 200D 2640 200D 27A1	femme à genoux : vers la droite
+1F9CE 1F3FB 200D 2640 200D 27A1	femme à genoux : peau claire et vers la droite
+1F9CE 1F3FC 200D 2640 200D 27A1	femme à genoux : peau moyennement claire et vers la droite
+1F9CE 1F3FD 200D 2640 200D 27A1	femme à genoux : peau légèrement mate et vers la droite
+1F9CE 1F3FE 200D 2640 200D 27A1	femme à genoux : peau mate et vers la droite
+1F9CE 1F3FF 200D 2640 200D 27A1	femme à genoux : peau foncée et vers la droite
+1F9CE 200D 2642 200D 27A1	homme à genoux : vers la droite
+1F9CE 1F3FB 200D 2642 200D 27A1	homme à genoux : peau claire et vers la droite
+1F9CE 1F3FC 200D 2642 200D 27A1	homme à genoux : peau moyennement claire et vers la droite
+1F9CE 1F3FD 200D 2642 200D 27A1	homme à genoux : peau légèrement mate et vers la droite
+1F9CE 1F3FE 200D 2642 200D 27A1	homme à genoux : peau mate et vers la droite
+1F9CE 1F3FF 200D 2642 200D 27A1	homme à genoux : peau foncée et vers la droite
+1F9D1 200D 1F9AF	personne avec une canne blanche
+1F9D1 1F3FB 200D 1F9AF	personne avec une canne blanche : peau claire
+1F9D1 1F3FC 200D 1F9AF	personne avec une canne blanche : peau moyennement claire
+1F9D1 1F3FD 200D 1F9AF	personne avec une canne blanche : peau légèrement mate
+1F9D1 1F3FE 200D 1F9AF	personne avec une canne blanche : peau mate
+1F9D1 1F3FF 200D 1F9AF	personne avec une canne blanche : peau foncée
+1F9D1 200D 1F9AF 200D 27A1	personne avec une canne blanche : vers la droite
+1F9D1 1F3FB 200D 1F9AF 200D 27A1	personne avec une canne blanche : peau claire et vers la droite
+1F9D1 1F3FC 200D 1F9AF 200D 27A1	personne avec une canne blanche : peau moyennement claire et vers la droite
+1F9D1 1F3FD 200D 1F9AF 200D 27A1	personne avec une canne blanche : peau légèrement mate et vers la droite
+1F9D1 1F3FE 200D 1F9AF 200D 27A1	personne avec une canne blanche : peau mate et vers la droite
+1F9D1 1F3FF 200D 1F9AF 200D 27A1	personne avec une canne blanche : peau foncée et vers la droite
+1F468 200D 1F9AF	homme avec canne blanche
+1F468 1F3FB 200D 1F9AF	homme avec canne blanche : peau claire
+1F468 1F3FC 200D 1F9AF	homme avec canne blanche : peau moyennement claire
+1F468 1F3FD 200D 1F9AF	homme avec canne blanche : peau légèrement mate
+1F468 1F3FE 200D 1F9AF	homme avec canne blanche : peau mate
+1F468 1F3FF 200D 1F9AF	homme avec canne blanche : peau foncée
+1F468 200D 1F9AF 200D 27A1	homme avec canne blanche : vers la droite
+1F468 1F3FB 200D 1F9AF 200D 27A1	homme avec canne blanche : peau claire et vers la droite
+1F468 1F3FC 200D 1F9AF 200D 27A1	homme avec canne blanche : peau moyennement claire et vers la droite
+1F468 1F3FD 200D 1F9AF 200D 27A1	homme avec canne blanche : peau légèrement mate et vers la droite
+1F468 1F3FE 200D 1F9AF 200D 27A1	homme avec canne blanche : peau mate et vers la droite
+1F468 1F3FF 200D 1F9AF 200D 27A1	homme avec canne blanche : peau foncée et vers la droite
+1F469 200D 1F9AF	femme avec canne blanche
+1F469 1F3FB 200D 1F9AF	femme avec canne blanche : peau claire
+1F469 1F3FC 200D 1F9AF	femme avec canne blanche : peau moyennement claire
+1F469 1F3FD 200D 1F9AF	femme avec canne blanche : peau légèrement mate
+1F469 1F3FE 200D 1F9AF	femme avec canne blanche : peau mate
+1F469 1F3FF 200D 1F9AF	femme avec canne blanche : peau foncée
+1F469 200D 1F9AF 200D 27A1	femme avec canne blanche : vers la droite
+1F469 1F3FB 200D 1F9AF 200D 27A1	femme avec canne blanche : peau claire et vers la droite
+1F469 1F3FC 200D 1F9AF 200D 27A1	femme avec canne blanche : peau moyennement claire et vers la droite
+1F469 1F3FD 200D 1F9AF 200D 27A1	femme avec canne blanche : peau légèrement mate et vers la droite
+1F469 1F3FE 200D 1F9AF 200D 27A1	femme avec canne blanche : peau mate et vers la droite
+1F469 1F3FF 200D 1F9AF 200D 27A1	femme avec canne blanche : peau foncée et vers la droite
+1F9D1 200D 1F9BC	personne en fauteuil motorisé
+1F9D1 1F3FB 200D 1F9BC	personne en fauteuil motorisé : peau claire
+1F9D1 1F3FC 200D 1F9BC	personne en fauteuil motorisé : peau moyennement claire
+1F9D1 1F3FD 200D 1F9BC	personne en fauteuil motorisé : peau légèrement mate
+1F9D1 1F3FE 200D 1F9BC	personne en fauteuil motorisé : peau mate
+1F9D1 1F3FF 200D 1F9BC	personne en fauteuil motorisé : peau foncée
+1F9D1 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : vers la droite
+1F9D1 1F3FB 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : peau claire et vers la droite
+1F9D1 1F3FC 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : peau moyennement claire et vers la droite
+1F9D1 1F3FD 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : peau légèrement mate et vers la droite
+1F9D1 1F3FE 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : peau mate et vers la droite
+1F9D1 1F3FF 200D 1F9BC 200D 27A1	personne en fauteuil motorisé : peau foncée et vers la droite
+1F468 200D 1F9BC	homme en fauteuil motorisé
+1F468 1F3FB 200D 1F9BC	homme en fauteuil motorisé : peau claire
+1F468 1F3FC 200D 1F9BC	homme en fauteuil motorisé : peau moyennement claire
+1F468 1F3FD 200D 1F9BC	homme en fauteuil motorisé : peau légèrement mate
+1F468 1F3FE 200D 1F9BC	homme en fauteuil motorisé : peau mate
+1F468 1F3FF 200D 1F9BC	homme en fauteuil motorisé : peau foncée
+1F468 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : vers la droite
+1F468 1F3FB 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : peau claire et vers la droite
+1F468 1F3FC 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : peau moyennement claire et vers la droite
+1F468 1F3FD 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : peau légèrement mate et vers la droite
+1F468 1F3FE 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : peau mate et vers la droite
+1F468 1F3FF 200D 1F9BC 200D 27A1	homme en fauteuil motorisé : peau foncée et vers la droite
+1F469 200D 1F9BC	femme en fauteuil motorisé
+1F469 1F3FB 200D 1F9BC	femme en fauteuil motorisé : peau claire
+1F469 1F3FC 200D 1F9BC	femme en fauteuil motorisé : peau moyennement claire
+1F469 1F3FD 200D 1F9BC	femme en fauteuil motorisé : peau légèrement mate
+1F469 1F3FE 200D 1F9BC	femme en fauteuil motorisé : peau mate
+1F469 1F3FF 200D 1F9BC	femme en fauteuil motorisé : peau foncée
+1F469 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : vers la droite
+1F469 1F3FB 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : peau claire et vers la droite
+1F469 1F3FC 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : peau moyennement claire et vers la droite
+1F469 1F3FD 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : peau légèrement mate et vers la droite
+1F469 1F3FE 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : peau mate et vers la droite
+1F469 1F3FF 200D 1F9BC 200D 27A1	femme en fauteuil motorisé : peau foncée et vers la droite
+1F9D1 200D 1F9BD	personne en fauteuil roulant manuel
+1F9D1 1F3FB 200D 1F9BD	personne en fauteuil roulant manuel : peau claire
+1F9D1 1F3FC 200D 1F9BD	personne en fauteuil roulant manuel : peau moyennement claire
+1F9D1 1F3FD 200D 1F9BD	personne en fauteuil roulant manuel : peau légèrement mate
+1F9D1 1F3FE 200D 1F9BD	personne en fauteuil roulant manuel : peau mate
+1F9D1 1F3FF 200D 1F9BD	personne en fauteuil roulant manuel : peau foncée
+1F9D1 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : vers la droite
+1F9D1 1F3FB 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : peau claire et vers la droite
+1F9D1 1F3FC 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : peau moyennement claire et vers la droite
+1F9D1 1F3FD 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : peau légèrement mate et vers la droite
+1F9D1 1F3FE 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : peau mate et vers la droite
+1F9D1 1F3FF 200D 1F9BD 200D 27A1	personne en fauteuil roulant manuel : peau foncée et vers la droite
+1F468 200D 1F9BD	homme en fauteuil roulant manuel
+1F468 1F3FB 200D 1F9BD	homme en fauteuil roulant manuel : peau claire
+1F468 1F3FC 200D 1F9BD	homme en fauteuil roulant manuel : peau moyennement claire
+1F468 1F3FD 200D 1F9BD	homme en fauteuil roulant manuel : peau légèrement mate
+1F468 1F3FE 200D 1F9BD	homme en fauteuil roulant manuel : peau mate
+1F468 1F3FF 200D 1F9BD	homme en fauteuil roulant manuel : peau foncée
+1F468 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : vers la droite
+1F468 1F3FB 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : peau claire et vers la droite
+1F468 1F3FC 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : peau moyennement claire et vers la droite
+1F468 1F3FD 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : peau légèrement mate et vers la droite
+1F468 1F3FE 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : peau mate et vers la droite
+1F468 1F3FF 200D 1F9BD 200D 27A1	homme en fauteuil roulant manuel : peau foncée et vers la droite
+1F469 200D 1F9BD	femme en fauteuil roulant manuel
+1F469 1F3FB 200D 1F9BD	femme en fauteuil roulant manuel : peau claire
+1F469 1F3FC 200D 1F9BD	femme en fauteuil roulant manuel : peau moyennement claire
+1F469 1F3FD 200D 1F9BD	femme en fauteuil roulant manuel : peau légèrement mate
+1F469 1F3FE 200D 1F9BD	femme en fauteuil roulant manuel : peau mate
+1F469 1F3FF 200D 1F9BD	femme en fauteuil roulant manuel : peau foncée
+1F469 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : vers la droite
+1F469 1F3FB 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : peau claire et vers la droite
+1F469 1F3FC 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : peau moyennement claire et vers la droite
+1F469 1F3FD 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : peau légèrement mate et vers la droite
+1F469 1F3FE 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : peau mate et vers la droite
+1F469 1F3FF 200D 1F9BD 200D 27A1	femme en fauteuil roulant manuel : peau foncée et vers la droite
+1F3C3	personne qui court
+1F3C3 1F3FB	personne qui court : peau claire
+1F3C3 1F3FC	personne qui court : peau moyennement claire
+1F3C3 1F3FD	personne qui court : peau légèrement mate
+1F3C3 1F3FE	personne qui court : peau mate
+1F3C3 1F3FF	personne qui court : peau foncée
+1F3C3 200D 2642	homme qui court
+1F3C3 1F3FB 200D 2642	homme qui court : peau claire
+1F3C3 1F3FC 200D 2642	homme qui court : peau moyennement claire
+1F3C3 1F3FD 200D 2642	homme qui court : peau légèrement mate
+1F3C3 1F3FE 200D 2642	homme qui court : peau mate
+1F3C3 1F3FF 200D 2642	homme qui court : peau foncée
+1F3C3 200D 2640	femme qui court
+1F3C3 1F3FB 200D 2640	femme qui court : peau claire
+1F3C3 1F3FC 200D 2640	femme qui court : peau moyennement claire
+1F3C3 1F3FD 200D 2640	femme qui court : peau légèrement mate
+1F3C3 1F3FE 200D 2640	femme qui court : peau mate
+1F3C3 1F3FF 200D 2640	femme qui court : peau foncée
+1F3C3 200D 27A1	personne qui court : vers la droite
+1F3C3 1F3FB 200D 27A1	personne qui court : peau claire et vers la droite
+1F3C3 1F3FC 200D 27A1	personne qui court : peau moyennement claire et vers la droite
+1F3C3 1F3FD 200D 27A1	personne qui court : peau légèrement mate et vers la droite
+1F3C3 1F3FE 200D 27A1	personne qui court : peau mate et vers la droite
+1F3C3 1F3FF 200D 27A1	personne qui court : peau foncée et vers la droite
+1F3C3 200D 2640 200D 27A1	femme qui court : vers la droite
+1F3C3 1F3FB 200D 2640 200D 27A1	femme qui court : peau claire et vers la droite
+1F3C3 1F3FC 200D 2640 200D 27A1	femme qui court : peau moyennement claire et vers la droite
+1F3C3 1F3FD 200D 2640 200D 27A1	femme qui court : peau légèrement mate et vers la droite
+1F3C3 1F3FE 200D 2640 200D 27A1	femme qui court : peau mate et vers la droite
+1F3C3 1F3FF 200D 2640 200D 27A1	femme qui court : peau foncée et vers la droite
+1F3C3 200D 2642 200D 27A1	homme qui court : vers la droite
+1F3C3 1F3FB 200D 2642 200D 27A1	homme qui court : peau claire et vers la droite
+1F3C3 1F3FC 200D 2642 200D 27A1	homme qui court : peau moyennement claire et vers la droite
+1F3C3 1F3FD 200D 2642 200D 27A1	homme qui court : peau légèrement mate et vers la droite
+1F3C3 1F3FE 200D 2642 200D 27A1	homme qui court : peau mate et vers la droite
+1F3C3 1F3FF 200D 2642 200D 27A1	homme qui court : peau foncée et vers la droite
+1F9D1 200D 1FA70	danseuse de ballet
+1F9D1 1F3FB 200D 1FA70	danseuse de ballet : peau claire
+1F9D1 1F3FC 200D 1FA70	danseuse de ballet : peau moyennement claire
+1F9D1 1F3FD 200D 1FA70	danseuse de ballet : peau légèrement mate
+1F9D1 1F3FE 200D 1FA70	danseuse de ballet : peau mate
+1F9D1 1F3FF 200D 1FA70	danseuse de ballet : peau foncée
+1F483	danseuse
+1F483 1F3FB	danseuse : peau claire
+1F483 1F3FC	danseuse : peau moyennement claire
+1F483 1F3FD	danseuse : peau légèrement mate
+1F483 1F3FE	danseuse : peau mate
+1F483 1F3FF	danseuse : peau foncée
+1F57A	danseur
+1F57A 1F3FB	danseur : peau claire
+1F57A 1F3FC	danseur : peau moyennement claire
+1F57A 1F3FD	danseur : peau légèrement mate
+1F57A 1F3FE	danseur : peau mate
+1F57A 1F3FF	danseur : peau foncée
+1F574	homme d’affaires en lévitation
+1F574 1F3FB	homme d’affaires en lévitation : peau claire
+1F574 1F3FC	homme d’affaires en lévitation : peau moyennement claire
+1F574 1F3FD	homme d’affaires en lévitation : peau légèrement mate
+1F574 1F3FE	homme d’affaires en lévitation : peau mate
+1F574 1F3FF	homme d’affaires en lévitation : peau foncée
+1F46F	personnes avec des oreilles de lapin
+1F46F 1F3FB	personnes avec des oreilles de lapin : peau claire
+1F46F 1F3FC	personnes avec des oreilles de lapin : peau moyennement claire
+1F46F 1F3FD	personnes avec des oreilles de lapin : peau légèrement mate
+1F46F 1F3FE	personnes avec des oreilles de lapin : peau mate
+1F46F 1F3FF	personnes avec des oreilles de lapin : peau foncée
+1F46F 200D 2642	hommes avec des oreilles de lapin
+1F46F 1F3FB 200D 2642	hommes avec des oreilles de lapin : peau claire
+1F46F 1F3FC 200D 2642	hommes avec des oreilles de lapin : peau moyennement claire
+1F46F 1F3FD 200D 2642	hommes avec des oreilles de lapin : peau légèrement mate
+1F46F 1F3FE 200D 2642	hommes avec des oreilles de lapin : peau mate
+1F46F 1F3FF 200D 2642	hommes avec des oreilles de lapin : peau foncée
+1F46F 200D 2640	femmes avec des oreilles de lapin
+1F46F 1F3FB 200D 2640	femmes avec des oreilles de lapin : peau claire
+1F46F 1F3FC 200D 2640	femmes avec des oreilles de lapin : peau moyennement claire
+1F46F 1F3FD 200D 2640	femmes avec des oreilles de lapin : peau légèrement mate
+1F46F 1F3FE 200D 2640	femmes avec des oreilles de lapin : peau mate
+1F46F 1F3FF 200D 2640	femmes avec des oreilles de lapin : peau foncée
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FC	personnes avec des oreilles de lapin : peau claire et peau moyennement claire
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FD	personnes avec des oreilles de lapin : peau claire et peau légèrement mate
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FE	personnes avec des oreilles de lapin : peau claire et peau mate
+1F9D1 1F3FB 200D 1F430 200D 1F9D1 1F3FF	personnes avec des oreilles de lapin : peau claire et peau foncée
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FB	personnes avec des oreilles de lapin : peau moyennement claire et peau claire
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FD	personnes avec des oreilles de lapin : peau moyennement claire et peau légèrement mate
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FE	personnes avec des oreilles de lapin : peau moyennement claire et peau mate
+1F9D1 1F3FC 200D 1F430 200D 1F9D1 1F3FF	personnes avec des oreilles de lapin : peau moyennement claire et peau foncée
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FB	personnes avec des oreilles de lapin : peau légèrement mate et peau claire
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FC	personnes avec des oreilles de lapin : peau légèrement mate et peau moyennement claire
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FE	personnes avec des oreilles de lapin : peau légèrement mate et peau mate
+1F9D1 1F3FD 200D 1F430 200D 1F9D1 1F3FF	personnes avec des oreilles de lapin : peau légèrement mate et peau foncée
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FB	personnes avec des oreilles de lapin : peau mate et peau claire
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FC	personnes avec des oreilles de lapin : peau mate et peau moyennement claire
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FD	personnes avec des oreilles de lapin : peau mate et peau légèrement mate
+1F9D1 1F3FE 200D 1F430 200D 1F9D1 1F3FF	personnes avec des oreilles de lapin : peau mate et peau foncée
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FB	personnes avec des oreilles de lapin : peau foncée et peau claire
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FC	personnes avec des oreilles de lapin : peau foncée et peau moyennement claire
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FD	personnes avec des oreilles de lapin : peau foncée et peau légèrement mate
+1F9D1 1F3FF 200D 1F430 200D 1F9D1 1F3FE	personnes avec des oreilles de lapin : peau foncée et peau mate
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FC	hommes avec des oreilles de lapin : peau claire et peau moyennement claire
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FD	hommes avec des oreilles de lapin : peau claire et peau légèrement mate
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FE	hommes avec des oreilles de lapin : peau claire et peau mate
+1F468 1F3FB 200D 1F430 200D 1F468 1F3FF	hommes avec des oreilles de lapin : peau claire et peau foncée
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FB	hommes avec des oreilles de lapin : peau moyennement claire et peau claire
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FD	hommes avec des oreilles de lapin : peau moyennement claire et peau légèrement mate
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FE	hommes avec des oreilles de lapin : peau moyennement claire et peau mate
+1F468 1F3FC 200D 1F430 200D 1F468 1F3FF	hommes avec des oreilles de lapin : peau moyennement claire et peau foncée
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FB	hommes avec des oreilles de lapin : peau légèrement mate et peau claire
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FC	hommes avec des oreilles de lapin : peau légèrement mate et peau moyennement claire
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FE	hommes avec des oreilles de lapin : peau légèrement mate et peau mate
+1F468 1F3FD 200D 1F430 200D 1F468 1F3FF	hommes avec des oreilles de lapin : peau légèrement mate et peau foncée
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FB	hommes avec des oreilles de lapin : peau mate et peau claire
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FC	hommes avec des oreilles de lapin : peau mate et peau moyennement claire
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FD	hommes avec des oreilles de lapin : peau mate et peau légèrement mate
+1F468 1F3FE 200D 1F430 200D 1F468 1F3FF	hommes avec des oreilles de lapin : peau mate et peau foncée
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FB	hommes avec des oreilles de lapin : peau foncée et peau claire
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FC	hommes avec des oreilles de lapin : peau foncée et peau moyennement claire
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FD	hommes avec des oreilles de lapin : peau foncée et peau légèrement mate
+1F468 1F3FF 200D 1F430 200D 1F468 1F3FE	hommes avec des oreilles de lapin : peau foncée et peau mate
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FC	femmes avec des oreilles de lapin : peau claire et peau moyennement claire
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FD	femmes avec des oreilles de lapin : peau claire et peau légèrement mate
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FE	femmes avec des oreilles de lapin : peau claire et peau mate
+1F469 1F3FB 200D 1F430 200D 1F469 1F3FF	femmes avec des oreilles de lapin : peau claire et peau foncée
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FB	femmes avec des oreilles de lapin : peau moyennement claire et peau claire
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FD	femmes avec des oreilles de lapin : peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FE	femmes avec des oreilles de lapin : peau moyennement claire et peau mate
+1F469 1F3FC 200D 1F430 200D 1F469 1F3FF	femmes avec des oreilles de lapin : peau moyennement claire et peau foncée
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FB	femmes avec des oreilles de lapin : peau légèrement mate et peau claire
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FC	femmes avec des oreilles de lapin : peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FE	femmes avec des oreilles de lapin : peau légèrement mate et peau mate
+1F469 1F3FD 200D 1F430 200D 1F469 1F3FF	femmes avec des oreilles de lapin : peau légèrement mate et peau foncée
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FB	femmes avec des oreilles de lapin : peau mate et peau claire
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FC	femmes avec des oreilles de lapin : peau mate et peau moyennement claire
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FD	femmes avec des oreilles de lapin : peau mate et peau légèrement mate
+1F469 1F3FE 200D 1F430 200D 1F469 1F3FF	femmes avec des oreilles de lapin : peau mate et peau foncée
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FB	femmes avec des oreilles de lapin : peau foncée et peau claire
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FC	femmes avec des oreilles de lapin : peau foncée et peau moyennement claire
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FD	femmes avec des oreilles de lapin : peau foncée et peau légèrement mate
+1F469 1F3FF 200D 1F430 200D 1F469 1F3FE	femmes avec des oreilles de lapin : peau foncée et peau mate
+1F9D6	personne au hammam
+1F9D6 1F3FB	personne au hammam : peau claire
+1F9D6 1F3FC	personne au hammam : peau moyennement claire
+1F9D6 1F3FD	personne au hammam : peau légèrement mate
+1F9D6 1F3FE	personne au hammam : peau mate
+1F9D6 1F3FF	personne au hammam : peau foncée
+1F9D6 200D 2642	homme au hammam
+1F9D6 1F3FB 200D 2642	homme au hammam : peau claire
+1F9D6 1F3FC 200D 2642	homme au hammam : peau moyennement claire
+1F9D6 1F3FD 200D 2642	homme au hammam : peau légèrement mate
+1F9D6 1F3FE 200D 2642	homme au hammam : peau mate
+1F9D6 1F3FF 200D 2642	homme au hammam : peau foncée
+1F9D6 200D 2640	femme au hammam
+1F9D6 1F3FB 200D 2640	femme au hammam : peau claire
+1F9D6 1F3FC 200D 2640	femme au hammam : peau moyennement claire
+1F9D6 1F3FD 200D 2640	femme au hammam : peau légèrement mate
+1F9D6 1F3FE 200D 2640	femme au hammam : peau mate
+1F9D6 1F3FF 200D 2640	femme au hammam : peau foncée
+1F9D7	personne qui grimpe
+1F9D7 1F3FB	personne qui grimpe : peau claire
+1F9D7 1F3FC	personne qui grimpe : peau moyennement claire
+1F9D7 1F3FD	personne qui grimpe : peau légèrement mate
+1F9D7 1F3FE	personne qui grimpe : peau mate
+1F9D7 1F3FF	personne qui grimpe : peau foncée
+1F9D7 200D 2642	homme qui grimpe
+1F9D7 1F3FB 200D 2642	homme qui grimpe : peau claire
+1F9D7 1F3FC 200D 2642	homme qui grimpe : peau moyennement claire
+1F9D7 1F3FD 200D 2642	homme qui grimpe : peau légèrement mate
+1F9D7 1F3FE 200D 2642	homme qui grimpe : peau mate
+1F9D7 1F3FF 200D 2642	homme qui grimpe : peau foncée
+1F9D7 200D 2640	femme qui grimpe
+1F9D7 1F3FB 200D 2640	femme qui grimpe : peau claire
+1F9D7 1F3FC 200D 2640	femme qui grimpe : peau moyennement claire
+1F9D7 1F3FD 200D 2640	femme qui grimpe : peau légèrement mate
+1F9D7 1F3FE 200D 2640	femme qui grimpe : peau mate
+1F9D7 1F3FF 200D 2640	femme qui grimpe : peau foncée
+1F93A	escrimeur
+1F3C7	course hippique
+1F3C7 1F3FB	course hippique : peau claire
+1F3C7 1F3FC	course hippique : peau moyennement claire
+1F3C7 1F3FD	course hippique : peau légèrement mate
+1F3C7 1F3FE	course hippique : peau mate
+1F3C7 1F3FF	course hippique : peau foncée
+26F7	skieur
+1F3C2	snowboardeur
+1F3C2 1F3FB	snowboardeur : peau claire
+1F3C2 1F3FC	snowboardeur : peau moyennement claire
+1F3C2 1F3FD	snowboardeur : peau légèrement mate
+1F3C2 1F3FE	snowboardeur : peau mate
+1F3C2 1F3FF	snowboardeur : peau foncée
+1F3CC	joueur de golf
+1F3CC 1F3FB	joueur de golf : peau claire
+1F3CC 1F3FC	joueur de golf : peau moyennement claire
+1F3CC 1F3FD	joueur de golf : peau légèrement mate
+1F3CC 1F3FE	joueur de golf : peau mate
+1F3CC 1F3FF	joueur de golf : peau foncée
+1F3CC 200D 2642	golfeur
+1F3CC 1F3FB 200D 2642	golfeur : peau claire
+1F3CC 1F3FC 200D 2642	golfeur : peau moyennement claire
+1F3CC 1F3FD 200D 2642	golfeur : peau légèrement mate
+1F3CC 1F3FE 200D 2642	golfeur : peau mate
+1F3CC 1F3FF 200D 2642	golfeur : peau foncée
+1F3CC 200D 2640	golfeuse
+1F3CC 1F3FB 200D 2640	golfeuse : peau claire
+1F3CC 1F3FC 200D 2640	golfeuse : peau moyennement claire
+1F3CC 1F3FD 200D 2640	golfeuse : peau légèrement mate
+1F3CC 1F3FE 200D 2640	golfeuse : peau mate
+1F3CC 1F3FF 200D 2640	golfeuse : peau foncée
+1F3C4	personne faisant du surf
+1F3C4 1F3FB	personne faisant du surf : peau claire
+1F3C4 1F3FC	personne faisant du surf : peau moyennement claire
+1F3C4 1F3FD	personne faisant du surf : peau légèrement mate
+1F3C4 1F3FE	personne faisant du surf : peau mate
+1F3C4 1F3FF	personne faisant du surf : peau foncée
+1F3C4 200D 2642	surfeur
+1F3C4 1F3FB 200D 2642	surfeur : peau claire
+1F3C4 1F3FC 200D 2642	surfeur : peau moyennement claire
+1F3C4 1F3FD 200D 2642	surfeur : peau légèrement mate
+1F3C4 1F3FE 200D 2642	surfeur : peau mate
+1F3C4 1F3FF 200D 2642	surfeur : peau foncée
+1F3C4 200D 2640	surfeuse
+1F3C4 1F3FB 200D 2640	surfeuse : peau claire
+1F3C4 1F3FC 200D 2640	surfeuse : peau moyennement claire
+1F3C4 1F3FD 200D 2640	surfeuse : peau légèrement mate
+1F3C4 1F3FE 200D 2640	surfeuse : peau mate
+1F3C4 1F3FF 200D 2640	surfeuse : peau foncée
+1F6A3	personne ramant dans une barque
+1F6A3 1F3FB	personne ramant dans une barque : peau claire
+1F6A3 1F3FC	personne ramant dans une barque : peau moyennement claire
+1F6A3 1F3FD	personne ramant dans une barque : peau légèrement mate
+1F6A3 1F3FE	personne ramant dans une barque : peau mate
+1F6A3 1F3FF	personne ramant dans une barque : peau foncée
+1F6A3 200D 2642	rameur dans une barque
+1F6A3 1F3FB 200D 2642	rameur dans une barque : peau claire
+1F6A3 1F3FC 200D 2642	rameur dans une barque : peau moyennement claire
+1F6A3 1F3FD 200D 2642	rameur dans une barque : peau légèrement mate
+1F6A3 1F3FE 200D 2642	rameur dans une barque : peau mate
+1F6A3 1F3FF 200D 2642	rameur dans une barque : peau foncée
+1F6A3 200D 2640	rameuse dans une barque
+1F6A3 1F3FB 200D 2640	rameuse dans une barque : peau claire
+1F6A3 1F3FC 200D 2640	rameuse dans une barque : peau moyennement claire
+1F6A3 1F3FD 200D 2640	rameuse dans une barque : peau légèrement mate
+1F6A3 1F3FE 200D 2640	rameuse dans une barque : peau mate
+1F6A3 1F3FF 200D 2640	rameuse dans une barque : peau foncée
+1F3CA	personne nageant
+1F3CA 1F3FB	personne nageant : peau claire
+1F3CA 1F3FC	personne nageant : peau moyennement claire
+1F3CA 1F3FD	personne nageant : peau légèrement mate
+1F3CA 1F3FE	personne nageant : peau mate
+1F3CA 1F3FF	personne nageant : peau foncée
+1F3CA 200D 2642	nageur
+1F3CA 1F3FB 200D 2642	nageur : peau claire
+1F3CA 1F3FC 200D 2642	nageur : peau moyennement claire
+1F3CA 1F3FD 200D 2642	nageur : peau légèrement mate
+1F3CA 1F3FE 200D 2642	nageur : peau mate
+1F3CA 1F3FF 200D 2642	nageur : peau foncée
+1F3CA 200D 2640	nageuse
+1F3CA 1F3FB 200D 2640	nageuse : peau claire
+1F3CA 1F3FC 200D 2640	nageuse : peau moyennement claire
+1F3CA 1F3FD 200D 2640	nageuse : peau légèrement mate
+1F3CA 1F3FE 200D 2640	nageuse : peau mate
+1F3CA 1F3FF 200D 2640	nageuse : peau foncée
+26F9	personne avec ballon
+26F9 1F3FB	personne avec ballon : peau claire
+26F9 1F3FC	personne avec ballon : peau moyennement claire
+26F9 1F3FD	personne avec ballon : peau légèrement mate
+26F9 1F3FE	personne avec ballon : peau mate
+26F9 1F3FF	personne avec ballon : peau foncée
+26F9 200D 2642	homme avec ballon
+26F9 1F3FB 200D 2642	homme avec ballon : peau claire
+26F9 1F3FC 200D 2642	homme avec ballon : peau moyennement claire
+26F9 1F3FD 200D 2642	homme avec ballon : peau légèrement mate
+26F9 1F3FE 200D 2642	homme avec ballon : peau mate
+26F9 1F3FF 200D 2642	homme avec ballon : peau foncée
+26F9 200D 2640	femme avec ballon
+26F9 1F3FB 200D 2640	femme avec ballon : peau claire
+26F9 1F3FC 200D 2640	femme avec ballon : peau moyennement claire
+26F9 1F3FD 200D 2640	femme avec ballon : peau légèrement mate
+26F9 1F3FE 200D 2640	femme avec ballon : peau mate
+26F9 1F3FF 200D 2640	femme avec ballon : peau foncée
+1F3CB	haltérophile
+1F3CB 1F3FB	haltérophile : peau claire
+1F3CB 1F3FC	haltérophile : peau moyennement claire
+1F3CB 1F3FD	haltérophile : peau légèrement mate
+1F3CB 1F3FE	haltérophile : peau mate
+1F3CB 1F3FF	haltérophile : peau foncée
+1F3CB 200D 2642	homme haltérophile
+1F3CB 1F3FB 200D 2642	homme haltérophile : peau claire
+1F3CB 1F3FC 200D 2642	homme haltérophile : peau moyennement claire
+1F3CB 1F3FD 200D 2642	homme haltérophile : peau légèrement mate
+1F3CB 1F3FE 200D 2642	homme haltérophile : peau mate
+1F3CB 1F3FF 200D 2642	homme haltérophile : peau foncée
+1F3CB 200D 2640	femme haltérophile
+1F3CB 1F3FB 200D 2640	femme haltérophile : peau claire
+1F3CB 1F3FC 200D 2640	femme haltérophile : peau moyennement claire
+1F3CB 1F3FD 200D 2640	femme haltérophile : peau légèrement mate
+1F3CB 1F3FE 200D 2640	femme haltérophile : peau mate
+1F3CB 1F3FF 200D 2640	femme haltérophile : peau foncée
+1F6B4	cycliste
+1F6B4 1F3FB	cycliste : peau claire
+1F6B4 1F3FC	cycliste : peau moyennement claire
+1F6B4 1F3FD	cycliste : peau légèrement mate
+1F6B4 1F3FE	cycliste : peau mate
+1F6B4 1F3FF	cycliste : peau foncée
+1F6B4 200D 2642	cycliste homme
+1F6B4 1F3FB 200D 2642	cycliste homme : peau claire
+1F6B4 1F3FC 200D 2642	cycliste homme : peau moyennement claire
+1F6B4 1F3FD 200D 2642	cycliste homme : peau légèrement mate
+1F6B4 1F3FE 200D 2642	cycliste homme : peau mate
+1F6B4 1F3FF 200D 2642	cycliste homme : peau foncée
+1F6B4 200D 2640	cycliste femme
+1F6B4 1F3FB 200D 2640	cycliste femme : peau claire
+1F6B4 1F3FC 200D 2640	cycliste femme : peau moyennement claire
+1F6B4 1F3FD 200D 2640	cycliste femme : peau légèrement mate
+1F6B4 1F3FE 200D 2640	cycliste femme : peau mate
+1F6B4 1F3FF 200D 2640	cycliste femme : peau foncée
+1F6B5	personne en VTT
+1F6B5 1F3FB	personne en VTT : peau claire
+1F6B5 1F3FC	personne en VTT : peau moyennement claire
+1F6B5 1F3FD	personne en VTT : peau légèrement mate
+1F6B5 1F3FE	personne en VTT : peau mate
+1F6B5 1F3FF	personne en VTT : peau foncée
+1F6B5 200D 2642	homme en VTT
+1F6B5 1F3FB 200D 2642	homme en VTT : peau claire
+1F6B5 1F3FC 200D 2642	homme en VTT : peau moyennement claire
+1F6B5 1F3FD 200D 2642	homme en VTT : peau légèrement mate
+1F6B5 1F3FE 200D 2642	homme en VTT : peau mate
+1F6B5 1F3FF 200D 2642	homme en VTT : peau foncée
+1F6B5 200D 2640	femme en VTT
+1F6B5 1F3FB 200D 2640	femme en VTT : peau claire
+1F6B5 1F3FC 200D 2640	femme en VTT : peau moyennement claire
+1F6B5 1F3FD 200D 2640	femme en VTT : peau légèrement mate
+1F6B5 1F3FE 200D 2640	femme en VTT : peau mate
+1F6B5 1F3FF 200D 2640	femme en VTT : peau foncée
+1F938	personne faisant la roue
+1F938 1F3FB	personne faisant la roue : peau claire
+1F938 1F3FC	personne faisant la roue : peau moyennement claire
+1F938 1F3FD	personne faisant la roue : peau légèrement mate
+1F938 1F3FE	personne faisant la roue : peau mate
+1F938 1F3FF	personne faisant la roue : peau foncée
+1F938 200D 2642	homme faisant la roue
+1F938 1F3FB 200D 2642	homme faisant la roue : peau claire
+1F938 1F3FC 200D 2642	homme faisant la roue : peau moyennement claire
+1F938 1F3FD 200D 2642	homme faisant la roue : peau légèrement mate
+1F938 1F3FE 200D 2642	homme faisant la roue : peau mate
+1F938 1F3FF 200D 2642	homme faisant la roue : peau foncée
+1F938 200D 2640	femme faisant la roue
+1F938 1F3FB 200D 2640	femme faisant la roue : peau claire
+1F938 1F3FC 200D 2640	femme faisant la roue : peau moyennement claire
+1F938 1F3FD 200D 2640	femme faisant la roue : peau légèrement mate
+1F938 1F3FE 200D 2640	femme faisant la roue : peau mate
+1F938 1F3FF 200D 2640	femme faisant la roue : peau foncée
+1F93C	personnes faisant de la lutte
+1F93C 1F3FB	personnes faisant de la lutte : peau claire
+1F93C 1F3FC	personnes faisant de la lutte : peau moyennement claire
+1F93C 1F3FD	personnes faisant de la lutte : peau légèrement mate
+1F93C 1F3FE	personnes faisant de la lutte : peau mate
+1F93C 1F3FF	personnes faisant de la lutte : peau foncée
+1F93C 200D 2642	lutteurs
+1F93C 1F3FB 200D 2642	lutteurs : peau claire
+1F93C 1F3FC 200D 2642	lutteurs : peau moyennement claire
+1F93C 1F3FD 200D 2642	lutteurs : peau légèrement mate
+1F93C 1F3FE 200D 2642	lutteurs : peau mate
+1F93C 1F3FF 200D 2642	lutteurs : peau foncée
+1F93C 200D 2640	lutteuses
+1F93C 1F3FB 200D 2640	lutteuses : peau claire
+1F93C 1F3FC 200D 2640	lutteuses : peau moyennement claire
+1F93C 1F3FD 200D 2640	lutteuses : peau légèrement mate
+1F93C 1F3FE 200D 2640	lutteuses : peau mate
+1F93C 1F3FF 200D 2640	lutteuses : peau foncée
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FC	personnes faisant de la lutte : peau claire et peau moyennement claire
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FD	personnes faisant de la lutte : peau claire et peau légèrement mate
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FE	personnes faisant de la lutte : peau claire et peau mate
+1F9D1 1F3FB 200D 1FAEF 200D 1F9D1 1F3FF	personnes faisant de la lutte : peau claire et peau foncée
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FB	personnes faisant de la lutte : peau moyennement claire et peau claire
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FD	personnes faisant de la lutte : peau moyennement claire et peau légèrement mate
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FE	personnes faisant de la lutte : peau moyennement claire et peau mate
+1F9D1 1F3FC 200D 1FAEF 200D 1F9D1 1F3FF	personnes faisant de la lutte : peau moyennement claire et peau foncée
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FB	personnes faisant de la lutte : peau légèrement mate et peau claire
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FC	personnes faisant de la lutte : peau légèrement mate et peau moyennement claire
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FE	personnes faisant de la lutte : peau légèrement mate et peau mate
+1F9D1 1F3FD 200D 1FAEF 200D 1F9D1 1F3FF	personnes faisant de la lutte : peau légèrement mate et peau foncée
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FB	personnes faisant de la lutte : peau mate et peau claire
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FC	personnes faisant de la lutte : peau mate et peau moyennement claire
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FD	personnes faisant de la lutte : peau mate et peau légèrement mate
+1F9D1 1F3FE 200D 1FAEF 200D 1F9D1 1F3FF	personnes faisant de la lutte : peau mate et peau foncée
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FB	personnes faisant de la lutte : peau foncée et peau claire
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FC	personnes faisant de la lutte : peau foncée et peau moyennement claire
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FD	personnes faisant de la lutte : peau foncée et peau légèrement mate
+1F9D1 1F3FF 200D 1FAEF 200D 1F9D1 1F3FE	personnes faisant de la lutte : peau foncée et peau mate
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FC	lutteurs : peau claire et peau moyennement claire
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FD	lutteurs : peau claire et peau légèrement mate
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FE	lutteurs : peau claire et peau mate
+1F468 1F3FB 200D 1FAEF 200D 1F468 1F3FF	lutteurs : peau claire et peau foncée
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FB	lutteurs : peau moyennement claire et peau claire
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FD	lutteurs : peau moyennement claire et peau légèrement mate
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FE	lutteurs : peau moyennement claire et peau mate
+1F468 1F3FC 200D 1FAEF 200D 1F468 1F3FF	lutteurs : peau moyennement claire et peau foncée
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FB	lutteurs : peau légèrement mate et peau claire
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FC	lutteurs : peau légèrement mate et peau moyennement claire
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FE	lutteurs : peau légèrement mate et peau mate
+1F468 1F3FD 200D 1FAEF 200D 1F468 1F3FF	lutteurs : peau légèrement mate et peau foncée
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FB	lutteurs : peau mate et peau claire
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FC	lutteurs : peau mate et peau moyennement claire
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FD	lutteurs : peau mate et peau légèrement mate
+1F468 1F3FE 200D 1FAEF 200D 1F468 1F3FF	lutteurs : peau mate et peau foncée
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FB	lutteurs : peau foncée et peau claire
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FC	lutteurs : peau foncée et peau moyennement claire
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FD	lutteurs : peau foncée et peau légèrement mate
+1F468 1F3FF 200D 1FAEF 200D 1F468 1F3FE	lutteurs : peau foncée et peau mate
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FC	lutteuses : peau claire et peau moyennement claire
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FD	lutteuses : peau claire et peau légèrement mate
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FE	lutteuses : peau claire et peau mate
+1F469 1F3FB 200D 1FAEF 200D 1F469 1F3FF	lutteuses : peau claire et peau foncée
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FB	lutteuses : peau moyennement claire et peau claire
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FD	lutteuses : peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FE	lutteuses : peau moyennement claire et peau mate
+1F469 1F3FC 200D 1FAEF 200D 1F469 1F3FF	lutteuses : peau moyennement claire et peau foncée
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FB	lutteuses : peau légèrement mate et peau claire
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FC	lutteuses : peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FE	lutteuses : peau légèrement mate et peau mate
+1F469 1F3FD 200D 1FAEF 200D 1F469 1F3FF	lutteuses : peau légèrement mate et peau foncée
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FB	lutteuses : peau mate et peau claire
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FC	lutteuses : peau mate et peau moyennement claire
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FD	lutteuses : peau mate et peau légèrement mate
+1F469 1F3FE 200D 1FAEF 200D 1F469 1F3FF	lutteuses : peau mate et peau foncée
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FB	lutteuses : peau foncée et peau claire
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FC	lutteuses : peau foncée et peau moyennement claire
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FD	lutteuses : peau foncée et peau légèrement mate
+1F469 1F3FF 200D 1FAEF 200D 1F469 1F3FE	lutteuses : peau foncée et peau mate
+1F93D	personne jouant au water-polo
+1F93D 1F3FB	personne jouant au water-polo : peau claire
+1F93D 1F3FC	personne jouant au water-polo : peau moyennement claire
+1F93D 1F3FD	personne jouant au water-polo : peau légèrement mate
+1F93D 1F3FE	personne jouant au water-polo : peau mate
+1F93D 1F3FF	personne jouant au water-polo : peau foncée
+1F93D 200D 2642	joueur de water-polo
+1F93D 1F3FB 200D 2642	joueur de water-polo : peau claire
+1F93D 1F3FC 200D 2642	joueur de water-polo : peau moyennement claire
+1F93D 1F3FD 200D 2642	joueur de water-polo : peau légèrement mate
+1F93D 1F3FE 200D 2642	joueur de water-polo : peau mate
+1F93D 1F3FF 200D 2642	joueur de water-polo : peau foncée
+1F93D 200D 2640	joueuse de water-polo
+1F93D 1F3FB 200D 2640	joueuse de water-polo : peau claire
+1F93D 1F3FC 200D 2640	joueuse de water-polo : peau moyennement claire
+1F93D 1F3FD 200D 2640	joueuse de water-polo : peau légèrement mate
+1F93D 1F3FE 200D 2640	joueuse de water-polo : peau mate
+1F93D 1F3FF 200D 2640	joueuse de water-polo : peau foncée
+1F93E	personne jouant au handball
+1F93E 1F3FB	personne jouant au handball : peau claire
+1F93E 1F3FC	personne jouant au handball : peau moyennement claire
+1F93E 1F3FD	personne jouant au handball : peau légèrement mate
+1F93E 1F3FE	personne jouant au handball : peau mate
+1F93E 1F3FF	personne jouant au handball : peau foncée
+1F93E 200D 2642	handballeur
+1F93E 1F3FB 200D 2642	handballeur : peau claire
+1F93E 1F3FC 200D 2642	handballeur : peau moyennement claire
+1F93E 1F3FD 200D 2642	handballeur : peau légèrement mate
+1F93E 1F3FE 200D 2642	handballeur : peau mate
+1F93E 1F3FF 200D 2642	handballeur : peau foncée
+1F93E 200D 2640	handballeuse
+1F93E 1F3FB 200D 2640	handballeuse : peau claire
+1F93E 1F3FC 200D 2640	handballeuse : peau moyennement claire
+1F93E 1F3FD 200D 2640	handballeuse : peau légèrement mate
+1F93E 1F3FE 200D 2640	handballeuse : peau mate
+1F93E 1F3FF 200D 2640	handballeuse : peau foncée
+1F939	personne qui jongle
+1F939 1F3FB	personne qui jongle : peau claire
+1F939 1F3FC	personne qui jongle : peau moyennement claire
+1F939 1F3FD	personne qui jongle : peau légèrement mate
+1F939 1F3FE	personne qui jongle : peau mate
+1F939 1F3FF	personne qui jongle : peau foncée
+1F939 200D 2642	jongleur
+1F939 1F3FB 200D 2642	jongleur : peau claire
+1F939 1F3FC 200D 2642	jongleur : peau moyennement claire
+1F939 1F3FD 200D 2642	jongleur : peau légèrement mate
+1F939 1F3FE 200D 2642	jongleur : peau mate
+1F939 1F3FF 200D 2642	jongleur : peau foncée
+1F939 200D 2640	jongleuse
+1F939 1F3FB 200D 2640	jongleuse : peau claire
+1F939 1F3FC 200D 2640	jongleuse : peau moyennement claire
+1F939 1F3FD 200D 2640	jongleuse : peau légèrement mate
+1F939 1F3FE 200D 2640	jongleuse : peau mate
+1F939 1F3FF 200D 2640	jongleuse : peau foncée
+1F9D8	personne dans la posture du lotus
+1F9D8 1F3FB	personne dans la posture du lotus : peau claire
+1F9D8 1F3FC	personne dans la posture du lotus : peau moyennement claire
+1F9D8 1F3FD	personne dans la posture du lotus : peau légèrement mate
+1F9D8 1F3FE	personne dans la posture du lotus : peau mate
+1F9D8 1F3FF	personne dans la posture du lotus : peau foncée
+1F9D8 200D 2642	homme dans la posture du lotus
+1F9D8 1F3FB 200D 2642	homme dans la posture du lotus : peau claire
+1F9D8 1F3FC 200D 2642	homme dans la posture du lotus : peau moyennement claire
+1F9D8 1F3FD 200D 2642	homme dans la posture du lotus : peau légèrement mate
+1F9D8 1F3FE 200D 2642	homme dans la posture du lotus : peau mate
+1F9D8 1F3FF 200D 2642	homme dans la posture du lotus : peau foncée
+1F9D8 200D 2640	femme dans la posture du lotus
+1F9D8 1F3FB 200D 2640	femme dans la posture du lotus : peau claire
+1F9D8 1F3FC 200D 2640	femme dans la posture du lotus : peau moyennement claire
+1F9D8 1F3FD 200D 2640	femme dans la posture du lotus : peau légèrement mate
+1F9D8 1F3FE 200D 2640	femme dans la posture du lotus : peau mate
+1F9D8 1F3FF 200D 2640	femme dans la posture du lotus : peau foncée
+1F6C0	personne prenant un bain
+1F6C0 1F3FB	personne prenant un bain : peau claire
+1F6C0 1F3FC	personne prenant un bain : peau moyennement claire
+1F6C0 1F3FD	personne prenant un bain : peau légèrement mate
+1F6C0 1F3FE	personne prenant un bain : peau mate
+1F6C0 1F3FF	personne prenant un bain : peau foncée
+1F6CC	personne au lit
+1F6CC 1F3FB	personne au lit : peau claire
+1F6CC 1F3FC	personne au lit : peau moyennement claire
+1F6CC 1F3FD	personne au lit : peau légèrement mate
+1F6CC 1F3FE	personne au lit : peau mate
+1F6CC 1F3FF	personne au lit : peau foncée
+1F9D1 200D 1F91D 200D 1F9D1	deux personnes se tenant la main
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FB	deux personnes se tenant la main : peau claire
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FC	deux personnes se tenant la main : peau claire et peau moyennement claire
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FD	deux personnes se tenant la main : peau claire et peau légèrement mate
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FE	deux personnes se tenant la main : peau claire et peau mate
+1F9D1 1F3FB 200D 1F91D 200D 1F9D1 1F3FF	deux personnes se tenant la main : peau claire et peau foncée
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FB	deux personnes se tenant la main : peau moyennement claire et peau claire
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FC	deux personnes se tenant la main : peau moyennement claire
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FD	deux personnes se tenant la main : peau moyennement claire et peau légèrement mate
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FE	deux personnes se tenant la main : peau moyennement claire et peau mate
+1F9D1 1F3FC 200D 1F91D 200D 1F9D1 1F3FF	deux personnes se tenant la main : peau moyennement claire et peau foncée
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FB	deux personnes se tenant la main : peau légèrement mate et peau claire
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FC	deux personnes se tenant la main : peau légèrement mate et peau moyennement claire
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FD	deux personnes se tenant la main : peau légèrement mate
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FE	deux personnes se tenant la main : peau légèrement mate et peau mate
+1F9D1 1F3FD 200D 1F91D 200D 1F9D1 1F3FF	deux personnes se tenant la main : peau légèrement mate et peau foncée
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FB	deux personnes se tenant la main : peau mate et peau claire
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FC	deux personnes se tenant la main : peau mate et peau moyennement claire
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FD	deux personnes se tenant la main : peau mate et peau légèrement mate
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FE	deux personnes se tenant la main : peau mate
+1F9D1 1F3FE 200D 1F91D 200D 1F9D1 1F3FF	deux personnes se tenant la main : peau mate et peau foncée
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FB	deux personnes se tenant la main : peau foncée et peau claire
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FC	deux personnes se tenant la main : peau foncée et peau moyennement claire
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FD	deux personnes se tenant la main : peau foncée et peau légèrement mate
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FE	deux personnes se tenant la main : peau foncée et peau mate
+1F9D1 1F3FF 200D 1F91D 200D 1F9D1 1F3FF	deux personnes se tenant la main : peau foncée
+1F46D	deux femmes se tenant la main
+1F46D 1F3FB	deux femmes se tenant la main : peau claire
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FC	deux femmes se tenant la main : peau claire et peau moyennement claire
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FD	deux femmes se tenant la main : peau claire et peau légèrement mate
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FE	deux femmes se tenant la main : peau claire et peau mate
+1F469 1F3FB 200D 1F91D 200D 1F469 1F3FF	deux femmes se tenant la main : peau claire et peau foncée
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FB	deux femmes se tenant la main : peau moyennement claire et peau claire
+1F46D 1F3FC	deux femmes se tenant la main : peau moyennement claire
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FD	deux femmes se tenant la main : peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FE	deux femmes se tenant la main : peau moyennement claire et peau mate
+1F469 1F3FC 200D 1F91D 200D 1F469 1F3FF	deux femmes se tenant la main : peau moyennement claire et peau foncée
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FB	deux femmes se tenant la main : peau légèrement mate et peau claire
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FC	deux femmes se tenant la main : peau légèrement mate et peau moyennement claire
+1F46D 1F3FD	deux femmes se tenant la main : peau légèrement mate
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FE	deux femmes se tenant la main : peau légèrement mate et peau mate
+1F469 1F3FD 200D 1F91D 200D 1F469 1F3FF	deux femmes se tenant la main : peau légèrement mate et peau foncée
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FB	deux femmes se tenant la main : peau mate et peau claire
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FC	deux femmes se tenant la main : peau mate et peau moyennement claire
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FD	deux femmes se tenant la main : peau mate et peau légèrement mate
+1F46D 1F3FE	deux femmes se tenant la main : peau mate
+1F469 1F3FE 200D 1F91D 200D 1F469 1F3FF	deux femmes se tenant la main : peau mate et peau foncée
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FB	deux femmes se tenant la main : peau foncée et peau claire
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FC	deux femmes se tenant la main : peau foncée et peau moyennement claire
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FD	deux femmes se tenant la main : peau foncée et peau légèrement mate
+1F469 1F3FF 200D 1F91D 200D 1F469 1F3FE	deux femmes se tenant la main : peau foncée et peau mate
+1F46D 1F3FF	deux femmes se tenant la main : peau foncée
+1F46B	femme et homme se tenant la main
+1F46B 1F3FB	femme et homme se tenant la main : peau claire
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FC	femme et homme se tenant la main : peau claire et peau moyennement claire
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FD	femme et homme se tenant la main : peau claire et peau légèrement mate
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FE	femme et homme se tenant la main : peau claire et peau mate
+1F469 1F3FB 200D 1F91D 200D 1F468 1F3FF	femme et homme se tenant la main : peau claire et peau foncée
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FB	femme et homme se tenant la main : peau moyennement claire et peau claire
+1F46B 1F3FC	femme et homme se tenant la main : peau moyennement claire
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FD	femme et homme se tenant la main : peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FE	femme et homme se tenant la main : peau moyennement claire et peau mate
+1F469 1F3FC 200D 1F91D 200D 1F468 1F3FF	femme et homme se tenant la main : peau moyennement claire et peau foncée
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FB	femme et homme se tenant la main : peau légèrement mate et peau claire
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FC	femme et homme se tenant la main : peau légèrement mate et peau moyennement claire
+1F46B 1F3FD	femme et homme se tenant la main : peau légèrement mate
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FE	femme et homme se tenant la main : peau légèrement mate et peau mate
+1F469 1F3FD 200D 1F91D 200D 1F468 1F3FF	femme et homme se tenant la main : peau légèrement mate et peau foncée
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FB	femme et homme se tenant la main : peau mate et peau claire
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FC	femme et homme se tenant la main : peau mate et peau moyennement claire
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FD	femme et homme se tenant la main : peau mate et peau légèrement mate
+1F46B 1F3FE	femme et homme se tenant la main : peau mate
+1F469 1F3FE 200D 1F91D 200D 1F468 1F3FF	femme et homme se tenant la main : peau mate et peau foncée
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FB	femme et homme se tenant la main : peau foncée et peau claire
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FC	femme et homme se tenant la main : peau foncée et peau moyennement claire
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FD	femme et homme se tenant la main : peau foncée et peau légèrement mate
+1F469 1F3FF 200D 1F91D 200D 1F468 1F3FE	femme et homme se tenant la main : peau foncée et peau mate
+1F46B 1F3FF	femme et homme se tenant la main : peau foncée
+1F46C	deux hommes se tenant la main
+1F46C 1F3FB	deux hommes se tenant la main : peau claire
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FC	deux hommes se tenant la main : peau claire et peau moyennement claire
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FD	deux hommes se tenant la main : peau claire et peau légèrement mate
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FE	deux hommes se tenant la main : peau claire et peau mate
+1F468 1F3FB 200D 1F91D 200D 1F468 1F3FF	deux hommes se tenant la main : peau claire et peau foncée
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FB	deux hommes se tenant la main : peau moyennement claire et peau claire
+1F46C 1F3FC	deux hommes se tenant la main : peau moyennement claire
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FD	deux hommes se tenant la main : peau moyennement claire et peau légèrement mate
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FE	deux hommes se tenant la main : peau moyennement claire et peau mate
+1F468 1F3FC 200D 1F91D 200D 1F468 1F3FF	deux hommes se tenant la main : peau moyennement claire et peau foncée
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FB	deux hommes se tenant la main : peau légèrement mate et peau claire
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FC	deux hommes se tenant la main : peau légèrement mate et peau moyennement claire
+1F46C 1F3FD	deux hommes se tenant la main : peau légèrement mate
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FE	deux hommes se tenant la main : peau légèrement mate et peau mate
+1F468 1F3FD 200D 1F91D 200D 1F468 1F3FF	deux hommes se tenant la main : peau légèrement mate et peau foncée
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FB	deux hommes se tenant la main : peau mate et peau claire
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FC	deux hommes se tenant la main : peau mate et peau moyennement claire
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FD	deux hommes se tenant la main : peau mate et peau légèrement mate
+1F46C 1F3FE	deux hommes se tenant la main : peau mate
+1F468 1F3FE 200D 1F91D 200D 1F468 1F3FF	deux hommes se tenant la main : peau mate et peau foncée
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FB	deux hommes se tenant la main : peau foncée et peau claire
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FC	deux hommes se tenant la main : peau foncée et peau moyennement claire
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FD	deux hommes se tenant la main : peau foncée et peau légèrement mate
+1F468 1F3FF 200D 1F91D 200D 1F468 1F3FE	deux hommes se tenant la main : peau foncée et peau mate
+1F46C 1F3FF	deux hommes se tenant la main : peau foncée
+1F48F	bisou
+1F48F 1F3FB	bisou : peau claire
+1F48F 1F3FC	bisou : peau moyennement claire
+1F48F 1F3FD	bisou : peau légèrement mate
+1F48F 1F3FE	bisou : peau mate
+1F48F 1F3FF	bisou : peau foncée
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	bisou : adulte, adulte, peau claire et peau moyennement claire
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	bisou : adulte, adulte, peau claire et peau légèrement mate
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	bisou : adulte, adulte, peau claire et peau mate
+1F9D1 1F3FB 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	bisou : adulte, adulte, peau claire et peau foncée
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	bisou : adulte, adulte, peau moyennement claire et peau claire
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	bisou : adulte, adulte, peau moyennement claire et peau légèrement mate
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	bisou : adulte, adulte, peau moyennement claire et peau mate
+1F9D1 1F3FC 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	bisou : adulte, adulte, peau moyennement claire et peau foncée
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	bisou : adulte, adulte, peau légèrement mate et peau claire
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	bisou : adulte, adulte, peau légèrement mate et peau moyennement claire
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	bisou : adulte, adulte, peau légèrement mate et peau mate
+1F9D1 1F3FD 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	bisou : adulte, adulte, peau légèrement mate et peau foncée
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	bisou : adulte, adulte, peau mate et peau claire
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	bisou : adulte, adulte, peau mate et peau moyennement claire
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	bisou : adulte, adulte, peau mate et peau légèrement mate
+1F9D1 1F3FE 200D 2764 200D 1F48B 200D 1F9D1 1F3FF	bisou : adulte, adulte, peau mate et peau foncée
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FB	bisou : adulte, adulte, peau foncée et peau claire
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FC	bisou : adulte, adulte, peau foncée et peau moyennement claire
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FD	bisou : adulte, adulte, peau foncée et peau légèrement mate
+1F9D1 1F3FF 200D 2764 200D 1F48B 200D 1F9D1 1F3FE	bisou : adulte, adulte, peau foncée et peau mate
+1F469 200D 2764 200D 1F48B 200D 1F468	bisou : femme et homme
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : femme, homme et peau claire
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : femme, homme, peau claire et peau moyennement claire
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : femme, homme, peau claire et peau légèrement mate
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : femme, homme, peau claire et peau mate
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : femme, homme, peau claire et peau foncée
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : femme, homme, peau moyennement claire et peau claire
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : femme, homme et peau moyennement claire
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : femme, homme, peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : femme, homme, peau moyennement claire et peau mate
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : femme, homme, peau moyennement claire et peau foncée
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : femme, homme, peau légèrement mate et peau claire
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : femme, homme, peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : femme, homme et peau légèrement mate
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : femme, homme, peau légèrement mate et peau mate
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : femme, homme, peau légèrement mate et peau foncée
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : femme, homme, peau mate et peau claire
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : femme, homme, peau mate et peau moyennement claire
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : femme, homme, peau mate et peau légèrement mate
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : femme, homme et peau mate
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : femme, homme, peau mate et peau foncée
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : femme, homme, peau foncée et peau claire
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : femme, homme, peau foncée et peau moyennement claire
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : femme, homme, peau foncée et peau légèrement mate
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : femme, homme, peau foncée et peau mate
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : femme, homme et peau foncée
+1F468 200D 2764 200D 1F48B 200D 1F468	bisou : homme et homme
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : homme, homme et peau claire
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : homme, homme, peau claire et peau moyennement claire
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : homme, homme, peau claire et peau légèrement mate
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : homme, homme, peau claire et peau mate
+1F468 1F3FB 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : homme, homme, peau claire et peau foncée
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : homme, homme, peau moyennement claire et peau claire
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : homme, homme et peau moyennement claire
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : homme, homme, peau moyennement claire et peau légèrement mate
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : homme, homme, peau moyennement claire et peau mate
+1F468 1F3FC 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : homme, homme, peau moyennement claire et peau foncée
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : homme, homme, peau légèrement mate et peau claire
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : homme, homme, peau légèrement mate et peau moyennement claire
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : homme, homme et peau légèrement mate
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : homme, homme, peau légèrement mate et peau mate
+1F468 1F3FD 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : homme, homme, peau légèrement mate et peau foncée
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : homme, homme, peau mate et peau claire
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : homme, homme, peau mate et peau moyennement claire
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : homme, homme, peau mate et peau légèrement mate
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : homme, homme et peau mate
+1F468 1F3FE 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : homme, homme, peau mate et peau foncée
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FB	bisou : homme, homme, peau foncée et peau claire
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FC	bisou : homme, homme, peau foncée et peau moyennement claire
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FD	bisou : homme, homme, peau foncée et peau légèrement mate
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FE	bisou : homme, homme, peau foncée et peau mate
+1F468 1F3FF 200D 2764 200D 1F48B 200D 1F468 1F3FF	bisou : homme, homme et peau foncée
+1F469 200D 2764 200D 1F48B 200D 1F469	bisou : femme et femme
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FB	bisou : femme, femme et peau claire
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FC	bisou : femme, femme, peau claire et peau moyennement claire
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FD	bisou : femme, femme, peau claire et peau légèrement mate
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FE	bisou : femme, femme, peau claire et peau mate
+1F469 1F3FB 200D 2764 200D 1F48B 200D 1F469 1F3FF	bisou : femme, femme, peau claire et peau foncée
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FB	bisou : femme, femme, peau moyennement claire et peau claire
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FC	bisou : femme, femme et peau moyennement claire
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FD	bisou : femme, femme, peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FE	bisou : femme, femme, peau moyennement claire et peau mate
+1F469 1F3FC 200D 2764 200D 1F48B 200D 1F469 1F3FF	bisou : femme, femme, peau moyennement claire et peau foncée
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FB	bisou : femme, femme, peau légèrement mate et peau claire
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FC	bisou : femme, femme, peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FD	bisou : femme, femme et peau légèrement mate
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FE	bisou : femme, femme, peau légèrement mate et peau mate
+1F469 1F3FD 200D 2764 200D 1F48B 200D 1F469 1F3FF	bisou : femme, femme, peau légèrement mate et peau foncée
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FB	bisou : femme, femme, peau mate et peau claire
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FC	bisou : femme, femme, peau mate et peau moyennement claire
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FD	bisou : femme, femme, peau mate et peau légèrement mate
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FE	bisou : femme, femme et peau mate
+1F469 1F3FE 200D 2764 200D 1F48B 200D 1F469 1F3FF	bisou : femme, femme, peau mate et peau foncée
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FB	bisou : femme, femme, peau foncée et peau claire
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FC	bisou : femme, femme, peau foncée et peau moyennement claire
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FD	bisou : femme, femme, peau foncée et peau légèrement mate
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FE	bisou : femme, femme, peau foncée et peau mate
+1F469 1F3FF 200D 2764 200D 1F48B 200D 1F469 1F3FF	bisou : femme, femme et peau foncée
+1F491	couple avec cœur
+1F491 1F3FB	couple avec cœur : peau claire
+1F491 1F3FC	couple avec cœur : peau moyennement claire
+1F491 1F3FD	couple avec cœur : peau légèrement mate
+1F491 1F3FE	couple avec cœur : peau mate
+1F491 1F3FF	couple avec cœur : peau foncée
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FC	couple avec cœur : adulte, adulte, peau claire et peau moyennement claire
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FD	couple avec cœur : adulte, adulte, peau claire et peau légèrement mate
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FE	couple avec cœur : adulte, adulte, peau claire et peau mate
+1F9D1 1F3FB 200D 2764 200D 1F9D1 1F3FF	couple avec cœur : adulte, adulte, peau claire et peau foncée
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FB	couple avec cœur : adulte, adulte, peau moyennement claire et peau claire
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FD	couple avec cœur : adulte, adulte, peau moyennement claire et peau légèrement mate
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FE	couple avec cœur : adulte, adulte, peau moyennement claire et peau mate
+1F9D1 1F3FC 200D 2764 200D 1F9D1 1F3FF	couple avec cœur : adulte, adulte, peau moyennement claire et peau foncée
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FB	couple avec cœur : adulte, adulte, peau légèrement mate et peau claire
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FC	couple avec cœur : adulte, adulte, peau légèrement mate et peau moyennement claire
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FE	couple avec cœur : adulte, adulte, peau légèrement mate et peau mate
+1F9D1 1F3FD 200D 2764 200D 1F9D1 1F3FF	couple avec cœur : adulte, adulte, peau légèrement mate et peau foncée
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FB	couple avec cœur : adulte, adulte, peau mate et peau claire
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FC	couple avec cœur : adulte, adulte, peau mate et peau moyennement claire
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FD	couple avec cœur : adulte, adulte, peau mate et peau légèrement mate
+1F9D1 1F3FE 200D 2764 200D 1F9D1 1F3FF	couple avec cœur : adulte, adulte, peau mate et peau foncée
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FB	couple avec cœur : adulte, adulte, peau foncée et peau claire
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FC	couple avec cœur : adulte, adulte, peau foncée et peau moyennement claire
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FD	couple avec cœur : adulte, adulte, peau foncée et peau légèrement mate
+1F9D1 1F3FF 200D 2764 200D 1F9D1 1F3FE	couple avec cœur : adulte, adulte, peau foncée et peau mate
+1F469 200D 2764 200D 1F468	couple avec cœur : femme et homme
+1F469 1F3FB 200D 2764 200D 1F468 1F3FB	couple avec cœur : femme, homme et peau claire
+1F469 1F3FB 200D 2764 200D 1F468 1F3FC	couple avec cœur : femme, homme, peau claire et peau moyennement claire
+1F469 1F3FB 200D 2764 200D 1F468 1F3FD	couple avec cœur : femme, homme, peau claire et peau légèrement mate
+1F469 1F3FB 200D 2764 200D 1F468 1F3FE	couple avec cœur : femme, homme, peau claire et peau mate
+1F469 1F3FB 200D 2764 200D 1F468 1F3FF	couple avec cœur : femme, homme, peau claire et peau foncée
+1F469 1F3FC 200D 2764 200D 1F468 1F3FB	couple avec cœur : femme, homme, peau moyennement claire et peau claire
+1F469 1F3FC 200D 2764 200D 1F468 1F3FC	couple avec cœur : femme, homme et peau moyennement claire
+1F469 1F3FC 200D 2764 200D 1F468 1F3FD	couple avec cœur : femme, homme, peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 2764 200D 1F468 1F3FE	couple avec cœur : femme, homme, peau moyennement claire et peau mate
+1F469 1F3FC 200D 2764 200D 1F468 1F3FF	couple avec cœur : femme, homme, peau moyennement claire et peau foncée
+1F469 1F3FD 200D 2764 200D 1F468 1F3FB	couple avec cœur : femme, homme, peau légèrement mate et peau claire
+1F469 1F3FD 200D 2764 200D 1F468 1F3FC	couple avec cœur : femme, homme, peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 2764 200D 1F468 1F3FD	couple avec cœur : femme, homme et peau légèrement mate
+1F469 1F3FD 200D 2764 200D 1F468 1F3FE	couple avec cœur : femme, homme, peau légèrement mate et peau mate
+1F469 1F3FD 200D 2764 200D 1F468 1F3FF	couple avec cœur : femme, homme, peau légèrement mate et peau foncée
+1F469 1F3FE 200D 2764 200D 1F468 1F3FB	couple avec cœur : femme, homme, peau mate et peau claire
+1F469 1F3FE 200D 2764 200D 1F468 1F3FC	couple avec cœur : femme, homme, peau mate et peau moyennement claire
+1F469 1F3FE 200D 2764 200D 1F468 1F3FD	couple avec cœur : femme, homme, peau mate et peau légèrement mate
+1F469 1F3FE 200D 2764 200D 1F468 1F3FE	couple avec cœur : femme, homme et peau mate
+1F469 1F3FE 200D 2764 200D 1F468 1F3FF	couple avec cœur : femme, homme, peau mate et peau foncée
+1F469 1F3FF 200D 2764 200D 1F468 1F3FB	couple avec cœur : femme, homme, peau foncée et peau claire
+1F469 1F3FF 200D 2764 200D 1F468 1F3FC	couple avec cœur : femme, homme, peau foncée et peau moyennement claire
+1F469 1F3FF 200D 2764 200D 1F468 1F3FD	couple avec cœur : femme, homme, peau foncée et peau légèrement mate
+1F469 1F3FF 200D 2764 200D 1F468 1F3FE	couple avec cœur : femme, homme, peau foncée et peau mate
+1F469 1F3FF 200D 2764 200D 1F468 1F3FF	couple avec cœur : femme, homme et peau foncée
+1F468 200D 2764 200D 1F468	couple avec cœur : homme et homme
+1F468 1F3FB 200D 2764 200D 1F468 1F3FB	couple avec cœur : homme, homme et peau claire
+1F468 1F3FB 200D 2764 200D 1F468 1F3FC	couple avec cœur : homme, homme, peau claire et peau moyennement claire
+1F468 1F3FB 200D 2764 200D 1F468 1F3FD	couple avec cœur : homme, homme, peau claire et peau légèrement mate
+1F468 1F3FB 200D 2764 200D 1F468 1F3FE	couple avec cœur : homme, homme, peau claire et peau mate
+1F468 1F3FB 200D 2764 200D 1F468 1F3FF	couple avec cœur : homme, homme, peau claire et peau foncée
+1F468 1F3FC 200D 2764 200D 1F468 1F3FB	couple avec cœur : homme, homme, peau moyennement claire et peau claire
+1F468 1F3FC 200D 2764 200D 1F468 1F3FC	couple avec cœur : homme, homme et peau moyennement claire
+1F468 1F3FC 200D 2764 200D 1F468 1F3FD	couple avec cœur : homme, homme, peau moyennement claire et peau légèrement mate
+1F468 1F3FC 200D 2764 200D 1F468 1F3FE	couple avec cœur : homme, homme, peau moyennement claire et peau mate
+1F468 1F3FC 200D 2764 200D 1F468 1F3FF	couple avec cœur : homme, homme, peau moyennement claire et peau foncée
+1F468 1F3FD 200D 2764 200D 1F468 1F3FB	couple avec cœur : homme, homme, peau légèrement mate et peau claire
+1F468 1F3FD 200D 2764 200D 1F468 1F3FC	couple avec cœur : homme, homme, peau légèrement mate et peau moyennement claire
+1F468 1F3FD 200D 2764 200D 1F468 1F3FD	couple avec cœur : homme, homme et peau légèrement mate
+1F468 1F3FD 200D 2764 200D 1F468 1F3FE	couple avec cœur : homme, homme, peau légèrement mate et peau mate
+1F468 1F3FD 200D 2764 200D 1F468 1F3FF	couple avec cœur : homme, homme, peau légèrement mate et peau foncée
+1F468 1F3FE 200D 2764 200D 1F468 1F3FB	couple avec cœur : homme, homme, peau mate et peau claire
+1F468 1F3FE 200D 2764 200D 1F468 1F3FC	couple avec cœur : homme, homme, peau mate et peau moyennement claire
+1F468 1F3FE 200D 2764 200D 1F468 1F3FD	couple avec cœur : homme, homme, peau mate et peau légèrement mate
+1F468 1F3FE 200D 2764 200D 1F468 1F3FE	couple avec cœur : homme, homme et peau mate
+1F468 1F3FE 200D 2764 200D 1F468 1F3FF	couple avec cœur : homme, homme, peau mate et peau foncée
+1F468 1F3FF 200D 2764 200D 1F468 1F3FB	couple avec cœur : homme, homme, peau foncée et peau claire
+1F468 1F3FF 200D 2764 200D 1F468 1F3FC	couple avec cœur : homme, homme, peau foncée et peau moyennement claire
+1F468 1F3FF 200D 2764 200D 1F468 1F3FD	couple avec cœur : homme, homme, peau foncée et peau légèrement mate
+1F468 1F3FF 200D 2764 200D 1F468 1F3FE	couple avec cœur : homme, homme, peau foncée et peau mate
+1F468 1F3FF 200D 2764 200D 1F468 1F3FF	couple avec cœur : homme, homme et peau foncée
+1F469 200D 2764 200D 1F469	couple avec cœur : femme et femme
+1F469 1F3FB 200D 2764 200D 1F469 1F3FB	couple avec cœur : femme, femme et peau claire
+1F469 1F3FB 200D 2764 200D 1F469 1F3FC	couple avec cœur : femme, femme, peau claire et peau moyennement claire
+1F469 1F3FB 200D 2764 200D 1F469 1F3FD	couple avec cœur : femme, femme, peau claire et peau légèrement mate
+1F469 1F3FB 200D 2764 200D 1F469 1F3FE	couple avec cœur : femme, femme, peau claire et peau mate
+1F469 1F3FB 200D 2764 200D 1F469 1F3FF	couple avec cœur : femme, femme, peau claire et peau foncée
+1F469 1F3FC 200D 2764 200D 1F469 1F3FB	couple avec cœur : femme, femme, peau moyennement claire et peau claire
+1F469 1F3FC 200D 2764 200D 1F469 1F3FC	couple avec cœur : femme, femme et peau moyennement claire
+1F469 1F3FC 200D 2764 200D 1F469 1F3FD	couple avec cœur : femme, femme, peau moyennement claire et peau légèrement mate
+1F469 1F3FC 200D 2764 200D 1F469 1F3FE	couple avec cœur : femme, femme, peau moyennement claire et peau mate
+1F469 1F3FC 200D 2764 200D 1F469 1F3FF	couple avec cœur : femme, femme, peau moyennement claire et peau foncée
+1F469 1F3FD 200D 2764 200D 1F469 1F3FB	couple avec cœur : femme, femme, peau légèrement mate et peau claire
+1F469 1F3FD 200D 2764 200D 1F469 1F3FC	couple avec cœur : femme, femme, peau légèrement mate et peau moyennement claire
+1F469 1F3FD 200D 2764 200D 1F469 1F3FD	couple avec cœur : femme, femme et peau légèrement mate
+1F469 1F3FD 200D 2764 200D 1F469 1F3FE	couple avec cœur : femme, femme, peau légèrement mate et peau mate
+1F469 1F3FD 200D 2764 200D 1F469 1F3FF	couple avec cœur : femme, femme, peau légèrement mate et peau foncée
+1F469 1F3FE 200D 2764 200D 1F469 1F3FB	couple avec cœur : femme, femme, peau mate et peau claire
+1F469 1F3FE 200D 2764 200D 1F469 1F3FC	couple avec cœur : femme, femme, peau mate et peau moyennement claire
+1F469 1F3FE 200D 2764 200D 1F469 1F3FD	couple avec cœur : femme, femme, peau mate et peau légèrement mate
+1F469 1F3FE 200D 2764 200D 1F469 1F3FE	couple avec cœur : femme, femme et peau mate
+1F469 1F3FE 200D 2764 200D 1F469 1F3FF	couple avec cœur : femme, femme, peau mate et peau foncée
+1F469 1F3FF 200D 2764 200D 1F469 1F3FB	couple avec cœur : femme, femme, peau foncée et peau claire
+1F469 1F3FF 200D 2764 200D 1F469 1F3FC	couple avec cœur : femme, femme, peau foncée et peau moyennement claire
+1F469 1F3FF 200D 2764 200D 1F469 1F3FD	couple avec cœur : femme, femme, peau foncée et peau légèrement mate
+1F469 1F3FF 200D 2764 200D 1F469 1F3FE	couple avec cœur : femme, femme, peau foncée et peau mate
+1F469 1F3FF 200D 2764 200D 1F469 1F3FF	couple avec cœur : femme, femme et peau foncée
+1F468 200D 1F469 200D 1F466	famille : homme, femme et garçon
+1F468 200D 1F469 200D 1F467	famille : homme, femme et fille
+1F468 200D 1F469 200D 1F467 200D 1F466	famille : homme, femme, fille et garçon
+1F468 200D 1F469 200D 1F466 200D 1F466	famille : homme, femme, garçon et garçon
+1F468 200D 1F469 200D 1F467 200D 1F467	famille : homme, femme, fille et fille
+1F468 200D 1F468 200D 1F466	famille : homme, homme et garçon
+1F468 200D 1F468 200D 1F467	famille : homme, homme et fille
+1F468 200D 1F468 200D 1F467 200D 1F466	famille : homme, homme, fille et garçon
+1F468 200D 1F468 200D 1F466 200D 1F466	famille : homme, homme, garçon et garçon
+1F468 200D 1F468 200D 1F467 200D 1F467	famille : homme, homme, fille et fille
+1F469 200D 1F469 200D 1F466	famille : femme, femme et garçon
+1F469 200D 1F469 200D 1F467	famille : femme, femme et fille
+1F469 200D 1F469 200D 1F467 200D 1F466	famille : femme, femme, fille et garçon
+1F469 200D 1F469 200D 1F466 200D 1F466	famille : femme, femme, garçon et garçon
+1F469 200D 1F469 200D 1F467 200D 1F467	famille : femme, femme, fille et fille
+1F468 200D 1F466	famille : homme et garçon
+1F468 200D 1F466 200D 1F466	famille : homme, garçon et garçon
+1F468 200D 1F467	famille : homme et fille
+1F468 200D 1F467 200D 1F466	famille : homme, fille et garçon
+1F468 200D 1F467 200D 1F467	famille : homme, fille et fille
+1F469 200D 1F466	famille : femme et garçon
+1F469 200D 1F466 200D 1F466	famille : femme, garçon et garçon
+1F469 200D 1F467	famille : femme et fille
+1F469 200D 1F467 200D 1F466	famille : femme, fille et garçon
+1F469 200D 1F467 200D 1F467	famille : femme, fille et fille
+1F5E3	tête qui parle
+1F464	silhouette de buste
+1F465	silhouettes de bustes
+1FAC2	étreinte
+1F46A	famille
+1F9D1 200D 1F9D1 200D 1F9D2	famille : adulte, adulte, enfant
+1F9D1 200D 1F9D1 200D 1F9D2 200D 1F9D2	famille : adulte, adulte, enfant, enfant
+1F9D1 200D 1F9D2	famille : adulte, enfant
+1F9D1 200D 1F9D2 200D 1F9D2	famille : adulte, enfant, enfant
+1F463	traces de pas
+1FAC6	empreinte digitale
+1F3FB	peau claire
+1F3FC	peau moyennement claire
+1F3FD	peau légèrement mate
+1F3FE	peau mate
+1F3FF	peau foncée
+1F9B0	cheveux roux
+1F9B1	cheveux bouclés
+1F9B3	cheveux blancs
+1F9B2	chauve
+1F435	tête de singe
+1F412	singe
+1F98D	gorille
+1F9A7	orang-outan
+1F436	tête de chien
+1F415	chien
+1F9AE	chien guide
+1F415 200D 1F9BA	chien d’assistance
+1F429	caniche
+1F43A	loup
+1F98A	renard
+1F99D	raton laveur
+1F431	tête de chat
+1F408	chat
+1F408 200D 2B1B	chat noir
+1F981	tête de lion
+1F42F	tête de tigre
+1F405	tigre
+1F406	léopard
+1F434	tête de cheval
+1FACE	élan
+1FACF	âne
+1F40E	cheval
+1F984	licorne
+1F993	zèbre
+1F98C	cerf
+1F9AC	bison
+1F42E	tête de vache
+1F402	bœuf
+1F403	buffle
+1F404	vache
+1F437	tête de cochon
+1F416	cochon
+1F417	sanglier
+1F43D	groin
+1F40F	bélier
+1F411	mouton
+1F410	chèvre
+1F42A	dromadaire
+1F42B	chameau
+1F999	lama
+1F992	girafe
+1F418	éléphant
+1F9A3	mammouth
+1F98F	rhinocéros
+1F99B	hippopotame
+1F42D	tête de souris
+1F401	souris
+1F400	rat
+1F439	hamster
+1F430	tête de lapin
+1F407	lapin
+1F43F	écureuil
+1F9AB	castor
+1F994	hérisson
+1F987	chauve-souris
+1F43B	ours
+1F43B 200D 2744	ours polaire
+1F428	koala
+1F43C	panda
+1F9A5	paresseux
+1F9A6	loutre
+1F9A8	mouffette
+1F998	kangourou
+1F9A1	blaireau
+1F43E	empreintes d’animaux
+1F983	dindon
+1F414	poule
+1F413	coq
+1F423	poussin qui éclôt
+1F424	poussin
+1F425	poussin de face
+1F426	oiseau
+1F427	pingouin
+1F54A	colombe
+1F985	aigle
+1F986	canard
+1F9A2	cygne
+1F989	chouette
+1F9A4	dodo
+1FAB6	plume
+1F9A9	flamant
+1F99A	paon
+1F99C	perroquet
+1FABD	aile
+1F426 200D 2B1B	oiseau noir
+1FABF	oie
+1F426 200D 1F525	phénix
+1F438	grenouille
+1F40A	crocodile
+1F422	tortue
+1F98E	lézard
+1F40D	serpent
+1F432	tête de dragon
+1F409	dragon
+1F995	sauropode
+1F996	T-Rex
+1F433	baleine soufflant par son évent
+1F40B	baleine
+1F42C	dauphin
+1FACD	orque
+1F9AD	phoque
+1F41F	poisson
+1F420	poisson tropical
+1F421	poisson-lune
+1F988	requin
+1F419	pieuvre
+1F41A	coquille en spirale
+1FAB8	corail
+1FABC	méduse
+1F980	crabe
+1F99E	homard
+1F990	crevette
+1F991	calamar
+1F9AA	huître
+1F40C	escargot
+1F98B	papillon
+1FACC	monarque
+1F41B	chenille
+1F41C	fourmi
+1F41D	abeille
+1FAB2	scarabée
+1F41E	coccinelle
+1F997	criquet
+1FAB3	cafard
+1F577	araignée
+1F578	toile d’araignée
+1F982	scorpion
+1F99F	moustique
+1FAB0	mouche
+1FAB1	lombric
+1F9A0	microbe
+1F490	bouquet
+1F338	fleur de cerisier
+1F4AE	fleur blanche
+1FAB7	lotus
+1F3F5	rosette
+1F339	rose
+1F940	fleur fanée
+1F33A	hibiscus
+1F33B	tournesol
+1F33C	bourgeon
+1F337	tulipe
+1FABB	jacinthe
+1F331	jeune pousse
+1FAB4	plante en pot
+1F332	conifère
+1F333	arbre à feuilles caduques
+1F334	palmier
+1F335	cactus
+1F33E	plant de riz
+1F33F	feuille
+2618	trèfle
+1F340	trèfle à quatre feuilles
+1F341	feuille d’érable
+1F342	feuille morte
+1F343	feuille virevoltante
+1FAB9	nid vide
+1FABA	nid avec œufs
+1F344	champignon
+1FABE	arbre sans feuille
+1F347	raisin
+1F348	melon
+1F349	pastèque
+1F34A	mandarine
+1F34B	citron
+1F34B 200D 1F7E9	citron vert
+1F34C	banane
+1F34D	ananas
+1F96D	mangue
+1F34E	pomme rouge
+1F34F	pomme verte
+1F350	poire
+1F351	pêche
+1F352	cerises
+1F353	fraise
+1FAD0	myrtilles
+1F95D	kiwi
+1F345	tomate
+1FAD2	olive
+1F965	noix de coco
+1F951	avocat
+1F346	aubergine
+1F954	pomme de terre
+1F955	carotte
+1F33D	épi de maïs
+1F336	piment rouge
+1FAD1	poivron
+1F952	concombre
+1FADD	cornichon
+1F96C	légume à feuilles vertes
+1F966	brocoli
+1F9C4	ail
+1F9C5	oignon
+1F95C	cacahuètes
+1FAD8	haricots
+1F330	châtaigne
+1FADA	racine de gingembre
+1FADB	cosse de petits pois
+1F344 200D 1F7EB	champignon marron
+1FADC	légume-racine
+1F35E	pain
+1F950	croissant
+1F956	baguette
+1FAD3	galette
+1F968	bretzel
+1F96F	bagel
+1F95E	pancakes
+1F9C7	gaufre
+1F9C0	part de fromage
+1F356	viande sur un os
+1F357	cuisse de poulet
+1F969	morceau de viande
+1F953	lard
+1F354	hamburger
+1F35F	frites
+1F355	pizza
+1F32D	hot dog
+1F96A	sandwich
+1F32E	taco
+1F32F	burrito
+1FAD4	tamal
+1F959	kebab
+1F9C6	falafels
+1F95A	œuf
+1F373	œuf au plat
+1F958	plat mitonné
+1F372	marmite
+1FAD5	fondue
+1F963	bol avec cuillère
+1F957	salade verte
+1F37F	pop-corn
+1F9C8	beurre
+1F9C2	sel
+1F96B	aliments en conserve
+1F371	boîte déjeuner
+1F358	galette de riz
+1F359	boulette de riz
+1F35A	bol de riz
+1F35B	riz au curry
+1F35C	bol fumant
+1F35D	spaghetti
+1F360	patate douce
+1F362	brochette de poisson
+1F363	sushi
+1F364	beignet de crevette
+1F365	croquette de poisson
+1F96E	gâteau de lune
+1F361	brochette de bonbons
+1F95F	boulette de pâte
+1F960	biscuit chinois
+1F961	boîte à emporter
+1F366	glace italienne
+1F367	granité
+1F368	glace
+1F369	doughnut
+1F36A	cookie
+1F382	gâteau d’anniversaire
+1F370	gâteau sablé
+1F9C1	cupcake
+1F967	tarte
+1F36B	barre chocolatée
+1F36C	bonbon
+1F36D	sucette
+1F36E	crème renversée
+1F36F	pot de miel
+1F37C	biberon
+1F95B	verre de lait
+2615	boisson chaude
+1FAD6	théière
+1F375	tasse
+1F376	saké
+1F37E	bouteille de champagne
+1F377	verre de vin
+1F378	cocktail
+1F379	cocktail tropical
+1F37A	chope
+1F37B	chopes de bière
+1F942	trinquer
+1F943	verre tumbler
+1FAD7	verser un liquide
+1F964	gobelet avec paille
+1F9CB	thé aux perles
+1F9C3	briquette de jus
+1F9C9	maté
+1F9CA	glaçon
+1F962	baguettes
+1F37D	fourchette et couteau avec assiette
+1F374	fourchette et couteau
+1F944	cuillère
+1F52A	couteau de cuisine
+1FAD9	bocal
+1F3FA	amphore
+1F30D	globe tourné sur l’Afrique et l’Europe
+1F30E	globe tourné sur les Amériques
+1F30F	globe tourné sur l’Asie et l’Australie
+1F310	globe avec méridiens
+1F5FA	carte du monde
+1F5FE	carte du Japon
+1F9ED	boussole
+1F3D4	montagne enneigée
+26F0	montagne
+1F6D8	éboulement
+1F30B	volcan
+1F5FB	mont Fuji
+1F3D5	camping
+1F3D6	plage avec parasol
+1F3DC	désert
+1F3DD	île déserte
+1F3DE	parc national
+1F3DF	stade
+1F3DB	monument classique
+1F3D7	construction d’un bâtiment
+1F9F1	brique
+1FAA8	rocher
+1FAB5	bois
+1F6D6	hutte
+1F3D8	maisons
+1F3DA	maison abandonnée
+1F3E0	maison
+1F3E1	maison avec jardin
+1F3E2	immeuble de bureaux
+1F3E3	bureau de poste japonais
+1F3E4	bureau de poste
+1F3E5	hôpital
+1F3E6	banque
+1F3E8	hôtel
+1F3E9	love hotel
+1F3EA	supérette
+1F3EB	école
+1F3EC	grand magasin
+1F3ED	usine
+1F3EF	château japonais
+1F3F0	château
+1F492	mariage
+1F5FC	tour de Tokyo
+1F5FD	statue de la Liberté
+26EA	église
+1F54C	mosquée
+1F6D5	temple hindou
+1F54D	synagogue
+26E9	sanctuaire shinto
+1F54B	kaaba
+26F2	fontaine
+26FA	tente
+1F301	brume
+1F303	nuit étoilée
+1F3D9	ville
+1F304	soleil levant derrière les montagnes
+1F305	soleil levant
+1F306	ville au crépuscule
+1F307	coucher de soleil
+1F309	pont de nuit
+2668	sources chaudes
+1F3A0	cheval de manège
+1F6DD	toboggan
+1F3A1	grande roue
+1F3A2	montagnes russes
+1F488	enseigne de barbier
+1F3AA	chapiteau
+1F682	locomotive
+1F683	wagon
+1F684	TGV
+1F685	train à grande vitesse
+1F686	train
+1F687	métro
+1F688	métro léger
+1F689	gare
+1F68A	tramway
+1F69D	monorail
+1F69E	train de montagne
+1F68B	wagon de tramway
+1F68C	bus
+1F68D	bus de face
+1F68E	trolleybus
+1F690	minibus
+1F691	ambulance
+1F692	camion de pompier
+1F693	voiture de police
+1F694	voiture de police de face
+1F695	taxi
+1F696	taxi de face
+1F697	voiture
+1F698	voiture de face
+1F699	véhicule utilitaire sport
+1F6FB	pick-up
+1F69A	camion de livraison
+1F69B	semi-remorque
+1F69C	tracteur
+1F3CE	voiture de course
+1F3CD	moto
+1F6F5	scooter
+1F9BD	fauteuil roulant manuel
+1F9BC	fauteuil motorisé
+1F6FA	tuk tuk
+1F6B2	vélo
+1F6F4	trottinette
+1F6F9	planche à roulettes
+1F6FC	patin à roulettes
+1F68F	arrêt de bus
+1F6E3	autoroute
+1F6E4	voie ferrée
+1F6E2	baril de pétrole
+26FD	pompe à essence
+1F6DE	roue
+1F6A8	gyrophare
+1F6A5	feu tricolore horizontal
+1F6A6	feu tricolore vertical
+1F6D1	stop
+1F6A7	travaux
+1F6D9	phare
+2693	ancre
+1F6DF	bouée de sauvetage
+26F5	voilier
+1F6F6	canoë
+1F6A4	hors-bord
+1F6F3	paquebot
+26F4	ferry
+1F6E5	bateau à moteur
+1F6A2	navire
+2708	avion
+1F6E9	petit avion
+1F6EB	avion au décollage
+1F6EC	avion à l’atterrissage
+1FA82	parachute
+1F4BA	siège
+1F681	hélicoptère
+1F69F	train suspendu
+1F6A0	téléphérique
+1F6A1	tramway aérien
+1F6F0	satellite
+1F680	fusée
+1F6F8	soucoupe volante
+1F6CE	cloche de comptoir
+1F9F3	bagage
+231B	sablier
+23F3	sablier avec sable qui coule
+231A	montre
+23F0	réveil
+23F1	chronomètre
+23F2	horloge
+1F570	pendule
+1F55B	midi/minuit
+1F567	midi/minuit et demie
+1F550	une heure
+1F55C	une heure et demie
+1F551	deux heures
+1F55D	deux heures et demie
+1F552	trois heures
+1F55E	trois heures et demie
+1F553	quatre heures
+1F55F	quatre heures et demie
+1F554	cinq heures
+1F560	cinq heures et demie
+1F555	six heures
+1F561	six heures et demie
+1F556	sept heures
+1F562	sept heures et demie
+1F557	huit heures
+1F563	huit heures et demie
+1F558	neuf heures
+1F564	neuf heures et demie
+1F559	dix heures
+1F565	dix heures et demie
+1F55A	onze heures
+1F566	onze heures et demie
+1F311	nouvelle lune
+1F312	lune croissante
+1F313	premier quartier de lune
+1F314	lune gibbeuse croissante
+1F315	pleine lune
+1F316	lune gibbeuse décroissante
+1F317	dernier quartier de lune
+1F318	lune décroissante
+1F319	croissant de lune
+1F31A	nouvelle lune avec visage
+1F31B	premier quartier de lune avec visage
+1F31C	dernier quartier de lune avec visage
+1F321	thermomètre
+2600	soleil
+1F31D	pleine lune avec visage
+1F31E	soleil avec visage
+1FA90	planète à anneaux
+2B50	étoile
+1F31F	étoile brillante
+1F320	étoile filante
+1F30C	voie lactée
+2601	nuage
+26C5	soleil derrière les nuages
+26C8	nuage avec éclair et pluie
+1F324	soleil derrière un petit nuage
+1F325	soleil derrière un gros nuage
+1F326	soleil derrière un nuage de pluie
+1F327	nuage avec pluie
+1F328	nuage avec neige
+1F329	nuage avec éclair
+1F32A	tornade
+1F32B	brouillard
+1F32C	vent avec visage
+1F300	cyclone
+1F308	arc-en-ciel
+1F302	parapluie fermé
+2602	parapluie ouvert
+2614	parapluie avec gouttes de pluie
+26F1	parasol sur le sol
+26A1	haute tension
+2744	flocon
+2603	bonhomme de neige
+26C4	bonhomme de neige sans neige
+2604	comète
+1FA8B	météorite
+1F525	feu
+1F4A7	goutte d’eau
+1F30A	vague
+1F383	citrouille
+1F384	sapin de Noël
+1F386	feu d’artifice
+1F387	cierge magique
+1F9E8	pétard
+2728	étincelles
+1F388	ballon gonflable
+1F389	cotillons
+1F38A	confettis
+1F38B	arbre à vœux
+1F38D	bambou décoratif
+1F38E	poupées japonaises
+1F38F	koinobori
+1F390	carillon éolien
+1F391	cérémonie de la lune
+1F9E7	enveloppe rouge
+1F380	ruban
+1F381	cadeau
+1F397	ruban de mémoire
+1F39F	billet d’entrée
+1F3AB	billet
+1F396	médaille militaire
+1F3C6	trophée
+1F3C5	médaille sportive
+1F947	médaille d’or
+1F948	médaille d’argent
+1F949	médaille de bronze
+26BD	ballon de football
+26BE	baseball
+1F94E	softball
+1F3C0	basket
+1F3D0	volley-ball
+1F3C8	football américain
+1F3C9	rugby
+1F3BE	tennis
+1F94F	disque volant
+1F3B3	bowling
+1F3CF	cricket
+1F3D1	hockey sur gazon
+1F3D2	hockey sur glace
+1F94D	crosse
+1F3D3	ping-pong
+1F3F8	badminton
+1F94A	gant de boxe
+1F94B	tenue d’arts martiaux
+1F945	cage
+26F3	drapeau de golf
+26F8	patin à glace
+1F3A3	pêche à la ligne
+1F93F	masque de plongée
+1F3BD	maillot de course
+1F3BF	ski
+1F6F7	luge
+1F94C	pierre de curling
+1F3AF	dans le mille
+1FA80	yoyo
+1FA81	cerf-volant
+1F52B	pistolet à eau
+1F3B1	boule de billard
+1F52E	boule de cristal
+1FA84	baguette magique
+1F3AE	jeu vidéo
+1F579	manette de jeu
+1F3B0	machine à sous
+1F3B2	dés
+1F9E9	pièce de puzzle
+1F9F8	ours en peluche
+1FA85	piñata
+1FAA9	boule à facettes
+1FA86	poupées russes
+2660	pique
+2665	cœur cartes
+2666	carreau
+2663	trèfle cartes
+265F	pion d’échec
+1F0CF	carte Joker
+1F004	dragon rouge mahjong
+1F3B4	jeu des fleurs
+1F3AD	spectacle vivant
+1F5BC	cadre avec image
+1F3A8	palette de peinture
+1F9F5	bobine de fil
+1FAA1	aiguille à coudre
+1F9F6	fil
+1FAA2	nœud
+1F453	lunettes de vue
+1F576	lunettes de soleil
+1F97D	lunettes
+1F97C	blouse blanche
+1F9BA	gilet de sécurité
+1F454	cravate
+1F455	T-shirt
+1F456	jean
+1F9E3	foulard
+1F9E4	gants
+1F9E5	manteau
+1F9E6	chaussettes
+1F457	robe
+1F458	kimono
+1F97B	sari
+1FA71	maillot de bain une pièce
+1FA72	slip
+1FA73	short
+1F459	bikini
+1F45A	vêtements de femme
+1FAAD	éventail
+1F45B	porte-monnaie
+1F45C	sac à main
+1F45D	pochette
+1F6CD	sacs de shopping
+1F392	cartable
+1FA74	tong
+1F45E	chaussure d’homme
+1F45F	chaussure de sport
+1F97E	chaussure de randonnée
+1F97F	chaussure plate
+1F460	chaussure à talon haut
+1F461	sandale de femme
+1FA70	chaussons de danse
+1F462	botte de femme
+1FAAE	peigne afro
+1F451	couronne
+1F452	chapeau de femme
+1F3A9	haut de forme
+1F393	toque universitaire
+1F9E2	casquette américaine
+1FA96	casque militaire
+26D1	casque de secouriste
+1F4FF	chapelet
+1F484	rouge à lèvres
+1F48D	bague
+1F48E	pierre précieuse
+1F507	muet
+1F508	volume des enceintes faible
+1F509	volume des enceintes moyen
+1F50A	volume des enceintes élevé
+1F4E2	haut-parleur
+1F4E3	porte-voix
+1F4EF	cor postal
+1F514	cloche
+1F515	alarme désactivée
+1F3BC	partition
+1F3B5	note de musique
+1F3B6	notes de musique
+1F399	micro de studio
+1F39A	curseur de niveau
+1F39B	boutons de réglage
+1F3A4	micro
+1F3A7	casque
+1F4FB	radio
+1F3B7	saxophone
+1F3BA	trompette
+1FA8A	trombone à coulisse
+1FA97	accordéon
+1F3B8	guitare
+1F3B9	piano
+1F3BB	violon
+1FA95	banjo
+1F941	batterie
+1FA98	djembé
+1FA87	maracas
+1FA88	flûte
+1FA89	harpe
+1F4F1	téléphone portable
+1F4F2	appel entrant
+260E	téléphone
+1F4DE	combiné téléphonique
+1F4DF	bipeur
+1F4E0	fax
+1F50B	pile
+1FAAB	pile faible
+1F50C	câble avec fiche électrique
+1F4BB	ordinateur portable
+1F5A5	ordinateur de bureau
+1F5A8	imprimante
+2328	clavier
+1F5B1	souris d’ordinateur
+1F5B2	boule de commande
+1F4BD	disque d’ordinateur
+1F4BE	disquette
+1F4BF	CD
+1F4C0	DVD
+1F9EE	abaque
+1F3A5	caméra
+1F39E	pellicule
+1F4FD	projecteur cinématographique
+1F3AC	clap
+1F4FA	téléviseur
+1F4F7	appareil photo
+1F4F8	appareil photo avec flash
+1F4F9	caméscope
+1F4FC	cassette vidéo
+1F50D	loupe orientée à gauche
+1F50E	loupe orientée à droite
+1F56F	bougie
+1F4A1	ampoule
+1F526	torche
+1F3EE	lampion rouge
+1FA94	diya
+1F4D4	carnet avec couverture
+1F4D5	livre fermé
+1F4D6	livre ouvert
+1F4D7	livre vert
+1F4D8	livre bleu
+1F4D9	livre orange
+1F4DA	livres
+1F4D3	carnet
+1F4D2	carnet de compte
+1F4C3	page enroulée
+1F4DC	parchemin
+1F4C4	page
+1F4F0	journal
+1F5DE	journal roulé
+1F4D1	signets
+1F516	marque-page
+1F3F7	étiquette
+1FA99	pièce
+1F4B0	sac plein d’argent
+1FA8E	coffre au trésor
+1F4B4	billet en yens
+1F4B5	billet en dollars
+1F4B6	billet en euros
+1F4B7	billet en livres
+1F4B8	billet avec des ailes
+1F4B3	carte bancaire
+1F9FE	reçu
+1F4B9	courbe avec yen en hausse
+2709	enveloppe
+1F4E7	e-mail
+1F4E8	message reçu
+1F4E9	enveloppe avec flèche
+1F4E4	boîte d’envoi
+1F4E5	boîte de réception
+1F4E6	colis
+1F4EB	boîte aux lettres fermée drapeau levé
+1F4EA	boîte aux lettres fermée drapeau baissé
+1F4EC	boîte aux lettres ouverte drapeau levé
+1F4ED	boîte aux lettres ouverte drapeau baissé
+1F4EE	boîte aux lettres
+1F5F3	urne électorale
+270F	crayon
+2712	stylo plume noir
+1F58B	stylo plume
+1F58A	stylo
+1F58C	pinceau
+1F58D	crayon pastel
+1F4DD	mémo
+1FA8C	gomme
+1F4BC	porte-documents
+1F4C1	dossier
+1F4C2	dossier ouvert
+1F5C2	intercalaires
+1F4C5	calendrier
+1F4C6	éphéméride
+1F5D2	bloc-notes à spirale
+1F5D3	calendrier à spirale
+1F4C7	carnet d’adresses
+1F4C8	graphique en hausse
+1F4C9	graphique en baisse
+1F4CA	graphiques à barres
+1F4CB	porte-bloc
+1F4CC	punaise
+1F4CD	épingle
+1F4CE	trombone
+1F587	trombones
+1F4CF	règle
+1F4D0	équerre
+2702	ciseaux
+1F5C3	boîte à dossiers
+1F5C4	meuble à dossiers
+1F5D1	corbeille à papiers
+1F512	cadenas fermé
+1F513	cadenas ouvert
+1F50F	cadenas fermé avec stylo
+1F510	cadenas fermé avec clé
+1F511	clé
+1F5DD	clé ancienne
+1FA8D	filet avec manche
+1F528	marteau
+1FA93	hache
+26CF	pioche
+2692	marteau et pioche
+1F6E0	marteau et clé à molette
+1F5E1	dague
+2694	épées croisées
+1F4A3	bombe
+1FA83	boomerang
+1F3F9	arc et flèche
+1F6E1	bouclier
+1FA9A	scie
+1F527	clé à molette
+1FA9B	tournevis
+1F529	vis et écrou
+2699	roue dentée
+1F5DC	serre-joint
+2696	balance à poids
+1F9AF	canne blanche
+1F517	chaînons
+26D3 200D 1F4A5	chaîne brisée
+26D3	chaînes
+1FA9D	crochet
+1F9F0	boîte à outils
+1F9F2	aimant
+1FA9C	échelle
+1FA8F	pelle
+2697	alambic
+1F9EA	tube à essai
+1F9EB	boîte de pétri
+1F9EC	adn
+1F52C	microscope
+1F52D	télescope
+1F4E1	antenne satellite
+1F489	seringue
+1FA78	goutte de sang
+1F48A	pilule
+1FA79	sparadrap
+1FA7C	béquille
+1FA7A	stéthoscope
+1FA7B	radiographie
+1F6AA	porte
+1F6D7	ascenseur
+1FA9E	miroir
+1FA9F	fenêtre
+1F6CF	lit
+1F6CB	canapé et lampe
+1FA91	chaise
+1F6BD	toilettes
+1FAA0	ventouse
+1F6BF	douche
+1F6C1	baignoire
+1FAA4	tapette à souris
+1FA92	rasoir
+1F9F4	bouteille de lotion
+1F9F7	épingle de sûreté
+1F9F9	balai
+1F9FA	panier
+1F9FB	rouleau de papier
+1FAA3	seau
+1F9FC	savon
+1FAE7	bulles
+1FAA5	brosse à dents
+1F9FD	éponge
+1F9EF	extincteur
+1F6D2	chariot
+1F6AC	cigarette
+26B0	cercueil
+1FAA6	pierre tombale
+26B1	urne funéraire
+1F9FF	mauvais œil
+1FAAC	main de Fatma
+1F5FF	moai
+1FAA7	pancarte
+1FAAA	carte d’identité
+1F3E7	distributeur de billets
+1F6AE	icône Poubelle
+1F6B0	eau potable
+267F	symbole Accès handicapés
+1F6B9	symbole Toilettes hommes
+1F6BA	symbole Toilettes femmes
+1F6BB	panneau Toilettes
+1F6BC	symbole Bébé
+1F6BE	WC
+1F6C2	contrôle des passeports
+1F6C3	douane
+1F6C4	retrait des bagages
+1F6C5	consigne
+26A0	symbole d’avertissement
+1F6B8	traversée d’enfants
+26D4	sens interdit
+1F6AB	symbole d’interdiction
+1F6B3	vélos interdits
+1F6AD	interdiction de fumer
+1F6AF	dépôt d’ordures interdit
+1F6B1	eau non potable
+1F6B7	interdit aux piétons
+1F4F5	téléphones portables interdits
+1F51E	18 ans et plus
+2622	radioactif
+2623	danger biologique
+2B06 FE0F	flèche haut
+2197 FE0F	flèche haut droite
+27A1 FE0F	flèche droite
+2198 FE0F	flèche bas droite
+2B07 FE0F	flèche bas
+2199 FE0F	flèche bas gauche
+2B05 FE0F	flèche gauche
+2196 FE0F	flèche haut gauche
+2195 FE0F	flèche haut bas
+2194 FE0F	flèche gauche droite
+21A9 FE0F	flèche courbe gauche
+21AA FE0F	flèche courbe droite
+2934 FE0F	flèche courbe haut
+2935 FE0F	flèche courbe bas
+1F503	flèches dans le sens horaire
+1F504	flèches dans le sens antihoraire
+1F519	flèche Retour
+1F51A	flèche Fin
+1F51B	flèche Activé
+1F51C	flèche Bientôt
+1F51D	flèche En haut
+1F6D0	lieu de culte
+269B	symbole de l’atome
+1F549	om
+2721	étoile de David
+2638	roue du Dharma
+262F	yin yang
+271D	croix latine
+2626	croix orthodoxe
+262A	lune et étoile
+262E	symbole de paix
+1F54E	chandelier à sept branches
+1F52F	étoile à 6 branches
+1FAAF	khanda
+2648	bélier zodiaque
+2649	taureau
+264A	gémeaux
+264B	cancer
+264C	lion
+264D	vierge
+264E	balance
+264F	scorpion zodiaque
+2650	sagittaire
+2651	capricorne
+2652	verseau
+2653	poissons
+26CE	serpentaire
+1F500	bouton lecture aléatoire
+1F501	bouton répétition
+1F502	bouton répétition de la piste
+25B6 FE0F	bouton lecture
+23E9	bouton avance rapide
+23ED	bouton piste suivante
+23EF	bouton lecture/pause
+25C0 FE0F	bouton retour
+23EA	bouton retour rapide
+23EE	bouton piste précédente
+1F53C	petit triangle haut
+23EB	double flèche vers le haut
+1F53D	petit triangle bas
+23EC	double flèche vers le bas
+23F8	bouton pause
+23F9	bouton stop
+23FA	bouton enregistrer
+23CF	bouton éjecter
+1F3A6	cinéma
+1F505	luminosité faible
+1F506	luminosité élevée
+1F4F6	barres de réseau
+1F6DC	sans fil
+1F4F3	mode vibreur
+1F4F4	téléphone éteint
+2640	symbole de la femme
+2642	symbole de l’homme
+26A7	symbole de la communauté transgenre
+2716	signe multiplier
+2795	plus
+2796	moins
+2797	signe diviser
+1F7F0	signe égal gras
+267E	infini
+203C FE0F	double point d’exclamation
+2049 FE0F	points d’exclamation et d’interrogation
+2753	point d’interrogation rouge
+2754	point d’interrogation blanc
+2755	point d’exclamation blanc
+2757	point d’exclamation rouge
+3030 FE0F	ligne ondulée
+1F4B1	conversion de devise
+1F4B2	symbole dollar
+2695	caducée
+267B	symbole Recyclage
+269C	fleur de lys
+1F531	trident
+1F4DB	badge nominatif
+1F530	symbole japonais de débutant
+2B55	cercle rouge
+2705	bouton coché
+2611	case cochée
+2714	coche
+274C	croix
+274E	bouton croix
+27B0	boucle
+27BF	double boucle
+303D FE0F	alternance
+2733	astérisque huit branches
+2734	étoile huit branches
+2747	éclat
+00A9 FE0F	symbole copyright
+00AE FE0F	marque déposée
+2122 FE0F	marque commerciale déposée
+1FADF	éclaboussure
+0023 20E3	touches : #
+002A 20E3	touches : *
+0030 20E3	touches : 0
+0031 20E3	touches : 1
+0032 20E3	touches : 2
+0033 20E3	touches : 3
+0034 20E3	touches : 4
+0035 20E3	touches : 5
+0036 20E3	touches : 6
+0037 20E3	touches : 7
+0038 20E3	touches : 8
+0039 20E3	touches : 9
+1F51F	touches : 10
+1F520	majuscules
+1F521	minuscules
+1F522	saisie de chiffres
+1F523	saisie de symboles
+1F524	alphabet latin
+1F170	groupe sanguin A
+1F18E	groupe sanguin AB
+1F171	groupe sanguin B
+1F191	bouton Effacer
+1F192	bouton Cool
+1F193	bouton Gratuit
+2139	source d’informations
+1F194	bouton Identifiant
+24C2	m encerclé
+1F195	bouton Nouveau
+1F196	bouton Pas bien
+1F17E	groupe sanguin O
+1F197	bouton OK
+1F17F	bouton P
+1F198	bouton SOS
+1F199	bouton Vers le haut
+1F19A	bouton VS
+1F201	bouton ici en japonais
+1F202	bouton frais de service en japonais
+1F237	bouton montant mensuel en japonais
+1F236	bouton pas gratuit en japonais
+1F22F	bouton réservé en japonais
+1F250	bouton bonne affaire en japonais
+1F239	bouton réduction en japonais
+1F21A	bouton gratuit en japonais
+1F232	bouton interdit en japonais
+1F251	bouton accepter en japonais
+1F238	bouton application en japonais
+1F234	bouton note pour réussir en japonais
+1F233	bouton chambres disponibles en japonais
+3297	bouton félicitations en japonais
+3299	bouton secret en japonais
+1F23A	bouton ouvert pour affaires en japonais
+1F235	bouton complet en japonais
+1F534	disque rouge
+1F7E0	disque orange
+1F7E1	disque jaune
+1F7E2	disque vert
+1F535	disque bleu
+1F7E3	disque violet
+1F7E4	disque marron
+26AB	disque noir
+26AA	disque blanc
+1F7E5	carré rouge
+1F7E7	carré orange
+1F7E8	carré jaune
+1F7E9	carré vert
+1F7E6	carré bleu
+1F7EA	carré violet
+1F7EB	carré marron
+2B1B	grand carré noir
+2B1C	grand carré blanc
+25FC FE0F	carré moyen noir
+25FB FE0F	carré moyen blanc
+25FE	carré petit moyen noir
+25FD	carré petit moyen blanc
+25AA FE0F	petit carré noir
+25AB FE0F	petit carré blanc
+1F536	grand losange orange
+1F537	grand losange bleu
+1F538	petit losange orange
+1F539	petit losange bleu
+1F53A	triangle rouge pointant vers le haut
+1F53B	triangle rouge pointant vers le bas
+1F4A0	diamant avec un point
+1F518	bouton radio
+1F533	carré blanc
+1F532	carré noir
+1F3C1	drapeau à damier
+1F6A9	drapeau triangulaire
+1F38C	drapeaux croisés
+1F3F4	drapeau noir
+1F3F3	drapeau blanc
+1F3F3 200D 1F308	drapeau arc-en-ciel
+1F3F3 200D 26A7	drapeau transgenre
+1F3F4 200D 2620	drapeau de pirate
+1F1E6 1F1E8	drapeau : Île de l’Ascension
+1F1E6 1F1E9	drapeau : Andorre
+1F1E6 1F1EA	drapeau : Émirats arabes unis
+1F1E6 1F1EB	drapeau : Afghanistan
+1F1E6 1F1EC	drapeau : Antigua-et-Barbuda
+1F1E6 1F1EE	drapeau : Anguilla
+1F1E6 1F1F1	drapeau : Albanie
+1F1E6 1F1F2	drapeau : Arménie
+1F1E6 1F1F4	drapeau : Angola
+1F1E6 1F1F6	drapeau : Antarctique
+1F1E6 1F1F7	drapeau : Argentine
+1F1E6 1F1F8	drapeau : Samoa américaines
+1F1E6 1F1F9	drapeau : Autriche
+1F1E6 1F1FA	drapeau : Australie
+1F1E6 1F1FC	drapeau : Aruba
+1F1E6 1F1FD	drapeau : Îles Åland
+1F1E6 1F1FF	drapeau : Azerbaïdjan
+1F1E7 1F1E6	drapeau : Bosnie-Herzégovine
+1F1E7 1F1E7	drapeau : Barbade
+1F1E7 1F1E9	drapeau : Bangladesh
+1F1E7 1F1EA	drapeau : Belgique
+1F1E7 1F1EB	drapeau : Burkina Faso
+1F1E7 1F1EC	drapeau : Bulgarie
+1F1E7 1F1ED	drapeau : Bahreïn
+1F1E7 1F1EE	drapeau : Burundi
+1F1E7 1F1EF	drapeau : Bénin
+1F1E7 1F1F1	drapeau : Saint-Barthélemy
+1F1E7 1F1F2	drapeau : Bermudes
+1F1E7 1F1F3	drapeau : Brunei
+1F1E7 1F1F4	drapeau : Bolivie
+1F1E7 1F1F6	drapeau : Pays-Bas caribéens
+1F1E7 1F1F7	drapeau : Brésil
+1F1E7 1F1F8	drapeau : Bahamas
+1F1E7 1F1F9	drapeau : Bhoutan
+1F1E7 1F1FB	drapeau : Île Bouvet
+1F1E7 1F1FC	drapeau : Botswana
+1F1E7 1F1FE	drapeau : Biélorussie
+1F1E7 1F1FF	drapeau : Belize
+1F1E8 1F1E6	drapeau : Canada
+1F1E8 1F1E8	drapeau : Îles Cocos
+1F1E8 1F1E9	drapeau : Congo-Kinshasa
+1F1E8 1F1EB	drapeau : République centrafricaine
+1F1E8 1F1EC	drapeau : Congo-Brazzaville
+1F1E8 1F1ED	drapeau : Suisse
+1F1E8 1F1EE	drapeau : Côte d’Ivoire
+1F1E8 1F1F0	drapeau : Îles Cook
+1F1E8 1F1F1	drapeau : Chili
+1F1E8 1F1F2	drapeau : Cameroun
+1F1E8 1F1F3	drapeau : Chine
+1F1E8 1F1F4	drapeau : Colombie
+1F1E8 1F1F5	drapeau : Île Clipperton
+1F1E8 1F1F6	drapeau : Sercq
+1F1E8 1F1F7	drapeau : Costa Rica
+1F1E8 1F1FA	drapeau : Cuba
+1F1E8 1F1FB	drapeau : Cap-Vert
+1F1E8 1F1FC	drapeau : Curaçao
+1F1E8 1F1FD	drapeau : Île Christmas
+1F1E8 1F1FE	drapeau : Chypre
+1F1E8 1F1FF	drapeau : Tchéquie
+1F1E9 1F1EA	drapeau : Allemagne
+1F1E9 1F1EC	drapeau : Diego Garcia
+1F1E9 1F1EF	drapeau : Djibouti
+1F1E9 1F1F0	drapeau : Danemark
+1F1E9 1F1F2	drapeau : Dominique
+1F1E9 1F1F4	drapeau : République dominicaine
+1F1E9 1F1FF	drapeau : Algérie
+1F1EA 1F1E6	drapeau : Ceuta et Melilla
+1F1EA 1F1E8	drapeau : Équateur
+1F1EA 1F1EA	drapeau : Estonie
+1F1EA 1F1EC	drapeau : Égypte
+1F1EA 1F1ED	drapeau : Sahara occidental
+1F1EA 1F1F7	drapeau : Érythrée
+1F1EA 1F1F8	drapeau : Espagne
+1F1EA 1F1F9	drapeau : Éthiopie
+1F1EA 1F1FA	drapeau : Union européenne
+1F1EB 1F1EE	drapeau : Finlande
+1F1EB 1F1EF	drapeau : Fidji
+1F1EB 1F1F0	drapeau : Îles Malouines
+1F1EB 1F1F2	drapeau : Micronésie
+1F1EB 1F1F4	drapeau : Îles Féroé
+1F1EB 1F1F7	drapeau : France
+1F1EC 1F1E6	drapeau : Gabon
+1F1EC 1F1E7	drapeau : Royaume-Uni
+1F1EC 1F1E9	drapeau : Grenade
+1F1EC 1F1EA	drapeau : Géorgie
+1F1EC 1F1EB	drapeau : Guyane française
+1F1EC 1F1EC	drapeau : Guernesey
+1F1EC 1F1ED	drapeau : Ghana
+1F1EC 1F1EE	drapeau : Gibraltar
+1F1EC 1F1F1	drapeau : Groenland
+1F1EC 1F1F2	drapeau : Gambie
+1F1EC 1F1F3	drapeau : Guinée
+1F1EC 1F1F5	drapeau : Guadeloupe
+1F1EC 1F1F6	drapeau : Guinée équatoriale
+1F1EC 1F1F7	drapeau : Grèce
+1F1EC 1F1F8	drapeau : Géorgie du Sud-et-les Îles Sandwich du Sud
+1F1EC 1F1F9	drapeau : Guatemala
+1F1EC 1F1FA	drapeau : Guam
+1F1EC 1F1FC	drapeau : Guinée-Bissau
+1F1EC 1F1FE	drapeau : Guyana
+1F1ED 1F1F0	drapeau : R.A.S. chinoise de Hong Kong
+1F1ED 1F1F2	drapeau : Îles Heard-et-MacDonald
+1F1ED 1F1F3	drapeau : Honduras
+1F1ED 1F1F7	drapeau : Croatie
+1F1ED 1F1F9	drapeau : Haïti
+1F1ED 1F1FA	drapeau : Hongrie
+1F1EE 1F1E8	drapeau : Îles Canaries
+1F1EE 1F1E9	drapeau : Indonésie
+1F1EE 1F1EA	drapeau : Irlande
+1F1EE 1F1F1	drapeau : Israël
+1F1EE 1F1F2	drapeau : Île de Man
+1F1EE 1F1F3	drapeau : Inde
+1F1EE 1F1F4	drapeau : Territoire britannique de l’océan Indien
+1F1EE 1F1F6	drapeau : Irak
+1F1EE 1F1F7	drapeau : Iran
+1F1EE 1F1F8	drapeau : Islande
+1F1EE 1F1F9	drapeau : Italie
+1F1EF 1F1EA	drapeau : Jersey
+1F1EF 1F1F2	drapeau : Jamaïque
+1F1EF 1F1F4	drapeau : Jordanie
+1F1EF 1F1F5	drapeau : Japon
+1F1F0 1F1EA	drapeau : Kenya
+1F1F0 1F1EC	drapeau : Kirghizstan
+1F1F0 1F1ED	drapeau : Cambodge
+1F1F0 1F1EE	drapeau : Kiribati
+1F1F0 1F1F2	drapeau : Comores
+1F1F0 1F1F3	drapeau : Saint-Christophe-et-Niévès
+1F1F0 1F1F5	drapeau : Corée du Nord
+1F1F0 1F1F7	drapeau : Corée du Sud
+1F1F0 1F1FC	drapeau : Koweït
+1F1F0 1F1FE	drapeau : Îles Caïmans
+1F1F0 1F1FF	drapeau : Kazakhstan
+1F1F1 1F1E6	drapeau : Laos
+1F1F1 1F1E7	drapeau : Liban
+1F1F1 1F1E8	drapeau : Sainte-Lucie
+1F1F1 1F1EE	drapeau : Liechtenstein
+1F1F1 1F1F0	drapeau : Sri Lanka
+1F1F1 1F1F7	drapeau : Liberia
+1F1F1 1F1F8	drapeau : Lesotho
+1F1F1 1F1F9	drapeau : Lituanie
+1F1F1 1F1FA	drapeau : Luxembourg
+1F1F1 1F1FB	drapeau : Lettonie
+1F1F1 1F1FE	drapeau : Libye
+1F1F2 1F1E6	drapeau : Maroc
+1F1F2 1F1E8	drapeau : Monaco
+1F1F2 1F1E9	drapeau : Moldavie
+1F1F2 1F1EA	drapeau : Monténégro
+1F1F2 1F1EB	drapeau : Saint-Martin
+1F1F2 1F1EC	drapeau : Madagascar
+1F1F2 1F1ED	drapeau : Îles Marshall
+1F1F2 1F1F0	drapeau : Macédoine du Nord
+1F1F2 1F1F1	drapeau : Mali
+1F1F2 1F1F2	drapeau : Myanmar (Birmanie)
+1F1F2 1F1F3	drapeau : Mongolie
+1F1F2 1F1F4	drapeau : R.A.S. chinoise de Macao
+1F1F2 1F1F5	drapeau : Îles Mariannes du Nord
+1F1F2 1F1F6	drapeau : Martinique
+1F1F2 1F1F7	drapeau : Mauritanie
+1F1F2 1F1F8	drapeau : Montserrat
+1F1F2 1F1F9	drapeau : Malte
+1F1F2 1F1FA	drapeau : Maurice
+1F1F2 1F1FB	drapeau : Maldives
+1F1F2 1F1FC	drapeau : Malawi
+1F1F2 1F1FD	drapeau : Mexique
+1F1F2 1F1FE	drapeau : Malaisie
+1F1F2 1F1FF	drapeau : Mozambique
+1F1F3 1F1E6	drapeau : Namibie
+1F1F3 1F1E8	drapeau : Nouvelle-Calédonie
+1F1F3 1F1EA	drapeau : Niger
+1F1F3 1F1EB	drapeau : Île Norfolk
+1F1F3 1F1EC	drapeau : Nigeria
+1F1F3 1F1EE	drapeau : Nicaragua
+1F1F3 1F1F1	drapeau : Pays-Bas
+1F1F3 1F1F4	drapeau : Norvège
+1F1F3 1F1F5	drapeau : Népal
+1F1F3 1F1F7	drapeau : Nauru
+1F1F3 1F1FA	drapeau : Niue
+1F1F3 1F1FF	drapeau : Nouvelle-Zélande
+1F1F4 1F1F2	drapeau : Oman
+1F1F5 1F1E6	drapeau : Panama
+1F1F5 1F1EA	drapeau : Pérou
+1F1F5 1F1EB	drapeau : Polynésie française
+1F1F5 1F1EC	drapeau : Papouasie-Nouvelle-Guinée
+1F1F5 1F1ED	drapeau : Philippines
+1F1F5 1F1F0	drapeau : Pakistan
+1F1F5 1F1F1	drapeau : Pologne
+1F1F5 1F1F2	drapeau : Saint-Pierre-et-Miquelon
+1F1F5 1F1F3	drapeau : Îles Pitcairn
+1F1F5 1F1F7	drapeau : Porto Rico
+1F1F5 1F1F8	drapeau : Territoires palestiniens
+1F1F5 1F1F9	drapeau : Portugal
+1F1F5 1F1FC	drapeau : Palaos
+1F1F5 1F1FE	drapeau : Paraguay
+1F1F6 1F1E6	drapeau : Qatar
+1F1F7 1F1EA	drapeau : La Réunion
+1F1F7 1F1F4	drapeau : Roumanie
+1F1F7 1F1F8	drapeau : Serbie
+1F1F7 1F1FA	drapeau : Russie
+1F1F7 1F1FC	drapeau : Rwanda
+1F1F8 1F1E6	drapeau : Arabie saoudite
+1F1F8 1F1E7	drapeau : Îles Salomon
+1F1F8 1F1E8	drapeau : Seychelles
+1F1F8 1F1E9	drapeau : Soudan
+1F1F8 1F1EA	drapeau : Suède
+1F1F8 1F1EC	drapeau : Singapour
+1F1F8 1F1ED	drapeau : Sainte-Hélène
+1F1F8 1F1EE	drapeau : Slovénie
+1F1F8 1F1EF	drapeau : Svalbard et Jan Mayen
+1F1F8 1F1F0	drapeau : Slovaquie
+1F1F8 1F1F1	drapeau : Sierra Leone
+1F1F8 1F1F2	drapeau : Saint-Marin
+1F1F8 1F1F3	drapeau : Sénégal
+1F1F8 1F1F4	drapeau : Somalie
+1F1F8 1F1F7	drapeau : Suriname
+1F1F8 1F1F8	drapeau : Soudan du Sud
+1F1F8 1F1F9	drapeau : Sao Tomé-et-Principe
+1F1F8 1F1FB	drapeau : Salvador
+1F1F8 1F1FD	drapeau : Saint-Martin (partie néerlandaise)
+1F1F8 1F1FE	drapeau : Syrie
+1F1F8 1F1FF	drapeau : Eswatini
+1F1F9 1F1E6	drapeau : Tristan da Cunha
+1F1F9 1F1E8	drapeau : Îles Turques-et-Caïques
+1F1F9 1F1E9	drapeau : Tchad
+1F1F9 1F1EB	drapeau : Terres australes françaises
+1F1F9 1F1EC	drapeau : Togo
+1F1F9 1F1ED	drapeau : Thaïlande
+1F1F9 1F1EF	drapeau : Tadjikistan
+1F1F9 1F1F0	drapeau : Tokelau
+1F1F9 1F1F1	drapeau : Timor oriental
+1F1F9 1F1F2	drapeau : Turkménistan
+1F1F9 1F1F3	drapeau : Tunisie
+1F1F9 1F1F4	drapeau : Tonga
+1F1F9 1F1F7	drapeau : Turquie
+1F1F9 1F1F9	drapeau : Trinité-et-Tobago
+1F1F9 1F1FB	drapeau : Tuvalu
+1F1F9 1F1FC	drapeau : Taïwan
+1F1F9 1F1FF	drapeau : Tanzanie
+1F1FA 1F1E6	drapeau : Ukraine
+1F1FA 1F1EC	drapeau : Ouganda
+1F1FA 1F1F2	drapeau : Îles mineures éloignées des États-Unis
+1F1FA 1F1F3	drapeau : Nations Unies
+1F1FA 1F1F8	drapeau : États-Unis
+1F1FA 1F1FE	drapeau : Uruguay
+1F1FA 1F1FF	drapeau : Ouzbékistan
+1F1FB 1F1E6	drapeau : État de la Cité du Vatican
+1F1FB 1F1E8	drapeau : Saint-Vincent-et-les Grenadines
+1F1FB 1F1EA	drapeau : Venezuela
+1F1FB 1F1EC	drapeau : Îles Vierges britanniques
+1F1FB 1F1EE	drapeau : Îles Vierges des États-Unis
+1F1FB 1F1F3	drapeau : Viêt Nam
+1F1FB 1F1FA	drapeau : Vanuatu
+1F1FC 1F1EB	drapeau : Wallis-et-Futuna
+1F1FC 1F1F8	drapeau : Samoa
+1F1FD 1F1F0	drapeau : Kosovo
+1F1FE 1F1EA	drapeau : Yémen
+1F1FE 1F1F9	drapeau : Mayotte
+1F1FF 1F1E6	drapeau : Afrique du Sud
+1F1FF 1F1F2	drapeau : Zambie
+1F1FF 1F1FC	drapeau : Zimbabwe
+1F3F4 E0067 E0062 E0065 E006E E0067 E007F	drapeau : Angleterre
+1F3F4 E0067 E0062 E0073 E0063 E0074 E007F	drapeau : Écosse
+1F3F4 E0067 E0062 E0077 E006C E0073 E007F	drapeau : Pays de Galles

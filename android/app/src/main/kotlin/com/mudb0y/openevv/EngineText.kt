@@ -25,9 +25,10 @@ import java.text.Normalizer
  * Dvorák. Anything else becomes a space. That is the one difference from the
  * add-on, which sends a question mark, as IBM's drivers always did: NVDA has
  * named every symbol and emoji itself before the add-on is handed the text,
- * so little is left there, but Android hands a voice the text as it is, and a
- * question mark in place of an emoji would make the sentence before it a
- * question.
+ * so little is left there, but Android hands a voice the text as it is. [Emoji]
+ * names the emoji, unless the listener has turned that off, and nothing names
+ * the rest, and a question mark in place of either would make the sentence
+ * before it a question.
  */
 object EngineText {
 

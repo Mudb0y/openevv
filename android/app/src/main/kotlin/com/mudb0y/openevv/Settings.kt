@@ -88,6 +88,13 @@ class Settings(context: Context) {
 		get() = prefs.getBoolean(KEY_PHRASE_PREDICTION, false)
 		set(value) = prefs.edit().putBoolean(KEY_PHRASE_PREDICTION, value).apply()
 
+	/** Whether an emoji is read by its name. On, as in NVDA: the engine has no
+	 *  way to say one, so without this a message that is nothing else is
+	 *  silence. [Emoji] has the rest. */
+	var emoji: Boolean
+		get() = prefs.getBoolean(KEY_EMOJI, true)
+		set(value) = prefs.edit().putBoolean(KEY_EMOJI, value).apply()
+
 	/** One speed for every voice. */
 	var speed: Int
 		get() = Eci.clampVoice(Eci.VOICE_SPEED, prefs.getInt(KEY_SPEED, Eci.DEFAULT_SPEED))
@@ -197,6 +204,7 @@ class Settings(context: Context) {
 		const val KEY_SPEED = "speed"
 		const val KEY_PAUSES = "pauses"
 		const val KEY_PHRASE_PREDICTION = "phrase_prediction"
+		const val KEY_EMOJI = "emoji"
 		const val KEY_WIDEBAND = "wideband"
 		const val KEY_UPDATE_CHANNEL = "update_channel"
 		const val CHANNEL_STABLE = 0

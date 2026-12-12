@@ -257,6 +257,18 @@ What is ETI's came out of `enu.dylib`, `eng.dylib`, `fin.dylib` and
 and `tools/module/lift61.py`, which work on any of Apple's modules of that
 engine.
 
+Unicode's
+---------
+
+`android/app/src/main/assets/emoji` is what the Android voice calls each emoji
+in each of its languages: the short names in release 49 of Unicode's Common
+Locale Data Repository (https://cldr.unicode.org) for the emoji in version 18.0
+of Unicode's emoji-test.txt, written there by `tools/android/emoji.py`. They
+are Copyright 1991-2026 Unicode, Inc. and published under the Unicode License
+V3, which asks that it travel with them, so it is `LICENSE` in that directory
+and is in every Android package beside the names. No other build carries them.
+The tool is ours.
+
 Measured against
 ----------------
 

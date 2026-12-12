@@ -51,6 +51,9 @@ class SettingsModel(context: Context) {
 	var phrasePrediction by mutableStateOf(settings.phrasePrediction)
 		private set
 
+	var emoji by mutableStateOf(settings.emoji)
+		private set
+
 	var wideband by mutableStateOf(settings.wideband)
 		private set
 
@@ -346,6 +349,11 @@ class SettingsModel(context: Context) {
 	fun choosePhrasePrediction(on: Boolean) {
 		phrasePrediction = on
 		settings.phrasePrediction = on
+	}
+
+	fun chooseEmoji(on: Boolean) {
+		emoji = on
+		settings.emoji = on
 	}
 
 	fun choosePauses(mode: Int) {

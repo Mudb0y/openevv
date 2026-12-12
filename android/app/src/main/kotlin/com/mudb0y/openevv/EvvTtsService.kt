@@ -36,6 +36,9 @@ class EvvTtsService : TextToSpeechService() {
 	@Volatile
 	private var activeCaseSensitiveEntries: List<Dictionaries.CachedCaseSensitiveEntry> = emptyList()
 
+	/** The names of the emoji in the language last spoken, and which that is. */
+	private var emoji: Pair<Int, Emoji>? = null
+
 	override fun onCreate() {
 		settings = Settings(this)
 		super.onCreate()
@@ -167,6 +170,16 @@ class EvvTtsService : TextToSpeechService() {
 		loadedDictStates = currentStates
 	}
 
+	/** [text] with its emoji named in [language]. The names are read from the
+	 *  package the first time some text might have one in it, so a listener who
+	 *  has turned them off, or never meets one, does not wait for them. */
+	private fun nameEmoji(language: Int, text: String): String {
+		if (text.all { it.code < 0x80 }) return text
+		val held = emoji?.takeIf { it.first == language }
+			?: (language to Emoji.of(assets, language)).also { emoji = it }
+		return held.second.inWords(text)
+	}
+
 	override fun onStop() {
 		Log.i(TAG, "#$utterance onStop")
 		stopped = true
@@ -225,10 +238,12 @@ class EvvTtsService : TextToSpeechService() {
 		target.setRatePercent(request.speechRate)
 		target.setPitchPercent(request.pitch)
 		// What TalkBack has put into words is read in place of the marks it
-		// names, and a word the listener's own dictionary holds by its case is
-		// put the way they wrote it. Everything else is the engine's to read.
+		// names, an emoji is read by its name, and a word the listener's own
+		// dictionary holds by its case is put the way they wrote it. Everything
+		// else is the engine's to read.
 		val charSeq = request.charSequenceText
 		var text = TalkBackSpans.expand(charSeq) ?: charSeq?.toString().orEmpty()
+		if (s?.emoji != false) text = nameEmoji(language, text)
 		val cs = activeCaseSensitiveEntries
 		if (cs.isNotEmpty()) text = Dictionaries.applyCaseSensitiveDict(text, cs)
 		if (text.isEmpty()) {
