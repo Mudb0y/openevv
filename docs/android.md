@@ -50,7 +50,7 @@ Two things are put into words before the engine sees them, and neither is the ap
 
 ## The settings
 
-They are the NVDA add-on's, with Android's names. Each row is one control: a label, a bar and a number would be three stops for a screen reader, so each row merges into one node that reads as "Speed, 20 percent" and adjusts in place. An arrow moves one percent, where TalkBack's own adjustment of a slider is a twentieth of its range and five percent of the speed scale is the difference between too slow and much too fast. The row takes the keyboard and the bar inside it does not, because a slider keeps a focus of its own that no screen reader can see once the row holds the semantics, and answers End by going to the maximum.
+They are the NVDA add-on's, with Android's names. Each row is one control: a label, a bar and a number would be three stops for a screen reader, so each row merges into one node that reads as "Speed, 20 percent" and adjusts in place. An arrow moves one percent, where TalkBack's own adjustment of a slider is a twentieth of its range and five percent of the speed scale is the difference between too slow and much too fast. The row takes the keyboard and the bar inside it does not, because a slider keeps a focus of its own that no screen reader can see once the row holds the semantics, and answers End by going to the maximum. The screen is light or dark as the phone is.
 
 - **Voice** is one of the eight presets. It is whichever the settings say, not whichever the caller named: a screen reader holds on to the voice it was given, so one that connected while Reed was chosen would go on asking for Reed however often the setting changed. The name still decides the language.
 - **Gender, speed, pitch, inflection, head size, roughness, breathiness and volume** are the eight voice settings, as percentages of each one's own range, since the engine has three scales and a bare number means nothing without knowing which. Each voice keeps its own: Reed at pitch 55 is still at 55 after a trip through Glen. Speed is the listener's rather than the voice's and is kept once for all eight, since two presets ship half again as fast as the rest. A setting nobody has touched is never sent, so a fresh install sounds as the presets do.
@@ -104,7 +104,7 @@ is the part that needs no Android, eleven checks of the updater's choices and of
 
     ./gradlew connectedDebugAndroidTest
 
-runs on a device or an emulator, 68 checks: the engine through the JNI bridge, every language speaking its own sentence, interrupting and the pacing, the dictionaries, the settings screen, the pauses getting shorter mode by mode.
+runs on a device or an emulator: the engine through the JNI bridge, every language speaking its own sentence, interrupting and the pacing, the dictionaries, the settings screen, the pauses getting shorter mode by mode.
 
 The third is the gate everything else is held to, run on Android. `android/native/tools/probe-on-device.sh` stands in for the probe, so `test/matrix.sh` speaks every recorded case through a probe built with the NDK and running on the device, and holds what comes back against what this engine has said on x86:
 
