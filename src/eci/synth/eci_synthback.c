@@ -244,15 +244,22 @@ THIS void stb_postSoundError(SynthThread *t)
 /* ---- filling the caller's buffers ------------------------------------ */
 
 /* Samples go into the caller's buffer a word at a time, and the buffer is
-   handed over whenever it is exactly full. The engine works in long words
-   and the caller wants shorts, so only the low half of each goes across. */
+   handed over whenever it is exactly full. At the native rate the samples
+   bypass the resampler's clamp. Keep a peak outside the signed 16-bit range
+   on its own side of zero, or a single loud sample can click. */
 THIS void stb_sendSamplesToUser(SynthThread *t, int32_t count,
                             const int32_t *samples)
 {
     int32_t i;
 
     for (i = 0; i < count; i++) {
-        ST_SAMPBUF(t)[ST_SAMPHELD(t)] = (int16_t)samples[i];
+        int32_t sample = samples[i];
+
+        if (sample > INT16_MAX)
+            sample = INT16_MAX;
+        else if (sample < INT16_MIN)
+            sample = INT16_MIN;
+        ST_SAMPBUF(t)[ST_SAMPHELD(t)] = (int16_t)sample;
         ST_SAMPHELD(t) += 1;
         if (ST_SAMPHELD(t) * 2 == ST_SAMPROOM(t)) {
             if (LISTENING(t))
